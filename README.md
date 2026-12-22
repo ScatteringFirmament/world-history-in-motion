@@ -12,25 +12,33 @@ A map of world history that moves, from 500 BC to 2 September 1945: zoom from th
 
 ## Status · 进度
 
-**The playable version is not here yet.** The picture above is a design mockup. This repository holds the mockups and the tools behind them.
+**A playable trial is in `app/`.** The whole 2,445 years of borders, the timeline, the terrain and four finished battles work: Constantinople 1453, Case Yellow 1940, Midway 1942 and Kursk 1943. The other entries have a title, a place and one line each for now. Languages so far: Chinese and English. Desktop only.
 
-**可玩版还没开始写。** 上图是界面示意图，目前这里是示意图和制作工具。
+**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形和四场写完的战役都能玩：君士坦丁堡围城、黄色方案、中途岛、库尔斯克。其余条目目前只有标题、地点和一句话。语言先有中文和英文，只适配电脑。
 
-- `PROJECT.md`: the full brief and the design decisions (Chinese) · 完整需求与设计决定
-- `docs/`: the first 50 entries and the portraits still needed · 首版 50 篇清单、头像清单
-- `mockup/`: source of the mockups · 示意图源码
-- `previews/`: rendered screens · 效果图
-- `tools/`: silhouette, terrain and photo scripts, and the helmet adjuster · 剪影、地形、照片脚本，钢盔调整窗口
+## Run it · 运行
 
-## View the mockups · 看示意图
+It is a static site with no build step. Serve the folder and open the address it prints.
+
+静态网页，不用编译。起一个本地服务，打开它给出的地址就行。
 
 ```bash
-npm install
+python3 -m http.server 8000 --directory app
 ```
 
-Then open `mockup/index.html?s=constantinople&l=en` in a desktop browser (`l` = `en` / `zh`).
+Then open <http://localhost:8000>.
 
-然后用电脑浏览器打开 `mockup/index.html?s=constantinople&l=zh`。
+Portraits can be swapped: click one in the side panel, choose a picture, drag to crop. The new picture stays in your own browser. Portraits whose rights are not yet confirmed show a grey figure.
+
+头像可以换：点一下右侧面板里的头像，选图，拖动裁切。换好的图只留在你自己的浏览器里。许可还没查清的头像显示灰色人形。
+
+## What is where · 目录
+
+- `app/`: the playable trial · 试玩版
+- `PROJECT.md`: the full brief and the design decisions (Chinese) · 完整需求与设计决定
+- `docs/`: the first 50 entries and the portraits still needed · 首版 50 篇清单、头像清单
+- `tools/`: scripts for borders, terrain, flags, silhouettes and photos, the helmet adjuster, UI tests · 疆域、地形、旗帜、剪影、照片脚本，钢盔调整窗口，界面测试
+- `mockup/`, `previews/`: the early design mockups · 早期示意图
 
 ## Credits · 署名
 

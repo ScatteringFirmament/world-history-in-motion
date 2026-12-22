@@ -73,19 +73,24 @@
 
 界面里这些位置暂时显示人形占位。
 
+应用（`app/data/images.bin`）用的头像和上表相同。
+
 ## 地图数据
 
 - 历史疆域：[Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria)，Seshat Global History Databank，CC BY 4.0，有简化。
 - 现代国界、省界：[Natural Earth](https://www.naturalearthdata.com/)，公有领域。
-- 地形：[Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/)，各数据源署名见[该项目说明](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)；部分底色参考 NASA Blue Marble。
+- 地形：[Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/)，各数据源署名见[该项目说明](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)；底色用 Natural Earth II（去掉人类影响的自然地表），公有领域；示意图的部分底色参考 NASA Blue Marble。
+- 各战场的精细海岸线和河流：Overture Maps，© OpenStreetMap contributors，ODbL。
 - 君士坦丁堡的海岸线与城墙：[Overture Maps](https://overturemaps.org/)，© OpenStreetMap contributors，ODbL；去掉了后来的填海，按十五世纪的样子近似修改。
 - 战线、箭头、兵力位置是按大致位置手画的，不能当测绘资料用。
 
 ## 旗帜
 
-- 苏联旗图形取自 [Freeciv](https://github.com/freeciv/freeciv)，GPLv2+。其余为本项目绘制，波斯王旗、1453 年的奥斯曼军旗是复原图。
+- 苏联旗图形取自 [Freeciv](https://github.com/freeciv/freeciv)，GPLv2+。部分纹章图形也取自 Freeciv（GPLv2+）。其余为本项目按法令规格或存世实物绘制，波斯王旗、1453 年的奥斯曼军旗是复原图。
+- 部队标志：“警卫旗队”师标志来自[维基共享](https://commons.wikimedia.org/wiki/File:1._SS-Panzer-Division_Leibstandarte-SS_Adolf_Hitler.svg)（公有领域），其余为本项目绘制。
 
 ## 字体与程序库
 
 - 霞鹜文楷、思源黑体、思源宋体、Source Sans 3、Source Serif 4：SIL Open Font License 1.1，通过 npm 安装，仓库里不含字体文件。
+- `app/lib/`：MapLibre GL JS（BSD-3-Clause）、topojson-client（ISC）。字体从 jsDelivr 加载。
 - `mockup/lib/`：d3-array、d3-geo、topojson-client，ISC License，© Mike Bostock。
