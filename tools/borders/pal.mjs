@@ -1,5 +1,6 @@
 import fs from 'fs';
 const Z={};for(const f of ['zh.txt','zh2.txt'])for(const l of fs.readFileSync(f,'utf8').trim().split(';')){const i=l.indexOf('=');Z[l.slice(0,i).trim()]=l.slice(i+1).trim()}
+for(const l of fs.readFileSync('zh3.txt','utf8').trim().split('\n')){const [a,b]=l.split('|');Z[a]??=b}
 const L=JSON.parse(fs.readFileSync('names.json')).filter(x=>!x.par);let t=0,c=0;for(const x of L){t+=x.w;if(Z[x.n])c+=x.w}console.log('中文覆盖',(c/t*100).toFixed(1)+'%');
 // 合并为同一国家（存续年份、时间轴一起算）
 const G={'Eastern Roman Empire':'Byzantine Empire','Swedish Empire':'Kingdom of Sweden','Silla':'Unified Silla','Eastern Kushans':'Kushan Empire','Western Kushans':'Kushan Empire','British Empire':'British Colonial Empire','Burma':'Konbaung Dynasty','Estado Novo':'Portuguese Republic','Makuria Kingdom':'Makuria','Kuomintang':'Republic of China','Ethiopia':'Ethiopian Empire','Unitary State of Brazil':'Brazilian Republic','Bourbon Kingdom of France':'Kingdom of France','Southern Song':'Northern Song','Norman England':'Kingdom of England','Second Federal Republic of Mexico':'Mexico','Federated Republic of Mexico':'Mexico','Centralist Republic of Mexico':'Mexico','French Consulate':'French First Republic','French Directory':'French First Republic','Later Mayan City-States':'Mayan City-States'};
@@ -18,6 +19,6 @@ const col={...C};for(const k of Object.keys(W).sort((a,b)=>W[b]-W[a])){if(col[k]
 const names=[...new Set(O.map(g=>g.properties.n))],idx=Object.fromEntries(names.map((n,i)=>[n,i])),keys=[...new Set(names.map(key))],ki=Object.fromEntries(keys.map((k,i)=>[k,i]));
 const span=keys.map(()=>[1e9,-1e9]);for(const g of O){const p=g.properties,s=span[ki[key(p.n)]];s[0]=Math.min(s[0],p.f);s[1]=Math.max(s[1],p.t)}
 const lab=JSON.parse(fs.readFileSync('names.json'));const from0={};for(const f of JSON.parse(fs.readFileSync('names.json')))from0[f.n]=f.from;
-fs.writeFileSync('polities.json',JSON.stringify({names:names.map(n=>[n,Z[n]||'',ki[key(n)]]),keys:keys.map((k,i)=>[k,col[k],...span[i]])}));
+fs.writeFileSync('polities.json',JSON.stringify({names:names.map(n=>[({'Netherlands Antilles':'Dutch West Indies'})[n]||n,Z[n]||'',ki[key(n)]]),keys:keys.map((k,i)=>[k,col[k],...span[i]])}));
 for(const g of O){const p=g.properties;g.properties={n:idx[p.n],f:p.f,t:p.t,a:p.a}}
 T.objects={p:{type:'GeometryCollection',geometries:O}};fs.writeFileSync('borders.json',JSON.stringify(T));console.log(names.length,keys.length,fs.statSync('borders.json').size>>10,'KB',fs.statSync('polities.json').size>>10,'KB');

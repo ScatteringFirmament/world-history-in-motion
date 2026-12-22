@@ -116,6 +116,6 @@
 
 ## 字体与程序库
 
-- 霞鹜文楷、思源黑体、思源宋体、Source Sans 3、Source Serif 4：SIL Open Font License 1.1，通过 npm 安装，仓库里不含字体文件。
-- `app/lib/`：MapLibre GL JS（BSD-3-Clause）、topojson-client（ISC）。字体从 jsDelivr 加载。
+- 霞鹜文楷、思源黑体、思源宋体、Source Sans 3、Source Serif 4：SIL Open Font License 1.1，许可全文见 `app/fonts/OFL.txt`。`app/fonts/` 里是仅供网页使用的子集，只含应用用到的字，由 `tools/app/fonts.py` 生成。
+- `app/lib/`：MapLibre GL JS（BSD-3-Clause）、topojson-client（ISC）。
 - `mockup/lib/`：d3-array、d3-geo、topojson-client，ISC License，© Mike Bostock。
