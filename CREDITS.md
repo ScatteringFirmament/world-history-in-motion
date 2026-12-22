@@ -108,8 +108,17 @@
 | [米兰公国旗](https://commons.wikimedia.org/wiki/File:Flag_of_the_Duchy_of_Milan_(1450).svg)、[意大利王国旗](https://commons.wikimedia.org/wiki/File:Flag_of_Italy_(1861-1946)_crowned.svg) | F l a n k e r | 公有领域 |
 | [佛兰德斯旗](https://commons.wikimedia.org/wiki/File:Flag_of_Flanders.svg) | Tom Lemmens | CC0 |
 | [加拿大红船旗](https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(1921–1957).svg) | Hoshie | 公有领域 |
+| [威尼斯共和国旗](https://commons.wikimedia.org/wiki/File:Flag_of_Republic_of_Venice_(1659-1675).svg) | Facquis | CC BY-SA 4.0 |
+| [阿拉贡王室旗](https://commons.wikimedia.org/wiki/File:Royal_Banner_of_Aragón.svg) | Heralder | CC BY-SA 3.0 |
+| [卡斯蒂利亚旗](https://commons.wikimedia.org/wiki/File:Estandarte_del_Reino_de_Castilla.svg) | Oren neu dag | 公有领域 |
+| [耶路撒冷王国旗](https://commons.wikimedia.org/wiki/File:Vexillum_Regni_Hierosolymae.svg) | Ec.Domnowall | CC BY 3.0 |
+| [条顿骑士团旗](https://commons.wikimedia.org/wiki/File:Flag_of_the_State_of_the_Teutonic_Order.svg) | Samhanin | CC BY-SA 4.0 |
+| [洛林旗](https://commons.wikimedia.org/wiki/File:Flag_of_Lorraine.svg) | Patricia.fidi | CC0 |
+| [萨伏依旗](https://commons.wikimedia.org/wiki/File:Flag_of_Savoie.svg) | Patricia.fidi | CC0 |
+| [勃艮第十字旗](https://commons.wikimedia.org/wiki/File:Flag_of_Cross_of_Burgundy.svg) | Ningyou | CC BY-SA 3.0 |
+| [大韩帝国旗](https://commons.wikimedia.org/wiki/File:Flag_of_Korea_(1882–1910).svg) | Daniil Ivanov | 公有领域 |
+| [苏联国旗，1924](https://commons.wikimedia.org/wiki/File:Flag_of_the_Soviet_Union_(1924–1936).svg) | Supreme Dragon | CC BY-SA 4.0 |
 
-  尚未逐一核对作者的：威尼斯、阿拉贡、卡斯蒂利亚、耶路撒冷、条顿骑士团、洛林、萨伏依的旗，都取自维基共享同名条目。
 - 法国王室旗、佛罗伦萨旗、勃艮第旗、莱昂旗、沙特旗取自 [Freeciv](https://github.com/freeciv/freeciv)，GPLv2+。
 - 1453 年的奥斯曼军旗没有现成标准图，是本项目画的复原图。阿拔斯、倭马亚、马穆鲁克和法国王室白旗是纯色旗。
 - 部队标志：“警卫旗队”师标志来自[维基共享](https://commons.wikimedia.org/wiki/File:1._SS-Panzer-Division_Leibstandarte-SS_Adolf_Hitler.svg)（公有领域），其余为本项目绘制。
