@@ -120,7 +120,7 @@
 | [苏联国旗，1924](https://commons.wikimedia.org/wiki/File:Flag_of_the_Soviet_Union_(1924–1936).svg) | Supreme Dragon | CC BY-SA 4.0 |
 
 - 法国王室旗、佛罗伦萨旗、勃艮第旗、莱昂旗、沙特旗取自 [Freeciv](https://github.com/freeciv/freeciv)，GPLv2+。
-- 1453 年的奥斯曼军旗没有现成标准图，是本项目画的复原图。阿拔斯、倭马亚、马穆鲁克和法国王室白旗是纯色旗。
+- 1453 年的奥斯曼军旗没有现成标准图，是本项目画的复原图。法国三色旗只有三条色带，直接按规格生成。阿拔斯、倭马亚、马穆鲁克和法国王室白旗是纯色旗。
 - 部队标志：“警卫旗队”师标志来自[维基共享](https://commons.wikimedia.org/wiki/File:1._SS-Panzer-Division_Leibstandarte-SS_Adolf_Hitler.svg)（公有领域），其余为本项目绘制。
 
 ## 字体与程序库
