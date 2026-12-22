@@ -12,9 +12,9 @@ A map of world history that moves, from 500 BC to 2 September 1945: zoom from th
 
 ## Status · 进度
 
-**A playable trial is in `app/`.** The whole 2,445 years of borders, the timeline, the terrain and four finished battles work: Constantinople 1453, Case Yellow 1940, Midway 1942 and Kursk 1943. The other entries have a title, a place and one line each for now. Languages so far: Chinese and English. Desktop only.
+**A playable trial is in `app/`.** The whole 2,445 years of borders, the timeline, the terrain and five finished battles work: Constantinople 1453, Case Yellow 1940, Singapore 1942, Midway 1942 and Kursk 1943. The other entries have a title, a place and one line each for now. Languages so far: Chinese and English. Desktop only.
 
-**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形和四场写完的战役都能玩：君士坦丁堡围城、黄色方案、中途岛、库尔斯克。其余条目目前只有标题、地点和一句话。语言先有中文和英文，只适配电脑。
+**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形和五场写完的战役都能玩：君士坦丁堡围城、黄色方案、新加坡陷落、中途岛、库尔斯克。其余条目目前只有标题、地点和一句话。语言先有中文和英文，只适配电脑。
 
 ## Run it · 运行
 

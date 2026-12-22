@@ -321,6 +321,19 @@ J['ki']=lambda:soldier('uk_inf','uk','tunic','smle','uk')
 J['ji']=lambda:soldier('jp_inf','jp','tunic','ari','jp')
 J['fi']=lambda:soldier('fr40','fr','coat','mas','fr')
 J['si']=lambda:soldier('sov_inf','sov','coat','mos','sov')
+
+# ---- 新加坡：九七式中战车、一式战、飓风
+def chiha():
+    k=5.52/46.29; W=[]
+    for x,y,r in((-1.46,.84,.151),(.03,.906,.151),(1.44,.906,.151)): W+=[disc(x,y,r,1.16)]
+    for x in(-1.752,-1.027,-.302,.363,1.088,1.813): W+=tyre(x,.352,.3,1.2,.74)
+    W+=tyre(2.397,.836,.31,1.2,.7)+tyre(-2.397,.655,.31,1.2,.7)
+    return s44('chiha','JPNChiHa.S3O','_fx|flare|wheels',k,extra=W,dz=(.10,.045),ml=(110,36))
+J['chiha']=chiha
+def ki43():
+    q=tri(M+'JPNKi43.S3O','_fx|flare')[:,:,[2,1,0]].copy()*(8.92/73.9); q[:,:,2]*=-1; return style('ki43',q,**{**AIR,'dz':(.10,.05),'opn':3})
+J['ki43']=ki43
+J['hurri']=lambda:style('hurri',fg('hurricane-ver-29.ac','Propeller/|Disk|UC-|Light|Canopy|Glass|Cockpit/(Pilot|Cockpit-Frame|Pedal|Seat)|Front-Panel|Rain'),glass=fg('hurricane-ver-29.ac','HDR','Canopy-Main$|Canopy-Front$|Canopy-Main-Frame|Canopy-Frame-F'),**{**AIR,'opn':3})
 def go(k): return save(J[k]())
 if __name__=='__main__':
     import os; os.makedirs(R+'mdl/out',exist_ok=True)

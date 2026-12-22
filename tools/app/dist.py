@@ -25,7 +25,7 @@ for f in glob.glob(A+'ter/p/*_l.webp'):
     pk(f'ter/p_{k}.bin',it)
 open(O+'data/patches.js','w').write('window.PATCH='+P+';\nwindow.PACKS='+json.dumps(sorted(G))+';\nwindow.PKX="'+EXT+'";\n')
 deny=set(sys.argv[1].split(',')) if len(sys.argv)>1 and sys.argv[1] else set()
-img=[('f/'+os.path.basename(f)[:-5],open(f,'rb').read()) for f in sorted(glob.glob(A+'flags/*.webp'))]+[('m/'+os.path.basename(f)[:-5],open(f,'rb').read()) for f in sorted(glob.glob(A+'marks/*.webp'))]+[('p/'+os.path.basename(f)[:-4],open(f,'rb').read()) for f in sorted(glob.glob(A+'faces/*.jpg')) if os.path.basename(f)[:-4] not in deny]
+img=[('f/'+os.path.basename(f)[:-5],open(f,'rb').read()) for f in sorted(glob.glob(A+'flags/*.webp'))]+[('m/'+os.path.basename(f)[:-5],open(f,'rb').read()) for f in sorted(glob.glob(A+'marks/*.webp'))]+[('p/'+os.path.basename(f)[:-4],open(f,'rb').read()) for f in sorted(glob.glob((sys.argv[4]+'/' if len(sys.argv)>4 else A+'faces/')+'*.jpg')) if os.path.basename(f)[:-4] not in deny]
 pk('data/images.bin',img)
 for f in ('index.html','main.js','style.css'): shutil.copy(A+f,O+f)
 for f in glob.glob(A+'lib/*'): shutil.copy(f,O+'lib/')

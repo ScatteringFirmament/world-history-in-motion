@@ -22,3 +22,5 @@ F.ott=`<path fill="#9d1f2b" d="M0 0h60v40H0z"/><path fill="#e8c04a" d="M35.500 9
 {const fs=(x,y,m)=>`<g transform="translate(${x} ${y}) scale(${m} 1)" fill="none" stroke="#e8c04a" stroke-width="1.900"><path d="M-3.300-5.600v11.200M-3.300-5.600h2.600a2.700 2.700 0 0 1 0 5.500h-2.600M-.7-.100h.6a2.850 2.850 0 0 1 0 5.700h-3.200"/></g>`;
 F.rom=`<path fill="#a3182a" d="M0 0h60v40H0z"/><path stroke="#e8c04a" stroke-width="5" d="M30 0v40M0 20h60"/>${fs(14,9,-1)}${fs(46,9,1)}${fs(14,31,-1)}${fs(46,31,1)}`;}
 }
+// 英国旗按法定画法：圣帕特里克红十字与白斜十字错位，四格都有
+F.uk='<svg width="60" height="40" viewBox="0 0 60 30" preserveAspectRatio="none"><clipPath id="ujt"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0 60 30M60 0 0 30" stroke="#fff" stroke-width="6"/><path d="M0 0 60 30M60 0 0 30" clip-path="url(#ujt)" stroke="#c8102e" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#c8102e" stroke-width="6"/></svg>';

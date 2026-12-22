@@ -58,6 +58,17 @@ def make(k):
     if k=='constantinople':
         J=json.load(open(C+'con.json')); m=np.zeros((h,w),np.uint8); q=lambda c:np.round((px(np.array(c),S)-[x0,y0]-.5)*16).astype(np.int32); ln=None
         for p in J['land']: cv2.fillPoly(m,[q(p[0])],255,cv2.LINE_AA,4); [cv2.fillPoly(m,[q(i)],0,cv2.LINE_AA,4) for i in p[1:]]
+    elif k=='singapore':      # 填海以前的海岸（GSHHG，约 1:25 万），柔佛海峡西段按河口补细
+        m=np.zeros((h,w),np.uint8); q=lambda c:np.round((px(np.asarray(c)[:,:2],S)-[x0,y0]-.5)*16).astype(np.int32)
+        for lev,b in sorted(pickle.load(open(D+'gs/sg.pkl','rb')),key=lambda a:a[0]):
+            u=shapely.wkb.loads(b)
+            for v in (u.geoms if hasattr(u,'geoms') else [u]):
+                if v.geom_type=='Polygon': cv2.fillPoly(m,[q(v.exterior.coords)],255 if lev%2 else 0,cv2.LINE_AA,4)
+        m=cv2.GaussianBlur(m,(0,0),5); m=np.clip((m.astype(np.float32)-128)*3+128,0,255).astype(np.uint8); R=water(k); ln=np.zeros((h,w),np.uint8)
+        for st,cl,g in R:
+            c=g.centroid
+            if st=='lake' and ((103.808<c.x<103.838 and 1.338<c.y<1.356) or (103.812<c.x<103.836 and 1.363<c.y<1.378) or (103.788<c.x<103.815 and 1.392<c.y<1.412)) and g.area*(S/360)**2>300:
+                for v in (g.geoms if hasattr(g,'geoms') else [g]): cv2.fillPoly(ln,[q(v.exterior.coords)],255,cv2.LINE_AA,4)
     elif fine: m,ln=draw(k,S,x0,y0,w,h,water(k))
     else: m,ln=mask(S,x0,y0,w,h),None
     # 夸张系数：按起伏自适应
