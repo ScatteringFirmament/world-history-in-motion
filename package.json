@@ -1,0 +1,2 @@
+{ "name": "world-history-in-motion", "private": true, "type": "commonjs",
+  "dependencies": { "@fontsource/noto-sans-sc": "*", "@fontsource/noto-serif-sc": "*", "lxgw-wenkai-webfont": "*", "@fontsource/source-sans-3": "*", "@fontsource/source-serif-4": "*", "d3-geo": "*", "d3-contour": "*", "topojson-client": "*", "world-atlas": "*", "three": "*", "three-globe": "*" } }
