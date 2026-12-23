@@ -35,10 +35,8 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 378 阿德里安堡战役|Battle of Adrianople|RO Gothia
 383 淝水之战|Battle of Fei River|JN Former Qin
 439 北魏统一北方|Northern Wei unites the north|NW
-451 沙隆战役，挡住阿提拉|Attila stopped at the Catalaunian Plains|RO Hunnic Empire WG FK
 493 北魏迁都洛阳|Northern Wei moves to Luoyang|NW
 508 克洛维定都巴黎，差不多这时候|Clovis settles on Paris, about now|FK
-532 尼卡暴动|Nika riots|BY
 537 圣索菲亚大教堂建成|Hagia Sophia completed|BY
 541 查士丁尼大瘟疫|Plague of Justinian|BY
 552 百济把佛像送到日本，一说是这一年|Baekje sends Buddhist images to Japan|Baekje JP
@@ -58,15 +56,11 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 868 现存最早有日期的印刷书《金刚经》|Earliest dated printed book, a Diamond Sutra|TA
 907 唐朝亡了|End of the Tang|TA
 910 克吕尼修道院建立|Cluny Abbey founded|FK FR
-955 莱希费尔德战役|Battle of Lechfeld|HR Principality of Hungary
 960 赵匡胤黄袍加身|Zhao Kuangyin is handed a yellow robe|SO
 988 基辅罗斯受洗|Kievan Rus’ is baptised|KR
 1004 澶渊之盟|Treaty of Chanyuan|SO Liao Dynasty
 1021 《源氏物语》大概已经写完|The Tale of Genji is probably finished|JP
-1054 东西教会互相开除|East and West excommunicate each other|BY PO
 1069 王安石变法|Wang Anshi’s reforms|SO
-1071 曼齐刻尔特战役|Battle of Manzikert|BY SJ
-1077 亨利四世在卡诺莎的雪地里道歉|Henry IV apologises in the snow at Canossa|HR PO
 1095 乌尔班二世号召十字军|Urban II calls a crusade|PO FR CR
 1127 靖康之变，宋室南渡|Song court flees south|SO Great Jin
 1163 巴黎圣母院动工|Notre-Dame de Paris begun|FR
@@ -80,13 +74,11 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 1356 金玺诏书，七个人选皇帝|Golden Bull: seven men choose the emperor|HR
 1368 朱元璋称帝|Ming dynasty founded|MI YU
 1378 天主教有了两个教宗|There are now two popes|PO FR
-1389 科索沃战役|Battle of Kosovo|OT SR
 1402 安卡拉战役，帖木儿抓了苏丹|Timur captures the Sultan at Ankara|OT TI
 1405 郑和第一次下西洋|Zheng He’s first voyage|MI
 1420 紫禁城建成|The Forbidden City completed|MI
 1444 瓦尔纳战役|Battle of Varna|OT HU PL
 1446 世宗颁布训民正音|King Sejong publishes Hangul|KO
-1455 古登堡印出《圣经》|Gutenberg prints his Bible|HR
 1467 应仁之乱|Ōnin War|JP
 1488 迪亚士绕过好望角|Dias rounds the Cape|PT
 1498 达·伽马到达印度|Vasco da Gama reaches India|PT
@@ -108,7 +100,6 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 1636 皇太极改国号大清|Hong Taiji proclaims the Qing|QN
 1637 郁金香泡沫破了|The tulip bubble bursts|NL
 1644 明朝灭亡，清军入关|Fall of the Ming|MI QN
-1649 查理一世被砍头|Charles I loses his head|EN
 1662 郑成功收复台湾|Koxinga takes Taiwan|NL MI
 1666 伦敦大火|Great Fire of London|EN
 1687 牛顿出版《原理》|Newton publishes the Principia|EN
@@ -116,7 +107,6 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 1703 彼得大帝在沼泽上建城|Peter the Great builds on a swamp|RU
 1720 南海泡沫|South Sea Bubble|EN
 1740 腓特烈二世登基，年底就打西里西亚|Frederick II takes the throne, then Silesia|PR AT
-1755 里斯本大地震|Lisbon earthquake|PT
 1783 热气球载人升空|People go up in a balloon|FR
 1793 马戛尔尼见乾隆，为下跪吵了很久|Macartney meets Qianlong after much debate about kneeling|QN EN
 1796 琴纳接种牛痘|Jenner tries cowpox|EN

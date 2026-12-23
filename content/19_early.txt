@@ -1,0 +1,526 @@
+=== gutenberg
+@meta 1455.2|约1455年|c. 1455|e|古腾堡印《圣经》|Gutenberg’s Bible|||8.2736,49.9999|DE HR
+@zb 他先是做一种给朝圣者照圣光的小镜子，朝圣延期了，钱全压在里头。后来改做字母。
+@eb He began by making little mirrors for pilgrims to catch the holy light in. The pilgrimage was put off, and all his money was tied up in it. After that he tried letters of the alphabet.
+@key Holy Roman Empire|1455
+@who gutenberg|约翰内斯·古腾堡/Johannes Gutenberg|金匠、印刷匠/Goldsmith and printer;fust|约翰·富斯特/Johann Fust|出钱的人/The man with the money
+@zh
+美因茨有个金匠叫古腾堡，搬到斯特拉斯堡去住，脑子里老有生意。1438 年他跟三个人合伙做小镜子。亚琛有些圣物，每七年拿出来给人看一回，人山人海挤不到跟前，据说举着镜子能把圣光照进去带回家。镜子做了一大堆，才知道自己把年头算错了，朝圣晚一年。合伙人死了一个，那家的兄弟来打官司，证人在法庭上吞吞吐吐，说他们还另外在干一件事，秘密的，有一台压机，有些东西一拆开谁也看不出是做什么用的。
+
+那件事就是做字。一个字母刻一个钢模子，敲出铜的凹槽，把铅、锡、锑熔在一起往里浇，一浇一个，想要多少有多少，高矮一模一样，排成行，印完拆开再排。木版印书早就有，中国人、朝鲜人用活字也早得多，他多半没有听说过。他的好处是字母只有几十个，又正好懂金属，又想到拿压葡萄的机器来压纸，油墨也是自己调的，不用水，用油。
+
+钱是个无底洞。回到美因茨，他跟一位叫富斯特的借了八百盾，过两年又借八百盾，说好了利息，机器押给他。那钱在当时能买好几座农场。
+
+印的是拉丁文《圣经》，一千两百八十多页，一百八十本左右，三十来本印在羊皮上，一本要一百七十头小牛。六台机器，二十来个工人，干了两年多。先印些赎罪券挣零钱，后来马丁·路德骂的就是这种东西。1455 年 3 月，有个意大利教士，就是后来的教宗庇护二世，写信告诉朋友，说在法兰克福见到了那本《圣经》，字又清楚又整齐，您不戴眼镜也能看，不过没法替您买了，还没印完就全订出去了。
+
+书刚印完，还没来得及收钱，富斯特把他告了，要他连本带利还两千零二十六盾。判下来，机器、没卖完的书，还有他最好的徒弟，都归了富斯特，徒弟后来做了富斯特的女婿。那两个人印的书，末尾头一回印上了自己的名字。古腾堡的书上从来没有他的名字，人家说这本是他印的，全靠那几张打官司的纸。
+
+富斯特带着《圣经》去巴黎卖，传说巴黎人看见这么多本一模一样，连错的地方都一样，说这是魔鬼干的，把他赶跑了，有人觉得浮士德的故事就是从他来的。大概不是，可是大家爱这么讲。
+
+古腾堡老了，大主教给他一份养老：每年一身衣服，二十斗粮食，两大桶酒，不用上税。1468 年他死了，坟早就找不着了。
+
+他死的时候，美因茨打仗，印刷匠们逃到各地去，手艺也带走了。到 1500 年，欧洲两百多座城有了印刷所，印了大概两千万本书，比从前一千年抄出来的还多。教会一开始很高兴，说这是上帝的手艺。
+@en
+Gutenberg was a goldsmith from Mainz who had moved to Strasbourg, and was always thinking of something to sell. In 1438 he and three partners were making little mirrors. There were some holy relics in Aachen which were shown to the public every seven years. The crowds were so big that you couldn’t get near, but if you held up a mirror, people said, it would catch the holy light and you could take it home. They had made a great many mirrors when they found out that they had got the year wrong. It was next year. One of the partners died, and his brothers went to law. The witnesses were very awkward about it. There was something else that they had been doing as well, they said. It was secret. There was a press, and there were some things that if you took them apart nobody could tell what they were for.
+
+What they were doing was making letters. You cut one letter on a piece of steel, and punched it into copper. You melted lead, tin and antimony together and poured it in, and you had a letter, and you could have as many as you liked, all exactly the same height. You put them in rows, and when you had finished you took them apart and used them again. There had been books printed from wood for a long time. The Chinese and the Koreans had been using movable type for much longer, and he had very likely never heard of it. He had some advantages. There are only a few dozen letters in the alphabet. He knew about metals. He thought of using the kind of press that they had for grapes, and he made his own ink, with oil in it instead of water.
+
+It ate money. Back in Mainz he borrowed eight hundred guilders from a man called Fust, and two years later another eight hundred, at interest, with the equipment as security. You could have bought several farms with that.
+
+He was printing the Bible, in Latin. It had nearly thirteen hundred pages. There were about 180 copies, and some thirty of those were on vellum, which took the skins of 170 calves for each one. He had six presses and twenty or so workmen, and it took more than two years. To bring in some cash he also printed indulgences, the very thing that Martin Luther would be so angry about. In March 1455 an Italian churchman, who later became Pope, told a friend in a letter that he had seen the Bible in Frankfurt. The lettering was so clean and even that you could read it without your glasses. He was afraid that he couldn’t get him one, because they had all been sold before it was finished.
+
+It was only just done, and the money hadn’t come in, when Fust sued him. He wanted 2,026 guilders, with interest. The court gave him the presses, the books that were left, and the best of Gutenberg’s assistants, who afterwards married Fust’s daughter. Those two were the first people to put their names at the end of a printed book. Gutenberg’s name isn’t in any of his. We know that he printed it from the papers of the lawsuit.
+
+Fust went to Paris to sell Bibles. The story is that the Parisians saw that they were all exactly alike, even the mistakes, and decided that it was the work of the Devil, and chased him out. Some people think that this is where Doctor Faust comes from. It probably isn’t, but it’s too good to give up.
+
+When Gutenberg was old the Archbishop gave him a pension. It was a suit of clothes every year, a supply of corn and two large barrels of wine, free of tax. He died in 1468, and nobody knows where his grave is.
+
+There had been fighting in Mainz, and the printers had scattered all over the place and taken the trade with them. By 1500 more than two hundred towns had a printing press, and they had turned out something like twenty million books. That was more than had been copied by hand in the thousand years before. At first the Church was delighted. It called it a divine art.
+
+=== sack1527
+@meta 1527.35|1527年5月6日|6 May 1527|e|罗马之劫|The Sack of Rome|意大利战争|The Italian Wars|12.4663,41.9031|IT PO DE SP HR
+@zb 皇帝欠了军队好几个月的工钱。军队自己走到罗马去取。
+@eb The Emperor owed his army several months’ pay. The army walked to Rome and collected it.
+@key Papal States|1527
+@who clement7|克雷芒七世/Pope Clement VII|教宗/Pope;charles5|查理五世/Charles V|神圣罗马皇帝/Holy Roman Emperor;bourbon|波旁公爵/Charles, Duke of Bourbon|帝国军指挥/Imperial commander;cellini|切利尼/Benvenuto Cellini|金匠/Goldsmith
+@zh
+皇帝查理五世跟法国国王在意大利打来打去，打赢了，教宗克雷芒七世本来站在皇帝这边，看他太大了，又站到法国那边去。这位教宗的毛病是想得太多，今天这样，明天那样。
+
+皇帝在意大利的军队有两万多人，西班牙人、意大利人，还有一万多德意志雇佣兵，好些是路德的信徒。他们几个月没发工钱了，鞋子烂了，天天下雨。老司令弗伦茨贝格把大家叫来讲道理，这些兵从前管他叫爹，这回举着长矛对着他喊，钱！老人坐在一面鼓上，说不出话来，中风了。剩下一位司令，是从法国叛逃过来的波旁公爵，他也管不住，只好走在他们前头，说，去罗马，那儿有的是钱。
+
+教宗跟人谈好了停战，把自己的兵遣散了，省钱。
+
+1527 年 5 月 6 日清早有大雾，城上的大炮看不见下面。帝国军没有炮，拿葡萄架子绑成梯子就爬。波旁公爵披着白斗篷，自己扶着梯子喊大家上，一枪打在他身上，死了。金匠切利尼后来在自传里说，那一枪是我打的。他什么事都说是他干的。
+
+司令一死，再没有人能管他们了。瑞士卫队一百八十九个人，在圣彼得大教堂的台阶上，一直退到祭坛旁边，死了一百四十七个，剩下四十二个保着教宗，从一条架在城墙上的走廊跑到圣天使堡。教宗穿着白袍子太显眼，一位主教脱下自己的紫斗篷给他披上，边跑边替他提着袍子角。每年的五月六日，梵蒂冈的新卫兵都在这一天宣誓。
+
+抢了八天，然后又零零星星抢了几个月。医院里的病人扔进河里，修女在街上卖，红衣主教捆着游街，坟也刨开了，教宗的戒指从棺材里撸下来。德国兵给一头驴穿上主教的衣服，叫一个神父给它领圣餐，神父不肯，杀了。有人在拉斐尔的壁画上拿矛尖刻了路德的名字，现在斜着光还能看见。帝国军里的一位军官写信说，地狱也没有这么难看。
+
+教宗在城堡里关了半年多，付了四十万金币，把三重冠也熔了，熔的人又是切利尼，后来化装成仆人逃了出去，留起了胡子，表示难过，以后好些教宗都留胡子。罗马原来五万多人，剩下一万来个，死的死，跑的跑，然后来了鼠疫，把抢东西的也收走了一大半。
+
+皇帝在西班牙听说以后穿了孝，说他很难过，没有下过这样的命令，这话是真的，不过他也没有放人。这时候英国国王亨利八世派人来找教宗，想跟老婆离婚，老婆是皇帝的亲姨妈。教宗看看窗外站的是谁的兵，说，这事不好办，再等等。亨利等了几年，自己开了一个教会。
+@en
+The Emperor Charles V and the King of France had been fighting in Italy, and the Emperor was winning. Pope Clement VII had been on his side. Then he thought that the Emperor was getting rather large, and moved over to the French. The trouble with this Pope was that he thought too much, and thought something else the next day.
+
+The Emperor had more than twenty thousand men in Italy. They were Spaniards and Italians, and over ten thousand German mercenaries, many of whom followed Luther. They hadn’t been paid for months. Their boots had fallen apart, and it rained every day. Their old commander, Frundsberg, called them together to reason with them. They used to call him father. They levelled their pikes at him and shouted, “Money!” The old man sat down on a drum and couldn’t speak. He had had a stroke. The other commander was the Duke of Bourbon, a Frenchman who had changed sides. He couldn’t control them either. So he went in front, and said that they were going to Rome, where there was plenty.
+
+The Pope had just agreed on a truce, and had sent his own soldiers home to save money.
+
+Early on 6 May 1527 there was a thick fog, and the gunners on the walls couldn’t see what was below. The attackers had no cannon. They tied vine poles together to make ladders. Bourbon, in a white cloak, was holding a ladder and shouting to them to go up when a shot killed him. The goldsmith Cellini says in his memoirs that he fired it. He says that about most things.
+
+With the commander dead there was nobody left whom they had to listen to. There were 189 Swiss Guards. They fought on the steps of St Peter’s and back to the high altar, and 147 of them were killed. The other forty-two got the Pope away along a passage on top of a wall to the Castel Sant’Angelo. His white robes were easy to see. A bishop ran beside him, holding up his skirts, and threw his own purple cloak over him. New recruits to the Swiss Guard are still sworn in on 6 May.
+
+They looted for eight days, and then on and off for months. The sick in the hospital were thrown into the river. Nuns were sold in the street, and cardinals were led about on ropes. Tombs were opened, and a ring was pulled off the finger of a dead Pope. Some Germans dressed a donkey as a bishop and told a priest to give it communion. He refused, and they killed him. Somebody scratched Luther’s name on one of Raphael’s frescoes with the point of a pike. You can still see it if the light is right. Hell, wrote one of the officers, was nothing to it.
+
+The Pope was shut up in the castle for more than half a year. He agreed to pay four hundred thousand ducats, and had his crowns melted down. The man who melted them was Cellini. In the end he got out disguised as a servant. He let his beard grow as a sign of mourning, and after that Popes had beards for a long time. Rome had had more than fifty thousand people. There were ten thousand or so left. Then the plague came, and carried off a great many of the looters.
+
+In Spain the Emperor put on black. He was deeply distressed, he said, and had never given any such order. That was true. He didn’t let the Pope go, though. Just then messengers came from Henry VIII of England, who wanted to be rid of his wife. She was the Emperor’s aunt. The Pope looked out of the window to see whose soldiers they were. It was a difficult case, he said, and would have to wait. Henry waited for some years, and then started a Church of his own.
+
+=== stbarth
+@meta 1572.65|1572年8月24日|24 August 1572|e|圣巴托罗缪大屠杀|The St Bartholomew’s Day Massacre|法国宗教战争|French Wars of Religion|2.3406,48.8596|FR
+@zb 为了让天主教徒和新教徒和好，公主嫁给了新教的国王，全国的新教贵族都来巴黎喝喜酒。六天以后，教堂的钟半夜响了。
+@eb To make peace between Catholics and Protestants a princess was married to a Protestant king, and all the great Protestants of France came to Paris for the wedding. Six days later a church bell rang in the night.
+@key Kingdom of France|1572
+@who coligny|科利尼/Gaspard de Coligny|新教徒领袖、海军上将/Admiral, Protestant leader;catherinem|凯瑟琳·德·美第奇/Catherine de’ Medici|王太后/Queen Mother;charles9|查理九世/Charles IX|法国国王/King of France;henry4f|纳瓦拉的亨利/Henry of Navarre|新郎，后来的亨利四世/Bridegroom, later Henry IV
+@zh
+法国的天主教徒和新教徒打了十年仗，中间停了三回。王太后凯瑟琳守了十几年寡，三个儿子轮流当国王，一个比一个身体差。她想了一个办法，把女儿玛格丽特嫁给新教徒的首领，纳瓦拉国王亨利。
+
+1572 年 8 月 18 日，在巴黎圣母院门外办了婚礼。新郎是新教徒，不肯进去望弥撒，在外面等着。新娘不情愿，据说问她愿不愿意的时候，她哥哥从后面按了一下她的头，算是点头。全国的新教贵族来了好几千，巴黎是一座天主教的城，天很热，面包很贵，神父们在讲道坛上骂了一个夏天。
+
+8 月 22 日，新教徒的老将科利尼从王宫走回住处，有人从窗子里开了一枪，打掉他一根手指，打断了胳膊。国王查理九世来看他，发誓要查清楚。科利尼的人在街上喊，要是国王不给个公道，我们自己来。
+
+23 日晚上，太后和几个大臣在宫里商量了很久，到底谁说了什么，没有记录。流传下来的一种说法是，国王起先不肯，后来跳起来喊，那就都杀了，一个也别留下来怪我。
+
+24 日是圣巴托罗缪节。凌晨，王宫对面圣日耳曼教堂的钟响了。先去的是科利尼家，他正在祷告，被人从窗户里推了下来，底下有一位公爵拿脚把他的脸踩过来，看清楚了是他。名单上本来大概只有几十个人。可是城门已经关了，市民也发了武器，胳膊上扎着白布条，挨家挨户去找。
+
+三天，巴黎死了大约三千人，有的说更多。邻居杀邻居，有的是为了信仰，有的是为了铺子。塞纳河里都是人。消息传到外省，十几座城跟着干，一直到十月，全国死的，低的估计五千，高的三万。
+
+新郎亨利在宫里，给带到国王面前，叫他选：弥撒，还是死。他选了弥撒。以后他在宫里当了三年多的客人，跑出去，又改回了新教。
+
+教宗在罗马唱了感恩曲，铸了一枚纪念章。西班牙国王腓力二世，据他的人说，那天难得地笑了。英国女王穿着黑衣服接见法国大使，满屋子的人没有一个说话。查理九世不到两年就死了，二十三岁，临死前跟奶妈说，这么多血。奶妈是新教徒，他当时把她藏了起来。
+
+仗又打了二十多年。查理的弟弟也死了，没有儿子，按血统轮到谁呢，轮到纳瓦拉的亨利。巴黎不肯给一个新教徒开门，他又改信了一回天主教，据说他讲，为了巴黎，望一台弥撒是值得的。1598 年他在南特签了一道敕令，说各信各的吧。
+@en
+Catholics and Protestants in France had been at war for ten years, with three intervals. Catherine de’ Medici, the Queen Mother, had been a widow for thirteen. Three of her sons would be king one after another, and none of them was strong. She had an idea. She would marry her daughter Margaret to Henry, King of Navarre, who was a leader of the Protestants.
+
+The wedding was on 18 August 1572, outside the doors of Notre-Dame. The bridegroom couldn’t go in to Mass, and waited. The bride didn’t want him. When she was asked, it is said, she made no answer, and her brother the King put his hand on the back of her head and pushed, and that was taken as a nod. Protestant noblemen had come from all over the country. Paris was a Catholic city. It was very hot, bread was dear, and the preachers had been raging against them all summer.
+
+On 22 August Coligny, their old commander, was walking back from the Louvre when somebody shot at him from a window. It took off a finger and broke his arm. King Charles IX came to see him, and swore that he would find out who it was. In the streets Coligny’s men were saying that if the King didn’t do them justice they would do it themselves.
+
+On the evening of the 23rd the Queen Mother and some of the ministers were with the King for a long time. There is no record of who said what. One account that has come down says that the King would not agree, and then jumped up and shouted that they should kill them all, so that there would be none left to reproach him.
+
+24 August is St Bartholomew’s Day. Before it was light the bell of Saint-Germain, across from the palace, began to ring. They went to Coligny’s house first. He was at his prayers. They pushed him out of the window, and a duke who was standing below turned his face over with his foot to make sure. There had probably been a list, with some dozens of names on it. But the gates had been shut, and the citizens had been given arms. They tied a strip of white cloth round their sleeves and went from house to house.
+
+It went on for three days. About three thousand people died in Paris, and some say that it was more. They were killed by their neighbours, sometimes for their faith and sometimes for their shops. The Seine was full of bodies. When the news reached the provinces a dozen other towns did the same, and it wasn’t over until October. The lowest estimate for the whole of France is five thousand, and the highest is thirty thousand.
+
+Henry, the bridegroom, was in the palace. He was brought before the King and told to choose, the Mass or death. He chose the Mass. For more than three years he was a kind of guest at court. Then he escaped, and was a Protestant again.
+
+In Rome the Pope had a Te Deum sung, and struck a medal. Philip II of Spain, according to his people, was seen to laugh, which was rare. Queen Elizabeth of England received the French ambassador in black, in a room full of people, none of whom said a word. Charles IX died before two years were out. He was twenty-three. “What blood,” he said to his old nurse. She was a Protestant, and he had hidden her.
+
+There were more than twenty years more of it. Charles’s last brother died too, without a son, and the next in line by blood was Henry of Navarre. Paris would not open its gates to a Protestant, and he became a Catholic once again. Paris, he is supposed to have said, is well worth a Mass. At Nantes, in 1598, he signed an edict that allowed people to believe different things.
+
+=== lutzen
+@meta 1632.87|1632年11月16日|16 November 1632|b|吕岑战役|Battle of Lützen|三十年战争|Thirty Years’ War|12.14,51.256|SE HR DE
+@zb 雾里，瑞典国王骑着马走进了敌人堆里，他近视。他的马自己跑了回来。
+@eb There was fog, and the King of Sweden was short-sighted. He rode in among the enemy. His horse came back by itself.
+@key Kingdom of Sweden|1631
+@st 等雾散/Waiting for the fog|上午/Morning|1632.87|1632年11月16日上午/16 November 1632, morning
+@st 空马鞍/The empty saddle|中午以后/After midday|1632.871|1632年11月16日下午/16 November 1632, afternoon
+@col S=#2f5c8f I=#8a6a1f
+f|I|01|12.13,51.265 12.17,51.262 12.21,51.258 12.25,51.253|way
+b|I|01|i1|12.24,51.262|30,12|-10|霍尔克的骑兵/Holk’s horse|s d=16,-10
+b|I|01|i2|12.19,51.268|50,14|-10|华伦斯坦，步兵大方阵/Wallenstein, the great squares|m d=0,-24 k=f:hre
+b|I|01|i3|12.145,51.273|30,12|-10|风车旁的炮/Guns by the windmills|e d=-16,-10
+b|S|01|s1|12.235,51.243|30,12|-10|古斯塔夫和骑兵/Gustavus and the cavalry|s d=16,10 k=f:se
+b|S|01|s2|12.185,51.25|50,14|-10|瑞典步兵旅/Swedish brigades|m d=0,28 k=f:se
+b|S|01|s3|12.14,51.255|30,12|-10|萨克森-魏玛的伯恩哈德/Bernard of Saxe-Weimar|e d=-16,10
+w|S|6|0|12.235,51.246 12.238,51.253 12.24,51.258|先冲过壕沟/Over the ditches|s d=14,-2
+w|I|7|1|12.29,51.3 12.27,51.285 12.25,51.265|帕彭海姆赶到/Pappenheim arrives|s d=12,-4 k=f:hre i=cuirass,56,.4,50,-4,f
+w|S|6|1|12.23,51.245 12.215,51.252 12.205,51.262|国王去救步兵，走散了/The King goes to help the infantry|s d=12,18 k=f:se
+x|1|12.2,51.262|国王阵亡/The King is killed
+w|S|7|1|12.15,51.257 12.155,51.264 12.15,51.27|伯恩哈德夺下大炮/Bernard takes the guns|e d=-14,8 i=pike,34,.5,-40,10,n
+w|I|5|1|12.2,51.28 12.22,51.3 12.23,51.32|夜里撤往莱比锡/Away to Leipzig in the dark|s d=12,-4 k=f:hre dash
+i|musk17|34|0|12.17,51.237|
+p|吕岑/Lützen|*|12.14,51.262|e d=-10,4
+p|莱比锡大路/The Leipzig road|01|12.262,51.25|s nd
+g|弗洛斯运河/Flossgraben|14|*|12.27,51.235|dk
+c|gustavus|S|se|*|12.06,51.21|古斯塔夫·阿道夫/Gustavus Adolphus|瑞典国王/King of Sweden
+c|wallenstein|I|hre|*|12.07,51.31|华伦斯坦/Albrecht von Wallenstein|帝国军统帅/Imperial commander
+@tags 战役/Battle,三十年战争/Thirty Years’ War
+@res 瑞典胜，国王阵亡/Swedish victory; the King is killed
+@A se 瑞典与新教诸侯/Sweden and allies;gustavus|古斯塔夫·阿道夫/Gustavus Adolphus|国王/King;bernard|伯恩哈德/Bernard of Saxe-Weimar|接过指挥/Took command
+@B hre 神圣罗马帝国/Imperial army;wallenstein|华伦斯坦/Albrecht von Wallenstein|统帅/Commander;pappenheim|帕彭海姆/Gottfried zu Pappenheim|骑兵/Cavalry
+@u musk17|约 1.9 万/c. 19,000|约 6,000/c. 6,000|军队/Army|约 1.3 万，后来增至 1.9 万/c. 13,000, later 19,000|约 5,000–6,000/5,000–6,000|pike
+@u gun18|约 60 门/c. 60|0|火炮/Guns|约 24 门/c. 24|全部/All|gun18
+@zh
+三十年战争打到第十四年，瑞典国王古斯塔夫·阿道夫渡海过来帮新教徒，两年里从波罗的海一直打到慕尼黑，外号“北方的狮子”。他的兵走得快，放枪快，步兵、骑兵、大炮一起动，炮轻得几个人就推着跑。皇帝没有办法，把撤了职的华伦斯坦又请了回来，这个人什么都要算星象，怕吵，走到哪儿先把狗和公鸡都杀了，有痛风，出门坐轿子。
+
+11 月，华伦斯坦觉得天冷了，不会再打了，把军队分开去过冬，猛将帕彭海姆带走几千人。古斯塔夫听说，掉头就扑过来。华伦斯坦连夜在大路边上挖壕沟，写信给帕彭海姆：敌人来了，您丢下一切，带着所有的人和炮赶回来。那张纸现在还在，上头有血，帕彭海姆揣在怀里去打仗的。
+
+早上大雾，什么也看不见，两边就等着。古斯塔夫没穿铁甲，波兰人从前在他脖子上留了颗子弹，铁甲磨着疼，他说，上帝就是我的甲。十一点雾散了一点，瑞典人唱着圣诗往前走。
+--
+刚开始很顺，骑兵过了壕沟。然后帕彭海姆到了，马不停蹄就冲，还没冲到，中了好几弹，给抬上马车，在路上死了。
+
+雾又下来了，混着火药的烟。中间的步兵给打惨了，国王听见，带着一队骑兵去救，他的马好，把后头的人甩开了，眼睛又近视，等他看清楚前面穿的是什么衣服，已经在敌人堆里了。胳膊中了一枪，背上中了一枪，从马上掉下来，有人问他是谁，他说，我是瑞典国王。头上又挨了一枪。他的马浑身是血跑回了队伍，马鞍是空的。
+
+有人说，撤吧。伯恩哈德说，不撤，报仇。瑞典人又冲了一次又一次，天黑的时候夺下了风车旁边那排大炮。华伦斯坦连夜走了，大炮也没有带。所以这一仗算瑞典赢。
+
+夜里他们打着火把找，国王的身子在一堆尸首底下，衣服、戒指、金链子全给扒走了，脸朝下。那件带窟窿的皮外衣，帝国军拿去献给了皇帝，在维也纳摆了将近三百年，1920 年，奥地利还给了瑞典，谢他们在战后给奥地利孩子送吃的。
+
+他三十七岁，女儿克里斯蒂娜五岁，当了女王。华伦斯坦多活了一年多，皇帝疑心他要造反，叫人在卧室里杀了。仗又打了十六年。
+@en
+The Thirty Years’ War was in its fourteenth year. King Gustavus Adolphus of Sweden had crossed the sea to help the Protestants, and in two years he had fought his way from the Baltic to Munich. They called him the Lion of the North. His men marched fast and fired fast. Infantry, cavalry and guns all moved together, and some of the guns were so light that a few men could run along with them. The Emperor didn’t know what to do, and brought back a general whom he had dismissed. Wallenstein went by the stars. He couldn’t stand noise, and wherever he stayed they killed the dogs and the cocks first. He had gout, and travelled in a litter.
+
+In November it was getting cold, and Wallenstein thought that it was over for the year. He sent his men off to their winter quarters, and Pappenheim, his best cavalryman, went off with several thousand. As soon as Gustavus heard he turned round and came. Wallenstein had ditches dug all night along the road, and wrote to Pappenheim. The enemy was coming, and he was to drop everything and be there with every man and gun by the morning. The letter still exists. It has blood on it. Pappenheim had it on him.
+
+In the morning there was such a fog that you couldn’t see anything, and both sides waited. Gustavus wasn’t wearing armour. There was an old Polish bullet in his neck, and it chafed. God was his armour, he said. At eleven it cleared a little, and the Swedes went forward singing a psalm.
+--
+It began well. The cavalry were over the ditches. Then Pappenheim arrived, and charged without stopping. He was hit several times before he got there, and was carried to a coach, and died on the way.
+
+The fog came down again, and mixed with the smoke. The infantry in the centre were being cut to pieces. The King heard, and took some horsemen to help them. He had a very good horse, and got ahead of the others. He was also short-sighted. By the time that he could see what sort of coats they had on he was in the middle of them. He was shot in the arm and then in the back, and fell off. Somebody asked who he was. “I am the King of Sweden,” he said. They shot him through the head. His horse galloped back to his own lines, covered in blood, and there was nobody in the saddle.
+
+Some of them were for retreating. No, said Bernard, they were going to avenge him. The Swedes attacked again and again, and when it was dark they had taken the guns by the windmills. Wallenstein left in the night, and left his cannon. So it counts as a Swedish victory.
+
+They went out with torches to look for him. He was lying face down under a heap of others. His clothes were gone, and his ring and his gold chain. The leather coat with the holes in it had been sent to the Emperor, and was on show in Vienna for nearly three hundred years. In 1920 the Austrians gave it back, to thank Sweden for feeding their children after the First World War.
+
+He was thirty-seven. His daughter Christina was five, and she was Queen. Wallenstein had a little over a year to live. The Emperor suspected him of treason and had him killed in his bedroom. The war went on for another sixteen years.
+
+=== galileo
+@meta 1633.47|1633年6月22日|22 June 1633|e|伽利略受审|The trial of Galileo|科学革命|The Scientific Revolution|12.4781,41.8979|IT PO
+@zb 他写了一本书，让三个人聊天。替教宗说话的那一位，名字叫傻瓜。
+@eb He wrote a book in which three people have a conversation. The one who gives the Pope’s opinion is called Simpleton.
+@key Papal States|1633
+@who galileo|伽利略/Galileo Galilei|数学家、天文学家/Mathematician and astronomer;urban8|乌尔班八世/Pope Urban VIII|教宗/Pope
+@zh
+1609 年，伽利略听说荷兰人拿两块镜片装在管子里，能把远处拉近，自己磨了一个，更好的，先送给威尼斯的元老们看海上的船，工钱翻了一倍。然后他把管子朝天上举。月亮不是光溜溜的，有山。木星旁边有四颗小星星，每天换位置，它们在绕着木星转。这就麻烦了，亚里士多德说天上的东西都是绕着地球转的。
+
+波兰有个教士叫哥白尼，六十多年前写过书，说地球绕着太阳转。伽利略说他是对的，到处说，跟谁都辩，辩得很漂亮，把人得罪光了。有些教授不肯往他的管子里看。1616 年，教廷把哥白尼的书列进了禁书，一位红衣主教把伽利略叫来，客客气气告诉他，这个说法，不许主张，也不许替它说话。
+
+过了些年，他的老朋友当了教宗，乌尔班八世，从前还给他写过诗。伽利略去见了六次，在花园里散步。教宗说，你可以写，当成一个假设来写，两边都写，最后加上我的意见：上帝什么都做得到，凡人猜不透他用的是哪个办法。
+
+1632 年书出来了，《关于两大世界体系的对话》，用意大利文写的，谁都看得懂，还特别好笑。三个人聊了四天，一个聪明的说地球在动，一个明白人在旁边点头，还有一个老替亚里士多德说话，每次都让人驳得没有话讲，叫辛普利丘，听起来就是傻瓜。教宗那条意见放在全书最后，是辛普利丘说的。
+
+有人把这个指给教宗看。
+
+伽利略六十九岁，病得走不动，叫人用轿子抬到罗马。审他的人翻出 1616 年的一张纸，没有签名，说他当时答应过连讲都不讲。他说我不记得有这么一条，又说，我写书其实是为了证明哥白尼不对，大概写得太用力了。谁也不信。照规矩给他看了看刑具，没有用。
+
+1633 年 6 月 22 日，在一座修道院的大厅里，他穿着悔罪的白衣服，跪在地上，念一张别人写好的纸：我放弃、诅咒、痛恨上述的错误和异端。十个法官，有三个没有签字。
+
+传说他站起来的时候，跺了一下脚，小声说，可是它还是在动啊。这是一百多年以后才有人写下来的，当时要是真说了，出不了那间屋子。
+
+他被关在佛罗伦萨郊外自己家里，不许见太多人，每个星期念一遍忏悔的诗篇，念了几年，后来由当修女的女儿替他念，她先死了。他在家里又写了一本，讲东西怎么往下掉，炮弹怎么飞，这本更要紧，偷偷带到荷兰去印。书印好寄来的时候，他眼睛已经瞎了，拿在手里摸了摸。年轻的英国诗人弥尔顿去看过他。
+
+他死在 1642 年 1 月，那年圣诞节，英国生了个孩子，叫牛顿。教廷到 1835 年才把他的书从禁书单子上拿掉，1992 年，一位教宗承认，当年是弄错了。他的一根中指，现在竖在佛罗伦萨的一个玻璃罩子里。
+@en
+In 1609 Galileo heard that a Dutchman had put two lenses in a tube and could bring distant things nearer. He ground some himself, and made a better one. First he showed it to the senators of Venice, so that they could look at ships, and they doubled his salary. Then he pointed it at the sky. The moon wasn’t smooth. It had mountains. Beside Jupiter there were four little stars, which were in a different place every night. They were going round Jupiter. That was awkward, because Aristotle had said that everything in the sky goes round the Earth.
+
+More than sixty years before a Polish churchman called Copernicus had written a book that said that the Earth goes round the Sun. Galileo said that he was right. He said it everywhere, and argued with everybody. He argued so well that he had no friends left. There were professors who wouldn’t look through the tube. In 1616 the Church banned the book, and a cardinal sent for Galileo. He told him very politely that he was not to hold that opinion, or defend it.
+
+Some years later an old friend of his became Pope. Urban VIII had even written a poem about him. Galileo went to see him six times, and they walked in the garden. He could write about it, said the Pope, as a hypothesis. He should put both sides, and at the end he should put in the Pope’s own argument. God can do anything, and it isn’t for us to say which way he did it.
+
+The book came out in 1632. It was a Dialogue on the Two Chief World Systems. It was in Italian, so that anybody could read it, and it was very funny. Three people talk for four days. A clever one says that the Earth moves. A sensible one nods. The third is always sticking up for Aristotle, and every time he is left without an answer. His name is Simplicio, and it sounds like Simpleton. The Pope’s argument is on the last page. Simplicio says it.
+
+Somebody pointed this out to the Pope.
+
+Galileo was sixty-nine, and so ill that he had to be carried to Rome in a litter. They had found a piece of paper from 1616, without a signature. According to this he had promised not to discuss it at all. He didn’t remember that, he said. He also said that he had really written the book to show that Copernicus was wrong, and might have put the other side a little too strongly. Nobody believed him. They showed him the instruments, as the rules required, and didn’t use them.
+
+On 22 June 1633, in the hall of a convent, he knelt down in the white shirt of a penitent and read from a sheet that had been written for him. “I abjure, curse and detest the aforesaid errors and heresies.” There were ten judges, and three of them hadn’t signed.
+
+As he got up, the story goes, he stamped his foot and muttered, “And yet it moves.” Nobody wrote that down until more than a hundred years later. If he had said it at the time he wouldn’t have got out of the room.
+
+He was confined to his own house, outside Florence, and wasn’t to have too many visitors. He had to recite the penitential psalms once a week. His daughter, who was a nun, did it for him, until she died. In that house he wrote another book. It was about how things fall and how cannonballs fly, and it was the more important of the two. It was smuggled out to Holland to be printed. When they sent him a copy he had gone blind, and he held it in his hands and felt it. A young English poet, John Milton, came to see him.
+
+He died in January 1642. On Christmas Day of that year a baby was born in England, called Newton. The Church took his book off the list in 1835. In 1992 a Pope said that it had been a mistake. His middle finger is in Florence, under glass. It’s pointing up.
+
+=== charles1
+@meta 1649.08|1649年1月30日|30 January 1649|e|查理一世被处决|The execution of Charles I|英国内战|English Civil War|-0.1262,51.5045|EN SC
+@zb 国王那天早上穿了两件衬衣，因为天冷，他怕打哆嗦，让人看见以为他害怕。
+@eb The King put on two shirts that morning. It was cold, and he didn’t want people to see him shiver and think that he was afraid.
+@key Commonwealth of England|1649
+@who charles1|查理一世/Charles I|英格兰、苏格兰国王/King of England and Scotland;cromwell|克伦威尔/Oliver Cromwell|议会军将领/Parliament’s general;bradshaw|布拉德肖/John Bradshaw|审判长/President of the court
+@zh
+国王查理一世个子不到一米六，说话有点结巴，很有礼貌，艺术品收藏是全欧洲最好的，他认定国王是上帝派的，只跟上帝交代。议会认定要收税得先问他们。他十一年没有开议会。后来苏格兰人打过来，没钱了，只好开，一开就停不下来。1642 年，他带着四百个兵走进下议院去抓五个议员，五个人刚从后门坐船走了。他站在议长的椅子跟前看了一圈，说，我看，鸟都飞了。
+
+打了六年内战。议会这边有个乡下绅士叫克伦威尔，四十多岁才第一次摸枪，练出一支不喝酒、唱圣诗的骑兵，打赢了。国王当了俘虏，关在哪儿都跟人谈判，跟这边答应一套，跟那边答应一套，又勾出第二场内战来。军队烦了。1648 年 12 月，一位上校带兵站在下议院门口，拿着名单，凡是还想跟国王谈的，都不让进，剩下的几十个人投票，审国王。
+
+从来没有人审过国王。派了一百三十五个法官，一大半没有来。审判长布拉德肖做了一顶衬着铁片的帽子戴着。国王坐下来不摘帽子，问，我想知道，你们凭什么权力叫我来？我说的是合法的权力，世上不合法的权力多的是，强盗就有。问了三天，没有人答得上来，他也不肯认这个法庭。末了判了死刑，五十九个人签了名，据说克伦威尔签完，拿笔在旁边人脸上画了一道。
+
+1 月 30 日，冷得泰晤士河上漂着冰。他多穿了一件衬衣，跟最小的两个孩子头一天已经告过别了。到了刑场，等了好几个钟头，因为议会忽然想起来，国王一死，他儿子自动就是国王，得赶紧通过一条法律，说谁宣布新国王谁就是叛国。
+
+下午两点，他从自己宫殿宴会厅的窗户里走出来，头顶上那个大厅的天花板，是他请鲁本斯画的，画的是他父亲上天堂。台子蒙着黑布，刽子手戴着面具和假胡子，原来的那位不肯来，这两个人是谁，到今天也不知道。兵站得太厚，百姓听不清，他的话是说给旁边十几个人听的。他把头发塞进小帽子里，跟主教说了一个词，记住。没有人知道要记住什么。他躺下，伸开两手，一斧子。
+
+那天有个十几岁的学生在场，他写道，人群里发出一声呻吟，这样的声音我从前没有听过，以后也不想再听见。好些人挤上去，拿手绢蘸血。
+
+英国当了十一年共和国，克伦威尔不让过圣诞节，不让演戏。他死了以后，大家觉得还是有个国王好，把查理的儿子请了回来。签过名的，活着的抓来十来个杀了。死了的克伦威尔也从坟里刨出来，在刑场吊了一天，头插在议会大厅顶上的杆子上，插了二十多年，一天刮大风，掉下来，让一个哨兵捡回了家，转了好多手，1960 年才埋掉，埋在哪儿只有几个人知道。
+@en
+Charles I was five foot three. He had a slight stammer and beautiful manners, and the best collection of pictures in Europe. He was quite certain that kings are appointed by God and answer to nobody else. Parliament was quite certain that he had to ask it before he raised a tax. He did without one for eleven years. Then the Scots invaded, and he was out of money and had to call it, and after that he couldn’t get it to stop. In 1642 he walked into the House of Commons with four hundred soldiers to arrest five of its members. They had just left by boat. He stood by the Speaker’s chair and looked round. “I see all the birds are flown,” he said.
+
+There was civil war for six years. On Parliament’s side was a country gentleman called Oliver Cromwell, who was over forty when he first went to war. He trained a cavalry that sang psalms and didn’t swear, and they won. The King was a prisoner. Wherever they put him he negotiated, and he promised one thing to one side and something else to the other, and started the war all over again. The army had had enough. In December 1648 a colonel stood at the door of the Commons with soldiers and a list. Anyone who still wanted to talk to the King wasn’t let in. The few dozen who were left voted to put him on trial.
+
+Nobody had ever tried a king. A hundred and thirty-five judges were appointed, and more than half stayed away. John Bradshaw, who presided, had a hat made with steel plates in it. The King sat down and kept his own hat on. “I would know by what power I am called hither,” he said. “I mean lawful. There are many unlawful authorities in the world, thieves and robbers by the highways.” He asked it for three days. Nobody had a good answer, and he wouldn’t plead. They sentenced him to death. Fifty-nine of them signed. It’s said that when Cromwell had put his name he flicked ink in the next man’s face.
+
+On 30 January there was ice in the Thames. He put on a second shirt. He had said goodbye to his two youngest children the day before. When they had walked him to the place he had to wait for several hours. It had struck Parliament that the moment he was dead his son would be King, and they were rushing through a law that made it treason to say so.
+
+At two in the afternoon he stepped out of a window of his own Banqueting House. The ceiling that he had just walked under was one that he had ordered from Rubens. It shows his father going up to heaven. The scaffold was hung with black. The executioner was masked and wore a false beard. The regular man had refused, and nobody has ever found out who it was. There were so many soldiers that the crowd couldn’t hear, and he spoke to the dozen or so who were near him. He tucked his hair up under a cap. “Remember,” he said to the bishop. Nobody knows what. He lay down and stretched out his hands, and it took one blow.
+
+There was a schoolboy in the crowd. There was such a groan, he wrote, as he had never heard before, and desired that he might never hear again. People pushed forward to dip their handkerchiefs in the blood.
+
+For eleven years England was a republic. Cromwell didn’t hold with Christmas, and he shut the theatres. When he was dead people felt that they would rather have a king, and sent for Charles’s son. Of the men who had signed, some ten were caught and executed. Cromwell was dug up and hanged for a day, and his head was put on a pole on the roof of Westminster Hall. It was there for more than twenty years, until it came down in a gale and a sentry took it home. It passed through a great many hands. It was buried in 1960, and only a few people know exactly where.
+
+=== louis14
+@meta 1682.34|1682年5月6日|6 May 1682|e|路易十四搬进凡尔赛|Louis XIV moves to Versailles|波旁王朝|The Bourbons|2.1204,48.8049|FR
+@zb 工人还在刷墙，国王就搬进来了，还叫全国的大贵族也搬来。住得很挤，可是谁敢不来呢，国王会问，某某人怎么没看见？
+@eb The King moved in while the painters were still at it, and the great nobles of France had to come too. It was very crowded. But if you stayed away he would remark that he hadn’t seen you.
+@key Kingdom of France|1682
+@who louis14|路易十四/Louis XIV|法国国王/King of France;colbert|柯尔贝尔/Jean-Baptiste Colbert|财政大臣/Minister of finance;lenotre|勒诺特尔/André Le Nôtre|园林师/Gardener
+@zh
+路易十四五岁当了国王。九岁那年，巴黎人造反，半夜闯进王宫，要看看小国王是不是跑了，他躺在床上装睡，一群人挤在床边看了他一阵，走了。他一辈子没有忘，一辈子不喜欢巴黎。
+
+二十二岁，管事的红衣主教死了，大臣们来问，以后有事找谁？他说，找我。那年夏天，财政大臣富凯请他到新盖的宅子做客，六千份酒席，喷泉，焰火，莫里哀演新戏。国王看完很客气，三个星期以后把富凯抓了，关了一辈子，把给他盖房子的建筑师、画画的、修花园的，全叫了来，说，给我照样弄一个，要大。
+
+地方在凡尔赛，他父亲打猎用的小房子，四周是烂泥塘，没水，没风景，树都是从别处搬来的。最多的时候三万六千人干活，还有六千匹马，热病一来，夜里拿车往外拉死人，不许声张。财政大臣柯尔贝尔管钱，天天发愁，写信说，陛下，这座房子跟您的荣耀没有什么关系。
+
+1682 年 5 月 6 日，国王带着整个朝廷搬了进来，墙还没干，镜厅还没完工，那里头有三百五十七面镜子，当时一面大镜子比一幅拉斐尔的画还贵。
+
+然后就是上班。早上八点，侍从说，陛下，时候到了。先进来的是医生和奶妈，再是亲王，再是大臣，一拨一拨，看国王起床。谁递衬衣，谁拉左边袖子，谁拉右边袖子，都有名分，为这个能吵一辈子。晚上脱靴子，也这么来一遍，替国王举一会儿蜡烛，是天大的面子。王后面前谁能坐凳子，谁只能站着，女人们为一只凳子哭。国王吃饭，大家站着看，他胃口很大，一顿能吃四盘汤，一只野鸡，一只鹧鸪，一大盘沙拉，羊肉，火腿，点心，水果，还有煮鸡蛋。
+
+从前这些公爵在自己的地盘上有堡垒、有兵，动不动造反。现在都挤在凡尔赛的小阁楼里，冬天冷，夏天臭，为了住得离国王近一点，欠一身的债。他们再也没有造过反，没有工夫。
+
+花园里有一千四百个喷头，水不够一起喷。国王散步的时候，管喷泉的人吹哨子，他走到哪儿，哪儿的先喷，等他过去就关掉。为了这点水，在塞纳河上修了一台大机器，十四个大轮子，吵得几里外睡不着觉。
+
+“朕即国家”这句话，查不到他说过。有据可查的是临死前那句，他说，我走了，国家还在。又叫来五岁的曾孙，说，孩子，你要当一个大国王，别学我，别那么爱盖房子，也别那么爱打仗。他当了七十二年国王，是欧洲最长的。那孩子听没听进去不好说，后来就是路易十五。
+@en
+Louis XIV became king at the age of four. When he was twelve there was a rebellion, and one night the people of Paris broke into the palace to see whether he had run away. He lay in bed and pretended to be asleep. They crowded round and looked at him for a while, and went. He never forgot it, and never liked Paris.
+
+When he was twenty-two the cardinal who ran things for him died. The ministers asked whom they should come to now. “To me,” said Louis. That summer the finance minister, Fouquet, invited him to see his new house. There were thousands of guests, there were fountains and fireworks, and Molière put on a new play. The King was very polite. Three weeks later he had Fouquet arrested, and shut him up for the rest of his life. Then he sent for Fouquet’s architect, his painter and his gardener. He wanted one just like it, only bigger.
+
+It was to be at Versailles, where his father had had a house for the hunting. There were marshes all round it, and there was no water and no view. The trees had to be brought from somewhere else. At one time there were thirty-six thousand men working there, and six thousand horses. When there was fever the dead were taken away in carts at night, and nobody was supposed to mention it. Colbert, who had to find the money, was in despair. That house, he wrote to the King, had much more to do with His Majesty’s pleasure than with his glory.
+
+On 6 May 1682 the King moved in with the whole court. The plaster was wet. The Hall of Mirrors wasn’t finished. It was going to have 357 of them, and in those days a big mirror cost more than a Raphael.
+
+Then it was like going to the office. At eight in the morning the valet said, “Sire, it is time.” In came the doctor and his old nurse, and then the princes, and then the ministers, one batch after another, to watch the King get up. It was laid down who handed him his shirt, and who held the left sleeve and who held the right, and people would quarrel about it for life. In the evening they did the same with his boots. To hold the candle for him for a few minutes was an enormous honour. Some of the ladies were allowed to sit on a stool in front of the Queen and the others had to stand, and there were tears about it. They stood and watched him eat. According to his sister-in-law he could get through four plates of soup, a pheasant, a partridge, a large salad, some mutton, two slices of ham, a plate of pastry, and then fruit and hard-boiled eggs.
+
+These dukes used to have castles and soldiers of their own, and to rebel whenever they felt like it. Now they were squeezed into attics at Versailles. It was freezing in winter and it stank in summer, and they were in debt up to their ears so as to be near the King. They never rebelled again. They hadn’t the time.
+
+There were fourteen hundred fountains in the gardens, and never enough water to turn them all on. When the King went for a walk the fountain men whistled to one another. The ones in front of him were started, and when he had gone by they were turned off. To get even that much they built a machine on the Seine, with fourteen great wheels, that kept people awake for miles around.
+
+“I am the State.” There’s no evidence that he ever said that. What he did say, when he was dying, was, “I depart, but the State will always remain.” He sent for his great-grandson, who was five. “My child, you are going to be a great king,” he said. “Do not copy me in my love of building, or in my love of war.” He had been king for seventy-two years, longer than anyone else in Europe. The child was Louis XV. It’s hard to say if he was listening.
+
+=== blenheim
+@meta 1704.61|1704年8月13日|13 August 1704|b|布伦海姆战役|Battle of Blenheim|西班牙王位继承战争|War of the Spanish Succession|10.63,48.64|EN FR AT DE
+@zb 马尔博罗带着四万人从荷兰走到多瑙河，没有告诉任何人要去哪儿，连荷兰人也没告诉。
+@eb Marlborough marched forty thousand men from Holland to the Danube and didn’t tell anyone where he was going. He didn’t tell the Dutch either.
+@key Kingdom of England|1703
+@st 村子里塞满了人/A village full of men|上午到下午一点/Morning to one o’clock|1704.61|1704年8月13日中午/13 August 1704, noon
+@st 从中间打穿/Through the middle|下午四五点/Four to five in the afternoon|1704.611|1704年8月13日下午/13 August 1704, afternoon
+@col E=#a83a2c F=#2b4fa0 A=#8a6a1f
+b|F|01|f1|10.635,48.634|24,20|0|布伦海姆村，27 个营/Blenheim, 27 battalions|m d=-10,34 k=f:frw
+b|F|01|f2|10.6,48.65|40,10|45|塔拉尔的骑兵/Tallard’s cavalry|e d=-18,8 k=f:frw
+b|F|01|f3|10.58,48.675|34,12|60|马尔桑/Marsin|e d=-16,0 k=f:frw
+b|F|01|f4|10.55,48.695|30,12|70|巴伐利亚选帝侯/Elector of Bavaria|e d=-16,-6 k=f:bav
+w|E|6|0|10.69,48.645 10.67,48.64 10.65,48.636|卡茨将军硬攻村子/Cutts attacks the village|s d=14,8 k=f:en i=grenadier,34,.2,50,20,n
+b|E|01|e2|10.655,48.668|44,14|45|马尔博罗中军/Marlborough, centre|s d=18,-4 k=f:en
+w|A|6|0|10.62,48.72 10.6,48.71 10.58,48.7|欧根亲王/Prince Eugene|s d=14,-8 k=f:hre i=dragoon,56,.4,40,-30,n
+w|A|6|1|10.62,48.715 10.595,48.705 10.57,48.69|欧根拖住左边/Eugene holds the left|s d=14,-8 k=f:hre
+w|E|9|1|10.645,48.665 10.61,48.65 10.57,48.635|八十个骑兵中队/Eighty squadrons|m d=20,-26 k=f:en i=cuirass,58,.6,-10,-34,n
+w|E|5|1|10.68,48.65 10.655,48.645 10.645,48.64|围住村子/The village is cut off|s d=14,6
+w|F|5|1|10.59,48.64 10.56,48.62 10.53,48.605|赶下多瑙河/Into the Danube|e d=-12,-6 k=f:frw dash
+x|1|10.605,48.648|布伦海姆/Blenheim
+i|line18|34|0|10.57,48.635|
+p|卢青根/Lutzingen|*|10.535,48.705|e nd d=0,-14
+p|奥伯格劳/Oberglauheim|*|10.6,48.668|m d=0,-10
+g|多瑙河/Danube|16|*|10.68,48.615|r=-25 dk
+g|内贝尔溪/Nebel|14|*|10.62,48.685|r=-45 dk
+c|marlborough|E|en|*|10.77,48.7|马尔博罗公爵/Duke of Marlborough|英荷联军统帅/Allied commander
+c|tallard|F|frw|*|10.47,48.63|塔拉尔/Marshal Tallard|法国元帅/Marshal of France
+@tags 战役/Battle,王位继承战争/War of Succession
+@res 联军胜/Allied victory
+@A en 英国、奥地利与盟友/England, Austria and allies;marlborough|马尔博罗公爵/Duke of Marlborough|联军统帅/Commander;eugene|欧根亲王/Prince Eugene of Savoy|帝国军/Imperial army
+@B frw 法国与巴伐利亚/France and Bavaria;tallard|塔拉尔/Marshal Tallard|元帅/Marshal;maxemanuel|马克西米利安/Maximilian Emanuel|巴伐利亚选帝侯/Elector of Bavaria
+@u line18|约 5.2 万/c. 52,000|约 1.2–1.3 万/12,000–13,000|军队/Army|约 5.6 万/c. 56,000|约 2–3 万，另俘约 1.4 万/20,000–30,000, and c. 14,000 captured|line18
+@u gun18|约 60 门/c. 60|0|火炮/Guns|约 90 门/c. 90|约 60–100 门/60–100|gun18
+@zh
+西班牙国王死了，没有儿子，把整个帝国留给了路易十四的孙子。要是法国和西班牙成了一家，别人还过不过了？英国、荷兰、奥地利联合起来打。1704 年，法国人和巴伐利亚人眼看要打进维也纳。
+
+英国将军马尔博罗公爵，长得很好看，抠门是出了名的，信写得很甜，仗从来没输过。他在荷兰，荷兰人不许他走远。他跟荷兰人说，我去摩泽尔河那边转转。走到摩泽尔河，继续走。法国人以为他要打阿尔萨斯，他又继续走。五个星期，四百公里，每天天不亮出发，太阳一毒就扎营；沿路的粮草都是现钱买的，走到海德堡，每个兵发一双新鞋，早就订好了等在那儿。走到多瑙河，四万人整整齐齐，欧根亲王在那里等他，两个人一见面就成了朋友。
+
+8 月 13 日清早，法军元帅塔拉尔正写信，说敌人起了个大早，看样子要撤。写完抬头一看，不是撤。塔拉尔近视得很厉害。
+
+河边有个村子叫布伦海姆，法国人在里面守。英国人两次冲上去，冲到栅栏跟前，死了三分之一。村里的法军司令慌了，把后面的预备队全叫进来，一个营又一个营，最后二十七个营、一万来人塞在一个小村子里，枪都举不起来。中间只剩下九个营的新兵。
+--
+马尔博罗等的就是这个。他把八十来个骑兵中队悄悄挪过小溪，下午四点多，大家膝盖碰着膝盖，不快不慢，小跑着压过去。那九个营的新兵站成方阵，一步没退，第二天看见他们，还是一排一排躺着的。后面的骑兵垮了，往多瑙河里跑，淹死了三千多。塔拉尔想进村去叫人，近视，跑进了一队黑森兵里，当了俘虏。马尔博罗请他坐到自己的马车上。
+
+村里的一万人还没怎么放枪，出不来了，司令骑马跳进多瑙河，不见了。天黑的时候他们全投降了，有一个团把团旗埋了，哭。
+
+马尔博罗在马背上，从一张酒馆账单上撕下半张，背面用铅笔给太太写了几句：我没有时间多说，请你替我向女王问安，告诉她，她的军队打了一场光荣的胜仗，塔拉尔先生在我的马车里。八天以后送到了温莎。账单的正面记着喝了多少酒。
+
+路易十四在凡尔赛，焰火看到一半，没有人敢告诉他。最后是曼特农夫人说的，您已经不是战无不胜的了。
+
+女王给马尔博罗盖了一座大宫殿，就叫布伦海姆，一百七十年以后，丘吉尔生在里头。塔拉尔在英国诺丁汉软禁了七年，据说闲着没事，教当地人种芹菜。
+@en
+The King of Spain died without children, and left his whole empire to a grandson of Louis XIV. If France and Spain were to be one family, how was anybody else going to live? England, Holland and Austria went to war about it. By 1704 the French and the Bavarians were about to take Vienna.
+
+The Duke of Marlborough was an Englishman, very good-looking, famously mean with money, with a charming way of writing letters. He never lost a battle. He was in Holland, and the Dutch didn’t want him to go far. He told them that he was going to have a look at the Moselle. He got to the Moselle and went on. The French thought that he must be going to Alsace, and he went on. It took him five weeks to go four hundred kilometres. They set off every day before it was light and had their tents up before it got hot. Everything along the road was bought for cash. At Heidelberg there was a new pair of shoes waiting for every man. When he got to the Danube with forty thousand men they were in perfect order. Prince Eugene was there to meet him, and they liked each other at once.
+
+Early on 13 August Marshal Tallard was writing a letter. The enemy had been up since two, he wrote, and it looked as if they were leaving. Then he looked up, and they weren’t. Tallard was extremely short-sighted.
+
+By the river was a village called Blenheim, with the French in it. The English attacked it twice, got right up to the fence, and lost a third of their men. The commander inside took fright, and called in the reserves from behind him, one battalion after another. In the end he had twenty-seven of them. There were ten thousand men or more in one small village, so tight that they couldn’t lift their muskets. In the centre there were nine battalions of recruits.
+--
+That was what Marlborough had been waiting for. He had been getting his cavalry over the stream, quietly, some eighty squadrons. A little after four they came on, knee to knee, at a trot. The nine battalions of recruits stood in their squares and didn’t give way. The next day they were still there, lying in rows. The French horse behind them broke and rode for the Danube, and more than three thousand drowned. Tallard tried to get to the village. He couldn’t see who anyone was, and rode into some Hessians. Marlborough lent him his coach.
+
+The ten thousand in the village had hardly fired a shot, and now they couldn’t get out. Their commander rode his horse into the river and wasn’t seen again. When it was getting dark they all surrendered. One regiment buried its colours, and wept.
+
+Marlborough, still on his horse, tore half a sheet off a tavern bill and wrote to his wife in pencil on the back. “I have not time to say more, but to beg you will give my duty to the Queen, and let her know her army has had a glorious victory. Monsieur Tallard and two other generals are in my coach.” It was at Windsor eight days later. On the other side is what they had had to drink.
+
+At Versailles there were fireworks, and nobody liked to tell the King. In the end Madame de Maintenon did. He was no longer invincible, she said.
+
+The Queen gave Marlborough a palace and called it Blenheim. Winston Churchill was born there a hundred and seventy years later. Tallard was a prisoner in Nottingham for seven years. He hadn’t much to do, and is supposed to have taught the people there to grow celery.
+
+=== lisbon
+@meta 1755.84|1755年11月1日|1 November 1755|e|里斯本大地震|The Lisbon earthquake|启蒙运动|The Enlightenment|-9.1393,38.7075|PT
+@zb 万圣节早上九点多，里斯本人都在教堂里。教堂塌了，妓院那条街好好的。欧洲的哲学家们为这件事吵了很多年。
+@eb It was All Saints’ Day, and at half past nine in the morning Lisbon was in church. The churches fell down, and the street with the brothels didn’t. The philosophers of Europe argued about it for years.
+@key Kingdom of Portugal|1755
+@who pombal|蓬巴尔侯爵/Marquis of Pombal|首相/Chief minister;joseph1|若泽一世/Joseph I|葡萄牙国王/King of Portugal;voltaire|伏尔泰/Voltaire|哲学家/Philosopher
+@zh
+1755 年的里斯本是欧洲最有钱、教堂也最多的城市之一，巴西的黄金一船一船运来，都贴到了祭坛上。11 月 1 日是万圣节，天气很好，家家点着蜡烛，人人在教堂里。
+
+上午九点四十分左右，地下响了一声，像很重的马车开过去。然后摇，摇了六七分钟，分三回，地上裂开几米宽的口子。那时候没有办法量，后来估计有八点五级往上。大教堂的顶落在跪着的人身上。蜡烛倒了，全城起火。
+
+活着的人往河边的大码头跑，那里开阔，新铺的大理石。他们看见一件怪事，河水退下去了，露出河底，躺着沉船和从前掉下去的货。过了没多久，海回来了，一堵墙那么高，来了三回。
+
+火烧了五六天。三十多座教堂、国王的宫殿、六个月前刚开张的歌剧院、提香和鲁本斯的画、达·伽马的航海记录，都没有了。全城二十来万人，死了三四万。摩洛哥、西班牙也死了很多人，芬兰的港口里水面都晃了起来，苏格兰的湖也晃。
+
+国王一家那天听了公主的话，一早望完弥撒到郊外去了，逃过一命。国王从此不肯住有屋顶的石头房子，在山坡上搭了一大片帐篷，住了二十二年，死在里头。他问大臣，现在怎么办？首相蓬巴尔据说回答，埋掉死人，喂饱活人。
+
+尸首装上船沉到海里去，教会不同意，他也这么办了。抢东西的抓了三十来个，绞架搭得很高，让大家都看得见。粮食定了价。他又给全国每个教区发了一张单子：震了多久？朝哪个方向？海水先涨还是先退？狗叫了吗？这是头一回有人这样问，地震这门学问，就算从这张单子开始。
+
+工程师给他五个方案，修旧的，拓宽的，搬家的，他挑了把低地推平，重画街道，横平竖直，十八米宽。有人问要这么宽的街干什么，他说，总有一天会嫌窄。房子里头用木头搭成笼子，做了个样子放在广场上，叫一队兵围着使劲跺脚，看它倒不倒。
+
+神父们说，这是上帝罚里斯本人有罪。可是为什么塌的是教堂呢？那条不正经的街，阿尔法玛，倒是没怎么塌。有个传道士写书说都怪大家还在盖戏院，叫蓬巴尔赶出去了，后来宗教法庭把他绞死了。
+
+那时候欧洲流行一句话，这是一切可能的世界里最好的一个，凡是有的都是对的。伏尔泰听到消息，写了一首很长的诗，问，里斯本的罪比巴黎、伦敦都多吗？巴黎可在跳舞呢。过几年他写了本小说，叫《老实人》，里头那位乐天派的老师，在里斯本的废墟上还说，一切都很好。卢梭写信来说，那是你们自己要在那儿盖两万座六层楼的。哥尼斯堡有位三十一岁的年轻讲师，写了三篇小册子，说这跟上帝没有关系，是地底下的事。他叫康德。
+@en
+In 1755 Lisbon was one of the richest cities in Europe, and had more churches than almost any. Gold came by the shipload from Brazil and was stuck on the altars. 1 November was All Saints’ Day. The weather was lovely. There were candles burning in every house, and everyone was at Mass.
+
+At about twenty to ten there was a noise underground, like a heavy coach going by. Then it began to shake. It shook for six or seven minutes, in three bouts, and cracks opened in the ground that were yards across. There was no way of measuring it then. It was probably over 8.5. The roofs came down on people on their knees. The candles fell over, and the whole city caught fire.
+
+Those who were still alive ran for the river, to the big new marble quay, where there was nothing to fall on them. There they saw something strange. The water had gone out, and they could see the bottom, with old wrecks lying on it, and lost cargoes. Before very long the sea came back, as high as a wall. It came three times.
+
+It burned for five or six days. More than thirty churches went, and the royal palace, and the opera house, which had opened six months before, and paintings by Titian and Rubens, and the papers of Vasco da Gama. Of two hundred thousand people thirty or forty thousand were dead. There were a great many dead in Morocco too, and in Spain. The water slopped about in the harbours of Finland, and in Loch Lomond.
+
+The royal family had been to Mass early and gone out into the country, because one of the princesses wanted to, and so they were alive. The King would never again live under a stone roof. He had an enormous camp of tents and wooden huts put up on a hill, and lived there for twenty-two years, and died in it. What were they to do now? he asked his minister. “Bury the dead and feed the living,” Pombal is supposed to have said.
+
+He had the bodies taken out to sea in boats and sunk. The Church objected, and he did it anyway. Some thirty looters were hanged, on gallows that were high enough for everyone to see. He fixed the price of bread. Then he sent every parish in the country a list of questions. How long did it last? From what direction did it come? Did the sea rise first, or fall? Nobody had ever asked before. That’s more or less where the study of earthquakes begins.
+
+The engineers gave him several plans. They could put it back as it was, or widen the streets, or move. He chose to flatten the lower town and draw it again, with straight streets sixty feet wide. Whatever for? somebody asked. One day, said Pombal, they’ll think them narrow. The houses had a sort of wooden cage inside. They built one in the square and had troops march round it, stamping, to see if it would fall down.
+
+It was God’s judgment on Lisbon for its sins, said the preachers. In that case, why the churches? The Alfama, which had a very bad name, was mostly still standing. One Jesuit published a book which said that it was all because of the theatres. Pombal banished him, and in the end the Inquisition strangled him.
+
+There was a saying in Europe at the time that this was the best of all possible worlds, and that whatever is, is right. When Voltaire heard the news he wrote a very long poem. Had Lisbon more vices than London or Paris? Lisbon is in ruins, and in Paris they dance. A few years later he wrote a novel called Candide. There’s a philosopher in it who stands in the ruins of Lisbon and explains that all is for the best. Rousseau wrote to him to say that it wasn’t nature that had put up twenty thousand houses of six or seven storeys there. In Königsberg a lecturer who was thirty-one published three essays, which said that it had nothing to do with God, and had to do with what is under the ground. His name was Kant.
+
+=== quebec
+@meta 1759.7|1759年9月13日|13 September 1759|b|魁北克战役（亚伯拉罕平原）|Battle of the Plains of Abraham|七年战争|Seven Years’ War|-71.22,46.8|EN FR CA
+@zb 打了大概一刻钟，两边的将军都死了。北美洲后来说英语，跟这一刻钟有很大关系。
+@eb It lasted about a quarter of an hour, and both generals were killed. That quarter of an hour has a good deal to do with why people speak English in North America.
+@key Kingdom of Great Britain|1759
+@st 一条小路/A path up the cliff|9月12日夜–13日凌晨/Night of 12–13 September|1759.7|1759年9月13日凌晨/13 September 1759, before dawn
+@st 一刻钟/A quarter of an hour|上午十点/Ten in the morning|1759.701|1759年9月13日上午/13 September 1759, morning
+@col E=#a83a2c F=#2b4fa0
+w|E|7|0|-71.33,46.755 -71.29,46.765 -71.255,46.785|沃尔夫的小船顺流而下/Wolfe’s boats drift down|s d=10,22 k=f:uk1
+x|0|-71.24,46.79|福隆湾/L’Anse-au-Foulon
+w|E|5|0|-71.08,46.86 -71.1,46.845 -71.13,46.84|假装要在下游登陆/A feint below the town|s d=10,-6 k=f:uk1 dash
+b|F|0|fb|-71.17,46.86|60,12|35|蒙卡尔姆的主力/Montcalm’s main force|m d=20,-26 k=f:frw
+b|E|1|e1|-71.232,46.799|40,12|60|英军两排，横贯高地/The British, two deep across the plateau|e d=-18,-8 k=f:uk1
+i|grenadier|34|1|-71.25,46.81|f
+w|F|6|1|-71.18,46.845 -71.195,46.825 -71.21,46.81|蒙卡尔姆赶过来/Montcalm hurries over|s d=14,-4 k=f:frw
+w|F|7|1|-71.213,46.807 -71.219,46.804 -71.225,46.801|三个纵队冲下来/Three columns|s d=20,14 i=line18,34,.2,50,6,n
+x|1|-71.225,46.803|亚伯拉罕平原/Plains of Abraham
+w|F|5|1|-71.215,46.815 -71.25,46.83 -71.3,46.82|当晚弃城西撤/Away to the west that night|m d=0,-20 dash
+p|魁北克/Quebec|*|-71.208,46.813|s d=8,-4
+p|莱维角/Point Lévis|*|-71.18,46.81|s d=8,8
+p|博波尔海岸/Beauport shore|0|-71.18,46.85|e nd
+g|圣劳伦斯河/St Lawrence|17|*|-71.27,46.76|r=-22 dk
+g|圣查尔斯河/St Charles|14|*|-71.24,46.82|dk
+c|wolfe|E|uk1|*|-71.36,46.86|沃尔夫/James Wolfe|英军指挥，三十二岁/British commander, aged thirty-two
+c|montcalm|F|frw|*|-71.05,46.8|蒙卡尔姆/Marquis de Montcalm|法军指挥/French commander
+@tags 战役/Battle,七年战争/Seven Years’ War
+@res 英军胜/British victory
+@A uk1 英军/British;wolfe|沃尔夫/James Wolfe|陆军/Army;saunders|桑德斯/Charles Saunders|舰队/Fleet
+@B frw 法军/French;montcalm|蒙卡尔姆/Louis-Joseph de Montcalm|陆军/Army;vaudreuil|沃德勒伊/Marquis de Vaudreuil|总督/Governor
+@u grenadier|约 4,400–4,800/4,400–4,800|约 660/c. 660|军队/Army|约 4,500，一半是民兵/c. 4,500, half of them militia|约 650–1,000/650–1,000|line18
+@zh
+七年战争里，英国首相皮特想在加拿大打赢，派了一位三十二岁的将军沃尔夫，瘦高个，红头发，没有下巴，肺病，肾结石，一直在咳。有人跟国王说，沃尔夫疯了。国王说，疯了？那我希望他把别的将军也都咬上几口。
+
+魁北克盖在悬崖上，底下是圣劳伦斯河。守城的蒙卡尔姆很稳，待在里头不出来，等冬天，河一冻，英国船就得走。沃尔夫轰了两个月，把城轰烂了，把周围的村子烧了，攻了一次，丢了四百多人。到九月，他病得起不来，跟医生说，我知道你治不好，你就把我撑到能办完这件事。
+
+他拿望远镜看见悬崖上有一条小路，女人们在河边洗衣服，又把衣服晾到了上面。底下叫福隆湾，守着百来个人。
+
+9 月 12 日夜里没有月亮，一千多人坐小船贴着岸往下漂。据说沃尔夫小声念了一首诗，格雷写的《墓园挽歌》，说，先生们，我宁愿写出这首诗，也不愿意明天打下魁北克。正好那天夜里法国人等着自己的运粮船，岸上的哨兵喊，谁？一个会说法语的苏格兰上尉答，法兰西。哪个团的？王后团。别那么大声，会让英国人听见的。哨兵就让过去了。
+--
+天亮，蒙卡尔姆听说有英国人上来了，骑马一看，不是几个，是一条红线，从悬崖这头到那头。他说，这是正经事了。其实他可以等，西边半天路程有三千精兵，正在往这边走。他说，不能让他们挖工事，现在就打。
+
+十点钟，法国人喊着冲下来，民兵和正规军混在一起，有的放完枪趴下来装弹，队伍就乱了。英国人站着不动，每杆枪装两颗子弹。一百步，不放。六十步，不放。四十步，放。两排枪，一个法国军官后来说，那声音像一门炮。烟散了，仗就打完了，前后一刻钟。
+
+沃尔夫手腕挨了一枪，拿手绢缠上，肚子挨了一枪，胸口又挨一枪。有人喊，他们跑了！他问，谁跑了？敌人。他说，那，感谢上帝，我可以安心死了。他们把他装在一桶朗姆酒里运回英国。
+
+蒙卡尔姆被逃兵裹着进城，一枪打穿了肚子，两个兵左右扶着他坐在马上。街上的女人叫起来，侯爵死了！他说，没什么，别为我难过，好朋友们。医生说您还有半天，他说，好，那我就看不见英国人进魁北克了。木匠都跑光了，找不到棺材，拿几块旧木板钉了一个，埋在一个炮弹炸出来的坑里。
+
+四年后签和约，法国要在加拿大和一座产糖的小岛瓜德罗普之间选一个留下。选了岛。伏尔泰说，加拿大不过是几亩雪地。英国人花了一大笔钱，想让北美十三州的人分担一点，那是另一场麻烦的开头。
+@en
+In the Seven Years’ War William Pitt wanted to win in Canada, and he sent a general of thirty-two. James Wolfe was tall and thin, with red hair and no chin. He had consumption and kidney stones, and coughed all the time. Somebody told the King that Wolfe was mad. “Mad, is he?” said the King. “Then I hope he will bite some of my other generals.”
+
+Quebec stands on a cliff above the St Lawrence. Montcalm, who had to defend it, was in no hurry. He would stay inside until the winter. The river would freeze, and the British ships would have to go. Wolfe shelled the town for two months until there wasn’t much of it, and burned the villages. He attacked once, and lost more than four hundred men. In September he was too ill to get up. He knew that they couldn’t cure him, he told his doctor. They only had to patch him up so that he could do his duty for a few days.
+
+Through his telescope he saw a path up the cliff. There were women washing clothes by the river, and the washing was hung out at the top. The place was called L’Anse-au-Foulon, and there were a hundred or so men guarding it.
+
+There was no moon on the night of 12 September. The boats drifted down close to the shore with the first of the men. They say that Wolfe was reciting Gray’s Elegy under his breath. He would rather have written that poem, he said, than take Quebec tomorrow. As it happened the French were expecting some of their own boats that night, with food. “Who goes there?” called a sentry. “France,” said a Scottish captain, who spoke French. What regiment? The Queen’s. And don’t make such a noise, the English will hear us. The sentry let them go by.
+--
+When it was light Montcalm was told that some of the English had got up. He rode over to look. It wasn’t some of them. It was a red line, from one side of the plateau to the other. “This is a serious business,” he said. He could have waited. There were three thousand of his best men half a day’s march to the west, and they were on their way. But they mustn’t be given time to dig in, he said, and he attacked at once.
+
+At ten o’clock the French came down the slope, shouting. There were militia mixed in with the regulars, and when they had fired they lay down to load, and the line went to pieces. The British stood still. They had two balls in every musket. At a hundred yards they didn’t fire. At sixty they didn’t fire. At forty they did. It sounded like one cannon shot, said a French officer. They fired once more. When the smoke cleared it was over. It had taken about a quarter of an hour.
+
+Wolfe had been hit in the wrist, and tied his handkerchief round it. He was hit in the stomach, and then in the chest. “See how they run!” said somebody. “Who runs?” said Wolfe. The enemy. “Now, God be praised,” he said, “I will die in peace.” They sent him home to England in a barrel of rum.
+
+Montcalm was carried back into the town by the crowd, shot through the body, with a soldier on each side to hold him on his horse. A woman screamed that the Marquis was killed. “It is nothing,” he said. “Don’t be troubled for me, my good friends.” The doctor gave him until the morning. So much the better, he said, he wouldn’t see the English in Quebec. The carpenters had all run away. They nailed some old boards together, and buried him in a hole that had been made by a shell.
+
+When they made peace four years later the French could keep either Canada or the island of Guadeloupe, which had sugar. They kept the island. Canada, said Voltaire, was a few acres of snow. It had cost the British a great deal of money, and they thought that their American colonies might like to pay some of it. That was the beginning of another story.
+
+=== partition
+@meta 1772.59|1772年8月5日|5 August 1772|e|第一次瓜分波兰|The First Partition of Poland|启蒙时代|The Age of Enlightenment|21.0122,52.2297|PL RU PR AT
+@zb 三位邻居都是开明君主，读过伏尔泰。他们坐下来，很讲道理地把第四个国家切了一块。
+@eb The three neighbours were all enlightened monarchs who had read their Voltaire. They sat down and, very reasonably, cut up a fourth country.
+@key Polish-Lithuanian Commonwealth|1771
+@who stanislaw|斯坦尼斯瓦夫二世/Stanisław August|波兰国王/King of Poland;catherine2|叶卡捷琳娜二世/Catherine II|俄国女皇/Empress of Russia;frederick2|腓特烈二世/Frederick II|普鲁士国王/King of Prussia;mariatheresa|玛丽亚·特蕾莎/Maria Theresa|奥地利女大公/Ruler of Austria
+@zh
+波兰—立陶宛从前是欧洲最大的国家之一，国王是贵族们选出来的。议会里有个规矩，叫自由否决，任何一位议员站起来说一声“我不许”，不光这条法律作废，这一届通过的全部作废，散会。本来是怕国王专制，后来邻居们发现，在波兰办事很省钱，买通一个人就行。一百多年里，开过的议会一多半是这么散的。军队没有钱，城堡没有人修，俄国兵来来往往，像住店。
+
+1764 年选国王，俄国女皇叶卡捷琳娜推荐了一位，斯坦尼斯瓦夫，长得好，读书多，是她从前的情人。她想，这个听话。可是他当上以后真想做点事，要改掉自由否决，办学校。女皇不高兴。波兰自己的贵族也不高兴，觉得他是俄国人派来的，造起反来，打了四年，有一回把国王从马车上绑走，绑匪在夜里迷了路，又把他放了。
+
+普鲁士国王腓特烈看上了中间那一块，正好把他东西两半接起来。他说，波兰像一棵洋蓟，要一片叶子一片叶子地吃。奥地利先动了手，趁乱占了南边几个县。女皇跟腓特烈的弟弟说，在波兰好像弯弯腰就能捡到东西，为什么大家不都捡一点呢？
+
+难办的是奥地利的玛丽亚·特蕾莎，她是个虔诚的人，说这样不合道理，我这辈子没有这么为难过，我羞得不敢见人。签字的时候写了句，既然这么多有学问的人都说行，那就行吧，可是等我死了以后，大家会看见，破坏了一切神圣和公正的东西，后果是什么。腓特烈说，她哭，可是她拿。她拿的那一份，人口最多。
+
+1772 年 8 月 5 日在圣彼得堡签了约，开头写的是，以至圣三位一体的名义。波兰丢了三分之一的土地，三分之一多的人。
+
+然后要波兰议会自己盖章同意。俄国兵围着华沙，议员们拿了钱，开会。有个三十岁的议员叫雷伊坦，不肯，脱了外衣躺在大厅门口，说，要过去就从我身上踩过去，以基督的血起誓，别把祖国杀了。他们从他身上跨了过去。
+
+国王没有走，接着办学校，设立了欧洲头一个教育部，画地图，请卢梭提意见。卢梭说，你们挡不住他们把你们吞下去，那就想办法叫他们消化不了。1791 年 5 月 3 日，波兰通过了一部宪法，是欧洲第一部，废了自由否决。女皇气得派了十万兵。1793 年又切一刀，1795 年切完了，三家还另外约好，波兰这个名字，以后永远不再用。
+
+一百二十三年里，地图上没有它。据说土耳其的宫廷每次接见各国使节，礼官照样要喊一声，波兰大使还没有到。这事查不到出处，波兰人很喜欢讲。
+@en
+Poland-Lithuania had once been one of the biggest countries in Europe. The nobles elected the king. In their parliament they had something called the free veto. Any member could stand up and say, “I do not allow it,” and that was the end not only of that law but of everything else that had been passed in the session, and they all went home. It was meant to keep the king from becoming a tyrant. The neighbours found that it made things very cheap. You only had to bribe one man. In a little over a hundred years more than half of the parliaments had ended like that. There was no money for an army, the fortresses were falling down, and Russian soldiers came and went as if it were an inn.
+
+In 1764 there was to be a new king, and Catherine of Russia had a suggestion. Stanisław was handsome and well read, and he used to be her lover. She thought that he would do as he was told. Once he was king he actually wanted to do something. He wanted to get rid of the veto and open schools. Catherine was displeased. Some of the Polish nobles were displeased as well, because they thought that he was the Russians’ man, and there was a rebellion that lasted for four years. Once they dragged him out of his coach and kidnapped him. They lost their way in the dark and let him go again.
+
+Frederick of Prussia had his eye on the bit in the middle. It would join his two halves together. Poland was like an artichoke, he said, to be eaten leaf by leaf. Austria had already helped itself to some districts in the south. It seemed that in Poland you only had to stoop to pick something up, said Catherine to Frederick’s brother. Why shouldn’t everybody take some?
+
+The difficulty was Maria Theresa of Austria, who was a religious woman. She had never been in such distress in her life, she said. She was ashamed to show her face. In the end she signed. So many great and learned men will have it so, she wrote, but long after I am dead people will see what comes of this breach of all that was hitherto held holy and just. “She weeps,” said Frederick, “but she takes.” Her share had the most people in it.
+
+It was signed in St Petersburg on 5 August 1772, and began, “In the name of the Most Holy Trinity”. Poland had lost nearly a third of its land and more than a third of its people.
+
+Then the Polish parliament had to agree to it. There were Russian troops round Warsaw, and the members had been paid. One of them, Tadeusz Rejtan, who was about thirty, wouldn’t have it. He took off his coat and lay down across the doorway. If they went, he said, it would be over his body. By the blood of Christ, don’t kill our country. They stepped over him.
+
+The King stayed. He went on opening schools, set up what was more or less the first ministry of education in Europe, and asked Rousseau for his advice. You can’t stop them from swallowing you, said Rousseau. See to it that they can’t digest you. On 3 May 1791 Poland passed a constitution, the first in Europe, and abolished the veto. Catherine was furious and sent a hundred thousand men. They cut off another slice in 1793, and in 1795 they finished it. The three of them also agreed in secret that the name of Poland should never be used again.
+
+It wasn’t on the map for 123 years. They say that at the court of the Turkish Sultan, whenever the ambassadors were announced, an official went on calling out that the ambassador of Poland had not yet arrived. Nobody can find where the story comes from. The Poles are very fond of it.
