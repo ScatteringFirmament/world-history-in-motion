@@ -126,7 +126,7 @@ w|D|4.5|1|9.2,34.45 8.8,34.7 8.6,35.0|意军“半人马座”师/Italian Centau
 b|U|1|us|8.3,35.45|36,12|65|弗雷登多尔第2军/Fredendall, II Corps|e d=-16,-8 k=us1
 x|1|8.62,35.26|卡塞林山口/Kasserine Pass
 w|E|7|2|11.35,33.4 10.8,33.5 10.35,33.65|蒙哥马利第8集团军/Montgomery, Eighth Army|m d=-20,28 k=f:uk i=sherman,62,.2,30,-36,f
-w|E|5.5|2|10.5,33.3 9.8,33.25 9.45,33.55 9.8,33.85|新西兰军迂回/New Zealanders’ left hook|e d=-14,12 k=f:nz
+w|E|5.5|2|10.5,33.3 9.8,33.25 9.45,33.55 9.8,33.85|新西兰军迂回/New Zealanders’ left hook|s d=6,34
 f|D|2|10.35,33.8 10.2,33.6 10.05,33.45 9.95,33.3|wall
 w|U|5.5|2|8.6,34.4 9.0,34.35 9.45,34.3|巴顿，埃尔盖塔尔/Patton, El Guettar|e d=-10,-4 k=us1
 w|D|5.5|2|10.1,33.95 10.2,34.6 10.2,35.4|轴心国军北撤/Axis retreat north|s d=14,0 dash
@@ -154,7 +154,7 @@ c|arnim|D|de|3|12.4,36.4|阿尼姆/Hans-Jürgen von Arnim|轴心国军司令/Axi
 @B de 轴心国/Axis;rommel|隆美尔/Erwin Rommel|到 3 月 9 日/Until 9 March;arnim|阿尼姆/Hans-Jürgen von Arnim|接任/His successor
 @u us_inf|约 50 万人/c. 500,000|伤亡约 7.6 万人/c. 76,000 casualties|兵力/Troops|最多约 35 万人/350,000 at most|伤亡被俘约 29–36 万人/290,000–360,000 lost|ger_inf
 @u sherman|约 1,800 辆以上/1,800 or more|0|坦克/Tanks|约 500 辆/c. 500|大部分损失/Most of them lost|pz4d
-g|马雷特防线/Mareth Line|13|2|10.62,33.3|
+g|马雷特防线/Mareth Line|13|2|10.55,33.56|
 @zh
 1942 年 11 月 8 日，十万英美军队在摩洛哥和阿尔及利亚上岸。那地方归法国维希政府管，美国人怕法国人恨英国人，叫有些英国兵换上美国军服，还准备了大喇叭喊，别开枪，我们是你们的朋友！有的地方还是打了三天。
 
