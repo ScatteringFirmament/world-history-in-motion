@@ -2,6 +2,19 @@
 import os,json,struct,shutil,glob,re,sys,base64
 EXT=sys.argv[2] if len(sys.argv)>2 else 'json'
 R=__import__('os').environ.get('WHM_WORK','work')+'/'; A=R+'app/'; O=R+(sys.argv[3] if len(sys.argv)>3 else 'dist')+'/'; shutil.rmtree(O,ignore_errors=True); os.makedirs(O+'ter'); os.makedirs(O+'data'); os.makedirs(O+'lib')
+def enc(d):   # 等高线：坐标取五位小数，做差分，写成短字符串（Google polyline 的写法）
+    J=json.loads(d); o=[]
+    for f in J['features']:
+        px=py=0; r=[]
+        for x,y in f['geometry']['coordinates']:
+            X,Y=round(x*1e5),round(y*1e5)
+            for v in (X-px,Y-py):
+                v=~(v<<1) if v<0 else v<<1
+                while v>=32: r.append(chr((32|(v&31))+63)); v>>=5
+                r.append(chr(v+63))
+            px,py=X,Y
+        o.append([f['properties']['m'],''.join(r)])
+    return json.dumps(o,separators=(',',':')).encode()
 def pk(p,items):
     p=p[:-3]+EXT
     if EXT=='json': json.dump({k:(json.loads(d) if k=='c' else base64.b64encode(d).decode()) for k,d in items},open(O+p,'w'),separators=(',',':')); return
@@ -21,7 +34,7 @@ for f in glob.glob(A+'ter/p/*_l.webp'):
     s=f.replace('_l.webp','_s.webp')
     if os.path.exists(s): it.append(('s',open(s,'rb').read()))
     c=A+f'data/con/{k}.json'
-    if os.path.exists(c): it.append(('c',open(c,'rb').read()))
+    if os.path.exists(c): it.append(('c',enc(open(c,'rb').read())))
     pk(f'ter/p_{k}.bin',it)
 open(O+'data/patches.js','w').write('window.PATCH='+P+';\nwindow.PACKS='+json.dumps(sorted(G))+';\nwindow.PKX="'+EXT+'";\n')
 deny=set(sys.argv[1].split(',')) if len(sys.argv)>1 and sys.argv[1] else set()
