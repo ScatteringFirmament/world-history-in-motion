@@ -1,7 +1,7 @@
 === vienna
 @key Habsburg Monarchy|1682
 @st 大维齐尔围城/The siege|7月14日–9月初/14 July – early Sept|1683.62|1683年8月/August 1683|vienna2
-@st 援军翻过山来/Over the hills|9月12日上午/12 Sept, morning|1683.7|1683年9月12日/12 September 1683|vienna2
+@st 援军下山/The relief army arrives|9月12日上午/12 Sept, morning|1683.7|1683年9月12日/12 September 1683|vienna2
 @st 骑兵冲锋/The charge|9月12日傍晚/12 Sept, evening|1683.7005|1683年9月12日/12 September 1683|vienna2
 @col O=#a5303c H=#b38a1f P=#b3202a G=#3f569b
 f|H|*|16.3665,48.2145 16.375,48.216 16.381,48.21 16.3805,48.204 16.3725,48.2005 16.363,48.2025 16.3605,48.2085 16.3665,48.2145|wall
@@ -12,10 +12,10 @@ i|gun_siege|48|0|16.372,48.2085|f
 w|G|6|1|16.33,48.29 16.342,48.272 16.352,48.253|洛林公爵、萨克森军/Lorraine and the Saxons|s d=12,-8 k=f:hab i=musk17,34,.3,46,0,f
 w|G|5|1|16.29,48.283 16.305,48.262 16.318,48.246|巴伐利亚与法兰肯军/Bavarians and Franconians|m d=-10,-22
 w|P|6.5|1|16.24,48.27 16.255,48.25 16.27,48.236|索别斯基波兰军/Sobieski’s Poles|e d=-12,-6 k=f:plc i=hussar_w,64,.5,-54,24,n
-b|O|1|o1|16.348,48.2035|34,12|70|留下攻城的部队/Still besieging|e d=-22,16
+b|O|1|o1|16.348,48.2035|34,12|70|攻城部队/Troops left at the siege|e d=-22,16
 b|O|1|o2|16.34,48.24|60,11|35|奥斯曼右翼/Ottoman right|s d=24,-16
 b|O|1|o3|16.305,48.222|60,11|35|奥斯曼左翼/Ottoman left|m d=0,28
-w|P|8|2|16.265,48.243 16.29,48.226 16.32,48.212 16.343,48.205|三千翼骑兵打头/3,000 winged hussars in front|m d=-20,-26 k=f:plc i=hussar_w,74,.35,-30,40,n
+w|P|8|2|16.265,48.243 16.29,48.226 16.32,48.212 16.343,48.205|翼骑兵三千为先锋/3,000 winged hussars lead|m d=-20,-26 k=f:plc i=hussar_w,74,.35,-30,40,n
 w|P|5|2|16.255,48.232 16.285,48.215 16.32,48.2|
 w|G|6|2|16.35,48.252 16.355,48.235 16.36,48.22|洛林公爵/Lorraine|s d=12,-4 k=f:hab
 w|H|4.5|2|16.363,48.2035 16.355,48.2005 16.348,48.1975|守军出击/The garrison comes out|s d=20,16
@@ -164,9 +164,9 @@ What nobody had expected was the next part. Once the Scots were in, there were s
 @zb 瑞典国王十八岁起就没打过败仗。这一仗他是躺在担架上指挥的，因为几天前去看热闹，脚上中了一枪。
 @eb The King of Sweden had never lost a battle. He commanded this one from a stretcher, because a few days before he had gone to have a look at something and been shot in the foot.
 @key Tsardom of Russia|1708
-@st 俄国的冬天/A Russian winter|1708–1709年/1708–1709|1709.45|1709年6月/June 1709
+@st 严冬行军/The winter march|1708–1709年/1708–1709|1709.45|1709年6月/June 1709
 @st 黎明穿过堡垒线/Through the redoubts|7月8日凌晨/8 July, before dawn|1709.518|1709年7月8日/8 July 1709
-@st 两小时/Two hours|7月8日上午/8 July, morning|1709.5185|1709年7月8日/8 July 1709
+@st 两小时决战/The decisive two hours|7月8日上午/8 July, morning|1709.5185|1709年7月8日/8 July 1709
 @col S=#2f6ea5 R=#3f7350
 b|S|0|s1|34.535,49.585|46,10|0|瑞典军/Swedes|m d=0,24 k=f:se
 i|musk17|34|0|34.505,49.588|
@@ -251,30 +251,30 @@ Charles got away to the Ottomans and stayed for five years, urging the Sultan to
 @zb 他爹是个军队迷，他只想吹笛子。他爹死后他当了国王，笛子照吹，然后把全欧洲都打了一遍。
 @eb His father was mad about soldiers. He only wanted to play the flute. Then he became king, went on playing the flute, and fought the whole of Europe.
 @key Kingdom of Prussia|1756
-@st 抢西里西亚/Taking Silesia|1740–1748年/1740–1748|1740.96|1740年12月/December 1740
+@st 夺取西里西亚/Seizing Silesia|1740–1748年/1740–1748|1740.96|1740年12月/December 1740
 @st 罗斯巴赫/Rossbach|1757年11月5日/5 November 1757|1757.845|1757年11月5日/5 November 1757|rossbach
 @st 洛伊滕/Leuthen|1757年12月5日/5 December 1757|1757.927|1757年12月5日/5 December 1757|leuthen
-@st 奇迹/The miracle|1759–1763年/1759–1763|1762.05|1762年1月/January 1762
+@st 勃兰登堡奇迹/The miracle of Brandenburg|1759–1763年/1759–1763|1762.05|1762年1月/January 1762
 @col P=#2f4a63 A=#c08a1e F=#7a8fc0 R=#3f7350 S=#2f6ea5
 w|P|7|0|13.6,52.45 14.6,52.0 15.6,51.5 16.9,51.15|腓特烈，27,000 人/Frederick, 27,000 men|m d=0,-22 k=f:pru i=grenadier,30,.4,10,44,n
 w|A|4.5|0|15.6,49.6 16.6,50.0 17.0,50.55|奥地利援军/Austrians|e d=-10,4 k=f:hab i=line18,28,.3,-44,4,n
 b|F|1|f1|11.86,51.255|60,14|0|法军与帝国军/French and Imperials|e d=-34,10 k=f:frw
 b|P|1|p1|11.9,51.29|44,11|0|普军营地/Prussian camp|m d=0,-22 k=f:pru
-w|F|6|1|11.86,51.248 11.9,51.243 11.945,51.247 11.965,51.258|绕过去抄后路/Marching round to cut him off|m d=0,24
+w|F|6|1|11.86,51.248 11.9,51.243 11.945,51.247 11.965,51.258|联军迂回侧后/Allied flank march|m d=0,24
 w|P|6.5|1|11.905,51.288 11.95,51.292 11.985,51.28 11.975,51.265|赛德利茨骑兵/Seydlitz’s cavalry|s d=12,-10 i=dragoon,62,.6,46,0,f
 b|P|1|p2|11.955,51.278|44,9|25|普军步兵/Prussian infantry|e d=-28,-8
 i|gun18|52|1|11.935,51.294|
 i|line18|32|1|11.83,51.238|
-b|A|2|a1|16.76,51.155|100,12|-88|奥军，八公里长/Austrians, a front of 8 km|s d=18,-30 k=f:hab
+b|A|2|a1|16.76,51.155|100,12|-88|奥军，战线八公里/Austrians, an 8 km line|s d=18,-30 k=f:hab
 b|A|2|a2|16.75,51.13|26,12|10|
 b|P|2|p1|16.68,51.15|30,9|0|正面佯动/A feint in front|e cav d=-20,-8
-w|P|7|2|16.68,51.142 16.685,51.125 16.705,51.113 16.735,51.112|山后面向右转/Behind the hills to the right|e d=-14,16 i=grenadier,36,.3,-50,-4,n
+w|P|7|2|16.68,51.142 16.685,51.125 16.705,51.113 16.735,51.112|普军借山丘掩护右移/Prussians shift right behind the hills|e d=-14,16 i=grenadier,36,.3,-50,-4,n
 b|P|2|p2|16.755,51.118|44,10|-24|斜线攻击/The oblique attack|s d=26,14 k=f:pru
 w|P|5.5|2|16.757,51.121 16.7585,51.129 16.76,51.137|
 w|A|4.5|2|16.758,51.175 16.768,51.165 16.768,51.152|北翼回援/The north end hurries back|s d=14,-10
 w|R|6|3|17.6,52.6 16.0,52.55 14.8,52.4 13.7,52.5|俄军/Russians|m d=0,-20 k=f:ru i=cossack,56,.4,0,40,f
 w|A|6|3|15.4,50.2 14.6,51.0 13.9,51.7 13.5,52.3|奥军/Austrians|s d=12,8 k=f:hab
-w|S|4.5|3|13.0,53.3 13.1,53.0 13.2,52.8|瑞典军/Swedes|e d=-12,-4 k=f:se
+w|S|4.5|3|13.0,53.3 13.1,53.0 13.2,52.8|瑞典军/Swedes|e d=16,14 k=f:se
 x|3|14.61,52.35|库勒斯道夫/Kunersdorf
 p|柏林/Berlin|03|13.4,52.52|e
 p|布雷斯劳/Breslau|0|17.03,51.11|s
@@ -488,13 +488,13 @@ Fifty years later to the day, with the whole country celebrating, John Adams die
 
 === yorktown
 @key United States of America|1780
-@st 选错的港口/The wrong harbour|8月/August|1781.65|1781年8月/August 1781
-@st 海上关门/The sea closed|9月5日/5 Sept|1781.68|1781年9月5日/5 September 1781
+@st 进驻约克镇/Into Yorktown|8月/August|1781.65|1781年8月/August 1781
+@st 海上封锁/The sea is closed|9月5日/5 Sept|1781.68|1781年9月5日/5 September 1781
 @st 壕沟与棱堡/Trenches and redoubts|10月6–16日/6–16 Oct|1781.785|1781年10月14日/14 October 1781|yorktown2
-@st 天翻地覆/The world turned upside down|10月19日/19 Oct|1781.8|1781年10月19日/19 October 1781|yorktown2
+@st 英军投降/The surrender|10月19日/19 Oct|1781.8|1781年10月19日/19 October 1781|yorktown2
 @col E=#b3262e U=#2b478f F=#7a8fc0
 w|E|6|0|-77.2,37.0 -76.9,37.15 -76.52,37.23|康沃利斯/Cornwallis|m d=0,24 k=f:uk1 i=line18,30,.4,0,-36,n
-w|U|5|0|-76.95,37.55 -76.8,37.4 -76.7,37.3|拉法耶特盯着他/Lafayette, keeping an eye on him|s d=10,-8 k=f:us77
+w|U|5|0|-76.95,37.55 -76.8,37.4 -76.7,37.3|拉法耶特监视英军/Lafayette shadows the British|s d=10,-8 k=f:us77
 w|F|7|1|-75.95,36.86 -75.9,36.98 -75.75,37.02|德格拉斯法国舰队/De Grasse’s French fleet|e d=-12,6 k=f:frw i=sol3,66,.2,-40,36,f
 w|E|6|1|-75.55,37.25 -75.7,37.18 -75.8,37.1|英国舰队/British fleet|e d=-10,-10 k=f:uk1 i=sol2,60,0,30,-34,f
 w|U|6|1|-76.98,37.6 -76.85,37.42 -76.72,37.28|华盛顿、罗尚博南下/Washington and Rochambeau|s d=12,-4 k=f:us77 i=line18,30,.4,-34,0,n

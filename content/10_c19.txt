@@ -1,9 +1,9 @@
 === borodino
 @key Russian Empire|1811
-@st 走进俄国/Into Russia|1812年6–9月/June–Sept 1812|1812.65|1812年8月/August 1812|barbarossa
-@st 绞肉机/The guns|9月7日上午/7 Sept, morning|1812.683|1812年9月7日/7 September 1812|borodino2
-@st 近卫军没有动/The Guard stays put|9月7日下午/7 Sept, afternoon|1812.6835|1812年9月7日/7 September 1812|borodino2
-@st 一座空城/An empty city|9月14日–10月19日/14 Sept – 19 Oct|1812.72|1812年9月16日/16 September 1812|barbarossa
+@st 进军俄国/Into Russia|1812年6–9月/June–Sept 1812|1812.65|1812年8月/August 1812|barbarossa
+@st 正面强攻/The frontal assault|9月7日上午/7 Sept, morning|1812.683|1812年9月7日/7 September 1812|borodino2
+@st 近卫军未出/The Guard is held back|9月7日下午/7 Sept, afternoon|1812.6835|1812年9月7日/7 September 1812|borodino2
+@st 莫斯科空城/Moscow, empty|9月14日–10月19日/14 Sept – 19 Oct|1812.72|1812年9月16日/16 September 1812|barbarossa
 @col F=#23408a R=#3f7350
 w|F|8|0|23.6,54.7 25.6,54.9 28.4,55.0 31.4,54.8 33.8,55.2 35.6,55.5|大军团/Grande Armée|m d=-20,26 k=f:fr i=line_nap,30,.4,0,-44,n
 w|R|5|0|27.0,55.4 30.0,55.3 32.4,55.1 35.2,55.7|俄军后撤/Russians falling back|m d=0,-22 k=f:ru i=line18,28,.3,0,-30,n
@@ -21,12 +21,12 @@ i|gun18|58|1|35.765,55.518|
 i|cuirass|60|1|35.87,55.52|f
 b|F|2|f1|35.815,55.525|38,11|75|
 b|F|2|f2|35.82,55.506|40,13|75|法军/French|e d=-22,8 k=f:fr
-b|F|2|fg|35.765,55.507|34,14|75|近卫军，一直没动/The Guard, never used|e d=-22,8
+b|F|2|fg|35.765,55.507|34,14|75|近卫军，未投入/The Guard, not committed|e d=-22,8
 b|R|2|r1|35.862,55.53|42,12|75|
 b|R|2|r2|35.862,55.503|44,12|75|俄军退后一公里/Russians a kilometre back|s d=20,8 k=f:ru
-w|F|6|2|35.815,55.517 35.823,55.5175 35.832,55.5165|骑兵冲进大多面堡/Cavalry take the great redoubt|m d=0,-24 i=cuirass,64,.1,-50,-30,n
+w|F|6|2|35.815,55.517 35.823,55.5175 35.832,55.5165|骑兵攻入大多面堡/Cavalry take the great redoubt|m d=0,-24 i=cuirass,64,.1,-50,-30,n
 w|F|8|3|35.8,55.5 36.6,55.6 37.5,55.72|进莫斯科/Into Moscow|m d=0,-22 k=f:fr
-w|R|5|3|37.9,55.6 38.2,55.1 37.6,54.6 36.9,55.2|俄军绕到南边/Russians go round to the south|s d=12,6
+w|R|5|3|37.9,55.6 38.2,55.1 37.6,54.6 36.9,55.2|俄军转移到南面/Russians move round to the south|s d=12,6
 w|F|6|3|37.4,55.5 36.4,55.0 34.4,54.9 31.6,54.8 28.4,54.4 25.6,54.7|10月19日起撤退/Retreat from 19 October|m d=0,26 dash i=line_nap,28,.45,0,40,f
 p|莫斯科/Moscow|03|37.62,55.75|s
 p|斯摩棱斯克/Smolensk|03|32.05,54.78|m d=0,-10
@@ -104,17 +104,17 @@ Tchaikovsky wrote a piece of music about it. It has sixteen cannon shots in it, 
 
 === waterloo
 @key United Kingdom|1814
-@st 等地干/Waiting for the ground to dry|6月18日上午/18 June, morning|1815.46|1815年6月18日 11时30分/18 June 1815, 11.30 a.m.|waterloo2
+@st 推迟开战/A late start|6月18日上午/18 June, morning|1815.46|1815年6月18日 11时30分/18 June 1815, 11.30 a.m.|waterloo2
 @st 骑兵撞方阵/Cavalry against squares|下午4时/4 p.m.|1815.4602|1815年6月18日 16时/18 June 1815, 4 p.m.|waterloo2
-@st 近卫军退了/The Guard falls back|傍晚7时30分/7.30 p.m.|1815.4604|1815年6月18日 19时30分/18 June 1815, 7.30 p.m.|waterloo2
+@st 近卫军败退/The Guard falls back|傍晚7时30分/7.30 p.m.|1815.4604|1815年6月18日 19时30分/18 June 1815, 7.30 p.m.|waterloo2
 @col F=#23408a E=#b3262e P=#3a3f45
-b|E|0|e1|4.413,50.6815|110,10|4|威灵顿，躲在山脊后面/Wellington, behind the ridge|m d=20,-26 k=f:uk
+b|E|0|e1|4.413,50.6815|110,10|4|威灵顿，山脊反斜面/Wellington, behind the ridge|m d=20,-26 k=f:uk
 b|F|0|f1|4.409,50.668|120,12|4|拿破仑/Napoleon|m d=60,24 k=f:fr
 b|F|0|f2|4.41,50.6605|40,12|4|近卫军/Imperial Guard|e d=-28,8
-w|F|5|0|4.394,50.668 4.393,50.671 4.3935,50.674|打乌古蒙/Attack on Hougoumont|e d=-14,-2
+w|F|5|0|4.394,50.668 4.393,50.671 4.3935,50.674|攻乌古蒙/Attack on Hougoumont|e d=-14,-2
 w|F|5.5|0|4.423,50.67 4.424,50.675 4.4235,50.679|德尔隆军/D’Erlon’s corps|s d=16,4 i=line_nap,34,.2,44,4,f
 i|gun18|56|0|4.443,50.6715|f
-w|P|4|0|4.479,50.692 4.468,50.688 4.458,50.684|普军还在泥里走/The Prussians, still in the mud|m d=0,-20 dash
+w|P|4|0|4.479,50.692 4.468,50.688 4.458,50.684|普军行进中/Prussians on the march|m d=0,-20 dash
 b|E|1|q1|4.397,50.6828|10,10|45|
 b|E|1|q2|4.402,50.6822|10,10|45|
 b|E|1|q3|4.407,50.6826|10,10|45|英军方阵/British squares|m d=0,-22 k=f:uk
@@ -127,7 +127,7 @@ w|F|7|1|4.402,50.6705 4.4015,50.675 4.401,50.6795|奈伊，近一万骑兵/Ney, 
 w|P|5.5|1|4.476,50.677 4.462,50.672 4.445,50.667|比洛的普军到了/Bülow’s Prussians arrive|s d=6,-16 k=f:pru
 b|E|2|e1|4.413,50.6815|120,10|4|威灵顿/Wellington|m d=-40,-26 k=f:uk
 b|F|2|f1|4.415,50.669|80,12|4|
-w|F|7|2|4.409,50.664 4.406,50.671 4.404,50.678|近卫军最后一冲/The Guard’s last attack|e d=-16,10 k=f:fr i=grenadier,38,.2,-52,30,n
+w|F|7|2|4.409,50.664 4.406,50.671 4.404,50.678|近卫军总攻/The Guard attacks|e d=-16,10 k=f:fr i=grenadier,38,.2,-52,30,n
 w|P|6|2|4.47,50.688 4.45,50.684 4.435,50.679|齐滕/Zieten|m d=0,-20 k=f:pru
 w|P|6|2|4.47,50.668 4.45,50.663 4.43,50.66|普朗斯努瓦村/Plancenoit|m d=0,24
 w|F|4.5|2|4.407,50.659 4.402,50.65 4.4,50.644|溃退/Rout|e d=-12,0 dash
@@ -200,9 +200,9 @@ Wellington rode back across the field. Next to a battle lost, he wrote, the grea
 
 === chapultepec
 @key Mexico|1846
-@st 从海边走到首都/From the coast to the capital|1847年3–8月/Mar–Aug 1847|1847.64|1847年8月/August 1847|chapultepec
+@st 进军首都/The march on the capital|1847年3–8月/Mar–Aug 1847|1847.64|1847年8月/August 1847|chapultepec
 @st 攻占城堡/Storming the castle|9月12–13日/12–13 Sept|1847.7|1847年9月13日/13 September 1847|chapul2
-@st 半个国家/Half a country|1847年9月–1848年2月/Sept 1847 – Feb 1848|1848.09|1848年2月2日/2 February 1848|chapultepec
+@st 割让领土/Half a country|1847年9月–1848年2月/Sept 1847 – Feb 1848|1848.09|1848年2月2日/2 February 1848|chapultepec
 @col U=#2b478f M=#2f7a4c
 w|U|6.5|0|-98.95,19.27 -99.08,19.26 -99.18,19.3 -99.19,19.34|斯科特绕湖南行/Scott, round the lakes to the south|m d=10,24 k=f:us45 i=line_nap,30,.4,0,40,f
 b|M|0|m1|-99.13,19.42|24,24|0|墨西哥城/Mexico City|s d=22,-6 k=f:mx23
@@ -216,12 +216,13 @@ w|U|5|1|-99.1775,19.4185 -99.165,19.423 -99.152,19.4265|
 i|gun18|56|1|-99.204,19.4115|
 i|line18|32|1|-99.163,19.4115|f
 b|U|2|u|-99.13,19.43|24,24|0|美军占领首都/Americans in the capital|s d=22,-6 k=f:us45
-w|M|5|2|-99.12,19.45 -99.12,19.49 -99.1,19.53|桑塔·安纳撤走/Santa Anna withdraws|s d=12,-4 dash
+w|M|5|2|-99.12,19.45 -99.12,19.49 -99.1,19.53|桑塔·安纳撤离/Santa Anna withdraws|s d=12,-4 dash
 p|查普尔特佩克/Chapultepec|02|-99.1815,19.4205|e
 p|墨西哥城/Mexico City|1|-99.133,19.4326|s d=8,-8
 p|莫利诺德尔雷伊/Molino del Rey|1|-99.194,19.418|m d=0,18
 g|特斯科科湖/Lake Texcoco|15|02|-99.03,19.46|dk
-c|scott|U|us45|*|-99.33,19.35|斯科特/Winfield Scott|美军统帅/American commander
+c|scott|U|us45|02|-99.33,19.35|斯科特/Winfield Scott|美军统帅/American commander
+c|scott|U|us45|1|-99.2,19.404|斯科特/Winfield Scott|美军统帅/American commander
 c|santaanna|M|mx23|02|-98.99,19.4|桑塔·安纳/Santa Anna|墨西哥总统/President of Mexico
 c|bravo|M|mx23|1|-99.168,19.402|布拉沃/Nicolás Bravo|城堡守将/Commander of the castle
 @tags 战役/Battle,美墨战争/Mexican–American War
@@ -355,7 +356,7 @@ The door was open a crack, and all the other countries pushed in after them. Fif
 === gettysburg
 @key United States of America|1862
 @st 南军北上/Lee goes north|1861–1863年6月/1861 – June 1863|1863.49|1863年6月30日/30 June 1863|gettysburg
-@st 撞上了/They bump into each other|7月1日/1 July|1863.5|1863年7月1日/1 July 1863|gburg2
+@st 遭遇战/A chance encounter|7月1日/1 July|1863.5|1863年7月1日/1 July 1863|gburg2
 @st 小圆顶/Little Round Top|7月2日/2 July|1863.503|1863年7月2日/2 July 1863|gburg2
 @st 皮克特冲锋/Pickett’s Charge|7月3–4日/3–4 July|1863.506|1863年7月3日/3 July 1863|gburg2
 @col U=#2b478f C=#7d6f52
@@ -363,7 +364,7 @@ w|C|6|0|-77.42,39.93 -77.36,39.88 -77.28,39.84|李将军的北弗吉尼亚军团
 w|U|6|0|-77.18,39.7 -77.21,39.75 -77.23,39.8|米德的波托马克军团/Meade’s Army of the Potomac|s d=10,6 k=f:us61 i=kepi,30,.4,40,0,f
 x|0|-77.231,39.83|葛底斯堡/Gettysburg
 b|U|1|u1|-77.25,39.8375|30,9|80|布福德的骑兵/Buford’s cavalry|e cav d=-18,14
-w|C|6|1|-77.285,39.848 -77.27,39.843 -77.256,39.839|希思师，据说来找鞋/Heth’s division, after shoes|m d=0,-20 k=f:csa2
+w|C|6|1|-77.285,39.848 -77.27,39.843 -77.256,39.839|希思师/Heth’s division|m d=0,-20 k=f:csa2
 w|C|6|1|-77.225,39.86 -77.228,39.852 -77.23,39.843|尤厄尔/Ewell|s d=12,-4
 w|U|5|1|-77.236,39.833 -77.232,39.826 -77.229,39.82|退到墓园岭/Back to Cemetery Hill|s d=14,4 k=f:us61
 i|kepi|36|1|-77.262,39.827|
@@ -457,9 +458,9 @@ It went on for almost two more years. More than six hundred thousand people died
 @zb 七个星期打完一场大战，德意志归谁管的问题就此解决。普鲁士人的枪能趴着装弹，奥地利人的得站起来。
 @eb It took seven weeks to decide who was going to run Germany. The Prussians had a rifle that you could load lying down. The Austrians had to stand up to load theirs.
 @key Kingdom of Prussia|1865
-@st 三路大军/Three armies|6月/June|1866.48|1866年6月下旬/Late June 1866|frederick
-@st 王储在哪儿/Where is the Crown Prince?|7月3日上午/3 July, morning|1866.503|1866年7月3日/3 July 1866
-@st 背后来了人/From behind|7月3日下午/3 July, afternoon|1866.5035|1866年7月3日/3 July 1866
+@st 三路进军/Three armies|6月/June|1866.48|1866年6月下旬/Late June 1866|frederick
+@st 苦战待援/Waiting for the Crown Prince|7月3日上午/3 July, morning|1866.503|1866年7月3日/3 July 1866
+@st 王储赶到/The Crown Prince arrives|7月3日下午/3 July, afternoon|1866.5035|1866年7月3日/3 July 1866
 @col P=#3a3f45 A=#c08a1e
 w|P|6|0|13.2,51.6 13.9,50.95 14.9,50.6 15.5,50.4|易北河军团/Army of the Elbe|e d=-10,0 i=pickel,28,.3,-36,6,n
 w|P|6|0|14.6,51.4 14.9,50.95 15.25,50.6 15.6,50.4|第一军团/First Army|m d=0,-20 k=f:pru
@@ -472,10 +473,10 @@ b|P|1|p2|15.655,50.245|34,10|60|易北河军团/Army of the Elbe|e d=-18,12
 w|P|5|1|15.675,50.295 15.695,50.293 15.712,50.29|
 i|pickel|38|1|15.64,50.335|
 i|gun70|58|1|15.785,50.285|f
-b|A|2|a1|15.74,50.28|46,16|84|奥军/Austrians|e d=-20,20 k=f:hab
+b|A|2|a1|15.74,50.28|46,16|84|奥军/Austrians|s d=24,26 k=f:hab
 b|P|2|p1|15.69,50.292|46,12|80|第一军团/First Army|e d=-18,-8 k=f:pru
 b|P|2|p2|15.695,50.242|34,10|40|易北河军团/Army of the Elbe|e d=-18,12
-w|P|7|2|15.84,50.4 15.8,50.36 15.765,50.32|王储到了/The Crown Prince arrives|s d=12,-4 k=f:pru i=pickel,38,.1,50,10,f
+w|P|7|2|15.84,50.4 15.8,50.36 15.765,50.32|王储第二军团赶到/The Crown Prince arrives|s d=12,-4 k=f:pru i=pickel,38,.1,50,10,f
 w|A|5|2|15.755,50.27 15.79,50.24 15.825,50.215|退向易北河/Back to the Elbe|s d=14,10 dash
 p|克尼格雷茨/Königgrätz|*|15.833,50.21|s
 p|萨多瓦/Sadowa|12|15.695,50.303|m d=0,-10
@@ -592,13 +593,13 @@ Nobody said anything more about expelling the barbarians. Thirty years later the
 
 === sedan
 @key Second French Empire|1869
-@st 一封电报/A telegram|1870年7–8月/July–Aug 1870|1870.63|1870年8月/August 1870|gallia
-@st 钻进盆底/Into the bowl|8月31日–9月1日凌晨/31 Aug – 1 Sept|1870.664|1870年9月1日凌晨/1 September 1870, before dawn|sedan2
-@st 山头上的炮/Guns on the hills|9月1日/1 Sept|1870.665|1870年9月1日/1 September 1870|sedan2
-@st 镜厅/The Hall of Mirrors|1870年9月–1871年1月/Sept 1870 – Jan 1871|1871.05|1871年1月18日/18 January 1871|gallia
+@st 边境会战/Battles on the frontier|1870年7–8月/July–Aug 1870|1870.63|1870年8月/August 1870|gallia
+@st 退入色当/Into Sedan|8月31日–9月1日凌晨/31 Aug – 1 Sept|1870.664|1870年9月1日凌晨/1 September 1870, before dawn|sedan2
+@st 炮击包围/Guns on the heights|9月1日/1 Sept|1870.665|1870年9月1日/1 September 1870|sedan2
+@st 进军巴黎/On to Paris|1870年9月–1871年1月/Sept 1870 – Jan 1871|1871.05|1871年1月18日/18 January 1871|gallia
 @col D=#3a3f45 F=#23408a
 w|D|7|0|7.6,49.4 7.0,49.1 6.2,49.1 5.4,49.0|德军/Germans|s d=10,-8 k=f:gem i=pickel,30,.4,0,40,f
-w|F|5|0|6.8,48.9 5.6,48.8 4.4,48.95 4.6,49.4 4.95,49.7|麦克马洪去救梅斯/MacMahon, going to relieve Metz|e d=-20,22 k=f:fr i=kepi,28,.5,-50,0,n
+w|F|5|0|6.8,48.9 5.6,48.8 4.4,48.95 4.6,49.4 4.95,49.7|麦克马洪驰援梅斯/MacMahon, marching to relieve Metz|e d=-20,22 k=f:fr i=kepi,28,.5,-50,0,n
 b|D|0|mz|6.17,49.12|16,16|0|巴赞困在梅斯/Bazaine shut up in Metz|s d=16,14
 b|F|1|f1|4.955,49.715|44,14|20|法军 12 万人/120,000 French|m d=0,-26 k=f:fr
 w|D|6|1|5.05,49.645 5.03,49.665 5.0,49.68|萨克森与普鲁士近卫军/Saxons and the Guard|s d=10,8 k=f:gem

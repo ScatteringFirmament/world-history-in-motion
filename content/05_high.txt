@@ -2,8 +2,8 @@
 @key Kingdom of England|1065
 @note 森拉克岭一带；两军位置据贝叶挂毯与现代考证。/Senlac ridge; positions follow the Bayeux Tapestry and modern research.
 @st 盾墙/The shield wall|10月14日上午/14 Oct, morning|1066.785|1066年10月14日/14 October 1066|hastings2
-@st 公爵没死/The Duke is alive|10月14日中午/14 Oct, midday|1066.7855|1066年10月14日/14 October 1066|hastings2
-@st 盾墙破了/The wall breaks|10月14日傍晚/14 Oct, dusk|1066.786|1066年10月14日/14 October 1066|hastings2
+@st 诺曼人稳住阵脚/The Normans rally|10月14日中午/14 Oct, midday|1066.7855|1066年10月14日/14 October 1066|hastings2
+@st 盾墙被破/The wall breaks|10月14日傍晚/14 Oct, dusk|1066.786|1066年10月14日/14 October 1066|hastings2
 @col E=#a5262e N=#2f5a9e
 b|E|0|e1|0.4868,50.9128|150,13|-3|英格兰盾墙/English shield wall|m d=0,-26
 b|N|0|n1|0.4785,50.9082|38,10|-8|布列塔尼人/Bretons|e d=-24,10
@@ -13,7 +13,7 @@ i|sax|42|0|0.482,50.9168|
 i|knight|60|0|0.4868,50.903|
 i|longbow|24|0|0.4925,50.9035|
 b|E|1|e1|0.4872,50.9128|128,13|-3|英格兰军/English|m d=30,-26
-b|E|1|e2|0.4775,50.9098|26,10|-30|追下坡的人/Men chasing downhill|e d=-18,-14
+b|E|1|e2|0.4775,50.9098|26,10|-30|追击的英格兰人/English in pursuit|e d=-18,-14
 w|E|4.5|1|0.479,50.912 0.4772,50.9102 0.4762,50.9085|
 b|N|1|n1|0.4752,50.9068|34,10|-30|布列塔尼人溃退/Bretons running|e d=-22,14
 b|N|1|n2|0.4868,50.9082|46,10|0|
@@ -88,8 +88,8 @@ William was crowned at Westminster on Christmas Day. When the people inside shou
 
 === jerusalem
 @key Fatimid Caliphate|1098
-@st 没有梯子的围城/A siege without ladders|6月7–13日/7–13 June|1099.44|1099年6月7日/7 June 1099|jeru2
-@st 拆船造塔/Ships into towers|6月17日–7月13日/17 June – 13 July|1099.52|1099年7月8日/8 July 1099|jeru2
+@st 初攻失利/The first assault fails|6月7–13日/7–13 June|1099.44|1099年6月7日/7 June 1099|jeru2
+@st 建造攻城塔/Building the siege towers|6月17日–7月13日/17 June – 13 July|1099.52|1099年7月8日/8 July 1099|jeru2
 @st 破城/The city falls|7月14–15日/14–15 July|1099.535|1099年7月15日/15 July 1099|jeru2
 @col C=#a83a3a F=#3f7d45
 f|F|*|35.2285,31.7825 35.2325,31.7832 35.2368,31.7822 35.2372,31.779 35.237,31.7755 35.2345,31.7752 35.232,31.7748 35.2295,31.7732 35.2272,31.7752 35.2275,31.7775 35.2262,31.78 35.2285,31.7825|wall
@@ -175,7 +175,7 @@ Eighty-eight years later Saladin took Jerusalem. He did not kill the people in i
 w|C|6|0|35.29,32.735 35.33,32.76 35.38,32.775 35.42,32.785|耶路撒冷王国军/Army of Jerusalem|e d=-10,6 i=knight,60,.4,-10,-34,n
 w|A|6|0|35.62,32.68 35.56,32.72 35.53,32.76 35.535,32.785|萨拉丁军/Saladin|s d=10,8 i=mamluk,58,.3,60,-10,f
 w|A|4.5|0|35.5,32.74 35.47,32.765 35.45,32.78|
-w|C|5|1|35.4,32.775 35.42,32.782 35.437,32.788|干渴的行军/Marching without water|m d=-10,24 i=crusader,32,.3,-20,-40,n
+w|C|5|1|35.4,32.775 35.42,32.782 35.437,32.788|王国军行进/The march across the plateau|m d=-10,24 i=crusader,32,.3,-20,-40,n
 b|C|1|c1|35.44,32.789|30,14|-10|扎营过夜/Camp for the night|m d=0,26
 b|A|1|a1|35.455,32.805|60,9|-20|塔基丁/Taqi al-Din|m cav d=0,-24
 b|A|1|a2|35.475,32.785|50,9|70|萨拉丁/Saladin|s cav d=16,6
@@ -183,8 +183,8 @@ b|A|1|a3|35.43,32.765|56,9|10|格克伯里/Gökböri|m cav d=0,24
 b|C|2|c1|35.4585,32.8|20,12|0|国王的红帐篷/The King’s red tent|m d=0,-24
 b|A|2|a1|35.462,32.815|54,9|-6|
 b|A|2|a2|35.482,32.796|50,9|76|萨拉丁/Saladin|s cav d=16,6
-b|A|2|a3|35.447,32.782|56,9|24|放火烧草/Grass set on fire|m cav d=0,26
-w|C|4|2|35.4565,32.806 35.4635,32.8165 35.472,32.826|雷蒙冲出重围/Raymond breaks out|e d=-12,-8 i=knight,58,.6,-60,-20,n
+b|A|2|a3|35.447,32.782|56,9|24|萨拉丁军点燃荒草/Saladin’s men fire the grass|m cav d=0,26
+w|C|4|2|35.4565,32.806 35.4635,32.8165 35.472,32.826|雷蒙突围/Raymond breaks out|e d=-12,-8 i=knight,58,.6,-60,-20,n
 w|C|4|2|35.462,32.7985 35.468,32.797 35.474,32.7965|
 i|mamluk|60|2|35.5,32.815|f
 p|萨弗里亚泉/Springs of Saffuriya|0|35.28,32.75|m d=0,-10
@@ -251,16 +251,16 @@ Two hundred and more Templars and Hospitallers were beheaded. There were so many
 @key Byzantine Empire|1202
 @city 1
 @note 城墙照现存遗迹；海岸去掉了后来的填海，为近似画法。/Walls follow surviving remains; the shoreline is approximate.
-@st 欠船钱的十字军/The debt|1202–1203年/1202–1203|1203.45|1203年6月/June 1203|constantinople
-@st 皇帝跑了/One emperor runs|1203年7月/July 1203|1203.54|1203年7月17日/17 July 1203|constantinople
-@st 翻脸/It turns sour|1203年8月–1204年3月/Aug 1203 – Mar 1204|1204.1|1204年2月/February 1204|constantinople
-@st 破城三日/Three days|1204年4月12–15日/12–15 Apr 1204|1204.28|1204年4月13日/13 April 1204|constantinople
+@st 负债出征/In debt to Venice|1202–1203年/1202–1203|1203.45|1203年6月/June 1203|constantinople
+@st 首次攻城/The first assault|1203年7月/July 1203|1203.54|1203年7月17日/17 July 1203|constantinople
+@st 关系破裂/The break|1203年8月–1204年3月/Aug 1203 – Mar 1204|1204.1|1204年2月/February 1204|constantinople
+@st 攻陷与洗劫/The sack|1204年4月12–15日/12–15 Apr 1204|1204.28|1204年4月13日/13 April 1204|constantinople
 @col V=#a5363a F=#2f5a9e B=#3b4f9e
 w|V|7|0|28.94,40.985 28.985,40.995 29.012,41.012 29.022,41.03|威尼斯舰队与十字军/Venetian fleet and crusaders|e d=-10,10 i=galley,66,.4,40,24,n
 w|V|6|1|28.995,41.026 28.978,41.021 28.97,41.026 28.958,41.031|冲断铁链入港/Through the chain|s d=12,6 i=galley,60,.3,20,34,f
 w|V|5|1|28.957,41.0335 28.954,41.0322 28.9505,41.031|丹多洛攻海墙/Dandolo at the sea wall|s d=10,-10
 w|F|5.5|1|28.945,41.049 28.937,41.045 28.938,41.0385|法兰西骑士/French knights|e d=-10,-6 i=knight,60,0,-60,6,n
-w|B|4|1|28.931,41.024 28.921,41.029 28.916,41.0365|阿历克塞三世出城又回城/Alexios III marches out and back|e d=-12,14 dash
+w|B|4|1|28.931,41.024 28.921,41.029 28.916,41.0365|阿历克塞三世出城，未战而回/Alexios III marches out, then back|e d=-12,14 dash
 w|F|4|2|28.972,41.028 28.965,41.022 28.96,41.0165|两次大火/Two great fires|s d=12,-8 dash
 w|B|4.5|2|28.955,41.027 28.961,41.0285 28.968,41.0275|火船/Fire ships|e d=-10,-10
 i|galley|60|23|28.977,41.0295|f

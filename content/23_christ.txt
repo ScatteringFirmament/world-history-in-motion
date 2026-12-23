@@ -3,13 +3,13 @@
 @zb 巴西尔二世跟保加利亚打了二十八年。这一仗以后，他把俘虏送了回去，保加利亚沙皇看了一眼，两天后就死了。
 @eb Basil II had been fighting Bulgaria for twenty-eight years. After this battle he sent the prisoners home. The Tsar saw them, and died two days later.
 @key First Bulgarian Empire|1013
-@st 木头墙/The wooden wall|7月/July|1014.55|1014年7月/July 1014
-@st 从后山下来/Down the mountain behind them|7月29日/29 July|1014.57|1014年7月29日/29 July 1014
+@st 强攻山口/Assault on the pass|7月/July|1014.55|1014年7月/July 1014
+@st 绕后突袭/Attack from the rear|7月29日/29 July|1014.57|1014年7月29日/29 July 1014
 @col B=#7b2f5e G=#3f6b4c
 w|B|8|0|23.25,41.35 23.15,41.355 23.05,41.36|巴西尔二世/Basil II|s d=14,8 k=f:lab i=rom_cav,56,.2,30,-34,f
 b|G|01|g1|22.99,41.36|12,46|0|保加利亚人的木墙/The Bulgarian palisade|e d=-14,-20 k=f:bul1
-w|B|5|0|23.2,41.32 23.12,41.29 23.02,41.28|克西菲亚斯找小路/Xiphias looks for a path|s d=12,10
-w|B|7|1|22.98,41.28 22.94,41.31 22.95,41.35|从背后冲下来/Out of the hills behind|e d=-14,10 i=huscarl,34,.3,-36,0,n
+w|B|5|0|23.2,41.32 23.12,41.29 23.02,41.28|克西菲亚斯迂回/Xiphias finds a way round|s d=12,10
+w|B|7|1|22.98,41.28 22.94,41.31 22.95,41.35|克西菲亚斯袭击后方/Xiphias strikes the rear|e d=-14,10 i=huscarl,34,.3,-36,0,n
 w|B|7|1|23.12,41.36 23.06,41.36 23.01,41.36|巴西尔二世/Basil II|s d=14,-8 k=f:lab
 w|G|5|1|22.94,41.37 22.85,41.38 22.75,41.37|萨穆伊尔骑马逃走/Samuel escapes on his son’s horse|m d=0,-22 k=f:bul1 dash
 x|1|22.985,41.345|
@@ -60,16 +60,16 @@ When he died the treasury couldn’t hold it all, and he had had winding tunnels
 @zb 黑斯廷斯输掉的英格兰人跑到了君士坦丁堡当卫兵。十五年后，他们又碰上了诺曼人。
 @eb Some of the English who lost at Hastings went off to be guardsmen in Constantinople. Fifteen years later they met the Normans again.
 @key Byzantine Empire|1080
-@st 斧子/The axes|10月18日清晨/Dawn|1081.79|1081年10月18日/18 October 1081
-@st 跑得太远/Too far ahead|上午/Later that morning|1081.791|1081年10月18日上午/18 October 1081
+@st 瓦兰吉卫队冲锋/The Varangians charge|10月18日清晨/Dawn|1081.79|1081年10月18日/18 October 1081
+@st 诺曼骑士反击/The Norman counter-attack|上午/Later that morning|1081.791|1081年10月18日上午/18 October 1081
 @col N=#a5342a B=#7b2f5e
 b|N|0|n1|19.5,41.325|14,66|10|罗贝尔·吉斯卡尔，诺曼人/Robert Guiscard and the Normans|e d=-16,26 k=f:hau
 w|B|7|0|19.6,41.35 19.56,41.345 19.52,41.34|瓦兰吉卫队，英格兰人/The Varangian Guard, English|s d=14,-10 k=f:en i=huscarl,36,.1,30,30,f
 b|B|01|b1|19.63,41.33|14,70|10|阿历克塞一世/Alexios I|s d=16,20 k=f:lab
-b|N|1|n1|19.51,41.32|14,56|10|诺曼骑士回过头来/The Norman knights turn round|e d=-16,34 k=f:hau
+b|N|1|n1|19.51,41.32|14,56|10|诺曼骑士反击/Norman knights turn back|e d=-16,34 k=f:hau
 w|B|6|1|19.56,41.345 19.5,41.36 19.455,41.375|追到海边/Chasing them to the sea|m d=0,-24
-w|N|7|1|19.49,41.33 19.475,41.35 19.46,41.37|西克尔盖塔/Sikelgaita|e d=-14,-2 i=knight,56,.3,-46,10,n
-w|N|8|1|19.52,41.315 19.57,41.32 19.62,41.325|冲中间/Into the centre|m d=-20,28 k=f:hau i=knight,56,.4,20,36,n
+w|N|7|1|19.502,41.318 19.482,41.345 19.46,41.37|西克尔盖塔/Sikelgaita|e d=-12,8 i=knight,56,.3,-46,10,n
+w|N|8|1|19.52,41.315 19.57,41.32 19.62,41.325|诺曼骑士突击中央/Charge at the centre|m d=-20,28 k=f:hau i=knight,56,.4,20,36,n
 w|B|5|1|19.64,41.31 19.69,41.27 19.74,41.24|皇帝逃走/The Emperor gets away|s d=14,4 k=f:lab dash
 x|1|19.57,41.325|
 p|迪拉基乌姆/Dyrrhachium|*|19.45,41.315|e d=-10,2
@@ -127,16 +127,16 @@ Alexios had no ships, and asked the Venetians for theirs. In return they could t
 @zb 红胡子皇帝把米兰拆平了。米兰人又盖了起来，把城里的十字架装在牛车上，拉到了战场。
 @eb The Emperor Barbarossa had pulled Milan down. The Milanese built it up again, put their cross on an ox cart, and took it to the battle.
 @key Holy Roman Empire|1175
-@st 牛车/The ox cart|5月29日清晨/Dawn|1176.41|1176年5月29日/29 May 1176
-@st 皇帝不见了/The Emperor disappears|下午/Afternoon|1176.411|1176年5月29日下午/29 May 1176, afternoon
+@st 步兵死守/The infantry holds|5月29日清晨/Dawn|1176.41|1176年5月29日/29 May 1176
+@st 骑兵反击/The cavalry returns|下午/Afternoon|1176.411|1176年5月29日下午/29 May 1176, afternoon
 @col E=#8a6a1f L=#a5342a
 w|E|8|0|8.8,45.75 8.86,45.68 8.92,45.62|腓特烈一世，三千骑/Frederick I, 3,000 horse|e d=-14,-6 k=f:rfs i=knight,58,.3,-44,0,n
-b|L|01|ca|8.96,45.595|40,24|20|牛车和步兵/The ox cart and the infantry|s d=26,8 k=f:mil
-w|L|5|0|8.88,45.64 8.9,45.62 8.94,45.6|伦巴第骑兵先垮了/The Lombard cavalry gives way|s d=30,-24 dash
+b|L|01|ca|8.96,45.595|40,24|20|战车与步兵/The carroccio and the infantry|s d=26,8 k=f:mil
+w|L|5|0|8.88,45.64 8.9,45.62 8.94,45.6|伦巴第骑兵溃退/Lombard cavalry gives way|s d=30,-24 dash
 b|E|1|e1|8.93,45.615|44,14|20|皇帝/The Emperor|e d=-28,-10 k=f:rfs
-w|L|8|1|9.04,45.67 8.99,45.65 8.945,45.63|骑兵回来了/The horsemen come back|s d=14,-8 k=f:mil i=knight,58,.1,36,4,f
+w|L|8|1|9.04,45.67 8.99,45.65 8.945,45.63|伦巴第骑兵返回/Lombard cavalry returns|s d=14,-8 k=f:mil i=knight,58,.1,36,4,f
 w|L|6|1|8.955,45.6 8.945,45.608 8.935,45.614||
-w|E|5|1|8.91,45.61 8.85,45.56 8.78,45.5|往提契诺河跑/To the Ticino|e d=-12,8 dash
+w|E|5|1|8.91,45.61 8.85,45.56 8.78,45.5|退向提契诺河/Flight to the Ticino|e d=-12,8 dash
 x|1|8.94,45.615|
 p|莱尼亚诺/Legnano|*|8.915,45.595|e d=-8,10
 p|米兰/Milan|*|9.19,45.465|e d=-8,-6
@@ -267,15 +267,15 @@ The war went on for twenty years. Charles was left with the mainland half, and w
 @zb 织布的、杀猪的、卖鱼的，站在水沟后面等法国骑士。打完了捡到五百副金马刺。
 @eb Weavers, butchers and fishmongers stood behind a ditch and waited for the knights of France. Afterwards they picked up five hundred pairs of golden spurs.
 @key County of Flanders|1301
-@st 水沟/The ditches|7月11日中午/Noon|1302.53|1302年7月11日/11 July 1302
-@st 早上好/Good day to you|下午/Afternoon|1302.531|1302年7月11日下午/11 July 1302, afternoon
+@st 列阵水沟后/Behind the ditches|7月11日中午/Noon|1302.53|1302年7月11日/11 July 1302
+@st 骑士冲锋受挫/The knights are stopped|下午/Afternoon|1302.531|1302年7月11日下午/11 July 1302, afternoon
 @col F=#2b4fa0 V=#8a6a1f
 b|V|0|v1|3.285,50.828|76,13|-50|佛兰德市民军/The Flemish townsmen|e d=-40,-26 k=f:fla
 b|F|0|f1|3.315,50.815|66,14|-50|阿图瓦伯爵，法国骑士/Robert of Artois and the knights of France|s d=40,14 k=f:fra0 cav
-w|F|5|0|3.305,50.812 3.3,50.816 3.295,50.82|弩手打得正好/The crossbowmen, doing nicely|e d=-14,16
-w|F|8|1|3.325,50.825 3.31,50.829 3.295,50.832|冲过水沟/Over the ditches|s d=14,-8 k=f:fra0 i=knight,58,.2,40,14,f
+w|F|5|0|3.305,50.812 3.3,50.816 3.295,50.82|法军弩手前出/French crossbowmen advance|e d=-14,16
+w|F|8|1|3.325,50.825 3.31,50.829 3.295,50.832|骑士冲过水沟/Knights cross the ditches|s d=14,-8 k=f:fra0 i=knight,58,.2,40,14,f
 w|F|7|1|3.31,50.808 3.3,50.814 3.285,50.82||
-b|V|1|v1|3.283,50.828|72,14|-50|佛兰德人没有动/The Flemings stand still|e d=-40,-22 k=f:fla
+b|V|1|v1|3.283,50.828|72,14|-50|佛兰德阵线未动/Flemish line holds|e d=-40,-22 k=f:fla
 w|V|6|1|3.285,50.832 3.295,50.826 3.305,50.82||
 x|1|3.293,50.826|
 i|pike|34|1|3.262,50.835|
@@ -331,19 +331,19 @@ The 11th of July is a holiday now for the Dutch-speaking half of Belgium. There 
 @zb 开打以前，一位英格兰骑士看见苏格兰国王骑着匹小马在散步，就冲过去了。
 @eb Before it had properly begun, an English knight saw the King of Scots riding about on a pony, and charged him.
 @key Kingdom of Scotland|1313
-@st 我的好斧子/My good axe|6月23日/23 June|1314.48|1314年6月23日/23 June 1314
-@st 两条溪中间/Between two streams|6月24日/24 June|1314.483|1314年6月24日/24 June 1314
+@st 布鲁斯的单挑/Bruce’s duel|6月23日/23 June|1314.48|1314年6月23日/23 June 1314
+@st 长矛阵推进/The spearmen advance|6月24日/24 June|1314.483|1314年6月24日/24 June 1314
 @col E=#a5342a S=#2b4fa0
 w|E|8|0|-3.86,56.03 -3.9,56.05 -3.935,56.068|爱德华二世，从南边来/Edward II, from the south|s d=14,8 k=f:engr i=knight,58,.2,40,6,f
-b|S|0|s1|-3.95,56.08|44,16|30|布鲁斯，在新林子里/Bruce, in the New Park|e d=-28,-6 k=f:sc
-w|E|5|0|-3.87,56.05 -3.89,56.085 -3.915,56.1|克利福德绕过去/Clifford goes round|s d=14,-6
+b|S|0|s1|-3.95,56.08|44,16|30|布鲁斯，新林/Bruce, in the New Park|e d=-28,-6 k=f:sc
+w|E|5|0|-3.87,56.05 -3.89,56.085 -3.915,56.1|克利福德迂回/Clifford rides round|s d=14,-6
 b|S|1|s1|-3.93,56.092|13,30|-20|长矛圆阵/The schiltrons|e d=-20,-20 k=f:sc
 b|S|1|s2|-3.925,56.082|13,30|-20||
 b|S|1|s3|-3.932,56.102|13,30|-20||
-w|S|7|1|-3.925,56.095 -3.91,56.097 -3.898,56.098|往前走/They walk forward|m d=-10,-34 i=pike,34,.5,0,40,n
-b|E|1|e1|-3.885,56.095|30,54|-20|英格兰军挤在溪边/The English, jammed between the burns|s d=22,10 k=f:engr
-w|S|5|1|-3.97,56.075 -3.95,56.08 -3.935,56.086|伙夫和杂役从山上下来/The camp followers come down the hill|e d=-12,14
-w|E|5|1|-3.89,56.105 -3.92,56.12 -3.94,56.125|国王往斯特灵跑/The King makes for Stirling|s d=16,-10 dash
+w|S|7|1|-3.925,56.095 -3.91,56.097 -3.898,56.098|长矛阵推进/The schiltrons advance|m d=-10,-34 i=pike,34,.5,0,40,n
+b|E|1|e1|-3.885,56.095|30,54|-20|英格兰军，背靠溪流/English, hemmed in by the burn|s d=22,10 k=f:engr
+w|S|5|1|-3.97,56.075 -3.95,56.08 -3.935,56.086|随营人员下山助战/Camp followers come down the hill|e d=-12,14
+w|E|5|1|-3.89,56.105 -3.92,56.12 -3.94,56.125|爱德华退向斯特灵/Edward flees to Stirling|s d=16,-10 dash
 x|1|-3.905,56.092|
 p|斯特灵城堡/Stirling Castle|*|-3.948,56.124|e d=-10,-2
 g|福斯河/River Forth|15|*|-3.86,56.125|dk
@@ -471,18 +471,18 @@ In the end they split into two parties and destroyed themselves. The Church gave
 @zb 法国国王在公爵的猎场里过冬。天没亮，有人把围墙拆了个洞。
 @eb The King of France was spending the winter in a duke’s hunting park. Before dawn somebody made a hole in the wall.
 @key Kingdom of France|1524
-@st 墙上的洞/A hole in the wall|2月24日天亮前/Before dawn|1525.15|1525年2月24日/24 February 1525
+@st 夜入猎场/Into the park by night|2月24日天亮前/Before dawn|1525.15|1525年2月24日/24 February 1525
 @st 国王冲锋/The King charges|早上/Morning|1525.151|1525年2月24日早上/24 February 1525, morning
 @col F=#2b4fa0 H=#8a6a1f
-w|H|8|0|9.24,45.21 9.23,45.245 9.205,45.25|兰努瓦、佩斯卡拉，绕到北墙/Lannoy and Pescara, round to the north wall|s d=14,-8 k=f:bur i=pike,34,.3,40,10,f
+w|H|8|0|9.24,45.21 9.23,45.245 9.205,45.25|兰努瓦、佩斯卡拉，绕至北墙/Lannoy and Pescara, round to the north wall|s d=14,-8 k=f:bur i=pike,34,.3,40,10,f
 b|F|0|f1|9.155,45.225|40,14|0|弗朗索瓦一世的营地/Francis I’s quarters|e d=-26,-6 k=f:fra
 b|F|0|f2|9.18,45.195|50,10|20|围城的法军/The besiegers|s d=30,14
-b|H|01|pv|9.157,45.187|20,16|0|帕维亚守军，饿着/The garrison of Pavia, hungry|e d=-16,14 k=f:hre
-w|F|8|1|9.155,45.235 9.17,45.232 9.185,45.23|国王带着骑士冲/The King and his knights charge|e d=-14,-10 k=f:fra i=knight15,58,.4,-10,-36,n
-b|H|1|h1|9.205,45.225|50,14|70|西班牙火绳枪手，躲在树后面/Spanish arquebusiers among the trees|s d=16,-14 k=f:bur
+b|H|01|pv|9.157,45.187|20,16|0|帕维亚守军/Garrison of Pavia|e d=-16,14 k=f:hre
+w|F|8|1|9.155,45.235 9.17,45.232 9.185,45.23|国王率骑士冲锋/The King charges with his knights|e d=-14,-10 k=f:fra i=knight15,58,.4,-10,-36,n
+b|H|1|h1|9.205,45.225|50,14|70|西班牙火绳枪手，林中/Spanish arquebusiers, in the trees|s d=16,-14 k=f:bur
 w|H|7|1|9.2,45.238 9.19,45.235 9.18,45.228||
-w|H|6|1|9.157,45.195 9.165,45.205 9.172,45.215|守军也冲出来/The garrison sallies out|e d=-14,-2 k=f:hre
-w|F|5|1|9.17,45.2 9.15,45.18 9.13,45.165|瑞士人往河边跑/The Swiss make for the river|e d=-12,8 k=f:ch0 dash
+w|H|6|1|9.157,45.195 9.165,45.205 9.172,45.215|守军出击/The garrison sorties|e d=-14,-2 k=f:hre
+w|F|5|1|9.17,45.2 9.15,45.18 9.13,45.165|瑞士雇佣兵退向河边/Swiss retreat to the river|e d=-12,8 k=f:ch0 dash
 x|1|9.185,45.225|
 g|提契诺河/Ticino|15|*|9.11,45.175|dk
 g|猎场/The park|16|*|9.185,45.27|

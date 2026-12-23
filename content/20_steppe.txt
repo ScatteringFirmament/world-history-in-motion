@@ -4,15 +4,15 @@
 @eb The Goths came over the Danube as refugees from the Huns, and Roman officials sold them dog meat in exchange for their children. Two years later they killed the Emperor.
 @key Roman Empire|377
 @note 车阵在哈德良堡以北十几公里，确切位置有争议。|The wagons stood some ten miles north of the city. The exact place is disputed.
-@st 八里路，大太阳/Eight miles in the sun|8月9日中午/Noon|378.6|378年8月9日/9 August 378
-@st 骑兵回来了/The horsemen come back|下午/Afternoon|378.601|378年8月9日下午/9 August 378, afternoon
+@st 罗马军出城/The Romans march out|8月9日中午/Noon|378.6|378年8月9日/9 August 378
+@st 哥特骑兵合围/The Gothic cavalry returns|下午/Afternoon|378.601|378年8月9日下午/9 August 378, afternoon
 @col R=#a5342a G=#3f6b4c
 w|R|8|0|26.56,41.69 26.57,41.73 26.59,41.765|瓦伦斯出城/Valens marches out|e d=-14,6 k=f:emp i=leg,34,.4,-50,0,n
 b|G|01|wg|26.61,41.82|44,34|0|哥特人的车阵/The Gothic wagons|m d=0,-30 k=f:fvis
 b|R|1|r1|26.6,41.785|70,14|0|罗马步兵/Roman infantry|e d=-44,8 k=f:emp
-w|G|7|1|26.74,41.88 26.71,41.82 26.65,41.785|骑兵从山上下来/Cavalry down from the hills|s d=14,-6 k=f:fvis i=horse_arch,54,.3,46,0,f
+w|G|7|1|26.74,41.88 26.71,41.82 26.65,41.785|哥特骑兵返回战场/Gothic cavalry returns|s d=14,-6 k=f:fvis i=horse_arch,54,.3,46,0,f
 w|G|6|1|26.5,41.86 26.51,41.81 26.56,41.785||
-w|R|5|1|26.6,41.77 26.59,41.735 26.565,41.7|逃回城去/Back to the city|e d=-12,14 dash
+w|R|5|1|26.6,41.77 26.59,41.735 26.565,41.7|罗马军溃退回城/Romans flee to the city|e d=-12,14 dash
 i|ger|32|0|26.66,41.85|
 p|阿德里安堡/Adrianople|*|26.555,41.675|s d=10,8
 g|马里查河/Maritsa|16|*|26.42,41.68|dk
@@ -91,20 +91,20 @@ The next year he married, though it wasn’t the princess. Her name was Ildico. 
 @pid constantinople
 @city
 @note 海岸线与城墙画的是十五世纪的样子，626 年港口更深。|Coast and walls are drawn as in the fifteenth century. In 626 the harbours ran further in.
-@st 两岸点火为号/Signals across the water|6月29日–8月初/29 June – early Aug|626.55|626年7月/July 626
-@st 独木舟/The dugouts|8月7日/7 August|626.6|626年8月7日/7 August 626
+@st 两面围城/Besieged from both shores|6月29日–8月初/29 June – early Aug|626.55|626年7月/July 626
+@st 金角湾海战/Battle in the Golden Horn|8月7日/7 August|626.6|626年8月7日/7 August 626
 @col A=#7a4a2a P=#7b3a7e B=#3b4f9e
 w|A|8|0|28.87,41.05 28.895,41.035 28.918,41.025|阿瓦尔可汗，约八万人/The Avar Khagan, c. 80,000|m d=-6,-26 k=f:fhun i=horse_arch,56,.3,10,40,n
 w|A|6|0|28.87,41.005 28.89,41.005 28.91,41.005||
-w|P|7|0|29.05,40.968 29.035,40.982 29.02,40.998|沙赫巴拉兹，波斯军/Shahrbaraz and the Persians|m d=10,30 k=f:sas i=imm,34,.5,50,10,f
+w|P|7|0|29.05,40.968 29.035,40.982 29.02,40.998|沙赫巴拉兹，波斯军/Shahrbaraz and the Persians|e d=-12,-6 k=f:sas i=imm,34,.5,50,10,f
 w|A|6|1|28.915,41.06 28.935,41.05 28.955,41.035 28.968,41.028|斯拉夫人的独木舟/Slavs in dugouts|e d=-12,-16
 w|B|7|1|28.99,41.015 28.98,41.024 28.965,41.03|罗马舰队/The Roman fleet|s d=14,6 k=f:lab i=dromon,56,0,30,30,n
 w|A|6|1|28.89,41.04 28.915,41.036 28.932,41.036||
-w|P|5|1|29.02,41.03 29.005,41.045 28.99,41.05|波斯人过不来/The Persians can’t get across|s d=14,-6 dash
+w|P|5|1|29.02,41.03 29.005,41.045 28.99,41.05|波斯军无法渡海/Persians unable to cross|s d=14,-6 dash
 x|1|28.945,41.04|布拉赫奈/Blachernae
 p|迦克墩/Chalcedon|*|29.03,40.992|s d=10,8
 g|博斯普鲁斯/Bosphorus|15|*|29.03,41.06|r=-50 dk
-c|sergius|B|lab|*|29.0,40.985|塞尔吉乌斯/Sergius|牧首/Patriarch
+c|sergius|B|lab|*|28.974,40.985|塞尔吉乌斯/Sergius|牧首/Patriarch
 @tags 围城/Siege,东罗马/Eastern Roman Empire,游牧/Steppe
 @res 围城失败/The siege fails
 @A fhun 阿瓦尔与波斯/Avars and Persia;avarkhagan|阿瓦尔可汗/The Khagan|阿瓦尔人/Avars;shahrbaraz|沙赫巴拉兹/Shahrbaraz|波斯将军/Persian general
@@ -149,8 +149,8 @@ Two great powers had been fighting for twenty-six years, and were back exactly w
 @eb Tang China and the Abbasid Caliphate ran into each other in the middle of Asia. They fought for five days, and then the Karluks, who were in between, changed sides.
 @key Abbasid Caliphate|751
 @note 战场在塔拉斯河谷，确切位置不明，这里是示意。|Somewhere in the Talas valley. The exact place isn’t known, and the map is a sketch.
-@st 走了七百里/Seven hundred li|7月/July|751.55|751年7月/July 751
-@st 第五天/The fifth day|战场/On the field|751.56|751年7月/July 751
+@st 长途奔袭/The long march|7月/July|751.55|751年7月/July 751
+@st 葛逻禄人倒戈/The Karluks change sides|战场/On the field|751.56|751年7月/July 751
 @col T=#a5342a A=#33373b K=#7a4a2a
 w|T|7|0|72.8,42.35 72.4,42.45 72.05,42.62|高仙芝，安西军/Gao Xianzhi and the Anxi army|s d=14,8 k=b:唐:#a5342a:#fff i=han_cav,54,.4,20,34,f
 w|K|5|0|72.6,42.95 72.35,42.85 72.1,42.72|葛逻禄人/Karluks|s d=14,-8 i=horse_arch,52,.2,40,-10,f
@@ -158,7 +158,7 @@ w|A|7|0|70.7,42.95 71.1,42.88 71.55,42.76|齐亚德，呼罗珊军/Ziyad and the
 b|A|1|a1|71.72,42.72|66,16|80|阿拔斯军/Abbasids|e d=-18,0 k=f:abb
 b|T|1|t1|71.9,42.69|60,16|80|唐军/Tang|m d=6,42 k=b:唐:#a5342a:#fff
 w|K|7|1|72.2,42.88 72.15,42.78 72.02,42.7|葛逻禄人倒戈/The Karluks turn|s d=14,-8 i=horse_arch,54,.2,46,0,f
-w|T|5|1|71.98,42.62 72.3,42.47 72.7,42.36|李嗣业拿棍子开路/Li Siye clears the road with a club|m d=10,26 dash
+w|T|5|1|71.98,42.62 72.3,42.47 72.7,42.36|李嗣业开路突围/Li Siye clears the way out|m d=10,26 dash
 x|1|71.95,42.74|
 p|怛罗斯城/Talas|*|71.38,42.9|m d=0,16
 g|天山/Tian Shan|20|*|72.5,42.25|
@@ -203,15 +203,15 @@ Gao meant to go back, and never did. Four years later there was a great rebellio
 @zb 克鲁姆汗求和，皇帝不答应。三天后皇帝死在山沟里，头骨镶了银边，当酒杯。
 @eb Khan Krum asked for peace, and the Emperor said no. Three days later the Emperor was dead in a ravine, and his skull was lined with silver for a drinking cup.
 @key Byzantine Empire|810
-@st 烧了他的家/His house burnt down|7月20–24日/20–24 July|811.55|811年7月23日/23 July 811
-@st 山沟两头/Both ends of the ravine|7月26日天亮前/26 July, before dawn|811.56|811年7月26日/26 July 811
+@st 攻占普利斯卡/Pliska is burned|7月20–24日/20–24 July|811.55|811年7月23日/23 July 811
+@st 被困山谷/Trapped in the ravine|7月26日天亮前/26 July, before dawn|811.56|811年7月26日/26 July 811
 @col B=#7b2f5e K=#3f6b4c
 w|B|8|0|27.35,42.7 27.3,43.0 27.2,43.3|尼基弗鲁斯一世/The Emperor Nikephoros I|s d=14,6 k=f:lab i=rom_cav,56,.4,50,0,n
-w|K|5|0|27.05,43.35 26.8,43.2 26.7,43.05|克鲁姆上山/Krum takes to the hills|e d=-12,0 k=f:bul1 dash
-w|B|6|1|27.1,43.35 26.95,43.15 26.82,43.02|往回走，走进山沟/Homeward, into the ravine|s d=14,-6
+w|K|5|0|27.05,43.35 26.8,43.2 26.7,43.05|克鲁姆退入山中/Krum withdraws to the hills|e d=-12,0 k=f:bul1 dash
+w|B|6|1|27.1,43.35 26.95,43.15 26.82,43.02|回师途经山谷/Homeward through the valley|s d=14,-6
 b|B|1|bc|26.77,42.96|44,18|-50|皇帝的营地/The Emperor’s camp|s d=26,14 k=f:lab
-b|K|1|k1|26.88,43.06|34,9|40|木头墙/A wall of logs|s d=20,-14 k=f:bul1
-b|K|1|k2|26.66,42.87|34,9|40|另一头也是/And one at the other end|e d=-20,14
+b|K|1|k1|26.88,43.06|34,9|40|木墙封路/Timber wall|s d=20,-14 k=f:bul1
+b|K|1|k2|26.66,42.87|34,9|40|另一端木墙/Second wall|e d=-20,14
 w|K|7|1|26.55,43.08 26.63,43.03 26.72,42.98|保加利亚人/Bulgars|e d=-12,-6 k=f:bul1 i=horse_arch,54,.1,-30,-30,n
 w|K|6|1|26.98,42.88 26.9,42.91 26.81,42.94||
 x|1|26.76,42.99|
@@ -258,13 +258,13 @@ The next year but one Krum was under the walls of Constantinople, sacrificing an
 @zb 佩切涅格人带着老婆孩子和大车来到了爱琴海边。东罗马请了另一个草原民族来对付他们。
 @eb The Pechenegs had come down to the Aegean with their wives, their children and their wagons. The Eastern Romans sent for another people from the steppe to deal with them.
 @key Byzantine Empire|1090
-@st 请库曼人/The Cumans are invited|4月/April|1091.3|1091年4月/April 1091
-@st 一个白天/A single day|4月29日/29 April|1091.33|1091年4月29日/29 April 1091
+@st 联合库曼人/The Cuman alliance|4月/April|1091.3|1091年4月/April 1091
+@st 围歼佩切涅格人/The encirclement|4月29日/29 April|1091.33|1091年4月29日/29 April 1091
 @col B=#7b2f5e P=#7a4a2a C=#b8860b
 w|B|7|0|26.7,40.6 26.45,40.68 26.25,40.78|阿历克塞一世/Alexios I|s d=14,10 k=f:lab i=rom_cav,56,.3,30,34,f
 w|C|7|0|26.0,41.2 26.05,41.08 26.1,40.98|库曼人，约四万骑/Cumans, c. 40,000 horse|e d=-12,-10 k=f:cum i=horse_arch,54,.2,-60,10,n
-b|P|0|p1|26.22,40.9|60,30|10|佩切涅格人和他们的大车/Pechenegs and their wagons|s d=38,-10
-b|B|1|b1|26.2,40.8|66,13|5|罗马人，排成半月/Romans in a crescent|s d=36,18 k=f:lab
+b|P|0|p1|26.22,40.9|60,30|10|佩切涅格人与车阵/Pechenegs and their wagons|s d=38,-10
+b|B|1|b1|26.2,40.8|66,13|5|东罗马军，半月阵/Romans, in a crescent|s d=36,18 k=f:lab
 b|P|1|p1|26.18,40.88|46,24|10|佩切涅格人/Pechenegs|s d=32,-2
 w|C|7|1|25.95,40.98 26.02,40.94 26.1,40.9|库曼人/Cumans|e d=-12,-8 k=f:cum i=horse_arch,54,.1,-40,-30,n
 w|B|6|1|26.4,40.78 26.38,40.88 26.28,40.92||

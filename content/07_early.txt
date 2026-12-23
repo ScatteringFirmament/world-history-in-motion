@@ -108,9 +108,9 @@ After that he couldn’t control it. The peasants decided that if everybody was 
 @eb Suleiman said that he would have breakfast in Vienna. He set out with three hundred guns, but it was a very wet summer, and the big ones were still stuck in the mud.
 @key Habsburg Monarchy|1528
 @note 城墙为 1529 年的旧城墙，按后来的城圈示意。/The medieval walls are sketched on the line of the later city.
-@st 雨里来的大军/An army in the rain|5–9月/May–Sept|1529.74|1529年9月27日/27 September 1529|vienna
-@st 地底下的战斗/Underground|9月29日–10月12日/29 Sept – 12 Oct|1529.78|1529年10月9日/9 October 1529|vienna2
-@st 最后一冲/The last assault|10月14日/14 Oct|1529.785|1529年10月14日/14 October 1529|vienna2
+@st 雨中行军/The march in the rain|5–9月/May–Sept|1529.74|1529年9月27日/27 September 1529|vienna
+@st 坑道战/War underground|9月29日–10月12日/29 Sept – 12 Oct|1529.78|1529年10月9日/9 October 1529|vienna2
+@st 最后总攻/The last assault|10月14日/14 Oct|1529.785|1529年10月14日/14 October 1529|vienna2
 @col O=#a5303c A=#b38a1f
 w|O|7|0|16.95,48.1 16.7,48.13 16.5,48.17|苏莱曼大军/Suleiman’s army|s d=10,10 i=ot_inf,28,.4,10,-40,f
 w|O|4.5|0|16.95,48.17 16.7,48.2 16.45,48.23|多瑙河船队/Danube flotilla|s d=10,-8 i=galley,60,.4,10,-26,f
@@ -190,9 +190,9 @@ The next time they came was a hundred and fifty-four years later.
 @zb 四百多条桨帆船挤在一个海湾里，差不多有十四万人。有个叫塞万提斯的士兵发着烧，左手打残了，留着右手后来写了《堂吉诃德》。
 @eb Four hundred galleys and about 140,000 men in one gulf. A soldier called Cervantes, who had a fever that day, lost the use of his left hand. He kept the right one, and wrote Don Quixote with it.
 @key Ottoman Empire|1570
-@st 各怀心思的神圣同盟/The Holy League|9月–10月7日/Sept – 7 Oct|1571.765|1571年10月7日/7 October 1571
-@st 六座浮动炮台/The galleasses|10月7日中午/7 Oct, midday|1571.7655|1571年10月7日/7 October 1571
-@st 旗舰对旗舰/Flagship to flagship|10月7日下午/7 Oct, afternoon|1571.766|1571年10月7日/7 October 1571
+@st 神圣同盟出航/The Holy League sails|9月–10月7日/Sept – 7 Oct|1571.765|1571年10月7日/7 October 1571
+@st 炮舰开火/The galleasses open fire|10月7日中午/7 Oct, midday|1571.7655|1571年10月7日/7 October 1571
+@st 旗舰接舷战/Flagship against flagship|10月7日下午/7 Oct, afternoon|1571.766|1571年10月7日/7 October 1571
 @col H=#2f5a9e O=#a5303c V=#a5363a
 b|H|0|h1|21.2,38.34|12,50|4|巴尔巴里戈/Barbarigo|m d=-6,-40 k=f:ven
 b|H|0|h2|21.19,38.24|12,58|0|奥地利的堂胡安/Don John|e d=-14,-6 k=f:es
@@ -201,7 +201,7 @@ b|H|0|h4|21.09,38.235|10,36|0|预备队/Reserve|e d=-12,0
 w|O|6|0|21.72,38.36 21.6,38.3 21.48,38.26|奥斯曼舰队/Ottoman fleet|m d=20,-22 i=galley,70,.4,16,26,f
 b|H|12|h1|21.225,38.335|12,50|4|
 b|H|1|h2|21.215,38.24|12,58|0|堂胡安/Don John|e d=-14,-6 k=f:es
-b|H|1|h3|21.2,38.115|12,50|-10|多里亚越走越远/Doria drifts south|e d=-14,14 k=f:gen
+b|H|1|h3|21.2,38.115|12,50|-10|多里亚向南拉开/Doria drifts south|e d=-14,14 k=f:gen
 b|H|1|h4|21.12,38.235|10,36|0|
 b|H|1|g1|21.26,38.3|15,9|0|威尼斯炮舰/Venetian galleasses|s d=12,-18 gun k=f:ven
 b|H|1|g2|21.255,38.22|15,9|0||gun
@@ -214,8 +214,8 @@ b|H|2|h2|21.265,38.24|12,58|0|
 b|O|2|o2|21.29,38.24|12,54|0|
 b|O|2|o1|21.26,38.345|10,36|40|
 b|H|2|h3|21.23,38.1|12,44|-20|多里亚/Doria|e d=-14,14
-b|H|2|h4|21.24,38.19|10,30|10|预备队堵缺口/Reserve fills the gap|e d=-14,6
-w|O|5|2|21.31,38.14 21.27,38.17 21.235,38.2|乌卢吉·阿里钻缺口/Uluç Ali through the gap|s d=14,14
+b|H|2|h4|21.24,38.19|10,30|10|预备队封堵缺口/Reserve closes the gap|e d=-14,6
+w|O|5|2|21.31,38.14 21.27,38.17 21.235,38.2|乌卢吉·阿里突入缺口/Uluj Ali enters the gap|s d=14,14
 x|2|21.278,38.262|
 p|勒班陀/Lepanto|*|21.83,38.39|m
 p|斯克罗法角/Point Scropha|*|21.16,38.31|e d=-8,-2 
@@ -277,9 +277,9 @@ All over Europe they rang bells and let off fireworks. By the spring the Ottoman
 
 === armada
 @key Spanish Empire|1587
-@st 新月形的舰队/The crescent|7月29日–8月6日/29 July – 6 Aug|1588.59|1588年7月31日/31 July 1588
+@st 舰队驶入海峡/The Armada enters the Channel|7月29日–8月6日/29 July – 6 Aug|1588.59|1588年7月31日/31 July 1588
 @st 火船/Fire ships|8月7日夜/Night of 7 Aug|1588.6|1588年8月7日/7 August 1588|gravel
-@st 格拉沃利讷/Gravelines|8月8日/8 Aug|1588.602|1588年8月8日/8 August 1588|gravel
+@st 格拉沃利讷海战/Gravelines|8月8日/8 Aug|1588.602|1588年8月8日/8 August 1588|gravel
 @st 绕道回家/The long way home|8–10月/Aug–Oct|1588.7|1588年9月/September 1588|union
 @col S=#b8860b E=#a5262e
 w|S|7.5|0|-6.3,49.4 -4.6,49.95 -2.6,50.25 -0.5,50.4 1.2,50.8 1.75,50.95|西班牙无敌舰队/Spanish Armada|m d=20,28 k=f:es i=galleon,56,.55,10,36,n

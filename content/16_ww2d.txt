@@ -1,9 +1,9 @@
 === normandy
 @key Nazi Germany
-@st 天上掉下来的人/Men from the sky|6月5日夜–6日凌晨/Night of 5–6 June|1944.428|1944年6月6日 2时/6 June 1944, 02:00
+@st 伞兵空降/The airborne drop|6月5日夜–6日凌晨/Night of 5–6 June|1944.428|1944年6月6日 2时/6 June 1944, 02:00
 @st 五片海滩/Five beaches|6月6日/6 June|1944.43|1944年6月6日 6:30/6 June 1944, 06:30|normandy2
-@st 树篱/Hedgerows|6–7月/June–July|1944.54|1944年7月中旬/Mid-July 1944|normandy3
-@st 打出去/Breaking out|7月25日–8月21日/25 July – 21 Aug|1944.62|1944年8月/August 1944|normandy3
+@st 树篱战/Fighting in the hedgerows|6–7月/June–July|1944.54|1944年7月中旬/Mid-July 1944|normandy3
+@st 突破与合围/The breakout|7月25日–8月21日/25 July – 21 Aug|1944.62|1944年8月/August 1944|normandy3
 @col D=#45494e E=#a83a2c U=#2b478f
 w|U|6|0|-1.42,49.62 -1.4,49.53 -1.33,49.43|第82、第101空降师/82nd and 101st Airborne|s d=14,-6 k=f:us48
 w|E|5.5|0|-0.2,49.6 -0.22,49.42 -0.26,49.27|第6空降师/6th Airborne Division|s d=14,-4 k=f:uk
@@ -20,14 +20,14 @@ g|朱诺/Juno|15|1|-0.45,49.305|
 w|E|6.5|1|-0.2,49.38 -0.25,49.34 -0.3,49.3|英国第3师/British 3rd Div.|s d=14,-4 k=f:uk
 g|剑滩/Sword|15|1|-0.34,49.272|
 w|D|6|1|-0.4,49.13 -0.41,49.2 -0.4,49.3|第21装甲师/21st Panzer Div.|e d=-12,10 k=pz21 i=pz4d,58,.2,-52,-14,n
-w|U|6|2|-1.4,49.4 -1.55,49.5 -1.6,49.62|第4师去瑟堡/4th Division to Cherbourg|s d=14,0 k=us4
+w|U|6|2|-1.4,49.4 -1.55,49.5 -1.6,49.62|第4师进向瑟堡/4th Division to Cherbourg|s d=14,0 k=us4
 w|U|6|2|-1.05,49.28 -1.1,49.2 -1.1,49.13|第29师，圣洛/29th Division, Saint-Lô|e d=-12,-4 k=us29 i=us_inf,28,.3,-40,16,f
 w|E|6|2|-0.7,49.27 -0.6,49.2 -0.48,49.15|第7装甲师/7th Armoured Div.|e d=-10,-10 k=f:uk i=cromwell,56,.2,-30,30,n
 w|E|7|2|-0.35,49.29 -0.36,49.24 -0.37,49.19|第3师和加拿大人/3rd Div. and Canadians|s d=14,-4 k=f:ca
 b|D|2|bk|-0.45,49.08|64,14|0|武装党卫队装甲师/Waffen-SS panzer divisions|m d=0,24 k=lssah
 i|tiger|62|2|-0.2,49.05|f
 w|U|8|3|-1.25,49.12 -1.35,48.92 -1.38,48.72|眼镜蛇行动，第4装甲师/Cobra, 4th Armored Div.|e d=-12,0 k=f:us48 i=sherman76,64,.2,44,10,f
-w|U|7|3|-1.15,48.7 -0.6,48.62 -0.12,48.74|巴顿从南边绕/Patton round the south|m d=0,-22 k=f:us48
+w|U|7|3|-1.15,48.7 -0.6,48.62 -0.12,48.74|巴顿从南面包抄/Patton swings round from the south|m d=0,-22 k=f:us48
 w|E|7|3|-0.3,49.15 -0.22,49.03 -0.15,48.9|加拿大与波兰装甲师/Canadian and Polish armour|s d=14,-6 k=f:pl
 b|D|3|pk|-0.35,48.83|60,26|-10|德国第7集团军/German Seventh Army|e d=-46,-20 k=f:de
 x|3|-0.02,48.84|法莱斯口袋/The Falaise pocket
@@ -110,9 +110,9 @@ On 25 August the bells rang in Paris.
 @zb 德国人叫巴斯托涅投降，美军的代理师长回了一个词，德国人看不懂。
 @eb The Germans called on Bastogne to surrender. The American in command sent back one word, and they had to ask what it meant.
 @key Nazi Germany|1944
-@st 雾里来的/Out of the fog|12月16–18日/16–18 Dec|1944.96|1944年12月17日/17 December 1944
-@st 巴斯托涅/Bastogne|12月19–26日/19–26 Dec|1944.98|1944年12月24日/24 December 1944
-@st 压回去/Pressed flat|1945年1月/January 1945|1945.04|1945年1月16日/16 January 1945
+@st 雾中突袭/Out of the fog|12月16–18日/16–18 Dec|1944.96|1944年12月17日/17 December 1944
+@st 坚守巴斯托涅/Bastogne holds|12月19–26日/19–26 Dec|1944.98|1944年12月24日/24 December 1944
+@st 盟军反攻/Pushed back|1945年1月/January 1945|1945.04|1945年1月16日/16 January 1945
 @col D=#45494e U=#2b478f E=#a83a2c
 w|D|7|0|6.55,50.42 6.25,50.4 5.95,50.38|第6装甲集团军，警卫旗队师/Sixth Panzer Army, 1st SS Panzer|s d=14,-4 k=lssah i=tiger2,72,.4,20,-34,f
 w|D|7|0|6.45,50.2 6.1,50.12 5.85,50.08|第116装甲师/116th Panzer Div.|s d=14,-4 k=pz116 i=panther,66,.6,20,-32,f
@@ -205,9 +205,9 @@ Nineteen thousand Americans had been killed. They had no bloodier battle in that
 @zb 平安夜，布达佩斯人在买圣诞树，电车开到终点站，司机看见了苏联坦克。
 @eb On Christmas Eve people in Budapest were out buying trees. A tram got to the end of the line, and there were Soviet tanks.
 @key Hungary|1944
-@st 平安夜/Christmas Eve|1944年12月24–31日/24–31 Dec 1944|1944.985|1944年12月26日/26 December 1944|budapest2
-@st 佩斯/Pest|1945年1月1–18日/1–18 Jan 1945|1945.04|1945年1月15日/15 January 1945
-@st 城堡山/Castle Hill|1月19日–2月13日/19 Jan – 13 Feb|1945.11|1945年2月11日/11 February 1945
+@st 合围布达佩斯/The ring closes|1944年12月24–31日/24–31 Dec 1944|1944.985|1944年12月26日/26 December 1944|budapest2
+@st 佩斯巷战/The fight for Pest|1945年1月1–18日/1–18 Jan 1945|1945.04|1945年1月15日/15 January 1945
+@st 城堡山突围/Castle Hill|1月19日–2月13日/19 Jan – 13 Feb|1945.11|1945年2月11日/11 February 1945
 @col R=#b5202a D=#45494e H=#4c7a3f
 w|R|7|0|18.55,47.15 18.6,47.35 18.78,47.47|托尔布欣乌克兰第3方面军/Tolbukhin, 3rd Ukrainian Front|m d=20,28 k=f:su i=t34,64,.35,0,-34,f
 w|R|6|0|18.5,47.35 18.55,47.55 18.7,47.75|往埃斯泰尔戈姆合围/To close the ring|e d=-12,-14
@@ -218,12 +218,12 @@ b|D|0|pe|19.05,47.5|26,34|15|德军与匈军，约 7.9 万人/Germans and Hungar
 f|R|1|19.06,47.56 19.1,47.53 19.1,47.5 19.09,47.47 19.065,47.45|
 w|R|6.5|1|19.2,47.53 19.14,47.525 19.1,47.52|步兵第18军等/18th Rifle Corps and others|s d=12,-4 k=f:su i=sov_inf,30,.2,44,20,n
 w|R|6|1|19.19,47.46 19.13,47.475 19.09,47.485|近卫第18军/18th Guards Rifle Corps|s d=12,8 k=f:su
-w|D|6|1|19.075,47.5 19.055,47.498 19.04,47.495|退过多瑙河，桥炸了/Over the Danube, and the bridges blown|e d=-70,-18 dash
+w|D|6|1|19.075,47.5 19.055,47.498 19.04,47.495|守军撤过多瑙河，炸桥/Garrison crosses the Danube; bridges blown|e d=-70,-18 dash
 b|D|2|bu|19.028,47.503|22,34|15|城堡山/Castle Hill|m d=-46,30 k=f:de
 w|R|6|2|18.93,47.47 18.97,47.485 19.005,47.495|近卫第37军/37th Guards Corps|e d=-10,8 k=f:su i=sov_gun,64,.1,-46,30,f
 w|R|6|2|19.06,47.45 19.045,47.47 19.035,47.485|第23军/23rd Corps|s d=12,6 k=f:su
 w|D|7|2|19.02,47.515 18.96,47.535 18.87,47.57|2月11日夜突围/Breakout, night of 11 Feb|m d=0,-22 dash
-w|D|6|0|18.25,47.72 18.4,47.62 18.52,47.55|党卫队第4装甲军来救（1月）/IV SS Panzer Corps, in January|m d=10,-24 k=f:de dash
+w|D|6|0|18.25,47.72 18.4,47.62 18.52,47.55|党卫队第4装甲军解围（1月）/IV SS Panzer Corps, relief attempts (January)|m d=10,-24 k=f:de dash
 p|佩斯/Pest|12|19.08,47.5|s
 p|布达/Buda|1|19.0,47.51|e
 p|切佩尔岛/Csepel|12|19.07,47.42|s
@@ -281,8 +281,8 @@ It ended on the 13th. It had lasted fifty-one days. Three-quarters of the buildi
 @eb Stalin asked two of his marshals which of them was going to take Berlin. Then he drew a line on the map between them, and stopped halfway.
 @key Nazi Germany|1945
 @st 泽洛高地/The Seelow Heights|4月16–19日/16–19 April|1945.291|1945年4月16日/16 April 1945
-@st 两位元帅/Two marshals|4月20–25日/20–25 April|1945.31|1945年4月25日/25 April 1945
-@st 国会大厦/The Reichstag|4月26日–5月2日/26 April – 2 May|1945.33|1945年4月30日/30 April 1945|berlin2
+@st 合围柏林/The ring round Berlin|4月20–25日/20–25 April|1945.31|1945年4月25日/25 April 1945
+@st 攻占国会大厦/The Reichstag|4月26日–5月2日/26 April – 2 May|1945.33|1945年4月30日/30 April 1945|berlin2
 @col R=#b5202a D=#45494e U=#2b478f
 w|R|8|0|14.85,52.58 14.65,52.56 14.42,52.54|朱可夫白俄罗斯第1方面军/Zhukov, 1st Belorussian Front|m d=30,-24 k=f:su i=is2,72,.2,40,32,n
 w|R|6|0|14.75,52.8 14.5,52.8 14.2,52.75|波兰第1集团军/Polish First Army|m d=0,-20 k=f:pl
@@ -290,9 +290,9 @@ w|R|7.5|0|14.8,51.6 14.4,51.7 14.0,51.9|科涅夫乌克兰第1方面军/Konev, 1
 f|D|0|14.35,52.85 14.4,52.65 14.38,52.5 14.45,52.35 14.6,52.1|
 b|D|0|n9|14.15,52.42|46,16|80|布塞第9集团军/Busse, Ninth Army|e d=-16,8 k=f:de
 x|0|14.4,52.535|泽洛/Seelow
-w|R|7|1|14.1,52.7 13.6,52.78 13.1,52.7 12.9,52.52|朱可夫从北边绕/Zhukov round the north|m d=0,-22 k=f:su i=t34,64,.5,0,-32,n
+w|R|7|1|14.1,52.7 13.6,52.78 13.1,52.7 12.9,52.52|朱可夫从北面合围/Zhukov, round the north|m d=0,-22 k=f:su i=t34,64,.5,0,-32,n
 w|R|6|1|14.2,52.5 13.9,52.5 13.62,52.5|近卫第8集团军/8th Guards Army|s d=12,-4 k=f:su
-w|R|7|1|13.9,51.85 13.5,52.1 13.1,52.3 12.88,52.43|科涅夫从南边绕/Konev round the south|e d=-14,14 k=f:su i=t34,64,.4,-40,-12,n
+w|R|7|1|13.9,51.85 13.5,52.1 13.1,52.3 12.88,52.43|科涅夫从南面合围/Konev, round the south|e d=-14,14 k=f:su i=t34,64,.4,-40,-12,n
 b|D|1|n9|13.85,52.15|44,26|0|第9集团军被围/Ninth Army cut off|s d=30,0 k=f:de
 b|D|1|bz|13.4,52.52|40,30|0|柏林/Berlin|m d=0,-24 k=f:de
 w|D|5|1|12.55,52.1 12.75,52.25 12.88,52.33|温克第12集团军/Wenck, Twelfth Army|e d=-8,14 k=f:de

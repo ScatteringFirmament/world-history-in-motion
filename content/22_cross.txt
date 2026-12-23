@@ -6,18 +6,18 @@
 @pid constantinople
 @city
 @note 海岸线与城墙画的是十五世纪的样子，八世纪略有不同。|Coast and walls are drawn as in the fifteenth century. The eighth-century line was a little different.
-@st 骗来的皇位/A throne by trickery|717年8–9月/Aug–Sept 717|717.67|717年9月/September 717
-@st 雪/Snow|717–718年冬/Winter 717–718|717.97|717年12月/December 717
-@st 保加尔人/The Bulgars|718年春夏/Spring and summer 718|718.5|718年7月/July 718
+@st 大军围城/The siege begins|717年8–9月/Aug–Sept 717|717.67|717年9月/September 717
+@st 寒冬/The hard winter|717–718年冬/Winter 717–718|717.97|717年12月/December 717
+@st 保加尔人来援/The Bulgars arrive|718年春夏/Spring and summer 718|718.5|718年7月/July 718
 @col A=#3f7350 B=#3b4f9e G=#7a4a2a
 w|A|8|0|28.87,41.03 28.892,41.025 28.912,41.018|马斯拉马，陆军/Maslama, with the army|m d=10,-26 k=f:wht i=uma_inf,34,.3,-10,40,n
 w|A|6|0|28.875,41.0 28.89,41.0 28.91,41.002||
 w|A|7|0|28.945,40.978 28.98,40.984 29.008,41.0 29.02,41.025|舰队进海峡/The fleet enters the strait|e d=-12,-2 k=f:wht i=dromon,58,.35,10,34,f
 w|B|7|0|28.985,41.02 29.0,41.018 29.015,41.015|希腊火/Greek fire|m d=26,-26 k=f:lab i=dromon,54,0,-46,-20,n
-b|A|12|camp|28.895,41.015|26,70|0|营地，雪埋了一百天/The camp, a hundred days under snow|e d=-18,-30 k=f:wht
-w|B|6|1|28.99,41.02 29.005,41.035 29.03,41.05|出来烧船/Out to burn ships|s d=14,-6 k=f:lab
+b|A|12|camp|28.895,41.015|26,70|0|阿拉伯军冬营/Arab winter camp|e d=-18,-30 k=f:wht
+w|B|6|1|28.99,41.02 29.005,41.035 29.03,41.05|希腊火船出击/Fire ships sortie|s d=14,-6 k=f:lab
 w|G|8|2|28.86,41.065 28.875,41.05 28.888,41.035|特尔维尔，保加尔人/Tervel and the Bulgars|s d=14,-10 k=f:bul1 i=horse_arch,56,.2,-30,30,n
-w|A|6|2|28.93,40.985 28.955,40.978 28.985,40.976|回家/Home|e d=-12,0 k=f:wht dash
+w|A|6|2|28.93,40.985 28.955,40.978 28.985,40.976|阿拉伯军撤围/The Arabs lift the siege|e d=-12,0 k=f:wht dash
 x|2|28.89,41.035|
 p|布拉赫奈/Blachernae|*|28.94,41.038|s d=8,-6
 g|金角湾/Golden Horn|14|*|28.962,41.03|r=40 dk
@@ -115,14 +115,14 @@ In his garden at Cordoba he planted a date palm, from a Syrian seed, and wrote i
 @zb 皇帝烧了哈里发母亲的老家，哈里发就在盾牌上写了皇帝老家的名字，走着去了。
 @eb The Emperor burned the town where the Caliph’s mother was born. The Caliph had the name of the Emperor’s own town painted on the shields, and set out.
 @key Byzantine Empire|837
-@st 下雨/Rain|7月22日/22 July|838.55|838年7月22日/22 July 838
-@st 墙上的补丁/The patch in the wall|8月1–12日/1–12 August|838.61|838年8月12日/12 August 838
+@st 达齐蒙之战/Battle of Dazimon|7月22日/22 July|838.55|838年7月22日/22 July 838
+@st 攻破阿摩利阿姆/The breach at Amorium|8月1–12日/1–12 August|838.61|838年8月12日/12 August 838
 @col A=#33373b B=#7b2f5e
 w|A|7|0|37.6,38.6 37.2,39.4 36.7,40.1|阿夫欣，突厥骑兵一万/Afshin, with 10,000 Turkish horse|s d=14,8 k=f:abb i=horse_arch,56,.4,40,10,f
 w|A|8|0|35.6,37.4 34.6,38.4 33.4,39.4|哈里发穆阿台绥姆/The Caliph al-Mu‘tasim|s d=16,8 k=f:abb
 w|B|7|0|34.2,39.7 35.2,40.0 36.3,40.2|狄奥斐卢斯/Theophilos|e d=-10,-14 k=f:lab i=rom_cav,56,.4,-10,-34,n
 x|0|36.5,40.2|达齐蒙/Dazimon
-w|A|8|1|32.8,39.7 32.1,39.4 31.45,39.1|从安卡拉过来/From Ankara|m d=0,-22 k=f:abb i=uma_inf,34,.3,10,36,f
+w|A|8|1|32.8,39.7 32.1,39.4 31.45,39.1|阿夫欣，自安卡拉/Afshin, from Ankara|m d=0,-22 k=f:abb i=uma_inf,34,.3,10,36,f
 w|A|6|1|32.4,38.6 31.8,38.8 31.4,38.95||
 b|B|01|am|31.27,39.02|20,20|0|阿摩利阿姆/Amorium|e d=-16,0 k=f:lab
 x|1|31.32,39.05|
@@ -208,16 +208,16 @@ The bit inside it was called the Leonine City. It lay over the river, apart from
 @zb 塞维利亚王说，宁可在非洲放骆驼，也不在卡斯蒂利亚养猪。于是他请来了非洲人。
 @eb He would sooner herd camels in Africa, said the King of Seville, than pigs in Castile. So he invited the Africans.
 @key Kingdom of Castile|1085
-@st 星期五/Friday|10月23日清晨/Dawn, 23 October|1086.81|1086年10月23日/23 October 1086
-@st 鼓/Drums|傍晚/Evening|1086.811|1086年10月23日傍晚/23 October 1086, evening
+@st 清晨突袭/Attack at dawn|10月23日清晨/Dawn, 23 October|1086.81|1086年10月23日/23 October 1086
+@st 优素福反击/Yusuf strikes back|傍晚/Evening|1086.811|1086年10月23日傍晚/23 October 1086, evening
 @col C=#a5342a M=#3f7350
 w|C|8|0|-6.8,39.03 -6.86,38.99 -6.92,38.955|阿方索六世/Alfonso VI|s d=14,-8 k=f:cast i=knight,58,.2,40,20,f
 b|M|0|m1|-6.96,38.935|54,13|-45|安达卢西亚各国的兵/The men of the Andalusian kings|e d=-34,-14
-b|M|0|m2|-7.05,38.89|56,16|-45|优素福，藏在山后/Yusuf, behind the hill|e d=-34,4 k=f:almv
+b|M|0|m2|-7.05,38.89|56,16|-45|优素福主力，山后/Yusuf, behind the hills|e d=-34,4 k=f:almv
 b|C|1|c1|-6.94,38.95|40,14|-45|卡斯蒂利亚军/The Castilians|s d=26,-14 k=f:cast
-w|M|8|1|-7.05,38.93 -7.0,39.0 -6.9,39.03 -6.83,39.01|优素福绕到后面，烧了营地/Yusuf goes round and burns the camp|m d=-30,-24 k=f:almv i=mamluk,56,.4,-10,-40,n
+w|M|8|1|-7.05,38.93 -7.0,39.0 -6.9,39.03 -6.83,39.01|优素福迂回，焚毁营地/Yusuf turns the flank and burns the camp|m d=-30,-24 k=f:almv i=mamluk,56,.4,-10,-40,n
 w|M|6|1|-7.04,38.86 -7.0,38.89 -6.965,38.925|黑人卫队/The black guard|s d=14,10
-w|C|5|1|-6.92,38.96 -6.8,38.99 -6.65,39.05|五百骑逃走/Five hundred riders get away|s d=12,4 dash
+w|C|5|1|-6.92,38.96 -6.8,38.99 -6.65,39.05|阿方索率五百骑突围/Alfonso escapes with 500 riders|s d=12,4 dash
 x|1|-6.95,38.945|
 p|巴达霍斯/Badajoz|*|-6.97,38.88|s d=8,10
 g|瓜迪亚纳河/Guadiana|16|*|-6.75,38.88|dk
@@ -266,17 +266,17 @@ Al-Mu‘tamid was sent to a village in the mountains of Morocco with irons on hi
 @zb 十字军围了八个月才进城。进城第三天，外面来了大军，把他们围在了里面。
 @eb It took the crusaders eight months to get in. Two days later a great army arrived outside, and they were the ones under siege.
 @key Principality of Antioch|1098
-@st 一扇窗户/One window|1097年10月–1098年6月3日/Oct 1097 – 3 June 1098|1098.42|1098年6月3日/3 June 1098
-@st 长矛头/The Lance|1098年6月5–28日/5–28 June 1098|1098.49|1098年6月28日/28 June 1098
+@st 围城与破城/The siege and the fall|1097年10月–1098年6月3日/Oct 1097 – 3 June 1098|1098.42|1098年6月3日/3 June 1098
+@st 突围决战/The sortie|1098年6月5–28日/5–28 June 1098|1098.49|1098年6月28日/28 June 1098
 @col X=#a5342a T=#2f6b4f
 b|T|0|ci|36.165,36.2|40,60|20|亚吉·西延守城/Yaghi-Siyan holds the town|s d=26,16
 w|X|6|0|36.23,36.27 36.205,36.24 36.185,36.22|博希蒙德/Bohemond|s d=14,-8 k=f:hau i=knight,54,.1,40,10,f
 w|X|6|0|36.12,36.28 36.135,36.25 36.15,36.22|戈弗雷与雷蒙/Godfrey and Raymond|e d=-12,-8 k=f:floc i=crusader,34,.1,-46,10,n
-w|X|5|0|36.12,36.16 36.135,36.175 36.15,36.185|菲鲁兹的窗户/Firouz’s window|e d=-12,10
-b|X|1|ci|36.165,36.2|40,60|20|十字军在城里挨饿/The crusaders, starving inside|e d=-30,26
+w|X|5|0|36.12,36.16 36.135,36.175 36.15,36.185|菲鲁兹把守的塔楼/Firuz’s tower|e d=-12,10
+b|X|1|ci|36.165,36.2|40,60|20|十字军，城内断粮/Crusaders, starving in the city|e d=-30,26
 w|T|8|1|36.38,36.33 36.3,36.29 36.22,36.25|克尔博加，摩苏尔的大军/Kerbogha, with the army of Mosul|s d=14,-6 k=f:fsel i=horse_arch,56,.3,30,20,f
 w|X|7|1|36.15,36.22 36.165,36.245 36.185,36.265|6月28日出城/They march out, 28 June|e d=-14,-14 k=f:hau i=crusader,34,.5,-30,-24,n
-w|T|5|1|36.25,36.24 36.32,36.25 36.4,36.27|散了/They melt away|s d=12,4 dash
+w|T|5|1|36.25,36.24 36.32,36.25 36.4,36.27|联军溃散/The coalition breaks up|s d=12,4 dash
 x|1|36.2,36.25|
 g|奥龙特斯河/Orontes|15|*|36.08,36.23|dk
 g|西尔皮乌斯山/Mount Silpius|15|*|36.22,36.18|
@@ -329,18 +329,18 @@ When Stephen got home his wife Adela spoke to him about it every day, and even i
 @zb 理查叫大家只管走路，挨了箭也别还手。走到第十七天，有两位骑士忍不住了。
 @eb King Richard’s orders were to keep walking and not to hit back. On the seventeenth day two knights couldn’t stand it any longer.
 @key Ayyubid Sultanate|1190
-@st 边走边挨箭/Walking under arrows|9月7日上午/Morning|1191.68|1191年9月7日/7 September 1191
-@st 忍不住了/Out of patience|下午/Afternoon|1191.681|1191年9月7日下午/7 September 1191, afternoon
+@st 行军受袭/Harassed on the march|9月7日上午/Morning|1191.68|1191年9月7日/7 September 1191
+@st 骑士冲锋/The knights charge|下午/Afternoon|1191.681|1191年9月7日下午/7 September 1191, afternoon
 @col X=#a5342a S=#b8860b
-w|X|8|0|34.885,32.33 34.865,32.27 34.845,32.21|理查，沿着海边走/Richard, along the shore|e d=-16,0 k=f:en i=crusader,36,.4,-44,0,f
+w|X|8|0|34.885,32.33 34.865,32.27 34.845,32.21|理查，沿海行军/Richard, along the coast|e d=-16,0 k=f:en i=crusader,36,.4,-44,0,f
 b|X|0|x1|34.86,32.25|13,80|15|十字军/The crusaders|e d=-14,30
 w|S|6|0|34.97,32.29 34.93,32.27 34.89,32.26|萨拉丁/Saladin|s d=14,-8 k=f:yel i=horse_arch,56,.2,40,10,f
 w|S|6|0|34.96,32.22 34.92,32.215 34.88,32.215||
 b|X|1|x1|34.865,32.24|13,60|15|步兵/Infantry|e d=-14,10
-w|X|8|1|34.875,32.27 34.91,32.28 34.96,32.3|医院骑士先冲/The Hospitallers go first|m d=0,-26 k=f:ksj i=knight,58,.6,20,-34,n
-w|X|7|1|34.87,32.235 34.91,32.235 34.96,32.24|理查跟着冲/Richard goes after them|s d=60,8 k=f:en
+w|X|8|1|34.875,32.27 34.91,32.28 34.96,32.3|医院骑士团冲锋/The Hospitallers charge|m d=0,-26 k=f:ksj i=knight,58,.6,20,-34,n
+w|X|7|1|34.87,32.235 34.91,32.235 34.96,32.24|理查全线冲锋/Richard orders the general charge|s d=60,8 k=f:en
 w|X|6|1|34.86,32.205 34.9,32.195 34.95,32.19||
-w|S|5|1|34.94,32.25 35.0,32.23 35.06,32.21|退进树林/Into the forest|s d=12,8 dash
+w|S|5|1|34.94,32.25 35.0,32.23 35.06,32.21|退入树林/Withdrawal to the forest|s d=12,8 dash
 x|1|34.92,32.255|
 p|阿尔苏夫/Arsuf|*|34.81,32.195|e d=-10,4
 g|地中海/Mediterranean|18|*|34.72,32.32|dk
@@ -390,18 +390,18 @@ In the end they agreed on a truce for three years. The crusaders had the coast, 
 @zb 山口给堵死了。有个放羊的说，我知道一条路，路口搁着一个牛头骨。
 @eb The pass was blocked. A shepherd said that he knew another way, and that there was a cow’s skull at the turning.
 @key Almohad Caliphate|1211
-@st 放羊的/The shepherd|7月13–15日/13–15 July|1212.53|1212年7月14日/14 July 1212
-@st 铁链/The chains|7月16日/16 July|1212.54|1212年7月16日/16 July 1212
+@st 绕过山口/Round the pass|7月13–15日/13–15 July|1212.53|1212年7月14日/14 July 1212
+@st 突破铁链/Through the chains|7月16日/16 July|1212.54|1212年7月16日/16 July 1212
 @col C=#a5342a M=#3f7350
-w|C|8|0|-3.55,38.55 -3.57,38.47 -3.63,38.42 -3.62,38.37|绕过去/The way round|e d=-14,-10 k=f:cast i=knight,58,.5,-46,0,n
+w|C|8|0|-3.55,38.55 -3.57,38.47 -3.63,38.42 -3.62,38.37|绕行小路/By a side path|e d=-14,-10 k=f:cast i=knight,58,.5,-46,0,n
 b|M|0|m0|-3.5,38.38|34,10|0|守住山口/Holding the pass|s d=20,-6 k=f:almo
 b|M|01|m1|-3.58,38.29|80,18|0|穆瓦希德军/The Almohads|s d=44,10 k=f:almo
 b|C|1|c1|-3.58,38.345|70,12|0|阿方索八世，中间/Alfonso VIII, in the centre|m d=0,-22 k=f:cast
 b|C|1|c2|-3.65,38.345|34,11|0|阿拉贡/Aragon|e d=-20,-4 k=f:ara
 b|C|1|c3|-3.51,38.345|34,11|0|纳瓦拉/Navarre|s d=20,-4 k=f:nav
-w|C|7|1|-3.51,38.335 -3.53,38.305 -3.565,38.28|桑乔冲到铁链跟前/Sancho reaches the chains|s d=14,10 i=knight,56,.4,46,4,f
+w|C|7|1|-3.51,38.335 -3.53,38.305 -3.565,38.28|桑乔冲破铁链/Sancho breaks the chains|s d=14,10 i=knight,56,.4,46,4,f
 b|M|1|tn|-3.58,38.272|16,16|0|哈里发的红帐篷/The Caliph’s red tent|e d=-22,14
-w|M|5|1|-3.59,38.26 -3.65,38.2 -3.72,38.14|骑马跑了/He takes a horse and goes|e d=-10,8 dash
+w|M|5|1|-3.59,38.26 -3.65,38.2 -3.72,38.14|哈里发撤离/The Caliph escapes|e d=-10,8 dash
 x|1|-3.565,38.31|
 g|莫雷纳山脉/Sierra Morena|18|*|-3.75,38.46|
 c|alfonso8|C|cast|*|-3.84,38.36|阿方索八世/Alfonso VIII|卡斯蒂利亚王/King of Castile
@@ -453,15 +453,15 @@ No great army came from the south again. The Almohads fought one another. Cordob
 @zb 苏丹死了，他太太照常往帐篷里送饭，没有告诉任何人。外面，法国国王正往这边打。
 @eb The Sultan was dead. His wife went on sending in his meals and told nobody. The King of France was coming up the Nile.
 @key Ayyubid Sultanate|1248
-@st 弟弟的街/The King’s brother|1250年2月8日/8 February 1250|1250.11|1250年2月8日/8 February 1250
-@st 回头路/The way back|4月/April|1250.26|1250年4月6日/6 April 1250
+@st 曼苏拉巷战/Street fighting in Mansurah|1250年2月8日/8 February 1250|1250.11|1250年2月8日/8 February 1250
+@st 撤退被俘/Retreat and capture|4月/April|1250.26|1250年4月6日/6 April 1250
 @col F=#2b4fa0 M=#b8860b
 w|F|8|0|31.8,31.4 31.7,31.28 31.55,31.17 31.43,31.08|路易九世，从达米埃塔来/Louis IX, from Damietta|s d=14,-4 k=f:fra0 i=knight,58,.4,46,-8,f
-w|F|6|0|31.45,31.07 31.42,31.05 31.385,31.04|阿图瓦伯爵冲进城/Robert of Artois rides into the town|s d=20,14
+w|F|6|0|31.45,31.07 31.42,31.05 31.385,31.04|阿图瓦伯爵冲入城内/Artois charges into the town|s d=20,14
 b|M|01|ma|31.37,31.035|20,16|0|曼苏拉/Mansurah|e d=-16,6 k=f:mam
 w|M|6|0|31.27,31.0 31.31,31.02 31.35,31.03|拜巴尔斯/Baybars|e d=-12,8 k=f:mam i=mamluk,56,.1,-30,34,n
-w|F|6|1|31.43,31.09 31.5,31.17 31.58,31.24|往回走/Back again|s d=14,8 k=f:fra0 dash
-w|M|8|1|31.36,31.06 31.44,31.17 31.54,31.25|马穆鲁克追上来/The Mamluks catch up|e d=-12,-4 k=f:mam i=mamluk,56,.5,-40,-16,n
+w|F|6|1|31.43,31.09 31.5,31.17 31.58,31.24|法军撤退/French retreat|s d=14,8 k=f:fra0 dash
+w|M|8|1|31.36,31.06 31.44,31.17 31.54,31.25|马穆鲁克追击/Mamluk pursuit|e d=-12,-4 k=f:mam i=mamluk,56,.5,-40,-16,n
 w|M|6|1|31.42,31.02 31.55,31.12 31.62,31.2||
 x|0|31.39,31.055|
 x|1|31.59,31.23|法里斯库尔/Fariskur
@@ -520,17 +520,17 @@ When the money was counted it was thirty thousand short. They asked the Templars
 @zb 十字军在东方的最后一座大城。两百年的事情，在码头上结束了。
 @eb It was the last great city that the crusaders had in the east. Two hundred years came to an end on the quayside.
 @key Kingdom of Jerusalem|1290
-@st 投石机/The catapults|4–5月/April–May|1291.3|1291年4月/April 1291
-@st 码头/The quayside|5月18–28日/18–28 May|1291.38|1291年5月18日/18 May 1291
+@st 投石机攻城/The bombardment|4–5月/April–May|1291.3|1291年4月/April 1291
+@st 城破撤离/The fall and the flight|5月18–28日/18–28 May|1291.38|1291年5月18日/18 May 1291
 @col M=#b8860b X=#a5342a
 b|X|0|w1|35.077,32.932|50,10|15|两道城墙/Two lines of wall|m d=-10,22 k=f:jer
 w|M|7|0|35.105,32.955 35.095,32.945 35.085,32.937|苏丹哈利勒/Sultan Khalil|s d=14,-8 k=f:mam i=treb,60,0,40,14,n
 w|M|6|0|35.075,32.965 35.073,32.952 35.071,32.94|哈马的“胜利者”/“The Victorious”, from Hama|e d=-12,-6 i=treb,60,0,-46,16,n
 w|M|6|0|35.115,32.93 35.103,32.93 35.09,32.93||
-b|X|1|tp|35.066,32.92|12,12|0|圣殿骑士团的房子/The Templars’ house|e d=-14,-2
-w|M|8|1|35.1,32.94 35.09,32.935 35.078,32.928|从倒霉塔进城/In by the Accursed Tower|s d=14,-6 k=f:mam i=mamluk,56,.1,30,24,f
+b|X|1|tp|35.066,32.92|12,12|0|圣殿骑士团城堡/Templar castle|e d=-14,-2
+w|M|8|1|35.1,32.94 35.09,32.935 35.078,32.928|从诅咒塔突入/In by the Accursed Tower|s d=14,-6 k=f:mam i=mamluk,56,.1,30,24,f
 w|M|6|1|35.076,32.945 35.074,32.937 35.071,32.93||
-w|X|5|1|35.073,32.922 35.08,32.915 35.09,32.9|上船去塞浦路斯/By boat to Cyprus|s d=12,6 k=f:jer dash
+w|X|5|1|35.073,32.922 35.08,32.915 35.09,32.9|撤往塞浦路斯/Evacuation to Cyprus|s d=12,6 k=f:jer dash
 x|1|35.08,32.932|
 g|地中海/Mediterranean|17|*|35.04,32.91|dk
 g|海法湾/Bay of Haifa|15|*|35.1,32.89|dk
@@ -583,16 +583,16 @@ People in Europe often spoke about going again. They drew maps, and worked out t
 @zb 苏丹退休了，把位子交给十二岁的儿子。儿子写信说：你要是苏丹，就来带兵；我要是苏丹，我命令你来。
 @eb The Sultan had retired and left the throne to a boy of twelve. If you are Sultan, the boy wrote to him, come and lead your army. If I am Sultan, I order you to.
 @key Ottoman Empire|1443
-@st 长矛上挂着和约/A treaty on a lance|11月10日上午/Morning|1444.86|1444年11月10日/10 November 1444
-@st 五百骑兵/Five hundred riders|下午/Afternoon|1444.861|1444年11月10日下午/10 November 1444, afternoon
+@st 两军接战/Battle is joined|11月10日上午/Morning|1444.86|1444年11月10日/10 November 1444
+@st 国王冲锋/The King’s charge|下午/Afternoon|1444.861|1444年11月10日下午/10 November 1444, afternoon
 @col X=#a5342a O=#3f7350
 b|X|0|x1|27.87,43.215|14,70|15|匈雅提，匈牙利军/Hunyadi and the Hungarians|s d=14,-22 k=f:hu13
 b|O|0|o1|27.8,43.225|16,60|15|穆拉德二世/Murad II|e d=-18,-14 k=f:ott
-w|O|6|0|27.78,43.27 27.82,43.265 27.86,43.25|轻骑冲右边/Light horse on the right|e d=-12,-8 i=horse_arch,54,.1,-40,-30,n
+w|O|6|0|27.78,43.27 27.82,43.265 27.86,43.25|奥斯曼轻骑攻右翼/Ottoman light horse strike the right wing|e d=-12,-8 i=horse_arch,54,.1,-40,-30,n
 b|X|1|x1|27.87,43.215|14,60|15||
 b|O|1|o1|27.79,43.225|18,30|15|耶尼切里/Janissaries|e d=-20,-4 k=f:ott
-w|X|7|1|27.86,43.225 27.83,43.225 27.805,43.225|瓦迪斯瓦夫带五百骑冲过去/Władysław charges with five hundred|m d=30,-28 k=f:polk i=knight,58,.4,10,32,f
-w|X|5|1|27.87,43.19 27.8,43.16 27.72,43.14|匈雅提撤走/Hunyadi gets away|m d=0,24 dash
+w|X|7|1|27.86,43.225 27.83,43.225 27.805,43.225|瓦迪斯瓦夫率五百骑冲锋/Władysław charges with 500 riders|m d=30,-28 k=f:polk i=knight,58,.4,10,32,f
+w|X|5|1|27.87,43.19 27.8,43.16 27.72,43.14|匈雅提撤退/Hunyadi withdraws|m d=0,24 dash
 x|1|27.797,43.228|
 p|瓦尔纳/Varna|*|27.92,43.205|s d=8,8
 g|黑海/Black Sea|18|*|28.03,43.18|dk
@@ -646,18 +646,18 @@ The old Sultan went back to his garden. The Janissaries wouldn’t obey a child,
 @zb 七十岁的修士带来了几万个扛着镰刀的农民。没有人下命令，他们就把苏丹的大炮抢了。
 @eb A friar of seventy brought an army of peasants with scythes. Nobody gave the order, and they captured the Sultan’s guns.
 @key Kingdom of Hungary|1455
-@st 河上的铁链/A chain across the river|7月14日/14 July|1456.54|1456年7月14日/14 July 1456
-@st 柴火捆/Burning faggots|7月21日夜/Night of 21 July|1456.555|1456年7月21日夜/Night of 21 July 1456
-@st 谁叫你们出去的/Who told you to go out?|7月22日/22 July|1456.56|1456年7月22日/22 July 1456
+@st 突破河面封锁/Breaking the river blockade|7月14日/14 July|1456.54|1456年7月14日/14 July 1456
+@st 夜间攻城/The night assault|7月21日夜/Night of 21 July|1456.555|1456年7月21日夜/Night of 21 July 1456
+@st 出城反击/The sortie|7月22日/22 July|1456.56|1456年7月22日/22 July 1456
 @col O=#3f7350 H=#a5342a
 b|H|012|ci|20.452,44.823|24,18|0|贝尔格莱德/Belgrade|s d=16,-14 k=f:hu13
 w|H|7|0|20.36,44.89 20.41,44.86 20.445,44.835|匈雅提的船队/Hunyadi’s boats|e d=-12,-6 k=f:hu13 i=galley,56,.2,-20,-34,n
-b|O|0|sh|20.43,44.85|10,40|50|拴在一起的战船/War galleys on a chain|e d=-20,4 k=f:ott
+b|O|0|sh|20.43,44.85|10,40|50|奥斯曼锁船防线/Ottoman ships, chained together|e d=-20,4 k=f:ott
 b|O|01|gu|20.455,44.795|60,11|0|两百多门炮/Over two hundred guns|m d=0,20 k=f:ott gun
 w|O|8|1|20.45,44.785 20.451,44.8 20.452,44.815|耶尼切里登城/The Janissaries storm the breach|e d=-14,14 k=f:ott i=ot_inf,34,.2,46,10,n
 w|O|6|1|20.5,44.8 20.48,44.81 20.465,44.818||
 w|H|8|2|20.52,44.84 20.5,44.815 20.47,44.795|卡皮斯特拉诺的农民/Capistrano’s peasants|s d=14,-4 k=f:pap08 i=ger,34,.2,40,14,f
-w|H|6|2|20.452,44.815 20.452,44.805 20.453,44.795|匈雅提去占大炮/Hunyadi takes the guns|e d=-14,0
+w|H|6|2|20.452,44.815 20.452,44.805 20.453,44.795|匈雅提夺取炮位/Hunyadi takes the guns|e d=-14,0
 w|O|6|2|20.44,44.78 20.42,44.75 20.4,44.71|苏丹受伤，撤军/The Sultan is wounded, and leaves|e d=-12,8 k=f:ott dash
 x|2|20.46,44.797|
 g|多瑙河/Danube|17|*|20.55,44.87|dk
@@ -715,9 +715,9 @@ It was hot, and there were tens of thousands of dead lying about, and the plague
 @zb 骑士团在这座岛上的房租，是每年给西班牙国王一只猎鹰。苏丹派来了四万人。
 @eb The Knights’ rent for the island was one falcon a year, payable to the King of Spain. The Sultan sent forty thousand men.
 @key Ottoman Empire|1564
-@st 圣埃尔莫/St Elmo|5月24日–6月23日/24 May – 23 June|1565.47|1565年6月23日/23 June 1565
-@st 七月和八月/July and August|7月15日–8月/15 July – August|1565.62|1565年8月/August 1565
-@st 援军/Relief|9月7–8日/7–8 September|1565.68|1565年9月8日/8 September 1565
+@st 圣埃尔莫堡失守/The fall of St Elmo|5月24日–6月23日/24 May – 23 June|1565.47|1565年6月23日/23 June 1565
+@st 围攻主堡/The main siege|7月15日–8月/15 July – August|1565.62|1565年8月/August 1565
+@st 援军登陆/The relief|9月7–8日/7–8 September|1565.68|1565年9月8日/8 September 1565
 @col O=#3f7350 K=#a5342a
 b|K|0|el|14.518,35.902|13,13|45|圣埃尔莫堡/Fort St Elmo|s d=12,-12 k=f:ksj
 b|K|012|an|14.519,35.891|13,11|0|圣安杰洛堡/Fort St Angelo|s d=12,-4 k=f:ksj
@@ -727,9 +727,9 @@ w|O|6|0|14.55,35.915 14.535,35.91 14.524,35.905|德拉古特从海上来/Dragut,
 w|O|7|1|14.49,35.88 14.5,35.882 14.51,35.885|穆斯塔法/Mustafa|e d=-12,4 k=f:ott i=ot_inf,34,.2,-20,32,n
 w|O|7|1|14.54,35.878 14.532,35.882 14.523,35.886|皮亚利/Piali|s d=14,8 k=f:ott
 w|O|5|1|14.497,35.899 14.504,35.893 14.511,35.889||
-b|O|1|elo|14.518,35.902|13,13|45|已经丢了/Lost|s d=12,-12
+b|O|1|elo|14.518,35.902|13,13|45|圣埃尔莫堡，已失守/St Elmo, fallen|s d=12,-12
 w|K|7|2|14.38,35.95 14.42,35.93 14.45,35.91|西西里来的援军/The relief from Sicily|s d=12,-8 k=f:bur i=pike,34,.2,-30,20,n
-w|O|6|2|14.48,35.9 14.45,35.935 14.42,35.96|上船回家/To the ships, and home|s d=14,-2 k=f:ott dash
+w|O|6|2|14.48,35.9 14.45,35.935 14.42,35.96|奥斯曼军登船撤离/Ottomans embark|s d=14,-2 k=f:ott dash
 x|2|14.41,35.945|
 g|地中海/Mediterranean|17|*|14.58,35.93|dk
 g|马耳他/Malta|18|*|14.44,35.87|
@@ -790,17 +790,17 @@ On the bare hill behind St Elmo the Knights built a new city. It is called Valle
 @zb 一天之内死了三个国王。葡萄牙那一位没有找到，有人等了他三百年。
 @eb Three kings died in one day. Nobody could find the Portuguese one, and there were people who waited for him for three hundred years.
 @key Kingdom of Portugal|1577
-@st 二十四岁/Twenty-four years old|8月4日上午/Morning|1578.59|1578年8月4日/4 August 1578
-@st 手指放在嘴上/A finger to his lips|下午/Afternoon|1578.591|1578年8月4日下午/4 August 1578, afternoon
+@st 两军列阵/The armies draw up|8月4日上午/Morning|1578.59|1578年8月4日/4 August 1578
+@st 三王之死/Three kings die|下午/Afternoon|1578.591|1578年8月4日下午/4 August 1578, afternoon
 @col P=#2f6b4f M=#a5342a
-w|P|8|0|-6.1,35.15 -6.02,35.09 -5.93,35.03|塞巴斯蒂昂，带着大炮和马车/Sebastian, with guns and carriages|e d=-10,-14 k=f:po14 i=pike,34,.3,-40,6,n
+w|P|8|0|-6.1,35.15 -6.02,35.09 -5.93,35.03|塞巴斯蒂昂军与辎重/Sebastian, with guns and wagons|e d=-10,-14 k=f:po14 i=pike,34,.3,-40,6,n
 b|P|0|p1|-5.92,35.02|50,30|-40|葡萄牙方阵/The Portuguese square|e d=-36,10 k=f:po14
 b|M|0|m1|-5.85,34.97|100,12|-40|阿卜杜勒-马利克，排成新月/Abd al-Malik, in a crescent|s d=40,18 k=f:oma
-b|P|1|p1|-5.92,35.02|34,22|-40|方阵散了/The square breaks up|e d=-28,8 k=f:po14
-w|M|7|1|-5.79,35.03 -5.82,35.07 -5.89,35.06|骑兵从两边包过来/Horsemen round both sides|s d=14,-6 k=f:oma i=mamluk,56,.1,40,10,f
+b|P|1|p1|-5.92,35.02|34,22|-40|葡军方阵溃散/The square breaks|e d=-28,8 k=f:po14
+w|M|7|1|-5.79,35.03 -5.82,35.07 -5.89,35.06|摩洛哥骑兵包抄/Moroccan cavalry envelop the flanks|s d=14,-6 k=f:oma i=mamluk,56,.1,40,10,f
 w|M|7|1|-5.92,34.92 -5.98,34.94 -5.97,35.0||
 w|M|6|1|-5.85,34.97 -5.87,34.99 -5.89,35.0||
-w|P|5|1|-5.94,35.04 -6.0,35.09 -6.06,35.13|过不了河/The river has risen|e d=-12,-6 dash
+w|P|5|1|-5.94,35.04 -6.0,35.09 -6.06,35.13|葡军退路被河阻断/Retreat cut off by the river|e d=-12,-6 dash
 x|1|-5.9,35.03|
 p|阿尔卡塞尔-吉比尔/Alcácer Quibir|*|-5.9,34.99|e d=-14,30
 g|大西洋/Atlantic Ocean|18|*|-6.35,35.1|dk

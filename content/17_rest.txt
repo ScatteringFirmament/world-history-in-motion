@@ -1,17 +1,17 @@
 === changping
 @key Qin|-261
 @note 战场位置据高平一带的遗址与地形推定，军队位置为示意。|Positions follow the finds around Gaoping and the lie of the land, and are approximate.
-@st 守着不打/Not coming out|前262–前260年春/262 – spring 260 BC|-259.7|前260年春/Spring 260 BC
-@st 两边都换将/Both sides change generals|七月/The seventh month|-259.4|前260年七月/Seventh month, 260 BC
-@st 四十六天/Forty-six days|七月–九月/To the ninth month|-259.25|前260年九月/Ninth month, 260 BC
+@st 廉颇坚守/Lian Po holds his line|前262–前260年春/262 – spring 260 BC|-259.7|前260年春/Spring 260 BC
+@st 两边换将/New generals on both sides|七月/The seventh month|-259.4|前260年七月/Seventh month, 260 BC
+@st 断粮四十六天/Forty-six days without food|七月–九月/To the ninth month|-259.25|前260年九月/Ninth month, 260 BC
 @col Q=#26282d Z=#8a4b2a
 f|Z|0|112.98,35.98 112.96,35.9 112.95,35.82 112.98,35.72 113.02,35.64|wall
 w|Q|7|0|112.35,35.66 112.55,35.7 112.76,35.76|王龁/Wang He|e d=-10,14 k=b:秦:#1d1d20:#e9dcc0 i=qin_x,30,.3,0,-36,f
 b|Z|0|z1|113.03,35.82|18,60|0|廉颇，坚守不出/Lian Po stays behind his wall|s d=16,-4 k=b:赵:#5c4a3a:#f3e6c4
 w|Z|8|1|113.02,35.8 112.9,35.79 112.78,35.76|赵括全军出击/Zhao Kuo attacks with everything|s d=14,-6 k=b:赵:#5c4a3a:#f3e6c4 i=horse_arch,48,.5,0,-36,f
 w|Q|5|1|112.8,35.72 112.68,35.7 112.56,35.68|白起佯退/Bai Qi pretends to fall back|m d=0,28 k=b:秦:#1d1d20:#e9dcc0 dash
-w|Q|6|2|112.75,35.95 112.92,36.0 113.08,35.93|奇兵两万五千，断后路/25,000 men cut the road behind|m d=0,-22 k=b:秦:#1d1d20:#e9dcc0 i=qin_h,32,.6,10,-34,n
-w|Q|6|2|112.76,35.6 112.92,35.57 113.08,35.65|骑兵五千，切成两截/5,000 horsemen cut it in two|m d=0,26 k=b:秦:#1d1d20:#e9dcc0 i=horse_arch,48,.6,12,36,n
+w|Q|6|2|112.75,35.95 112.92,36.0 113.08,35.93|奇兵两万五千，断后路/25,000 men cut the road back|m d=0,-22 k=b:秦:#1d1d20:#e9dcc0 i=qin_h,32,.6,10,-34,n
+w|Q|6|2|112.76,35.6 112.92,35.57 113.08,35.65|骑兵五千，分割赵军/5,000 cavalry split the Zhao army|m d=0,26 k=b:秦:#1d1d20:#e9dcc0 i=horse_arch,48,.6,12,36,n
 b|Z|2|z1|112.95,35.79|34,30|0|赵军被围/Zhao army, trapped|s d=22,0 k=b:赵:#5c4a3a:#f3e6c4
 x|2|112.92,35.8|长平/Changping
 p|上党/Shangdang|*|113.0,36.12|s
@@ -75,8 +75,8 @@ Three years later Bai Qi quarrelled with his king, who sent him a sword. “What
 === chibi
 @key Han Dynasty|207
 @note 赤壁的确切地点有争议，这里采用湖北赤壁市的说法；曹军兵力采用周瑜的估计。|Where exactly this was is disputed. The map follows the site at Chibi in Hubei, and the numbers for Cao Cao are Zhou Yu’s estimate.
-@st 顺江东下/Down the river|208年秋/Autumn 208|208.85|208年秋/Autumn 208
-@st 火/Fire|208年冬/Winter 208|208.95|208年冬/Winter 208
+@st 曹军顺江东下/Down the river|208年秋/Autumn 208|208.85|208年秋/Autumn 208
+@st 火攻/The fire attack|208年冬/Winter 208|208.95|208年冬/Winter 208
 @col W=#26282d S=#9c3324
 w|W|8|0|112.15,30.85 112.2,30.5 112.3,30.15 112.9,29.75 113.45,29.92|曹操水陆并进/Cao Cao, by land and water|e d=-14,2 k=b:魏:#26282d:#e9dcc0 i=han_cav,54,.15,44,0,n
 w|S|6|0|114.35,30.6 114.05,30.2 113.75,29.95|周瑜、程普三万人/Zhou Yu and Cheng Pu, 30,000|s d=14,-4 k=b:吴:#3f6b4c:#f3e6c4
@@ -171,8 +171,8 @@ We don’t know what became of the boy. Thirty years later somebody wrote to a m
 
 === mohacs
 @key Kingdom of Hungary|1525
-@st 重骑兵冲锋/The heavy cavalry goes in|下午/Afternoon|1526.66|1526年8月29日下午/29 August 1526, afternoon
-@st 大炮和近卫军/Guns and Janissaries|两小时以后/Two hours later|1526.661|1526年8月29日傍晚/29 August 1526, evening
+@st 重骑兵冲锋/The heavy cavalry charges|下午/Afternoon|1526.66|1526年8月29日下午/29 August 1526, afternoon
+@st 大炮与近卫军/Guns and Janissaries|两小时以后/Two hours later|1526.661|1526年8月29日傍晚/29 August 1526, evening
 @col H=#8c2f39 O=#2f6b4f
 b|H|0|h1|18.74,45.98|60,12|15|匈牙利军两列/Hungarian army, in two lines|m d=20,-26 k=f:hu13
 w|H|7|0|18.71,45.965 18.67,45.945 18.63,45.925|佩雷尼的重骑兵/Perényi’s armoured horse|s d=16,-10 k=f:hu13 i=knight15,60,.1,56,14,n
@@ -299,8 +299,8 @@ There was still fighting in the south and the south-west, and Tibet and Hainan w
 
 === inchon
 @key Republic of Korea|1950
-@st 早潮，月尾岛/The morning tide|9月15日 6:30/15 Sept, 06:30|1950.705|1950年9月15日 6:30/15 September 1950, 06:30
-@st 晚潮，汉城/The evening tide, and Seoul|9月15日傍晚–28日/15–28 Sept|1950.73|1950年9月25日/25 September 1950
+@st 月尾岛登陆/Wolmido, on the morning tide|9月15日 6:30/15 Sept, 06:30|1950.705|1950年9月15日 6:30/15 September 1950, 06:30
+@st 登陆仁川与收复汉城/Inchon and Seoul|9月15日傍晚–28日/15–28 Sept|1950.73|1950年9月25日/25 September 1950
 @col U=#2b478f K=#8c4a5c
 w|U|7|0|126.2,37.15 126.42,37.3 126.58,37.46|麦克阿瑟，261 艘船/MacArthur, 261 ships|e d=-14,10 k=f:us48 i=lcvp,60,.4,-50,-14,n
 i|us_dd|96|0|126.32,37.33|
@@ -308,8 +308,8 @@ x|0|126.6,37.475|月尾岛/Wolmido
 b|K|0|k1|126.68,37.48|14,40|0|守军约两千/Some 2,000 defenders|s d=14,-14 k=f:xkp
 w|U|6.5|1|126.63,37.46 126.8,37.52 126.93,37.57|陆战1师/1st Marine Division|m d=-30,-24 k=f:us48 i=sherman76,66,.4,0,40,n
 w|U|5.5|1|126.65,37.43 126.9,37.38 127.02,37.27|步兵第7师/7th Infantry Division|m d=0,30 k=f:us48 i=us_inf,28,.3,-30,30,n
-w|U|5|1|127.3,36.98 127.2,37.08 127.07,37.22|从釜山打过来/Up from Pusan|s d=12,2 k=f:kr49
-w|K|5|1|127.1,37.45 127.3,37.65 127.4,37.9|人民军往北撤/The KPA goes north|s d=14,0 k=f:xkp dash
+w|U|5|1|127.3,36.98 127.2,37.08 127.07,37.22|第8集团军北上/Eighth Army from Pusan|e d=-14,6 k=f:kr49
+w|K|5|1|127.1,37.45 127.3,37.65 127.4,37.9|人民军北撤/KPA withdraws north|s d=14,0 k=f:xkp dash
 x|1|126.98,37.57|汉城/Seoul
 p|仁川/Inchon|01|126.64,37.455|s d=8,16
 p|八尾岛灯塔/Palmido lighthouse|0|126.52,37.36|s
@@ -403,9 +403,9 @@ Hillary went on to build dozens of schools and hospitals at the foot of the moun
 
 === dienbienphu
 @key Democratic Republic of Vietnam|1953
-@st 山谷里的营地/A camp in a valley|1953年11月–1954年3月/Nov 1953 – Mar 1954|1954.19|1954年3月/March 1954
-@st 头两天/The first two days|3月13–17日/13–17 March|1954.2|1954年3月15日/15 March 1954
-@st 五十六天/Fifty-six days|3月30日–5月7日/30 March – 7 May|1954.35|1954年5月7日/7 May 1954
+@st 法军设营/A camp in the valley|1953年11月–1954年3月/Nov 1953 – Mar 1954|1954.19|1954年3月/March 1954
+@st 首轮进攻/The first attacks|3月13–17日/13–17 March|1954.2|1954年3月15日/15 March 1954
+@st 营地陷落/The camp falls|3月30日–5月7日/30 March – 7 May|1954.35|1954年5月7日/7 May 1954
 @col V=#b5342a F=#23408a
 b|F|012|hq|103.01,21.385|38,30|0|主营地，德卡斯特里/Main camp, de Castries|e d=-26,18 k=f:fr
 b|F|0|gab|103.013,21.435|18,14|0|加布丽埃勒/Gabrielle|m d=0,-18 k=f:fr

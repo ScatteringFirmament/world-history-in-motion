@@ -11,3 +11,41 @@ fourth|c|#a5363a|012|28.93,41.05 28.95,41.04 28.965,41.028 28.985,41.025 29.0,41
 fourth|c|#a5363a|3|28.90,41.0 28.915,40.985 28.945,40.985 28.98,40.985 29.01,40.99|29.0,41.06 28.90,41.06
 avar626|c|#7a4a2a|01|28.945,41.055 28.925,41.04 28.915,41.02 28.912,41.0 28.915,40.98|28.88,40.98 28.88,41.06
 siege718|c|#3f7350|012|28.945,41.055 28.925,41.04 28.915,41.02 28.912,41.0 28.915,40.98|28.88,40.98 28.88,41.06
+sedan|on|12
+orleans|on|1
+thermopylae|on|13
+changping|on|02
+yarmouk|on|01
+manzikert|on|01
+lechfeld|on|01
+roncevaux|on|1
+teutoburg|on|2
+jerusalem|on|012
+crecy|on|1
+mohacs|on|1
+vienna1529|on|12
+vienna|on|012
+quebec|on|1
+baghdad|on|2
+adrian378|on|01
+talas751|on|1
+mohi1241|on|01
+ainjalut1260|on|01
+antioch1098|on|01
+arsuf1191|on|01
+acre1291|on|01
+belgrade1456|on|012
+malta1565|on|012
+legnano1176|on|01
+kalka1223|on|1
+yorktown|on|23
+gettysburg|on|1
+chapultepec|on|1
+kulikovo1380|on|0
+zallaqa1086|on|01
+courtrai1302|on|01
+kleidion1014|on|01
+alcacer1578|on|01
+dienbienphu|on|12
+pavia1525|on|1
+changping|on|012

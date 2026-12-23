@@ -100,12 +100,12 @@ The Revolution had lasted for ten years and it was over. He was thirty.
 @st 混战/The pell-mell|10月21日下午/21 Oct, afternoon|1805.8055|1805年10月21日/21 October 1805
 @col E=#b3262e F=#23408a S=#b8860b
 w|F|6.5|0|-6.35,36.53 -6.42,36.4 -6.3,36.2 -6.05,36.02|维尔纳夫联合舰队/Villeneuve’s combined fleet|s d=14,-6 k=f:fr i=sol2,66,.45,-50,0,n
-w|E|5|0|-6.85,36.25 -6.75,36.2 -6.6,36.12|纳尔逊在远处等着/Nelson, waiting out of sight|m d=30,26 k=f:uk i=sol3,62,0,0,-40,n
+w|E|5|0|-6.85,36.25 -6.75,36.2 -6.6,36.12|纳尔逊舰队待机/Nelson keeps his distance|m d=30,26 k=f:uk i=sol3,62,0,0,-40,n
 b|F|1|f1|-6.235,36.32|10,56|14|法西联合舰队，33 艘/French and Spanish, 33 ships|s d=18,-30 k=f:fr
 b|F|1|f2|-6.215,36.255|10,56|-2|
 w|E|6|1|-6.48,36.335 -6.4,36.325 -6.3,36.305|纳尔逊“胜利”号/Nelson in Victory|m d=-20,-22 k=f:uk i=sol3,72,.2,-10,-52,n
 w|E|6|1|-6.46,36.255 -6.38,36.25 -6.28,36.245|科林伍德“王权”号/Collingwood in Royal Sovereign|m d=-20,26 i=sol3,66,.2,-20,48,n
-b|F|2|f0|-6.27,36.365|10,30|40|前卫越走越远/The van sails on|e d=-16,-8
+b|F|2|f0|-6.27,36.365|10,30|40|联合舰队前卫/Combined van|e d=-16,-8
 b|F|2|f1|-6.235,36.3|10,28|10|
 b|F|2|f2|-6.21,36.25|10,44|-8|
 b|E|2|e1|-6.25,36.302|10,30|24|“胜利”号对“敬畏”号/Victory and Redoutable|e d=-18,0 k=f:uk
@@ -177,31 +177,31 @@ Villeneuve was released later on, and was found in a hotel in Rennes with six st
 @zb 拿破仑把最好的一块高地让了出去，还装出一副想跑的样子。两位皇帝高高兴兴地上了当。
 @eb Napoleon gave up the best piece of high ground and tried to look as if he wanted to run away. Two emperors were delighted to believe him.
 @key First French Empire|1804
-@st 从海边到维也纳/From the beach to Vienna|8–11月/Aug–Nov|1805.8|1805年10月20日/20 October 1805|ulm
+@st 进军维也纳/The march to Vienna|8–11月/Aug–Nov|1805.8|1805年10月20日/20 October 1805|ulm
 @st 让出高地/Giving up the heights|11月28日–12月2日凌晨/28 Nov – 2 Dec|1805.918|1805年12月2日凌晨/2 December 1805, before dawn
-@st 太阳出来了/The sun of Austerlitz|12月2日上午9时/2 Dec, 9 a.m.|1805.92|1805年12月2日/2 December 1805
-@st 冰湖/The frozen ponds|12月2日下午/2 Dec, afternoon|1805.921|1805年12月2日/2 December 1805
+@st 夺取高地/The heights are taken|12月2日上午9时/2 Dec, 9 a.m.|1805.92|1805年12月2日/2 December 1805
+@st 联军溃败/The allies break|12月2日下午/2 Dec, afternoon|1805.921|1805年12月2日/2 December 1805
 @col F=#23408a R=#3f7350 A=#c08a1e
 w|F|7|0|5.0,50.6 7.4,49.4 9.6,49.3 10.8,48.75 10.4,48.4|大军团/Grande Armée|m d=0,-22 k=f:fr i=line_nap,30,.4,0,-44,n
 w|F|6|0|10.6,48.35 12.6,48.3 14.6,48.2 16.2,48.25 16.6,49.05|占维也纳，追俄军/To Vienna and after the Russians|m d=0,24 i=cuirass,56,.45,0,-36,n
 x|0|9.99,48.4|乌尔姆/Ulm
 w|R|6|0|18.4,50.1 17.6,49.7 17.0,49.4|俄军/Russians|s d=8,-8 k=f:ru
 b|F|1|f1|16.72,49.18|30,11|80|拉纳、缪拉/Lannes and Murat|e d=-18,-14
-b|F|1|f2|16.715,49.15|34,12|80|苏尔特，藏在雾里/Soult, hidden in the mist|e d=-18,0
-b|F|1|f3|16.735,49.108|26,7|80|达武，故意摆得很薄/Davout, thin on purpose|e d=-16,10
+b|F|1|f2|16.715,49.15|34,12|80|苏尔特，雾中待命/Soult, hidden by fog|e d=-18,0
+b|F|1|f3|16.735,49.108|26,7|80|达武，薄弱的右翼/Davout, the weak right wing|e d=-16,10
 b|A|1|a1|16.765,49.14|58,16|84|联军占普拉岑高地/Allies on the Pratzen|s d=22,-6 k=f:ru
-w|R|6|1|16.772,49.125 16.765,49.11 16.752,49.103|主力下山往南/The main force goes south|s d=14,10 i=line18,32,.2,44,0,f
+w|R|6|1|16.772,49.125 16.765,49.11 16.752,49.103|联军主力南下/Allied main body moves south|s d=14,10 i=line18,32,.2,44,0,f
 b|F|2|f1|16.735,49.18|30,11|80|
 b|F|2|f3|16.735,49.105|26,8|80|达武死守/Davout holds|e d=-16,10
 b|A|2|a1|16.765,49.108|30,16|80|联军左翼/Allied left|s d=20,10 k=f:ru
 b|A|2|a2|16.79,49.175|34,12|80|巴格拉季翁/Bagration|s d=20,-6
-w|F|7|2|16.715,49.15 16.738,49.145 16.763,49.139|苏尔特冲上普拉岑/Soult storms the heights|m d=-20,-24 k=f:fr i=line_nap,36,.1,-20,40,n
+w|F|7|2|16.715,49.15 16.738,49.145 16.763,49.139|苏尔特攻占普拉岑/Soult takes the Pratzen|m d=-20,-24 k=f:fr i=line_nap,36,.1,-20,40,n
 w|R|5|2|16.815,49.145 16.795,49.145 16.775,49.143|俄国近卫军/Russian Guard|s d=12,-8 i=cuirass,56,0,40,24,f
 b|F|3|f2|16.765,49.135|34,12|0|苏尔特/Soult|s d=24,-14 k=f:fr
 b|F|3|f3|16.738,49.11|26,8|80|
 b|A|3|a1|16.757,49.098|34,14|10|联军左翼被围/Allied left trapped|e d=-24,12 k=f:ru
 w|F|6|3|16.768,49.13 16.765,49.118 16.76,49.106|
-w|R|4.5|3|16.76,49.093 16.762,49.085 16.764,49.076|踩着冰逃命/Across the ice|s d=14,8 dash
+w|R|4.5|3|16.76,49.093 16.762,49.085 16.764,49.076|联军越冰湖撤退/Retreat over the ice|s d=14,8 dash
 i|gun18|56|3|16.79,49.125|f
 p|普拉岑/Pratzen|123|16.765,49.145|s d=16,-10
 p|特尔尼茨/Telnitz|123|16.725,49.098|e d=-8,14

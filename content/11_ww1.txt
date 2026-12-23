@@ -50,10 +50,10 @@ Orville lived to see the end of the Second World War.
 @zb 俄国把一整支舰队从波罗的海派到日本，走了七个月、三万公里，到了以后一个下午就没了。
 @eb Russia sent a whole fleet from the Baltic to Japan. It took seven months and went 33,000 kilometres, and when it got there it lasted an afternoon.
 @key Empire of Japan|1903
-@st 旅顺夜袭/A night attack|1904年2月8日/8 February 1904|1904.105|1904年2月8日/8 February 1904
+@st 旅顺夜袭/The night attack|1904年2月8日/8 February 1904|1904.105|1904年2月8日/8 February 1904
 @st 二〇三高地/203 Metre Hill|1904年8–12月/Aug–Dec 1904|1904.93|1904年12月5日/5 December 1904
-@st 奉天/Mukden|1905年2–3月/Feb–Mar 1905|1905.19|1905年3月10日/10 March 1905
-@st 对马/Tsushima|1905年5月27–28日/27–28 May 1905|1905.4|1905年5月27日/27 May 1905
+@st 奉天会战/Mukden|1905年2–3月/Feb–Mar 1905|1905.19|1905年3月10日/10 March 1905
+@st 对马海战/Tsushima|1905年5月27–28日/27–28 May 1905|1905.4|1905年5月27日/27 May 1905
 @col J=#a80f24 R=#3f7350
 w|J|7|0|129.7,33.3 127.5,34.0 125.2,34.6 123.0,37.2 121.5,38.6|东乡平八郎联合舰队/Tōgō’s Combined Fleet|m d=10,26 k=f:ij i=bb05,72,.4,20,28,f
 w|J|5|0|129.6,34.0 127.6,34.4 126.3,36.2 126.6,37.4|第一军在仁川登陆/First Army lands at Inchon|s d=14,-14
@@ -61,13 +61,13 @@ b|R|01|pa|121.24,38.8|15,15|0|旅顺，俄国太平洋舰队/Port Arthur, Russia
 w|J|6|1|125.8,39.6 124.4,40.2 123.2,40.8 122.8,41.1|黑木第一军/Kuroki, First Army|s d=12,8 i=jp_inf,28,.4,16,40,f
 w|J|6|1|122.6,39.4 121.8,39.2 121.35,38.95|乃木第三军/Nogi, Third Army|s d=14,-6 k=f:ija
 x|1|121.1,38.72|二〇三高地/203 Metre Hill
-w|J|7|2|122.6,41.0 122.2,41.6 122.6,42.1 123.2,42.1|乃木绕到西北/Nogi round the north-west|e d=-12,4 k=f:ija i=jp_inf,30,.3,-46,-6,n
+w|J|7|2|122.6,41.0 122.2,41.6 122.6,42.1 123.2,42.1|乃木第三军迂回西北/Nogi turns the north-west flank|e d=-12,4 k=f:ija i=jp_inf,30,.3,-46,-6,n
 w|J|6|2|123.2,41.0 123.3,41.35 123.4,41.65|
 w|J|6|2|124.6,41.0 124.3,41.4 123.95,41.75|鸭绿江军/Army of the Yalu|s d=12,8
 b|R|2|mk|123.45,41.8|40,12|0|俄军，战线 150 公里/Russians, a 150 km front|s d=26,-14 k=f:ru
 w|R|5|2|123.6,41.95 124.1,42.6 124.6,43.3|撤往四平/Back to Siping|s d=12,-6 dash
 w|R|7|3|121.5,31.6 124.4,32.0 127.6,33.0 129.4,34.1|第二太平洋舰队/Second Pacific Squadron|e d=-10,14 k=f:ru i=bb05,66,.35,0,-36,n
-w|J|7|3|128.7,35.15 129.6,34.95 130.1,34.6|东乡掉头/Tōgō turns|m d=-14,-24 k=f:ij i=bb05,66,0,-60,20,n
+w|J|7|3|128.7,35.15 129.6,34.95 130.1,34.6|东乡舰队转向/Togo’s turn|m d=-14,-24 k=f:ij i=bb05,66,0,-60,20,n
 w|R|4|3|130.4,34.9 131.4,36.5 132.2,38.0|少数逃往海参崴/A few make for Vladivostok|s d=12,-4 dash
 x|3|129.95,34.45|对马海峡/Tsushima Strait
 p|旅顺/Port Arthur|23|121.24,38.8|s

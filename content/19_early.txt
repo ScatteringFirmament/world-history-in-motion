@@ -124,22 +124,22 @@ There were more than twenty years more of it. Charles’s last brother died too,
 @zb 雾里，瑞典国王骑着马走进了敌人堆里，他近视。他的马自己跑了回来。
 @eb There was fog, and the King of Sweden was short-sighted. He rode in among the enemy. His horse came back by itself.
 @key Kingdom of Sweden|1631
-@st 等雾散/Waiting for the fog|上午/Morning|1632.87|1632年11月16日上午/16 November 1632, morning
-@st 空马鞍/The empty saddle|中午以后/After midday|1632.871|1632年11月16日下午/16 November 1632, afternoon
+@st 大雾延误/Delayed by fog|上午/Morning|1632.87|1632年11月16日上午/16 November 1632, morning
+@st 国王战死/The King is killed|中午以后/After midday|1632.871|1632年11月16日下午/16 November 1632, afternoon
 @col S=#2f5c8f I=#8a6a1f
 f|I|01|12.13,51.265 12.17,51.262 12.21,51.258 12.25,51.253|way
 b|I|01|i1|12.24,51.262|30,12|-10|霍尔克的骑兵/Holk’s horse|s d=16,-10
 b|I|01|i2|12.19,51.268|50,14|-10|华伦斯坦，步兵大方阵/Wallenstein, the great squares|m d=0,-24 k=f:hre
-b|I|01|i3|12.145,51.273|30,12|-10|风车旁的炮/Guns by the windmills|e d=-16,-10
+b|I|01|i3|12.145,51.273|30,12|-10|风车炮位/Windmill battery|e d=-16,-10
 b|S|01|s1|12.235,51.243|30,12|-10|古斯塔夫和骑兵/Gustavus and the cavalry|s d=16,10 k=f:se
 b|S|01|s2|12.185,51.25|50,14|-10|瑞典步兵旅/Swedish brigades|m d=0,28 k=f:se
 b|S|01|s3|12.14,51.255|30,12|-10|萨克森-魏玛的伯恩哈德/Bernard of Saxe-Weimar|e d=-16,10
-w|S|6|0|12.235,51.246 12.238,51.253 12.24,51.258|先冲过壕沟/Over the ditches|s d=14,-2
+w|S|6|0|12.235,51.246 12.238,51.253 12.24,51.258|瑞典军越过壕沟/Swedes cross the ditch|s d=14,-2
 w|I|7|1|12.29,51.3 12.27,51.285 12.25,51.265|帕彭海姆赶到/Pappenheim arrives|s d=12,-4 k=f:hre i=cuirass,56,.4,50,-4,f
-w|S|6|1|12.23,51.245 12.215,51.252 12.205,51.262|国王去救步兵，走散了/The King goes to help the infantry|s d=12,18 k=f:se
+w|S|6|1|12.23,51.245 12.215,51.252 12.205,51.262|国王驰援步兵/The King rides to help the infantry|s d=12,18 k=f:se
 x|1|12.2,51.262|国王阵亡/The King is killed
-w|S|7|1|12.15,51.257 12.155,51.264 12.15,51.27|伯恩哈德夺下大炮/Bernard takes the guns|e d=-14,8 i=pike,34,.5,-40,10,n
-w|I|5|1|12.2,51.28 12.22,51.3 12.23,51.32|夜里撤往莱比锡/Away to Leipzig in the dark|s d=12,-4 k=f:hre dash
+w|S|7|1|12.15,51.257 12.155,51.264 12.15,51.27|伯恩哈德夺取炮位/Bernard takes the guns|e d=-14,8 i=pike,34,.5,-40,10,n
+w|I|5|1|12.2,51.28 12.22,51.3 12.23,51.32|连夜撤往莱比锡/Night withdrawal to Leipzig|s d=12,-4 k=f:hre dash
 i|musk17|34|0|12.17,51.237|
 p|吕岑/Lützen|*|12.14,51.262|e d=-10,4
 p|莱比锡大路/The Leipzig road|01|12.262,51.25|s nd
@@ -311,17 +311,17 @@ There were fourteen hundred fountains in the gardens, and never enough water to 
 @zb 马尔博罗带着四万人从荷兰走到多瑙河，没有告诉任何人要去哪儿，连荷兰人也没告诉。
 @eb Marlborough marched forty thousand men from Holland to the Danube and didn’t tell anyone where he was going. He didn’t tell the Dutch either.
 @key Kingdom of England|1703
-@st 村子里塞满了人/A village full of men|上午到下午一点/Morning to one o’clock|1704.61|1704年8月13日中午/13 August 1704, noon
-@st 从中间打穿/Through the middle|下午四五点/Four to five in the afternoon|1704.611|1704年8月13日下午/13 August 1704, afternoon
+@st 围攻布伦海姆村/The attack on the village|上午到下午一点/Morning to one o’clock|1704.61|1704年8月13日中午/13 August 1704, noon
+@st 中央突破/The centre breaks|下午四五点/Four to five in the afternoon|1704.611|1704年8月13日下午/13 August 1704, afternoon
 @col E=#a83a2c F=#2b4fa0 A=#8a6a1f
 b|F|01|f1|10.635,48.634|24,20|0|布伦海姆村，27 个营/Blenheim, 27 battalions|m d=-10,34 k=f:frw
 b|F|01|f2|10.6,48.65|40,10|45|塔拉尔的骑兵/Tallard’s cavalry|e d=-18,8 k=f:frw
 b|F|01|f3|10.58,48.675|34,12|60|马尔桑/Marsin|e d=-16,0 k=f:frw
 b|F|01|f4|10.55,48.695|30,12|70|巴伐利亚选帝侯/Elector of Bavaria|e d=-16,-6 k=f:bav
-w|E|6|0|10.69,48.645 10.67,48.64 10.65,48.636|卡茨将军硬攻村子/Cutts attacks the village|s d=14,8 k=f:en i=grenadier,34,.2,50,20,n
+w|E|6|0|10.69,48.645 10.67,48.64 10.65,48.636|卡茨将军攻村/Cutts attacks the village|s d=14,8 k=f:en i=grenadier,34,.2,50,20,n
 b|E|01|e2|10.655,48.668|44,14|45|马尔博罗中军/Marlborough, centre|s d=18,-4 k=f:en
 w|A|6|0|10.62,48.72 10.6,48.71 10.58,48.7|欧根亲王/Prince Eugene|s d=14,-8 k=f:hre i=dragoon,56,.4,40,-30,n
-w|A|6|1|10.62,48.715 10.595,48.705 10.57,48.69|欧根拖住左边/Eugene holds the left|s d=14,-8 k=f:hre
+w|A|6|1|10.62,48.715 10.595,48.705 10.57,48.69|欧根牵制左翼/Eugene pins the left wing|s d=14,-8 k=f:hre
 w|E|9|1|10.645,48.665 10.61,48.65 10.57,48.635|八十个骑兵中队/Eighty squadrons|m d=20,-26 k=f:en i=cuirass,58,.6,-10,-34,n
 w|E|5|1|10.68,48.65 10.655,48.645 10.645,48.64|围住村子/The village is cut off|s d=14,6
 w|F|5|1|10.59,48.64 10.56,48.62 10.53,48.605|赶下多瑙河/Into the Danube|e d=-12,-6 k=f:frw dash
@@ -424,17 +424,17 @@ There was a saying in Europe at the time that this was the best of all possible 
 @zb 打了大概一刻钟，两边的将军都死了。北美洲后来说英语，跟这一刻钟有很大关系。
 @eb It lasted about a quarter of an hour, and both generals were killed. That quarter of an hour has a good deal to do with why people speak English in North America.
 @key Kingdom of Great Britain|1759
-@st 一条小路/A path up the cliff|9月12日夜–13日凌晨/Night of 12–13 September|1759.7|1759年9月13日凌晨/13 September 1759, before dawn
-@st 一刻钟/A quarter of an hour|上午十点/Ten in the morning|1759.701|1759年9月13日上午/13 September 1759, morning
+@st 夜登悬崖/Up the cliff by night|9月12日夜–13日凌晨/Night of 12–13 September|1759.7|1759年9月13日凌晨/13 September 1759, before dawn
+@st 平原决战/Battle on the plain|上午十点/Ten in the morning|1759.701|1759年9月13日上午/13 September 1759, morning
 @col E=#a83a2c F=#2b4fa0
-w|E|7|0|-71.33,46.755 -71.29,46.765 -71.255,46.785|沃尔夫的小船顺流而下/Wolfe’s boats drift down|s d=10,22 k=f:uk1
+w|E|7|0|-71.33,46.755 -71.29,46.765 -71.255,46.785|沃尔夫船队顺流而下/Wolfe’s boats drift downriver|s d=10,22 k=f:uk1
 x|0|-71.24,46.79|福隆湾/L’Anse-au-Foulon
-w|E|5|0|-71.08,46.86 -71.1,46.845 -71.13,46.84|假装要在下游登陆/A feint below the town|s d=10,-6 k=f:uk1 dash
+w|E|5|0|-71.08,46.86 -71.1,46.845 -71.13,46.84|下游佯攻/Feint downstream|s d=10,-6 k=f:uk1 dash
 b|F|0|fb|-71.17,46.86|60,12|35|蒙卡尔姆的主力/Montcalm’s main force|m d=20,-26 k=f:frw
 b|E|1|e1|-71.232,46.799|40,12|60|英军两排，横贯高地/The British, two deep across the plateau|e d=-18,-8 k=f:uk1
 i|grenadier|34|1|-71.25,46.81|f
-w|F|6|1|-71.18,46.845 -71.195,46.825 -71.21,46.81|蒙卡尔姆赶过来/Montcalm hurries over|s d=14,-4 k=f:frw
-w|F|7|1|-71.213,46.807 -71.219,46.804 -71.225,46.801|三个纵队冲下来/Three columns|s d=20,14 i=line18,34,.2,50,6,n
+w|F|6|1|-71.18,46.845 -71.195,46.825 -71.21,46.81|蒙卡尔姆驰援/Montcalm hurries west|s d=14,-4 k=f:frw
+w|F|7|1|-71.213,46.807 -71.219,46.804 -71.225,46.801|法军三路纵队进攻/French attack in three columns|s d=20,14 i=line18,34,.2,50,6,n
 x|1|-71.225,46.803|亚伯拉罕平原/Plains of Abraham
 w|F|5|1|-71.215,46.815 -71.25,46.83 -71.3,46.82|当晚弃城西撤/Away to the west that night|m d=0,-20 dash
 p|魁北克/Quebec|*|-71.208,46.813|s d=8,-4

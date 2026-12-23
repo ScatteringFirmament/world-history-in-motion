@@ -1,0 +1,7 @@
+// 打开每个条目后，逐个点同一年和前后相邻的条目，看点的位置上是不是那个按钮、点了能不能打开：node lk.js 第几份 共几份 语言
+const {go}=require('./shot.js');const [,,a,n,l]=process.argv;
+go(async(p,idle)=>{const t0=Date.now();await p.evaluate(l=>{APP.lang(l);APP.map.triggerRepaint=()=>{};APP.map._render=()=>APP.map},l);
+const N=await p.evaluate(()=>{const E=EVENTS.map(e=>[e.id,Math.floor(e.y)]).sort((a,b)=>a[1]-b[1]),J=[];for(let i=0;i<E.length;i++)for(let j=0;j<E.length;j++)if(i!==j&&(E[i][1]===E[j][1]||Math.abs(i-j)===1))J.push([E[i][0],E[j][0]]);return (window.JJ=J).length});let ok=0,done=0;const bad=[];
+for(let i=+a;i<N&&Date.now()-t0<50000;i+=+n){done++;const r=await p.evaluate(async i=>{const [x,y]=JJ[i],w=ms=>new Promise(r=>setTimeout(r,ms));if(APP.S.ev!==x)APP.openEv(x);await w(15);const hit=s=>{const b=document.querySelector(s);if(!b)return '没有 '+s;b.scrollIntoView({block:'center'});const r=b.getBoundingClientRect(),e=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);if(!e||!(b===e||b.contains(e)))return '被挡 '+s;b.click();return ''};
+ const q=document.querySelector(`#card .lst button[data-b="${y}"]`);let m=q?.getAttribute('aria-expanded')==='true'?'':hit(`#card .lst button[data-b="${y}"]`);if(!m){await w(5);m=hit(`#card .lst button[data-e="${y}"]`)}await w(5);return m?x+'→'+y+' '+m:APP.S.ev===y?'':x+'→'+y+' 实为 '+APP.S.ev},i);r?bad.push(r):ok++}
+console.log(a,l,'共',Math.ceil((N-a)/n),'试',done,'可打开',ok,'不行',bad.length,bad.slice(0,8).join(' ; '),((Date.now()-t0)/1000|0)+'s')},{l,w:1300,h:760});

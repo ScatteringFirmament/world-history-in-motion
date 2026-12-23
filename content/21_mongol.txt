@@ -4,17 +4,17 @@
 @eb The Shah’s governor killed a caravan, and the Shah killed the envoy who came to complain. So Genghis Khan came himself.
 @key Khwarezmid Empire|1219
 @note 花剌子模的军队分守各城，数目各书相差很大。|The Shah’s troops were spread among his towns. The books differ wildly about the numbers.
-@st 从沙漠里钻出来/Out of the desert|1220年2月/February 1220|1220.12|1220年2月/February 1220
-@st 撒马尔罕/Samarkand|3月/March|1220.2|1220年3月/March 1220
+@st 穿越红沙漠/Across the desert|1220年2月/February 1220|1220.12|1220年2月/February 1220
+@st 攻取撒马尔罕/Samarkand|3月/March|1220.2|1220年3月/March 1220
 @col M=#2f6ea5 K=#3f7350
 w|M|7|0|69.6,43.9 68.9,43.3 68.3,42.85|窝阔台、察合台围讹答剌/Ögedei and Chagatai at Otrar|e d=-12,-10 k=f:mong
 w|M|8|0|69.2,42.3 67.4,41.6 65.6,41.2 64.7,40.6 64.45,39.95|成吉思汗穿过红沙漠/Genghis Khan crosses the Kyzylkum|m d=0,-26 k=f:mong i=mongol,56,.35,0,34,f
-b|K|0|sam|66.97,39.65|30,18|0|国王的大军在这儿等/Where the Shah was expecting him|s d=20,12
+b|K|0|sam|66.97,39.65|30,18|0|花剌子模主力/Main Khwarazmian army|s d=20,12
 b|K|0|bu|64.42,39.77|20,14|0||
-w|M|8|1|64.6,39.78 65.4,39.9 66.3,39.8 66.85,39.7|从背后来了/From the wrong side|e d=-12,-10 k=f:mong i=mongol,56,.4,0,34,n
-w|M|6|1|68.4,42.6 68.0,41.4 67.4,40.3 67.05,39.8|北边三路也到了/The other three columns|s d=14,-6 k=f:mong
+w|M|8|1|64.6,39.78 65.4,39.9 66.3,39.8 66.85,39.7|成吉思汗军从西面来/Genghis Khan, from the west|e d=-12,-10 k=f:mong i=mongol,56,.4,0,34,n
+w|M|6|1|68.4,42.6 68.0,41.4 67.4,40.3 67.05,39.8|北面三路会合/The three northern columns join|s d=14,-6 k=f:mong
 b|K|1|sam|66.97,39.65|26,16|0|撒马尔罕/Samarkand|s d=18,8
-w|K|5|1|66.8,39.2 65.2,38.9 62.0,38.6 58.5,38.3|国王往西跑/The Shah runs west|m d=0,24 dash
+w|K|5|1|66.8,39.2 65.2,38.9 62.0,38.6 58.5,38.3|摩诃末西逃/The Shah flees west|m d=0,24 dash
 x|1|66.95,39.68|
 i|eleph|64|1|67.4,39.35|
 p|讹答剌/Otrar|*|68.3,42.82|s d=10,10
@@ -73,17 +73,17 @@ Jebe and Subutai hadn’t caught him. They wrote home to ask whether, since they
 @eb Today they have taken our land, said the Cumans, and tomorrow it will be yours. The princes of Rus set out together, each on his own account.
 @key Principality of Kiev|1222
 @note 卡尔卡河是今天哪一条河，没有定论。|Nobody is certain which river the Kalka was.
-@st 追了九天/Nine days’ chase|5月/May|1223.39|1223年5月/May 1223
-@st 卡尔卡河/The Kalka|5月31日–6月2日/31 May – 2 June|1223.41|1223年5月31日/31 May 1223
+@st 九日追击/Nine days’ pursuit|5月/May|1223.39|1223年5月/May 1223
+@st 卡尔卡河决战/Battle on the Kalka|5月31日–6月2日/31 May – 2 June|1223.41|1223年5月31日/31 May 1223
 @col M=#2f6ea5 R=#a5342a C=#b8860b
 w|R|7|0|34.6,48.5 35.0,48.0 35.8,47.6 36.6,47.4|罗斯诸王公/The princes of Rus|m d=20,-26 k=f:rur i=rom_cav,54,.3,0,36,n
 w|C|5|0|34.5,47.3 35.5,47.3 36.6,47.25|库曼人/Cumans|m d=0,24 k=f:cum
-w|M|6|0|35.6,47.9 36.5,47.7 37.7,47.45|哲别、速不台往后退/Jebe and Subutai fall back|m d=20,-22 k=f:mong dash
-w|R|6.5|1|37.2,47.2 37.5,47.27 37.8,47.32|大胆的姆斯季斯拉夫先过河/Mstislav the Bold crosses first|e d=-12,12 k=f:rur
-b|R|1|kv|37.2,47.38|22,16|0|基辅大公在山上看/The Prince of Kiev, watching from a hill|e d=-16,-10 k=f:rur
+w|M|6|0|35.6,47.9 36.5,47.7 37.7,47.45|哲别、速不台佯退/Jebe and Subutai fall back|m d=20,-22 k=f:mong dash
+w|R|6.5|1|37.2,47.2 37.5,47.27 37.8,47.32|姆斯季斯拉夫先渡河/Mstislav the Bold crosses first|e d=-12,12 k=f:rur
+b|R|1|kv|37.2,47.38|22,16|0|基辅大公营地/Camp of the Prince of Kiev|e d=-16,-10 k=f:rur
 w|M|8|1|38.4,47.55 38.1,47.45 37.9,47.36|蒙古军/The Mongols|s d=14,-8 k=f:mong i=mongol,56,.1,50,10,f
 w|M|6|1|38.3,47.05 38.0,47.12 37.75,47.22||
-w|C|5|1|37.75,47.4 37.4,47.32 36.8,47.3|库曼人先跑了/The Cumans bolt first|e d=-20,-22 k=f:cum dash
+w|C|5|1|37.75,47.4 37.4,47.32 36.8,47.3|库曼人先溃/The Cumans break first|e d=-20,-22 k=f:cum dash
 x|1|37.6,47.24|
 p|霍尔季察岛/Khortytsia|*|35.1,47.82|e d=-10,6
 g|第聂伯河/Dnieper|16|*|34.8,48.65|dk
@@ -133,18 +133,18 @@ A monk in Novgorod wrote that nobody knew who these people were or where they ha
 @zb 匈牙利王把大车一辆挨一辆拴紧，围成了一座营。蒙古将军在山上看了看，说，羊圈。
 @eb The King of Hungary chained his wagons together, wheel to wheel, round the camp. A Mongol general looked at it from a hill and thought of a sheepfold.
 @key Kingdom of Hungary|1240
-@st 桥/The bridge|4月10日夜/Night of 10 April|1241.277|1241年4月10日夜/Night of 10 April 1241
-@st 留了一个口子/A gap in the ring|4月11日/11 April|1241.28|1241年4月11日/11 April 1241
+@st 争夺桥头/The fight for the bridge|4月10日夜/Night of 10 April|1241.277|1241年4月10日夜/Night of 10 April 1241
+@st 三面合围/Surrounded on three sides|4月11日/11 April|1241.28|1241年4月11日/11 April 1241
 @col M=#2f6ea5 H=#3f7350
 b|H|0|cp|20.86,47.965|60,30|20|贝拉四世的营地/Béla IV’s camp|e d=-38,-6 k=f:hu13
 w|H|6|0|20.88,47.975 20.9,47.985 20.925,47.995|科洛曼守桥/Coloman holds the bridge|m d=-16,-24 k=f:hu13 i=knight,56,0,-30,30,n
 w|M|7|0|21.06,48.03 21.0,48.015 20.945,48.0|拔都/Batu|s d=14,-8 k=f:mong i=mongol,56,.3,20,-34,f
-w|M|6|0|21.08,47.98 21.05,47.93 20.98,47.9|速不台从下游搭桥/Subutai bridges it downstream|s d=14,8 k=f:mong
-b|H|1|cp|20.85,47.955|56,28|20|营地挤成一团/The camp, packed solid|m d=0,-30 k=f:hu13
+w|M|6|0|21.08,47.98 21.05,47.93 20.98,47.9|速不台在下游架桥/Subutai bridges the river downstream|s d=14,8 k=f:mong
+b|H|1|cp|20.85,47.955|56,28|20|匈牙利营地被围/Hungarian camp, surrounded|m d=0,-30 k=f:hu13
 w|M|7|1|20.96,48.01 20.9,48.015 20.84,48.005|拔都，用石炮开路/Batu, with catapults in front|m d=20,-22 k=f:mong i=mongol,54,.3,10,-46,f
-w|M|7|1|20.97,47.89 20.92,47.905 20.87,47.93|速不台到了/Subutai arrives|s d=14,8 k=f:mong
+w|M|7|1|20.97,47.89 20.92,47.905 20.87,47.93|速不台合围/Subutai closes in|s d=14,8 k=f:mong
 w|M|5|1|20.76,48.02 20.76,47.98 20.79,47.955||
-w|H|5|1|20.81,47.94 20.74,47.9 20.62,47.87|往佩斯跑/Towards Pest|e d=-12,8 dash
+w|H|5|1|20.81,47.94 20.74,47.9 20.62,47.87|退向佩斯/Flight towards Pest|e d=-12,8 dash
 x|1|20.88,47.975|
 p|莫希/Muhi|*|20.92,47.945|s d=8,12
 g|绍约河/Sajó|15|*|20.88,48.1|dk
@@ -198,12 +198,12 @@ In the spring of 1242 the Mongols suddenly left. The Great Khan, Ögedei, had dr
 @zb 蒙古人几十年里把草原上的孩子卖到埃及当奴隶兵。这些孩子长大了，在泉水边等着他们。
 @eb For years the Mongols had been selling boys from the steppe to Egypt as slave soldiers. The boys had grown up, and were waiting for them beside a spring.
 @key Mamluk Sultanate|1260
-@st 诱饵/The bait|9月3日早上/Morning|1260.67|1260年9月3日/3 September 1260
-@st “伊斯兰啊！”/“O Islam!”|中午/Midday|1260.671|1260年9月3日中午/3 September 1260, midday
+@st 诱敌深入/The bait|9月3日早上/Morning|1260.67|1260年9月3日/3 September 1260
+@st 全线反击/The counter-attack|中午/Midday|1260.671|1260年9月3日中午/3 September 1260, midday
 @col E=#b8860b M=#2f6ea5
-w|E|6|0|35.42,32.585 35.37,32.555 35.33,32.53|拜巴尔斯先上，然后跑/Baybars goes first, and runs|m d=-30,-30 k=f:mam i=mamluk,56,.3,-30,-14,n
+w|E|6|0|35.42,32.585 35.37,32.555 35.33,32.53|拜巴尔斯先锋佯退/Baybars attacks, then falls back|m d=-30,-30 k=f:mam i=mamluk,56,.3,-30,-14,n
 w|M|8|0|35.6,32.68 35.53,32.64 35.46,32.6|怯的不花/Kitbuqa|s d=14,-8 k=f:mong i=mongol,56,.2,10,-36,f
-b|E|0|q1|35.29,32.47|46,12|-30|忽都斯，藏在山里/Qutuz, hidden in the hills|e d=-28,6 k=f:mam
+b|E|0|q1|35.29,32.47|46,12|-30|忽都斯主力，山中设伏/Qutuz, hidden in the hills|e d=-28,6 k=f:mam
 b|E|0|q2|35.4,32.5|40,12|-30||
 b|M|1|m1|35.36,32.55|40,16|-30|蒙古军/The Mongols|s d=24,-12 k=f:mong
 w|E|7|1|35.27,32.45 35.3,32.49 35.33,32.53|忽都斯/Qutuz|e d=-12,6 k=f:mam i=mamluk,56,.1,-46,-20,n
@@ -263,17 +263,17 @@ The Mongols had never been beaten like that and not come back for it. Hülegü m
 @eb The Prince of Moscow changed clothes with one of his men and fought in the ranks. Afterwards they looked for him everywhere, and found him under a tree.
 @key Grand Principality of Moscow|1379
 @note 战场位置按传统说法，考古学家还在争。|The site is the traditional one, and archaeologists are still arguing about it.
-@st 过顿河/Over the Don|9月8日早上，大雾/Morning, in fog|1380.69|1380年9月8日/8 September 1380
-@st 树林里的人/The men in the wood|下午/Afternoon|1380.691|1380年9月8日下午/8 September 1380, afternoon
+@st 渡过顿河/Over the Don|9月8日早上，大雾/Morning, in fog|1380.69|1380年9月8日/8 September 1380
+@st 伏兵出击/The ambush|下午/Afternoon|1380.691|1380年9月8日下午/8 September 1380, afternoon
 @col R=#a5342a M=#7a4a2a
 b|R|0|r1|38.655,53.655|70,14|5|季米特里，罗斯军/Dmitry and the men of Rus|m d=0,-22 k=f:mosc
-b|R|0|re|38.7,53.665|20,10|60|埋伏团/The ambush regiment|s d=14,-10
+b|R|0|re|38.7,53.665|20,10|60|伏兵团/Ambush regiment|s d=14,-10
 w|R|5|0|38.62,53.74 38.63,53.71 38.64,53.68||
 w|M|8|0|38.63,53.55 38.64,53.58 38.65,53.61|马麦，金帐军/Mamai and the Horde|m d=0,26 k=f:gol i=mongol,56,.4,50,8,f
-b|R|1|r1|38.645,53.665|54,16|15|左翼垮了/The left gives way|e d=-30,-10 k=f:mosc
-w|M|7|1|38.68,53.6 38.685,53.63 38.675,53.655|往前冲/They break through|m d=10,28 k=f:gol
+b|R|1|r1|38.645,53.665|54,16|15|罗斯左翼溃退/Russian left gives way|e d=-30,-10 k=f:mosc
+w|M|7|1|38.68,53.6 38.685,53.63 38.675,53.655|金帐军突进/Horde breaks through|m d=10,28 k=f:gol
 b|M|1|m1|38.64,53.635|56,14|5|金帐军/The Horde|e d=-32,10
-w|R|7|1|38.72,53.665 38.71,53.65 38.685,53.635|弗拉基米尔从树林里冲出来/Vladimir comes out of the wood|s d=14,-8 k=f:mosc i=rom_cav,54,0,50,14,f
+w|R|7|1|38.72,53.665 38.71,53.65 38.685,53.635|弗拉基米尔伏兵出击/Vladimir’s ambush|s d=14,-8 k=f:mosc i=rom_cav,54,0,50,14,f
 x|1|38.675,53.645|
 g|顿河/Don|16|*|38.72,53.705|dk
 g|涅普里亚德瓦河/Nepryadva|14|*|38.55,53.68|dk
@@ -323,17 +323,17 @@ There is a saying in Russia that the men who went to Kulikovo were from Moscow, 
 @zb 十字军带了好酒和绸帐篷，没有带攻城的家伙。法国骑士一定要打头阵。
 @eb The crusaders had brought good wine and silk tents, and nothing to besiege a town with. The French insisted on going first.
 @key Ottoman Empire|1395
-@st 争头阵/Who goes first|9月25日早上/Morning|1396.73|1396年9月25日/25 September 1396
-@st 山坡后面/Behind the hill|上午/Later that morning|1396.731|1396年9月25日上午/25 September 1396
+@st 法军争先/The French go first|9月25日早上/Morning|1396.73|1396年9月25日/25 September 1396
+@st 重骑兵合围/Bayezid’s counter-attack|上午/Later that morning|1396.731|1396年9月25日上午/25 September 1396
 @col X=#2b4fa0 H=#a5342a O=#3f7350
 w|X|8|0|24.9,43.685 24.9,43.665 24.9,43.645|法国骑士/The French knights|e d=-14,-8 k=f:fra i=knight,58,.4,-44,6,n
-b|H|0|h1|24.9,43.7|70,12|0|西吉斯蒙德，匈牙利军在后面/Sigismund and the Hungarians, behind|s d=40,-6 k=f:hu13
-b|O|0|o1|24.9,43.63|60,9|0|轻骑和尖木桩/Light horse and a field of stakes|s d=36,-4 k=f:ott
+b|H|0|h1|24.9,43.7|70,12|0|西吉斯蒙德，匈牙利军/Sigismund’s Hungarians|s d=40,-6 k=f:hu13
+b|O|0|o1|24.9,43.63|60,9|0|轻骑与木桩阵/Light horse and stakes|s d=36,-4 k=f:ott
 b|O|01|o2|24.9,43.612|70,12|0|耶尼切里和步兵/Janissaries and foot|s d=40,8
-b|X|1|x1|24.9,43.605|30,12|0|骑士们爬到了山顶/The knights reach the top|e d=-20,-18 k=f:fra
+b|X|1|x1|24.9,43.605|30,12|0|法国骑士冲上山顶/French knights reach the crest|e d=-20,-18 k=f:fra
 w|O|8|1|24.82,43.57 24.85,43.585 24.88,43.6|巴耶济德的重骑兵/Bayezid’s heavy cavalry|e d=-12,10 k=f:ott i=mamluk,58,.1,-40,40,n
 w|O|7|1|24.98,43.57 24.95,43.585 24.92,43.6|塞尔维亚骑士/Serbian knights|s d=14,8 k=f:ser
-w|H|5|1|24.9,43.69 24.93,43.7 24.96,43.708|国王上了船/The King takes to the boats|s d=14,-4 dash
+w|H|5|1|24.9,43.69 24.93,43.7 24.96,43.708|西吉斯蒙德登船撤离/Sigismund escapes by ship|s d=14,-4 dash
 x|1|24.9,43.59|
 p|尼科波利斯/Nicopolis|*|24.89,43.703|e d=-10,-4
 g|多瑙河/Danube|17|*|24.75,43.72|dk
@@ -386,11 +386,11 @@ John cost two hundred thousand gold florins, and some white falcons from Greenla
 @zb 两位都没有输过的征服者写信对骂了几年，最后在安卡拉见了面。帖木儿先把河水引走了。
 @eb Two conquerors who had never lost a battle had been writing each other rude letters for years. When they met, at Ankara, Timur had moved the river.
 @key Ottoman Empire|1401
-@st 把水引走/The water is gone|7月/July|1402.54|1402年7月/July 1402
-@st 换了边/Changing sides|7月20日/20 July|1402.55|1402年7月20日/20 July 1402
+@st 切断水源/The water is cut off|7月/July|1402.54|1402年7月/July 1402
+@st 阵前倒戈/Changing sides|7月20日/20 July|1402.55|1402年7月20日/20 July 1402
 @col T=#5b6b73 O=#3f7350
-w|T|8|0|32.55,39.6 32.7,39.8 32.84,39.92 32.95,40.02|帖木儿绕到前头，先到了安卡拉/Timur slips past and gets to Ankara first|m d=-20,30 k=f:tim i=mongol,56,.3,-46,-10,n
-w|O|7|0|33.6,40.45 33.4,40.3 33.2,40.2|巴耶济德掉头赶回来，八天没歇/Bayezid hurries back, eight days without a rest|m d=20,-26 k=f:ott i=ot_inf,34,.3,30,20,f
+w|T|8|0|32.55,39.6 32.7,39.8 32.84,39.92 32.95,40.02|帖木儿迂回，先抵安卡拉/Timur reaches Ankara first|m d=-20,30 k=f:tim i=mongol,56,.3,-46,-10,n
+w|O|7|0|33.6,40.45 33.4,40.3 33.2,40.2|巴耶济德回师，急行八天/Bayezid returns, eight days’ march|m d=20,-26 k=f:ott i=ot_inf,34,.3,30,20,f
 b|T|1|t1|32.96,40.09|74,16|70|帖木儿军，前面是大象/Timur, with elephants in front|e d=-20,16 k=f:tim
 b|O|1|o1|33.05,40.13|40,14|70|耶尼切里/Janissaries|s d=18,16 k=f:ott
 i|eleph|66|1|32.9,40.17|

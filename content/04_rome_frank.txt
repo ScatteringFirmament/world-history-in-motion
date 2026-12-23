@@ -59,7 +59,7 @@ w|G|5|2|8.15,52.395 8.152,52.399 8.153,52.408|
 g|大沼泽/Great Bog|16|2|8.13,52.428|dk
 g|卡尔克里泽山/Kalkriese Hill|15|2|8.12,52.383|
 w|R|4.5|3|8.1,52.4 7.6,52.0 7.42,51.7|少数人逃回哈尔特恩/A few reach Haltern|e d=-12,0 dash
-w|G|5|3|8.3,52.35 7.95,52.0 7.7,51.78|日耳曼人拔掉莱茵河东的据点/The forts east of the Rhine fall|s d=14,0 i=ger,42,.5,54,10,f
+w|G|5|3|8.3,52.35 7.95,52.0 7.7,51.78|日耳曼人攻占莱茵河东据点/Germans take the posts east of the Rhine|s d=14,0 i=ger,42,.5,54,10,f
 x|3|8.12,52.41|
 p|哈尔特恩/Haltern|013|7.18,51.74|s
 p|卡尔克里泽/Kalkriese|013|8.13,52.41|e d=-8,-6
@@ -134,9 +134,9 @@ Arminius tried to become a king, and was killed by his own relations at thirty-s
 @eb The soldiers heard that they were going to the other side of the Ocean and refused to get on the ships. The man sent to talk them round had once been a slave.
 @key Roman Empire|42
 @note 登陆地点有里奇伯勒与南海岸两说，图上取前者。/The landing place is disputed; Richborough is shown.
-@st 不肯上船/Refusing to embark|5月/May|43.38|公元43年5月/May AD 43
-@st 梅德韦河/The Medway|6月/June|43.45|公元43年6月/June AD 43
-@st 皇帝来了/The Emperor arrives|8月/August|43.62|公元43年8月/August AD 43
+@st 罗马军渡海/The Romans cross|5月/May|43.38|公元43年5月/May AD 43
+@st 梅德韦河之战/The Medway|6月/June|43.45|公元43年6月/June AD 43
+@st 皇帝亲征/The Emperor arrives|8月/August|43.62|公元43年8月/August AD 43
 @col R=#a8322d B=#3f6b4c
 w|R|7|0|1.62,50.73 1.6,51.0 1.5,51.2 1.36,51.29|普劳提乌斯，四个军团/Plautius, four legions|e d=-10,14 i=quinq,66,.5,56,0,f
 w|R|7|1|1.34,51.29 0.95,51.27 0.55,51.36|第二、第九等军团/The Second, Ninth and others|m d=10,24 i=leg,30,.4,6,46,f
@@ -312,9 +312,9 @@ Alaric set out for Africa, where the grain came from, and died of a fever at the
 @eb Tariq crossed the strait with seven thousand men. The Visigoths were busy fighting each other. Their king came hurrying back with an army, half of which was hoping he would lose.
 @key Visigothic Kingdom|710
 @note 决战地点无定论，图上取瓜达莱特河说。/The battlefield is uncertain; the Guadalete is the traditional site.
-@st 塔里克之山/The rock of Tariq|711年4–5月/Apr–May 711|711.33|711年4月/April 711
+@st 登陆直布罗陀/Landing at Gibraltar|711年4–5月/Apr–May 711|711.33|711年4月/April 711
 @st 瓜达莱特河之战/The Guadalete|711年7月/July 711|711.55|711年7月/July 711
-@st 托莱多与全境/Toledo and beyond|711–714年/711–714|712.6|712年/712
+@st 占领托莱多与全境/Toledo and beyond|711–714年/711–714|712.6|712年/712
 @col U=#8b7a3a G=#7a4f86
 w|U|6|0|-5.32,35.88 -5.36,36.0 -5.35,36.13|塔里克，约 7,000 人/Tariq, c. 7,000|m d=0,24 i=dromon,60,.4,56,10,n
 w|G|5|0|-1.65,42.8 -2.6,41.2 -3.9,39.9 -4.8,37.95|罗德里克从北方赶回/Roderic hurries south|s d=10,30 i=frk_cav,54,.75,44,0,f
@@ -386,9 +386,9 @@ A few hundred people were still holding out in the northern mountains near a cav
 === tours
 @key Kingdom of the Franks|731
 @note 战场在图尔与普瓦捷之间，确切地点不明。/Somewhere between Tours and Poitiers; the exact place is unknown.
-@st 冲着圣马丁来的/Making for St Martin’s|732年夏秋/Summer–autumn 732|732.7|732年9月/September 732
-@st 干瞪眼七天/Seven days of staring|10月/October|732.79|732年10月/October 732|tours2
-@st 空帐篷/The empty tents|第二天早上/Next morning|732.81|732年10月/October 732
+@st 北上图尔/The advance on Tours|732年夏秋/Summer–autumn 732|732.7|732年9月/September 732
+@st 七日对峙/Seven days face to face|10月/October|732.79|732年10月/October 732|tours2
+@st 连夜撤走/Gone in the night|第二天早上/Next morning|732.81|732年10月/October 732
 @col U=#8b7a3a F=#3f569b
 w|U|6|0|-0.5,45.2 -0.2,45.9 0.2,46.45|阿卜杜勒·拉赫曼军/Abd al-Rahman|e d=-10,0 i=mamluk,54,.5,-50,-20,n
 w|F|6|0|1.9,47.9 1.3,47.6 0.75,47.3|查理军/Charles|s d=10,0 i=frk_inf,44,.4,10,-44,f
@@ -570,11 +570,11 @@ And then the other two started pulling at it. They pulled in 1870, in 1914 and i
 @eb Seven hundred ships came up the Seine and asked to be let through. The count who held the bridge had about two hundred soldiers, and said no.
 @key West Franks|884
 @note 塔楼与桥按考古推定；当年塞纳河更宽。/Towers and bridges as reconstructed; the Seine was wider then.
-@st 借个道/A request for passage|11月24–26日/24–26 Nov|885.905|885年11月26日/26 November 885
+@st 维京人到来/The Vikings arrive|11月24–26日/24–26 Nov|885.905|885年11月26日/26 November 885
 @st 撞车与火船/Rams and fire ships|886年1–2月/Jan–Feb 886|886.09|886年2月/February 886
-@st 皇帝来了，又走了/The Emperor comes and goes|886年9–11月/Sept–Nov 886|886.85|886年11月/November 886
+@st 皇帝议和/The Emperor makes terms|886年9–11月/Sept–Nov 886|886.85|886年11月/November 886
 @col F=#3f569b V=#7d3b2a
-w|V|7|0|2.268,48.868 2.295,48.8625 2.318,48.863 2.338,48.8588|维京船队/Viking fleet|m d=-10,-22 i=longship,66,.3,-10,44,n
+w|V|7|0|2.268,48.868 2.295,48.8625 2.318,48.863 2.338,48.8588|维京船队/Viking fleet|m d=0,-22 i=longship,66,.3,-10,44,n
 i|longship|58|*|2.29,48.854|
 i|longship|58|*|2.31,48.856|
 f|F|*|2.3405,48.8565 2.344,48.8578 2.349,48.8572 2.3525,48.8548 2.3535,48.8528 2.35,48.8522 2.346,48.8533 2.342,48.855 2.3405,48.8565|wall
@@ -586,7 +586,7 @@ w|V|5|0|2.337,48.866 2.341,48.8635 2.3455,48.8612|西格弗雷德/Siegfried|m d=
 w|V|5|1|2.336,48.866 2.341,48.8637 2.3457,48.8612|撞车与投石机/Rams and mangonels|m d=0,-22 i=huscarl,32,0,-44,14,n
 w|V|5|1|2.325,48.8605 2.335,48.8588 2.3455,48.8582|火船/Fire ships|e d=-10,14
 w|V|4|1|2.336,48.8485 2.34,48.85 2.3432,48.851|围攻南塔/The south tower cut off|m d=0,24
-w|F|6|2|2.32,48.892 2.33,48.882 2.3365,48.876|胖子查理的大军/Charles the Fat|s d=12,-4 i=frk_cav,58,.3,-60,10,n
+w|F|6|2|2.32,48.892 2.33,48.882 2.3365,48.876|皇帝胖子查理援军/Army of the Emperor Charles the Fat|s d=12,-4 i=frk_cav,58,.3,-60,10,n
 w|V|5|2|2.33,48.8605 2.337,48.866 2.352,48.8635 2.364,48.854|拖船上岸，绕过巴黎/Ships dragged round Paris|m d=50,-24 dash
 p|西堤岛/Île de la Cité|*|2.347,48.8553|s d=30,2
 p|圣日耳曼德佩/St-Germain-des-Prés|*|2.3335,48.854|e d=-8,14

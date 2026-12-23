@@ -41,6 +41,31 @@ def coast(pid):
     o=Polygon()
     for r in sorted((Polygon(r).buffer(0) for r in J if len(r)>3),key=lambda p:-p.area): o=o.symmetric_difference(r)
     return o
+def land():
+    import pickle,shapefile
+    f=R+'ter/neland.pkl'
+    if os.path.exists(f): return pickle.load(open(f,'rb'))
+    P=[]
+    for sr in shapefile.Reader(R+'ter/ne/ne_10m_land/ne_10m_land.shp').iterShapes():
+        pr=list(sr.parts)+[len(sr.points)]; o=[]
+        for i in range(len(pr)-1):
+            r=Polygon(sr.points[pr[i]:pr[i+1]]).buffer(0); r=r.intersection(box(-30,-5,150,72))
+            if not r.is_empty and r.area>.02: o.append(r.simplify(.01))
+        P+=o
+    z=unary_union(P); K=[]
+    for sr in shapefile.Reader(R+'ter/ne/ne_10m_lakes/ne_10m_lakes.shp',encoding='utf-8').iterShapeRecords():
+        if 'reservoir' in str(sr.record['featurecla']).lower(): continue
+        q=list(sr.shape.parts)+[len(sr.shape.points)]
+        if q[1]>3:
+            r=Polygon(sr.shape.points[:q[1]]).buffer(0)
+            if r.area>.1: K.append(r.simplify(.01))
+    z=z.difference(unary_union(K)); pickle.dump(z,open(f,'wb')); return z
+NE=None
+def big_(z,a): return unary_union([p for p in (z.geoms if hasattr(z,'geoms') else [z]) if p.geom_type=='Polygon' and p.area>a])
+def wide(pid,k=2.3):
+    global NE
+    NE=NE or land(); b=PAT[pid]['b']; w,h=(b[2]-b[0]),(b[3]-b[1]); B=box(*b); big=box(b[0]-w*k/2,b[1]-h*k/2,b[2]+w*k/2,b[3]+h*k/2); z=coast(pid); B0=box(b[0]+w*.004,b[1]+h*.004,b[2]-w*.004,b[3]-h*.004)
+    inner=B0 if z is None else z.intersection(B0); return unary_union([inner,big_(NE.intersection(big).difference(B0).simplify(w/420),(w/110)**2)])
 def rings(z,pid):
     w=PAT[pid]['v']; s=(w[2]-w[0]); d=max(2,min(5,int(round(3-math.log10(s)))+1)); z=z.simplify(s/900); o=[]
     for p in (z.geoms if hasattr(z,'geoms') else [z]):
@@ -54,7 +79,7 @@ COL={}
 for f in os.listdir(R+'ev'):
     for b in re.split(r'^=== ',open(R+'ev/'+f).read(),flags=re.M)[1:]:
         m=re.search(r'^@col (.*)$',b,re.M); COL[b.split('\n')[0].strip()]=dict(x.split('=') for x in m[1].split()) if m else {}
-COL['yellow']=dict(U='#1f3b82',D='#45494e')
+COL['yellow']=dict(U='#1f3b82',D='#45494e'); COL['kursk']=dict(R='#b5202a',D='#45494e')
 for b in re.split(r'^=== ',open(R+'fr/fronts.txt').read(),flags=re.M)[1:]:
     L=b.split('\n'); id=L[0].strip(); C=COL[id]; FR[id]=[]; pl=[]; mi=[]; box_=None; spec=False; ocs=False
     for l in L[1:]:
@@ -62,8 +87,8 @@ for b in re.split(r'^=== ',open(R+'fr/fronts.txt').read(),flags=re.M)[1:]:
             for t in l[4:].split(';'):
                 t=t.strip()
                 if t=='*': ocs=True; continue
-                if t.startswith('poly'): box_=Polygon(pts(t[4:])); spec=True; continue
-                m=re.match(r'^([+-])(\d{4}) (.*)$',t)
+                if t.startswith('poly'): q=Polygon(pts(t[4:])).buffer(0); box_=q if box_ is None else box_.union(q); spec=True; continue
+                m=re.match(r'^([+-])(-?\d{3,4}) (.*)$',t)
                 if m: mode,yr,t=m[1],int(m[2]),m[3]; spec=True
                 (pl if mode=='+' else mi).append(at(yr,*pts(t)[0]))
         elif l.startswith('drop'): DROP[id]=l[5:].split()
@@ -72,44 +97,37 @@ for b in re.split(r'^=== ',open(R+'fr/fronts.txt').read(),flags=re.M)[1:]:
             if a[0]=='t':
                 st=[-1 if c=='-' else int(c) for c in a[3]]; p=pts(a[4]); FR[id].append(dict(k='ter',a=C.get(a[1],0),b=C[a[2]],s=st,p=p,close=pts(a[5]) if len(a)>5 else [],**({'n':a[6]} if len(a)>6 and a[6] else {})))
             else: st=[-1 if c=='-' else int(c) for c in a[2]]; c=circ(pts(a[3])[0],float(a[4])); FR[id].append(dict(k='ter',a=0,b=C[a[1]],s=st,p=c+c[:1],close=[],n='o'+a[3]))
-    bg=[o for o in FR[id] if o.get('n')=='bg']; FR[id]=[dict(o,p=o['p']+o['p'][:1]) if o.get('n')=='bg' else o for o in bg]+[o for o in FR[id] if o.get('n')!='bg']
+    bg=[o for o in FR[id] if str(o.get('n')).startswith('bg')]; FR[id]=[dict(o,p=o['p']+o['p'][:1]) if str(o.get('n')).startswith('bg') else o for o in bg]+[o for o in FR[id] if not str(o.get('n')).startswith('bg')]
     for pid in dict.fromkeys(SC[id]['st']):
-        z=coast(pid)
-        if z is None and spec: z=box(-179,-80,179,84)
-        if z is None: continue
+        z=wide(pid)
         if pl: z=z.intersection(unary_union(pl).buffer(.06))
         if mi: z=z.difference(unary_union(mi))
         if box_: z=z.intersection(box_)
         AR[f'{id}/{pid}']=rings(z,pid)
 # 其余战役：控制区只裁海岸
-NAVAL='lepanto armada trafalgar midway pearl britain40 chibi'.split(); ZN={}
+XO={}
+for l in open(R+'fr/zones.txt'):
+    a=l.strip().split('|')
+    if len(a)==3 and a[1] in('on','off'): XO.setdefault(a[0],{})[a[1]]=a[2]
+NAVAL='lepanto armada trafalgar midway pearl britain40 kursk weser spain'.split(); ZN={}
 for id,s in SC.items():
-    if id in FR or id in('singapore','kursk'): continue
+    if id=='singapore' or id in NAVAL: continue
     c={}
     for x in s['cl']: c[x]=c.get(x,0)+1
     sd=SIDE.get(id,{}); m={}
     for x,n in sorted(c.items(),key=lambda q:-q[1]):
         if x in sd: m.setdefault(sd[x],x)
-    v=PAT[s['st'][0]]['v']; km=(v[2]-v[0])*111*math.cos(math.radians((v[1]+v[3])/2)); ZN[id]=dict(sd=sd,c=[m.get('A','#555'),m.get('B','#888')],**({'keep':1} if km>150 else {}),**({'sea':1} if id in NAVAL else {}))
+    v=PAT[s['st'][0]]['v']; km=(v[2]-v[0])*111*math.cos(math.radians((v[1]+v[3])/2)); ZN[id]=dict(sd=sd,c=[m.get('A','#555'),m.get('B','#888')],**XO.get(id,{}))
     if id not in NAVAL:
         for pid in dict.fromkeys(s['st']):
             z=coast(pid)
             if z is not None: AR.setdefault('c/'+PAT[pid].get('src',pid),rings(z,pid))
-# 库尔斯克：原有整条战线上换掉几段
-KP=json.loads(subprocess.check_output(['node','-e',"console.log(JSON.stringify(require('./bld/dump.js').SCENES.kursk.front.p))"],cwd=R))
-def sub(p,a,b,new): i=p.index(a); j=p.index(b); return p[:i]+new+p[j+1:]
-N1=[[36.75,52.62],[36.6,52.42],[36.45,52.33],[36.25,52.3],[36.0,52.28],[35.8,52.34],[35.6,52.42]]
-S1=[[35.6,50.84],[35.9,50.9],[36.1,50.97],[36.35,50.97],[36.5,50.88],[36.6,50.72],[36.9,50.62],[36.95,50.45],[36.9,49.95]]; S2=[[35.6,50.84],[35.85,50.95],[36.1,51.03],[36.35,51.06],[36.62,51.04],[36.7,50.92],[36.8,50.8],[37.0,50.78],[37.05,50.6],[36.95,50.4],[36.9,49.95]]
-O3=[[35.1,53.78],[35.42,53.72],[35.55,53.5],[35.8,53.44],[35.95,53.58],[36.3,53.6],[36.6,53.42],[36.72,53.28],[37,53.15]]
-kn=lambda p,n,o:sub(p,[36.75,52.62],[35.6,52.42],n) if n else p
-ks=lambda p,q:sub(p,[35.6,50.84],[36.9,49.95],q)
-KQ=[KP,ks(kn(KP,N1,0),S1),ks(kn(KP,N1,0),S2),sub(ks(KP,S2),[35.1,53.78],[37,53.15],O3)]
 XZ={}; CQ={}
 for l in open(R+'fr/zones.txt'):
-    if l.startswith('//') or not l.strip(): continue
+    if l.startswith('//') or not l.strip() or l.count('|')<3: continue
     a=[x.strip() for x in l.split('|')]
     if a[1]=='c': CQ.setdefault(a[0],[]).append(dict(c=a[2],s=[int(c) for c in a[3]],p=pts(a[4]),close=pts(a[5])))
     else: XZ.setdefault(a[0],[]).append(dict(sd=a[1],s=[int(c) for c in a[2]],r=float(a[3]),p=pts(a[4])))
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
-open(R+'app/data/zones.js','w').write('// 战线、占领区与控制区：由 content/fronts.txt 和各图的海岸生成\nwindow.ZONE='+J(ZN)+';\nwindow.CLIPS='+J(AR)+';\nfor(const [k,v] of Object.entries('+J(FACE)+'))for(const [i,f] of v)window.SCENES[k].o[i].f=f;\nfor(const [k,v] of Object.entries('+J(FR)+')){const s=window.SCENES[k],d=('+J(DROP)+')[k]||[];if(d[0]==="line")s.o=s.o.filter(o=>o.k!=="line"||o.v);s.o.unshift(...v);s.tf=1}\nwindow.SCENES.kursk.front.q='+J(KQ)+';\nfor(const [k,v] of Object.entries('+J(XZ)+'))window.SCENES[k].z=v;\nfor(const [k,v] of Object.entries('+J(CQ)+'))window.SCENES[k].cq=v;\n')
+open(R+'app/data/zones.js','w').write('// 战线、占领区与控制区：由 content/fronts.txt 和各图的海岸生成\nwindow.ZONE='+J(ZN)+';\nwindow.CLIPS='+J(AR)+';\nfor(const [k,v] of Object.entries('+J(FACE)+'))for(const [i,f] of v)window.SCENES[k].o[i].f=f;\nfor(const [k,v] of Object.entries('+J(FR)+')){const s=window.SCENES[k],d=('+J(DROP)+')[k]||[];if(d[0]==="line")s.o=s.o.filter(o=>o.k!=="line"||o.v);s.o.unshift(...v);s.tf=1}\ndelete window.SCENES.kursk.front;\nfor(const [k,v] of Object.entries('+J(XZ)+'))window.SCENES[k].z=v;\nfor(const [k,v] of Object.entries('+J(CQ)+'))window.SCENES[k].cq=v;\n')
 print(len(ZN),len(FR),len(AR),os.path.getsize(R+'app/data/zones.js')//1024,'KB',sum(len(r) for v in AR.values() for r in v)); print({k:sum(map(len,v)) for k,v in AR.items() if sum(map(len,v))>900})

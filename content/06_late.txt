@@ -65,12 +65,12 @@ It wasn’t really a big battle. The Order’s own chronicle counts twenty knigh
 @eb The Grand Master sent the King of Poland two swords, in case it was a lack of swords that was keeping him from fighting. The King kept them.
 @key Kingdom of Poland|1409
 @note 阵形为示意，据多数史家的复原。/Formations are schematic, after the usual reconstruction.
-@st 两把剑/Two swords|7月15日上午/15 July, morning|1410.538|1410年7月15日/15 July 1410
+@st 两军对阵/The armies draw up|7月15日上午/15 July, morning|1410.538|1410年7月15日/15 July 1410
 @st 立陶宛人“败退”/The Lithuanian flight|7月15日中午/15 July, midday|1410.5385|1410年7月15日/15 July 1410
 @st 团长之死/The Grand Master falls|7月15日傍晚/15 July, evening|1410.539|1410年7月15日/15 July 1410
 @col P=#b3202a L=#7a7f35 T=#2b2f33
 b|T|0|t1|20.085,53.4905|70,10|-38|条顿骑士团/Teutonic Order|e cav d=-34,-20 k=f:teu
-b|T|0|tr|20.055,53.501|40,9|-38|团长的十六面旗/The Grand Master’s 16 banners|e cav d=-24,-16
+b|T|0|tr|20.055,53.501|40,9|-38|大团长预备队，16 旗/Grand Master’s reserve, 16 banners|e cav d=-24,-16
 b|P|0|p1|20.12,53.468|46,11|-38|波兰军/Poles|s cav d=20,20 k=f:polk
 b|L|0|l1|20.152,53.4875|42,10|-38|立陶宛军/Lithuanians|s cav d=26,6 k=f:lit
 b|T|1|t1|20.098,53.476|46,10|-38|
@@ -82,7 +82,7 @@ w|L|5|1|20.155,53.489 20.18,53.49 20.21,53.487|
 b|T|2|t1|20.099,53.4765|40,10|-38|
 b|T|2|tr|20.11,53.489|36,10|10|团长冲锋/The Grand Master charges|m cav d=-10,-24 k=f:teu
 b|P|2|p1|20.115,53.471|56,12|-38|波兰军/Poles|s cav d=26,22 k=f:polk
-b|L|2|l1|20.142,53.4925|36,10|48|立陶宛人回来了/The Lithuanians come back|s cav d=18,-6 k=f:lit
+b|L|2|l1|20.142,53.4925|36,10|48|立陶宛军重返战场/Lithuanians return|s cav d=18,-6 k=f:lit
 w|T|5|2|20.075,53.505 20.095,53.5 20.11,53.492|
 w|L|5|2|20.175,53.499 20.158,53.4965 20.145,53.494|
 w|P|4.5|2|20.095,53.462 20.082,53.47 20.086,53.482|
@@ -151,10 +151,10 @@ In 1914 the Germans beat a Russian army not far away. The fighting was really so
 @zb 英格兰国王说法国王位该归他。这场官司打了一百一十六年，换了十个国王，最后英格兰人只剩下加来。
 @eb The King of England said that he ought to be King of France as well. It took 116 years and ten kings to settle it, and at the end England had Calais.
 @key Kingdom of France|1336
-@st 克雷西的长弓/Longbows at Crécy|1337–1347年/1337–1347|1346.65|1346年8月26日/26 August 1346|france1415
-@st 国王被俘/A king captured|1355–1360年/1355–1360|1356.72|1356年9月19日/19 September 1356|france1415
-@st 英王坐进巴黎/An English king in Paris|1415–1429年/1415–1429|1420.4|1420年5月/May 1420|france1415
-@st 大炮收场/Cannon end it|1429–1453年/1429–1453|1453.54|1453年7月17日/17 July 1453|france1415
+@st 克雷西之战/Crécy|1337–1347年/1337–1347|1346.65|1346年8月26日/26 August 1346|france1415
+@st 普瓦捷与国王被俘/Poitiers, and a king captured|1355–1360年/1355–1360|1356.72|1356年9月19日/19 September 1356|france1415
+@st 英军进巴黎/The English in Paris|1415–1429年/1415–1429|1420.4|1420年5月/May 1420|france1415
+@st 法国收复失地/France recovers|1429–1453年/1429–1453|1453.54|1453年7月17日/17 July 1453|france1415
 @col E=#b3262e F=#2b4f9e B=#7a4f86
 w|E|6|0|-1.3,49.65 -0.35,49.2 1.2,48.95 2.0,49.4 1.85,50.2|爱德华三世/Edward III|m d=0,-20 i=longbow,26,.4,0,40,n
 w|F|5.5|0|2.35,48.9 2.2,49.5 1.98,50.15|腓力六世/Philip VI|s d=12,0 i=knight15,58,.5,56,10,f
@@ -288,12 +288,12 @@ It returned every ten years or so for more than three centuries. In Ireland a fr
 === agincourt
 @key Kingdom of England|1414
 @note 阵形据现代考证，两侧树林按当时记载示意。/Formations after modern research; the woods on either side are sketched from contemporary accounts.
-@st 走不动的英军/An army that wanted to go home|10月8–24日/8–24 Oct|1415.81|1415年10月24日/24 October 1415|agin3
+@st 英军北撤/The English march north|10月8–24日/8–24 Oct|1415.81|1415年10月24日/24 October 1415|agin3
 @st 泥地冲锋/Across the mud|10月25日上午/25 Oct, morning|1415.815|1415年10月25日/25 October 1415|agincourt2
-@st 挤死人的胜仗/Crushed|10月25日中午/25 Oct, midday|1415.8155|1415年10月25日/25 October 1415|agincourt2
+@st 法军溃败/The French collapse|10月25日中午/25 Oct, midday|1415.8155|1415年10月25日/25 October 1415|agincourt2
 @col E=#b3262e F=#2b4f9e K=#4b6b3f
-w|E|6|0|0.1,49.52 1.0,49.95 1.75,50.1 2.4,49.95 2.9,49.85 2.75,50.15 2.4,50.4 2.16,50.46|亨利五世，17 天走 400 公里/Henry V, 400 km in 17 days|e d=-10,10 i=longbow,26,.35,0,-40,n
-w|E|3.5|0|2.12,50.5 2.0,50.7 1.88,50.92|想去加来/Meaning to get to Calais|e d=-12,-8 dash
+w|E|6|0|0.1,49.52 1.0,49.95 1.75,50.1 2.4,49.95 2.9,49.85 2.75,50.15 2.4,50.4 2.16,50.46|亨利五世，17 天行军 400 公里/Henry V, 400 km in 17 days|e d=-10,10 i=longbow,26,.35,0,-40,n
+w|E|3.5|0|2.12,50.5 2.0,50.7 1.88,50.92|原定去加来/Intended route to Calais|e d=-12,-8 dash
 w|F|6|0|1.1,49.42 2.0,49.75 2.7,50.0 2.5,50.35 2.2,50.5|法军拦路/The French get in front|s d=8,20 i=knight15,58,.4,40,30,n
 x|0|2.14,50.47|阿金库尔/Agincourt
 a|K|12|2.107,50.469 2.121,50.4685 2.126,50.461 2.124,50.452 2.112,50.449
@@ -309,11 +309,11 @@ w|F|4|1|2.129,50.463 2.1275,50.4605 2.128,50.4578|骑兵/Cavalry|e d=-14,-6
 i|longbow|28|1|2.121,50.4515|
 i|knight15|60|1|2.156,50.4745|f
 b|E|2|e1|2.137,50.4537|58,9|0|
-b|E|2|e2|2.1305,50.4575|20,10|75|弓箭手拿起斧头/Archers with axes and mallets|e d=-14,0
+b|E|2|e2|2.1305,50.4575|20,10|75|弓箭手近战/Archers join the melee|e d=-14,0
 b|E|2|e3|2.1435,50.4575|20,10|105|
-b|F|2|f1|2.137,50.4565|46,20|0|挤成一堆/Jammed together|s d=34,-14
+b|F|2|f1|2.137,50.4565|46,20|0|法军前队拥挤/French van, packed together|s d=34,-14
 b|F|2|f2|2.137,50.4605|60,14|0|
-b|F|2|f3|2.137,50.474|80,10|0|不肯再上/Not going in|m cav d=0,-22
+b|F|2|f3|2.137,50.474|80,10|0|第三线未投入/Third line, not committed|m cav d=0,-22
 w|F|4.5|2|2.137,50.4642 2.137,50.463 2.137,50.4615|
 i|manarms|32|2|2.122,50.4535|
 p|阿金库尔/Agincourt|12|2.1417,50.4636|s d=70,10 nd
@@ -379,10 +379,10 @@ Five years later he married the French king’s daughter.
 
 === orleans
 @key Kingdom of France|1428
-@st 见太子/Meeting the Dauphin|1429年2–4月/Feb–Apr 1429|1429.2|1429年3月/March 1429|orleans3
+@st 希农觐见太子/Meeting the Dauphin|1429年2–4月/Feb–Apr 1429|1429.2|1429年3月/March 1429|orleans3
 @st 图雷勒要塞/Les Tourelles|5月4–8日/4–8 May|1429.35|1429年5月7日/7 May 1429|orleans2
 @st 去兰斯加冕/To Reims|1429年7月17日/17 July 1429|1429.54|1429年7月17日/17 July 1429|orleans3
-@st 鲁昂/Rouen|1430–1431年/1430–1431|1431.41|1431年5月30日/30 May 1431|orleans3
+@st 鲁昂受审/The trial at Rouen|1430–1431年/1430–1431|1431.41|1431年5月30日/30 May 1431|orleans3
 @col F=#2b4f9e E=#b3262e B=#7a4f86
 w|F|5|0|5.65,48.3 4.0,47.7 2.0,47.2 0.35,47.15|贞德去希农/Joan rides to Chinon|m d=0,24 i=knight15,54,.5,0,-32,f
 w|F|5|0|0.7,47.38 1.3,47.6 1.8,47.82|运粮军/The relief convoy|m d=0,-20
@@ -485,8 +485,8 @@ Twenty-five years later Charles had Rouen back, and didn’t care to have been c
 === bosworth
 @key Kingdom of England|1484
 @note 战场按 2009 年考古发现定位。/The site follows the finds of 2009.
-@st 谁的那一边/Whose side are you on?|8月22日早晨/22 Aug, morning|1485.64|1485年8月22日/22 August 1485|bosworth2
-@st 一匹马的冲锋/The charge|8月22日上午/22 Aug, late morning|1485.6405|1485年8月22日/22 August 1485|bosworth2
+@st 两军对峙/The armies face each other|8月22日早晨/22 Aug, morning|1485.64|1485年8月22日/22 August 1485|bosworth2
+@st 理查冲锋/Richard’s charge|8月22日上午/22 Aug, late morning|1485.6405|1485年8月22日/22 August 1485|bosworth2
 @col Y=#8f2a3a T=#2f7a4c S=#7a5a2f
 b|Y|0|y1|-1.402,52.5925|50,11|60|诺福克公爵/Duke of Norfolk|m d=0,-32
 b|Y|0|y2|-1.392,52.5965|34,11|60|理查三世/Richard III|s d=24,-10
@@ -499,7 +499,7 @@ i|manarms|32|0|-1.443,52.5895|
 i|gun_siege|56|0|-1.394,52.5865|f
 b|Y|1|y1|-1.408,52.591|44,10|60|
 b|T|1|t1|-1.415,52.589|44,11|60|
-b|Y|1|y3|-1.383,52.6|40,11|60|一动不动/Never moved|s d=20,4
+b|Y|1|y3|-1.383,52.6|40,11|60|诺森伯兰伯爵，未参战/Northumberland, not engaged|s d=20,4
 b|T|1|t2|-1.429,52.5815|14,9|60|亨利·都铎/Henry Tudor|e d=-14,-12
 b|S|1|s1|-1.421,52.578|36,11|-40|威廉·斯坦利出手/Sir William Stanley moves|m d=10,28
 w|Y|6|1|-1.394,52.5965 -1.404,52.5985 -1.421,52.593 -1.426,52.584|理查亲自冲锋/Richard charges|m d=10,-22 i=knight15,62,.35,-10,-40,f

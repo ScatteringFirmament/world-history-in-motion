@@ -4,20 +4,20 @@
 @eb Attila had got as far as Gaul. The Roman who came to stop him had grown up among the Huns as a hostage, and used to go riding with them.
 @key Western Roman Empire|450
 @note 战场在沙隆与特鲁瓦之间，确切位置不明，这里是示意。|Somewhere between Châlons and Troyes. The exact place isn’t known, and the map is a sketch.
-@st 抢山头/A race for the ridge|下午三点/Three in the afternoon|451.47|451年6月/June 451
-@st 国王掉下了马/The king falls|傍晚/Evening|451.471|451年6月/June 451
+@st 争夺山脊/The race for the ridge|下午三点/Three in the afternoon|451.47|451年6月/June 451
+@st 西哥特王战死/The Visigothic king falls|傍晚/Evening|451.471|451年6月/June 451
 @col H=#7a4a2a R=#a5342a V=#3f6b4c
 b|R|01|r1|4.02,48.62|46,14|-60|埃提乌斯，罗马人和法兰克人/Aetius, Romans and Franks|e d=-16,-8 k=f:lab
-b|R|01|al|4.08,48.52|40,12|-60|阿兰人（放在中间看着）/Alans, in the middle, where they can be watched|e d=-14,0
+b|R|01|al|4.08,48.52|40,12|-60|阿兰人，居中/Alans, in the centre|e d=-14,0
 b|V|01|vg|4.13,48.42|46,14|-60|西奥多里克，西哥特人/Theodoric, Visigoths|e d=-16,10 k=f:fvis
 b|H|01|h0|4.33,48.72|40,12|-60|格皮德人等/Gepids and others|s d=16,-6
 b|H|01|h1|4.4,48.61|50,14|-60|阿提拉，匈人/Attila, Huns|s d=18,0 k=f:fhun
 b|H|01|h2|4.46,48.5|44,12|-60|东哥特人/Ostrogoths|s d=16,6
-w|R|6|0|4.06,48.64 4.13,48.63 4.2,48.6|罗马人先到山顶/The Romans get there first|m d=-10,-24 i=rom_cav,50,.3,-4,-46,f
+w|R|6|0|4.06,48.64 4.13,48.63 4.2,48.6|罗马人先占山顶/Romans reach the crest first|m d=-10,-24 i=rom_cav,50,.3,-4,-46,f
 w|H|6|0|4.36,48.6 4.3,48.58 4.23,48.56||
 i|horse_arch|56|0|4.4,48.66|
-w|V|7|1|4.17,48.42 4.27,48.46 4.35,48.53|托里斯蒙德冲下来/Thorismund charges|m d=26,28 k=f:fvis i=rom_cav,52,.4,30,20,f
-w|H|6|1|4.34,48.6 4.24,48.55 4.14,48.52|匈人打穿中间/The Huns go through the middle|m d=0,-26 k=f:fhun i=horse_arch,54,.5,0,-46,n
+w|V|7|1|4.17,48.42 4.27,48.46 4.35,48.53|托里斯蒙德反击/Thorismund’s counter-attack|m d=26,28 k=f:fvis i=rom_cav,52,.4,30,20,f
+w|H|6|1|4.34,48.6 4.24,48.55 4.14,48.52|匈人突破中央/Huns break the centre|m d=0,-26 k=f:fhun i=horse_arch,54,.5,0,-46,n
 w|H|5|1|4.38,48.63 4.45,48.7 4.52,48.78|退回车阵/Back to the wagons|s d=14,-4 dash
 x|1|4.2,48.5|卡塔隆平原/Catalaunian Plains
 p|沙隆/Châlons|*|4.37,48.96|s
@@ -152,22 +152,22 @@ Twenty-one years later there was an earthquake and it fell in. A nephew of one o
 @zb 打了六天，最后一天，东罗马军队的背后是一道峡谷。从那以后叙利亚就不归罗马了。
 @eb It lasted for six days, and on the last of them the Eastern Roman army had a ravine behind it. After that Syria was never Roman again.
 @key Rashidun Caliphate|635
-@st 六天/Six days|8月15–19日/15–19 August|636.625|636年8月/August 636
-@st 峡谷/The ravine|8月20日/20 August|636.637|636年8月20日/20 August 636
+@st 六日对峙/Six days of fighting|8月15–19日/15–19 August|636.625|636年8月/August 636
+@st 退路被断/Driven into the ravine|8月20日/20 August|636.637|636年8月20日/20 August 636
 @col A=#2f6b4f B=#7b2f5e
 b|B|01|b1|35.85,32.9|50,12|70|东罗马左翼/Roman left|e d=-16,-8 k=f:lab
 b|B|01|b2|35.87,32.79|60,12|80|瓦汉中军/Vahan, centre|e d=-16,0
 b|A|0|a1|36.05,32.92|40,11|70|阿姆尔/Amr|s d=16,-6
 b|A|0|a2|36.06,32.8|52,11|80|哈立德与艾布·欧拜达/Khalid and Abu Ubayda|s d=16,0 k=f:blk
 b|A|0|a3|36.05,32.7|40,11|95|耶齐德/Yazid|s d=16,8
-w|B|6|0|35.89,32.88 35.95,32.89 36.02,32.9|天天来冲/They attack every day|m d=0,-24 i=rom_cav,52,.4,-16,-48,f
+w|B|6|0|35.89,32.88 35.95,32.89 36.02,32.9|东罗马军连日进攻/Daily Roman attacks|m d=0,-24 i=rom_cav,52,.4,-16,-48,f
 w|B|6|0|35.9,32.77 35.96,32.77 36.02,32.78||
 i|uma_inf|34|0|36.13,32.86|
-w|A|7|1|36.08,32.98 35.97,33.02 35.84,32.98|哈立德的骑兵绕到北边/Khalid’s cavalry round the north|m d=10,-24 k=f:blk i=mamluk,54,.4,0,-52,n
-w|A|6|1|35.8,33.0 35.77,32.92 35.76,32.83|堵住桥/The bridge is closed|e d=-12,-8
+w|A|7|1|36.08,32.98 35.97,33.02 35.84,32.98|哈立德骑兵迂回北翼/Khalid’s cavalry turn the north flank|m d=10,-24 k=f:blk i=mamluk,54,.4,0,-52,n
+w|A|6|1|35.8,33.0 35.77,32.92 35.76,32.83|封锁桥梁/The bridge is seized|e d=-12,-8
 w|A|6|1|36.03,32.85 35.96,32.83 35.9,32.82||
-w|A|6|1|36.03,32.72 35.96,32.72 35.9,32.73|阿拉伯军全线推过来/The whole line comes forward|s d=14,8 k=f:blk i=uma_inf,32,.5,0,32,n
-w|B|5|1|35.84,32.8 35.79,32.76 35.76,32.71|往峡谷边退/Towards the edge|m d=-6,28 k=f:lab dash
+w|A|6|1|36.03,32.72 35.96,32.72 35.9,32.73|阿拉伯军全线推进/General Arab advance|s d=14,8 k=f:blk i=uma_inf,32,.5,0,32,n
+w|B|5|1|35.84,32.8 35.79,32.76 35.76,32.71|退向峡谷/Driven towards the ravine|m d=-6,28 k=f:lab dash
 x|1|35.79,32.79|鲁卡德峡谷/Wadi Ruqqad
 p|戈兰/Golan|*|35.77,33.02|s nd
 g|雅尔穆克河/Yarmouk|16|*|35.86,32.66|r=-8 dk
@@ -245,15 +245,15 @@ At about this time a very old document turned up in the papal archives. It said 
 @zb 查理曼的后卫在山口被巴斯克人抢了。死的人里有一位叫罗兰，史书上只有一行，三百年以后变成了四千行诗。
 @eb In a mountain pass some Basques fell on Charlemagne’s rearguard and took the baggage. One of the dead was called Roland. He gets one line in the chronicle. Three hundred years later it had turned into a poem of four thousand.
 @key Kingdom of the Franks|777
-@st 白跑一趟/A wasted journey|778年春夏/Spring and summer 778|778.55|778年7月/July 778
-@st 山口/The pass|8月15日傍晚/15 August, evening|778.62|778年8月15日/15 August 778
+@st 远征萨拉戈萨/The march on Zaragoza|778年春夏/Spring and summer 778|778.55|778年7月/July 778
+@st 山口伏击/Ambush in the pass|8月15日傍晚/15 August, evening|778.62|778年8月15日/15 August 778
 @col F=#3f569b B=#7a4a2a
-w|F|7|0|-1.62,42.72 -1.6,42.78 -1.6,42.83|从萨拉戈萨退回来/Back from Zaragoza|s d=14,2 k=f:kar i=frk_cav,54,.4,54,6,f
+w|F|7|0|-1.62,42.72 -1.6,42.78 -1.6,42.83|从萨拉戈萨撤回/Withdrawal from Zaragoza|s d=14,2 k=f:kar i=frk_cav,54,.4,54,6,f
 x|0|-1.645,42.815|潘普洛纳/Pamplona
-w|F|7|0|-1.58,42.86 -1.45,42.92 -1.35,42.98|往北过山/North over the mountains|m d=30,14
-w|F|6|1|-1.33,43.0 -1.3,43.07 -1.25,43.15|查理曼的主力已经过去了/Charlemagne and the main army are already across|s d=16,-2 k=f:kar i=frk_cav,54,.7,60,-6,f
+w|F|7|0|-1.58,42.86 -1.45,42.92 -1.35,42.98|北越比利牛斯山/North over the Pyrenees|m d=30,14
+w|F|6|1|-1.33,43.0 -1.3,43.07 -1.25,43.15|查理曼主力，已过山口/Charlemagne’s main body, already across|s d=16,-2 k=f:kar i=frk_cav,54,.7,60,-6,f
 b|F|1|rg|-1.345,42.985|26,10|60|后卫和辎重/Rearguard and baggage|s d=16,12
-w|B|6|1|-1.46,43.05 -1.41,43.03 -1.36,43.0|巴斯克人从树林里冲下来/Basques come down out of the woods|e d=-12,-10
+w|B|6|1|-1.46,43.05 -1.41,43.03 -1.36,43.0|巴斯克人伏击/Basque ambush|e d=-12,-10
 w|B|6|1|-1.24,42.97 -1.28,42.98 -1.325,42.985||
 i|gaul|34|1|-1.45,42.99|f
 x|1|-1.33,43.015|龙塞斯瓦耶斯/Roncevaux
@@ -301,15 +301,15 @@ Charlemagne fought more than fifty campaigns. He never had a worse day than that
 @zb 英格兰只剩一个国王，这个国王只剩一片沼泽。传说他在那儿替人看饼，看糊了。
 @eb England was down to one king, and the king was down to one marsh. There he is supposed to have been asked to mind some cakes, and to have let them burn.
 @key Kingdom of Wessex|877
-@st 沼泽/The marsh|878年1–4月/January–April 878|878.1|878年3月/March 878
-@st 埃丁顿/Edington|5月/May|878.36|878年5月/May 878
+@st 退守沼泽/Refuge in the marshes|878年1–4月/January–April 878|878.1|878年3月/March 878
+@st 埃丁顿之战/Battle of Edington|5月/May|878.36|878年5月/May 878
 @col S=#a5342a D=#33404f
-w|D|7|0|-1.9,51.72 -2.02,51.62 -2.1,51.5|古思伦冬天偷袭/Guthrum comes in midwinter|s d=12,-6 k=f:rav i=vik,34,.3,40,0,n
+w|D|7|0|-1.9,51.72 -2.02,51.62 -2.1,51.5|古思伦冬季突袭/Guthrum’s winter raid|s d=12,-6 k=f:rav i=vik,34,.3,40,0,n
 x|0|-2.12,51.46|奇彭纳姆/Chippenham
-w|S|5|0|-2.17,51.42 -2.45,51.25 -2.85,51.08|阿尔弗雷德带几个人跑了/Alfred gets away with a few men|m d=20,26 dash
+w|S|5|0|-2.17,51.42 -2.45,51.25 -2.85,51.08|阿尔弗雷德退入沼泽/Alfred withdraws to the marshes|m d=20,26 dash
 i|sax|32|0|-2.95,51.14|f
 w|S|6|1|-2.88,51.06 -2.6,51.08 -2.38,51.12|阿尔弗雷德出沼泽/Alfred comes out|e d=-10,14 i=sax,32,.5,0,34,f
-w|S|5|1|-1.75,51.0 -2.0,51.06 -2.25,51.12|汉普郡来的人/The men of Hampshire|s d=12,6
+w|S|5|1|-1.75,51.0 -2.0,51.06 -2.25,51.12|汉普郡民兵/Men of Hampshire|s d=12,6
 w|S|7|1|-2.32,51.15 -2.25,51.22 -2.17,51.27|三个郡的民兵/The levies of three shires|e d=-14,-6 k=b:威:#a5342a:#f3e6c4
 w|D|6|1|-2.12,51.43 -2.13,51.37 -2.14,51.31|古思伦/Guthrum|s d=14,-6 k=f:rav i=vik,32,.2,44,-4,n
 x|1|-2.145,51.28|埃丁顿/Edington
@@ -365,20 +365,20 @@ His grandson made England into one country. He is the only English king who is c
 @zb 匈牙利的马队在欧洲抢了六十年。在莱希河边，他们绕到德国人背后，先抢了行李，然后就下马去翻箱子了。
 @eb Hungarian horsemen had been raiding Europe for sixty years. On the river Lech they got round behind the Germans and into the baggage. Then they dismounted to see what was in it.
 @key East Franks|954
-@st 奥格斯堡/Augsburg|8月8–9日/8–9 August|955.605|955年8月9日/9 August 955
-@st 莱希河边/By the Lech|8月10日/10 August|955.61|955年8月10日/10 August 955|lechfeld2
+@st 围攻奥格斯堡/The siege of Augsburg|8月8–9日/8–9 August|955.605|955年8月9日/9 August 955
+@st 莱希河决战/Battle on the Lech|8月10日/10 August|955.61|955年8月10日/10 August 955|lechfeld2
 @col D=#33404f H=#8c2f39
-b|H|0|h1|10.93,48.33|56,20|20|匈牙利人围城/Hungarians round the city|s d=26,0 i=horse_arch,58,0,0,0,n
+b|H|0|h1|10.93,48.33|56,20|20|匈牙利军围城/Hungarians besiege the city|s d=26,0 i=horse_arch,58,0,0,0,n
 x|0|10.9,48.37|奥格斯堡/Augsburg
 w|H|6|0|11.12,48.2 11.02,48.24 10.95,48.29|布尔丘、莱尔/Bulcsú and Lél|s d=12,8 k=f:hux i=horse_arch,54,.5,0,34,n
-w|D|7|0|10.58,48.46 10.68,48.42 10.77,48.39|奥托带八个军团赶来/Otto comes with eight legions|m d=0,-26 k=f:rfs i=knight,56,.5,0,-46,f
+w|D|7|0|10.58,48.46 10.68,48.42 10.77,48.39|奥托，八个军团/Otto, eight legions|m d=0,-26 k=f:rfs i=knight,56,.5,0,-46,f
 i|manarms|34|0|10.86,48.4|
 b|D|1|d1|10.83,48.31|60,14|-60|奥托，巴伐利亚、法兰克尼亚、萨克森/Otto: Bavarians, Franconians, Saxons|e d=-20,-6 k=f:rfs
-b|D|1|d2|10.795,48.35|30,12|-60|波希米亚人和行李/Bohemians and the baggage|e d=-16,-8
-w|H|6|1|10.94,48.28 10.88,48.23 10.79,48.25 10.77,48.32|绕过来抢行李/Round behind, into the baggage|m d=-20,30 k=f:hux i=horse_arch,54,.55,-60,4,f
-w|D|5|1|10.82,48.33 10.8,48.33 10.785,48.335|红发康拉德救回来/Conrad the Red gets it back|m d=10,-46
-w|D|8|1|10.845,48.3 10.88,48.29 10.92,48.285|重骑兵正面冲/The heavy cavalry goes straight in|m d=20,-30 i=knight,58,.6,0,34,f
-w|H|5|1|10.94,48.29 10.98,48.28 11.02,48.29|过河逃跑/Away over the river|s d=12,-4 k=f:hux dash
+b|D|1|d2|10.795,48.35|30,12|-60|波希米亚军与辎重/Bohemians and the baggage|e d=-16,-8
+w|H|6|1|10.94,48.28 10.88,48.23 10.79,48.25 10.77,48.32|匈牙利骑兵迂回劫掠辎重/Hungarian riders raid the baggage|m d=-20,30 k=f:hux i=horse_arch,54,.55,-60,4,f
+w|D|5|1|10.82,48.33 10.8,48.33 10.785,48.335|红发康拉德夺回辎重/Conrad the Red recovers it|m d=10,-46
+w|D|8|1|10.845,48.3 10.88,48.29 10.92,48.285|重骑兵正面冲锋/Heavy cavalry charge|m d=20,-30 i=knight,58,.6,0,34,f
+w|H|5|1|10.94,48.29 10.98,48.28 11.02,48.29|匈牙利军渡河溃退/Hungarians flee over the river|s d=12,-4 k=f:hux dash
 p|奥格斯堡/Augsburg|1|10.9,48.37|s
 g|莱希河/Lech|16|01|10.905,48.24|r=80 dk
 c|otto1|D|rfs|*|10.6,48.28|奥托一世/Otto I|东法兰克王/King of East Francia
@@ -461,18 +461,18 @@ On 7 December 1965 Pope Paul VI and the Patriarch Athenagoras announced at the s
 @zb 东罗马皇帝当了俘虏。苏丹问他，要是你抓住我，会怎么办？他说，杀了吧，或者拉去游街。苏丹说，我的办法更狠，我放你回家。
 @eb The Eastern Roman Emperor was a prisoner. What would he have done, asked the Sultan, if it had been the other way round? Killed him, he supposed, or shown him in the streets. “My punishment is far heavier,” said the Sultan. “I set you free.”
 @key Byzantine Empire|1070
-@st 追一片空地/Chasing nobody|8月26日白天/26 August, daytime|1071.65|1071年8月26日/26 August 1071
-@st 回头/The turn|傍晚/Evening|1071.651|1071年8月26日傍晚/26 August 1071, evening
+@st 东罗马军追击/The pursuit|8月26日白天/26 August, daytime|1071.65|1071年8月26日/26 August 1071
+@st 撤退与合围/The retreat and the trap|傍晚/Evening|1071.651|1071年8月26日傍晚/26 August 1071, evening
 @col B=#7b2f5e S=#2f6b4f
 b|B|0|b1|42.52,39.08|70,14|0|皇帝罗曼努斯/The Emperor Romanos|e d=-40,-10 k=f:lab
-b|B|0|b2|42.52,39.12|50,12|0|杜卡斯的后队/Doukas, with the reserve|e d=-30,-10
-w|B|7|0|42.52,39.06 42.53,38.98 42.54,38.88|一直往前追/On and on|s d=14,-4 k=f:lab i=rom_cav,56,.5,50,0,f
-w|S|5|0|42.38,38.98 42.35,38.9 42.38,38.82|往后让，一边退一边射/Falling back, and shooting|e d=-12,0 k=f:fsel i=horse_arch,54,.4,-60,24,n
+b|B|0|b2|42.52,39.12|50,12|0|杜卡斯后卫/Doukas’s rearguard|e d=-30,-10
+w|B|7|0|42.52,39.06 42.53,38.98 42.54,38.88|东罗马军追击/Roman pursuit|s d=14,-4 k=f:lab i=rom_cav,56,.5,50,0,f
+w|S|5|0|42.38,38.98 42.35,38.9 42.38,38.82|塞尔柱骑兵佯退/Seljuk horse archers give ground|e d=-12,0 k=f:fsel i=horse_arch,54,.4,-60,24,n
 w|S|5|0|42.7,38.98 42.73,38.9 42.7,38.82||
 i|horse_arch|56|0|42.78,38.9|f
 b|B|1|b1|42.53,38.92|60,14|0|皇帝被围/The Emperor, surrounded|m d=0,-26 k=f:lab
-w|B|6|1|42.52,39.02 42.51,39.1 42.52,39.2|杜卡斯带后队走了/Doukas takes the reserve and goes|s d=14,-6 dash
-w|S|6|1|42.32,38.86 42.36,38.95 42.47,38.96|两边合拢/Both horns close|e d=-12,8 k=f:fsel i=horse_arch,54,.4,-40,-30,f
+w|B|6|1|42.52,39.02 42.51,39.1 42.52,39.2|杜卡斯率后卫撤离/Doukas leaves with the rearguard|s d=14,-6 dash
+w|S|6|1|42.32,38.86 42.36,38.95 42.47,38.96|两翼合围/The wings close|e d=-12,8 k=f:fsel i=horse_arch,54,.4,-40,-30,f
 w|S|6|1|42.76,38.86 42.72,38.95 42.6,38.96||
 w|S|7|1|42.54,38.76 42.535,38.81 42.53,38.87|阿尔普·阿尔斯兰/Alp Arslan|s d=14,8 k=f:fsel
 x|1|42.53,38.955|
@@ -572,11 +572,11 @@ It dragged on for another thirty-eight years. In 1122 they settled it, and each 
 @zb 星期天不该打仗，可是对面追上来了。法国国王给钩子钩下了马，差点没命。那天以后，法国才像个国家。
 @eb You weren’t supposed to fight on a Sunday, but they had caught up with him. The King of France was pulled off his horse with a hook and very nearly killed. By the end of the day France was a country.
 @key Kingdom of France|1213
-@st 过桥/At the bridge|中午/Noon|1214.57|1214年7月27日/27 July 1214
-@st 三场架/Three fights at once|下午/Afternoon|1214.571|1214年7月27日下午/27 July 1214, afternoon
+@st 布汶桥/The bridge|中午/Noon|1214.57|1214年7月27日/27 July 1214
+@st 三路交战/Three fights at once|下午/Afternoon|1214.571|1214年7月27日下午/27 July 1214, afternoon
 @col F=#2b4fa0 O=#8a6a1f E=#a83a2c
-w|F|7|0|3.32,50.6 3.26,50.59 3.2,50.585|腓力往西撤，正在过桥/Philip, going west, is crossing the bridge|m d=0,-26 k=f:fra0 i=knight,54,.3,0,-50,n
-w|O|7|0|3.4,50.54 3.33,50.55 3.27,50.565|奥托追上来/Otto catches up|m d=20,30 k=f:hre1 i=knight,54,.4,0,40,n
+w|F|7|0|3.32,50.6 3.26,50.59 3.2,50.585|腓力军西撤过桥/Philip withdraws west over the bridge|m d=0,-26 k=f:fra0 i=knight,54,.3,0,-50,n
+w|O|7|0|3.4,50.54 3.33,50.55 3.27,50.565|奥托追击/Otto in pursuit|m d=20,30 k=f:hre1 i=knight,54,.4,0,40,n
 b|F|1|f1|3.22,50.555|30,12|-20|勃艮第公爵/Duke of Burgundy|e d=-14,16
 b|F|1|f2|3.225,50.585|40,14|-20|腓力二世与市民步兵/Philip II and the town militias|e d=-18,0 k=f:fra0
 b|F|1|f3|3.235,50.615|30,12|-20|博韦主教等/The Bishop of Beauvais and others|e d=-14,-14
@@ -635,8 +635,8 @@ Otto lost his crown. John went home to England. He had spent all the money and l
 @zb 法国骑士嫌自己的弩手碍事，从他们身上踩过去冲锋，冲了十五六回。盲眼的波希米亚国王也叫人把马拴在一起，带他去砍一剑。
 @eb The French knights found their own crossbowmen in the way and rode over them, and then charged fifteen or sixteen times. The King of Bohemia was blind. He had his horse tied to his friends’, so that he could strike one blow.
 @key Kingdom of England|1345
-@st 下过雨的傍晚/After the rain|傍晚五六点/Five or six o’clock|1346.65|1346年8月26日傍晚/26 August 1346, evening
-@st 一直冲到半夜/Until midnight|夜里/Night|1346.651|1346年8月26日夜/26 August 1346, night
+@st 长弓对弩手/Longbows against crossbows|傍晚五六点/Five or six o’clock|1346.65|1346年8月26日傍晚/26 August 1346, evening
+@st 骑士反复冲锋/Charge after charge|夜里/Night|1346.651|1346年8月26日夜/26 August 1346, night
 @col E=#a83a2c F=#2b4fa0 G=#5b6b73
 b|E|01|e1|1.86,50.265|34,12|40|黑太子，十六岁/The Black Prince, sixteen|e d=-16,14 k=f:en
 b|E|01|e2|1.885,50.285|34,12|40|北安普敦伯爵/Earl of Northampton|e d=-16,-12 k=f:en
@@ -645,9 +645,9 @@ i|longbow|34|0|1.91,50.255|f
 i|longbow|34|0|1.93,50.295|f
 b|G|0|g1|1.95,50.24|40,11|40|热那亚弩手/Genoese crossbowmen|s d=18,8 k=f:gen
 b|F|0|f1|2.0,50.215|46,16|40|阿朗松伯爵的骑兵/Count of Alençon’s cavalry|s d=22,8 k=f:fra
-w|F|5|0|2.12,50.15 2.07,50.18 2.03,50.2|后面的还在一路赶来/The rest are still arriving|s d=12,8
+w|F|5|0|2.12,50.15 2.07,50.18 2.03,50.2|法军后续部队/French still arriving|s d=12,8
 i|knight|58|0|2.06,50.225|
-w|F|7|1|1.99,50.2 1.94,50.225 1.885,50.255|冲了十五六次/Fifteen or sixteen charges|s d=14,14 k=f:fra i=knight,58,.4,30,-30,n
+w|F|7|1|1.99,50.2 1.94,50.225 1.885,50.255|骑士反复冲锋/Repeated charges|s d=14,14 k=f:fra i=knight,58,.4,30,-30,n
 w|F|6|1|2.0,50.25 1.95,50.265 1.905,50.28||
 i|longbow|34|1|1.9,50.31|f
 i|longbow|34|1|1.83,50.24|f
@@ -709,18 +709,18 @@ Edward went on to Calais. It took him eleven months, and the English kept it for
 @zb 一天之内，两边的君主都死了。佛罗伦萨听说以后，写信去恭喜基督徒打赢了。
 @eb Both rulers died on the same day. When the news reached Florence they wrote to congratulate the Christians on their victory.
 @key Moravian Serbia|1388
-@st 黑鸟原/The Field of Blackbirds|早上/Morning|1389.46|1389年6月15日/15 June 1389
-@st 两位君主/Two rulers|中午以后/After midday|1389.461|1389年6月15日/15 June 1389
+@st 两军列阵/The armies draw up|早上/Morning|1389.46|1389年6月15日/15 June 1389
+@st 两位君主之死/Two rulers die|中午以后/After midday|1389.461|1389年6月15日/15 June 1389
 @col S=#8c2f39 O=#2f6b4f
 b|S|0|s1|21.07,42.745|40,12|-10|武克·布兰科维奇/Vuk Branković|e d=-16,-12
 b|S|0|s2|21.11,42.755|46,14|-10|拉扎尔/Lazar|m d=6,-24 k=f:ser
 b|S|0|s3|21.155,42.76|34,12|-10|波斯尼亚人/Bosnians|s d=18,-8
-w|S|7|0|21.105,42.745 21.1,42.725 21.09,42.705|重骑兵先冲/The heavy cavalry goes first|s d=16,0 k=f:ser i=knight,58,.4,56,4,n
+w|S|7|0|21.105,42.745 21.1,42.725 21.09,42.705|塞尔维亚重骑兵冲锋/Serbian heavy cavalry charge|s d=16,0 k=f:ser i=knight,58,.4,56,4,n
 b|O|01|o1|21.05,42.69|34,12|-10|雅库布/Yakub|e d=-16,-6
 b|O|01|o2|21.09,42.68|40,14|-10|穆拉德与近卫军/Murad and the Janissaries|m d=6,28 k=f:ott
 b|O|01|o3|21.13,42.69|34,12|-10|巴耶济德/Bayezid|s d=18,4 k=f:ott
 i|ot_inf|34|0|21.09,42.655|
-w|O|7|1|21.14,42.7 21.15,42.725 21.13,42.75|巴耶济德反冲/Bayezid hits back|s d=14,-2 k=f:ott i=mamluk,56,.4,56,0,f
+w|O|7|1|21.14,42.7 21.15,42.725 21.13,42.75|巴耶济德反击/Bayezid’s counter-attack|s d=14,-2 k=f:ott i=mamluk,56,.4,56,0,f
 w|S|5|1|21.07,42.74 21.06,42.765 21.05,42.79|布兰科维奇撤出/Branković withdraws|e d=-12,-4 dash
 x|1|21.09,42.705|穆拉德遇刺/Murad is killed
 p|普里什蒂纳/Pristina|*|21.165,42.665|s
