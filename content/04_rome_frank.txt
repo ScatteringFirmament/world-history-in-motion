@@ -1,0 +1,680 @@
+=== caesar
+@key Roman Republic
+@who caesar|恺撒/Julius Caesar|终身独裁官/Dictator for life;brutus|布鲁图斯/Brutus|裁判官/Praetor;cassius|卡西乌斯/Cassius|裁判官/Praetor;antony|安东尼/Mark Antony|执政官/Consul
+@zh
+罗马人最恨国王。四百多年前他们赶走了最后一个，从那以后谁要是被说想当国王，这人差不多就完了。恺撒打赢了内战，当上了独裁官，先当十年，又改成终身。他坐金椅子，硬币上印自己的头像，把自己的雕像摆在七位老国王旁边。那年 2 月过节，安东尼当众给他戴王冠，戴了几次他推开几次，底下的人每推开一次就鼓一次掌。恺撒看明白了，说把它送到神庙去吧。可是大家也看明白了，这事他想过。
+
+六十来个元老凑到了一起。他们管自己叫解放者。带头的卡西乌斯需要一块招牌，就去找布鲁图斯：当年赶走国王的那个人，也姓布鲁图斯。有人每天夜里往他办公的椅子上塞纸条，写着，布鲁图斯，你睡着了吗。布鲁图斯在内战里站错了队，是恺撒饶了他，还提拔了他，他母亲跟恺撒好了很多年。他想了几个星期，答应了。有人说要不把安东尼也一起杀了，布鲁图斯不同意，说我们是来除掉一个暴君，不是来杀人的。
+
+三天后恺撒就要出发去打帕提亚，再不动手就没机会了。3 月 15 日元老院开会，地点在庞培剧场旁边的大厅里。那天早上恺撒的妻子做了噩梦，求他别出门，他自己也头晕，决定不去了。来接他的德基穆斯是他的老部下，也是刺客之一，他笑着说，总不能让我回去跟元老院讲，等夫人做了好梦再开会吧。恺撒就去了。
+
+路上有人塞给他一卷纸，上面写着整个阴谋，请他马上看。人太多了，他没看成，拿在手里进了大厅。
+
+他坐下，刺客们围上来，假装替一个人求情。有人一把扯下他的袍子，这是暗号。第一刀是卡斯卡扎的，太紧张，只划破了脖子边上。恺撒抓住他的手喊，混蛋，你干什么。接着所有人都动了手，挤在一起，有好几个人扎到了自己人。恺撒看见布鲁图斯也在里头，就用袍子蒙住了头。据说他用希腊语说了一句，你也在，孩子。写这件事的史家自己加了一句：我看他什么也没说。
+
+一共二十三刀，后来医生说，只有一刀是致命的。他倒在庞培的雕像底下，那是他的老对手。
+
+布鲁图斯转过身，想对元老院说几句准备好的话。元老院已经跑光了。刺客们举着刀走到街上，高喊自由了，家家户户都在关门。他们准备了怎么杀他，没有准备杀完以后怎么办。
+
+五天后办葬礼，安东尼念了恺撒的遗嘱：罗马公民每人发三百个银币，台伯河边的花园送给大家。然后他掀起那件全是窟窿的袍子。底下的人哭起来，拆了桌椅当场把遗体烧了，拿着火把去找刺客的家。有个诗人碰巧跟其中一个刺客同名，在路上被打死了。
+
+遗嘱里还收养了一个外甥女的儿子，十八岁，在外地上学，大家都没太在意。十七年以后，他成了罗马的第一位皇帝。
+@en
+The one thing Romans couldn’t stand was a king. They had thrown out the last of them more than four hundred years before, and since then it had been enough to say of a man that he wanted to be one. Caesar had won the civil war and been made dictator, first for ten years and then for life. He had a golden chair, he put his own head on the coins, and his statue stood next to those of the seven old kings. At a festival in February Mark Antony held out a crown to him in front of everybody, and he pushed it away, several times. The crowd cheered each time he pushed it away. Caesar understood, and told them to send it to the temple. But the crowd had understood something too.
+
+About sixty senators came together over this. They called themselves the Liberators. Cassius, who had started it, needed a name to put at the top, and went to Brutus, because it was a Brutus who had thrown out the kings. Somebody kept leaving notes on his official chair at night, saying “Brutus, are you asleep?” He had been on the wrong side in the war. Caesar had forgiven him and promoted him, and had been his mother’s lover for years. Brutus thought about it for some weeks and said yes. When it was suggested that they might kill Antony too, he wouldn’t have it. They were removing a tyrant, he said. They weren’t murderers.
+
+In three days Caesar would be leaving for a war in Parthia, so it had to be now. The Senate was to meet on 15 March, in a hall beside Pompey’s theatre. That morning Caesar’s wife had had a bad dream and begged him to stay at home, and he was feeling giddy himself and thought that he would. An old friend called Decimus came to collect him. Decimus was one of the sixty. Was he really to go back, he asked, and tell the Senate to come again when Caesar’s wife had had better dreams? Caesar went.
+
+On the way somebody pushed a scroll into his hand that explained the whole plot, and begged him to read it at once. There were too many people about. He was still holding it when he went in.
+
+He sat down, and they gathered round him with a petition. One of them pulled down his toga, which was the signal. Casca struck first and was so nervous that he only cut him near the neck. Caesar caught his arm and shouted at him. Then they were all doing it, so close together that several of them stabbed each other. When he saw Brutus among them he pulled the toga over his face. Some say that he said, in Greek, “You too, my child?” The historian who tells us this adds that he doesn’t believe it himself, and that Caesar said nothing.
+
+There were twenty-three wounds. The doctor thought that only one of them would have killed him. He fell at the foot of a statue of Pompey, his old enemy.
+
+Brutus turned round to address the Senate. He had prepared a speech. The Senate had gone. The Liberators went out into the street with their daggers in the air, shouting that Rome was free, and all along the street people were putting up their shutters. They had planned very carefully how to kill him. They hadn’t planned what to do afterwards.
+
+At the funeral, five days later, Antony read out the will. Caesar had left three hundred sesterces to every citizen, and his gardens by the river to the public. Then Antony held up the toga with the holes in it. The crowd broke up the benches, burned the body where it lay, and went off with torches to look for the murderers’ houses. A poet who happened to have the same name as one of them was killed in the street.
+
+The will also adopted a great-nephew, who was eighteen and away at his studies. Nobody paid much attention to that. Seventeen years later he was the first emperor of Rome.
+
+=== teutoburg
+@key Roman Empire|8
+@note 战场以卡尔克里泽考古遗址为准，此前的行军路线为推定。/The site follows the Kalkriese excavations; the route to it is conjectural.
+@st 夏营告别/Leaving summer camp|9月初/Early September|9.68|公元9年9月初/Early September AD 9
+@st 雨中的长队/A long column in the rain|第1–2天/Days 1 and 2|9.69|公元9年9月/September AD 9
+@st 卡尔克里泽的土墙/The wall at Kalkriese|第3天/Day 3|9.692|公元9年9月/September AD 9|teuto2
+@st 还我军团/Give me back my legions|10月以后/From October|9.78|公元9年10月/October AD 9
+@col R=#a8322d G=#5b6b2f
+w|R|6|0|8.95,52.22 8.75,52.28 8.55,52.32|瓦卢斯三个军团/Varus, three legions|m d=20,-20 i=leg,30,.4,10,36,f
+w|R|6|1|8.75,52.28 8.45,52.33 8.2,52.38|行军纵队，长约 15 公里/Column, some 15 km long|m d=10,-24 i=leg,30,.35,24,-46,f
+w|G|4|1|8.6,52.05 8.52,52.2 8.47,52.28|阿米尼乌斯的伏兵/Arminius’ ambush|m d=30,20 i=ger,42,.2,-44,0
+w|G|4|1|8.3,52.6 8.34,52.48 8.38,52.38|
+w|G|4|1|8.72,52.5 8.62,52.42 8.55,52.36|
+f|G|2|8.085,52.4065 8.1,52.4045 8.115,52.4055 8.13,52.4035 8.145,52.404|
+w|R|6|2|8.2,52.402 8.17,52.4085 8.14,52.4105 8.11,52.4115|罗马残部/What was left of the column|s d=10,18 i=leg,40,.45,0,-44,f
+w|G|5|2|8.09,52.396 8.1,52.4 8.106,52.4085|日耳曼各部/German tribes|m d=-10,24 i=ger,54,0,-64,30,n
+w|G|5|2|8.12,52.395 8.125,52.399 8.128,52.4085|
+w|G|5|2|8.15,52.395 8.152,52.399 8.153,52.408|
+g|大沼泽/Great Bog|16|2|8.13,52.428|dk
+g|卡尔克里泽山/Kalkriese Hill|15|2|8.12,52.383|
+w|R|4.5|3|8.1,52.4 7.6,52.0 7.42,51.7|少数人逃回哈尔特恩/A few reach Haltern|e d=-12,0 dash
+w|G|5|3|8.3,52.35 7.95,52.0 7.7,51.78|日耳曼人拔掉莱茵河东的据点/The forts east of the Rhine fall|s d=14,0 i=ger,42,.5,54,10,f
+x|3|8.12,52.41|
+p|哈尔特恩/Haltern|013|7.18,51.74|s
+p|卡尔克里泽/Kalkriese|013|8.13,52.41|e d=-8,-6
+g|威悉河/Weser|15|013|9.1,52.45|r=-60 dk
+g|条顿堡森林/Teutoburg Forest|15|013|8.5,52.02|r=38
+c|varus|R|emp|013|9.15,51.95|瓦卢斯/Varus|日耳曼总督/Governor of Germany
+c|varus|R|emp|2|8.24,52.43|瓦卢斯/Varus|日耳曼总督/Governor of Germany
+c|arminius|G|0|01|7.85,52.55|阿米尼乌斯/Arminius|切鲁西首领/Cheruscan chief
+c|arminius|G|0|2|8.03,52.41|阿米尼乌斯/Arminius|切鲁西首领/Cheruscan chief
+c|augustus|R|emp|3|7.75,52.55|奥古斯都/Augustus|罗马皇帝/Roman emperor
+@tags 战役/Battle,罗马边境/Roman frontier
+@res 日耳曼军胜/German victory
+@A emp 罗马军/Romans;varus|瓦卢斯/Varus|总督/Governor;augustus|奥古斯都/Augustus|皇帝/Emperor
+@B b:日:#5b6b2f:#f3e6c4 日耳曼各部/German tribes;arminius|阿米尼乌斯/Arminius|切鲁西首领/Cheruscan chief
+@u leg|3 个军团，约 1.5–2 万人/3 legions, 15,000–20,000|几乎全军覆没/Almost all lost|军队/Army|约 1–2 万人/c. 10,000–20,000|损失不明/Unknown|ger
+@zh
+瓦卢斯是个老练的官，在叙利亚当过总督，据说穷着进去、富着出来。奥古斯都派他管莱茵河以东新占的地方。他觉得日耳曼人已经是罗马人了，就开起法庭来，教他们打官司、交税。日耳曼人很配合，专门编了些案子请他断，断完了还谢谢他。
+
+他身边有个年轻人叫阿米尼乌斯，切鲁西部落的王子，从小被送到罗马军队里长大，拉丁语说得很好，还是罗马骑士，天天跟瓦卢斯一起吃饭。阿米尼乌斯的老丈人跑来告密，说这小子要造反，您把我们俩都抓起来审一审就清楚了。瓦卢斯没理他，因为他知道这翁婿俩有过节：阿米尼乌斯娶人家女儿的时候，是抢走的。
+
+9 月，三个军团收了夏营往回走。阿米尼乌斯说，有个小部落闹事，要不您顺路绕一下？
+--
+瓦卢斯就绕了一下。队伍里有大车，有女人孩子，根本没按打仗的样子走。林子里没有路，得一边砍树一边修桥，拉成了十几公里长的一条。阿米尼乌斯说，我去叫点帮手来，就走了。
+
+天下起了大雨，刮大风，树枝往下掉。然后标枪从两边的树林里飞了出来。
+
+罗马人的本事全在排队上，三个军团排开了谁也不怕，可是在树林里排不了队。盾牌吸了水，重得举不动，弓弦也湿了。当天晚上他们勉强扎了营，第二天把车烧了接着走，越走人越少。
+--
+第三天，他们走到一处窄地方，一边是山，一边是大沼泽，中间只有一条沙地。山脚下多了一道用草皮垒的矮墙，弯弯曲曲地顺着路走，墙后面有人。这墙不是一两天能垒起来的，阿米尼乌斯给罗马军队干了这么多年，工事修得很像样。
+
+瓦卢斯看明白了，扑在自己的剑上死了，几个高级军官也跟着学。剩下的人有的投降，有的冲出去淹死在沼泽里。军官被杀了祭神，头颅钉在树上。十七、十八、十九三个军团就这么没了。
+
+这地方后来丢了一千九百多年，没人说得清在哪儿。直到 1987 年，一个英国军官休假时拿着金属探测器在卡尔克里泽的地里转悠，挖出来一堆银币，没有一枚比公元 9 年更新。
+--
+阿米尼乌斯把瓦卢斯的头送给另一位日耳曼国王，想拉他入伙。那位国王客客气气，把头转寄给了罗马。
+
+奥古斯都七十一岁，打了一辈子胜仗。史书说他好几个月不剃胡子不理发，有时候拿头去撞门，喊：瓦卢斯，把军团还给我！那三个军团的番号，从此再也没有用过。
+
+几年以后罗马人打回来过，找到了那片树林，把散在地上的骨头埋了，也赢了几仗，抢回了两面鹰旗。然后算了一笔账，觉得不值，退回莱茵河，再也没有认真地过去。
+
+阿米尼乌斯后来想当国王，被自己的亲戚杀了，三十七岁。日耳曼人也讨厌国王。
+@en
+Varus was an experienced administrator. He had governed Syria, and it was said that he went in poor and the province was rich, and that when he left it was the other way round. Augustus sent him to look after the new lands east of the Rhine. Varus considered that the Germans were already Romans, more or less, so he held courts, and taught them about lawsuits and taxes. The Germans were very good about it. They made up cases for him to judge, and thanked him afterwards.
+
+He was fond of a young man called Arminius, a prince of the Cherusci who had grown up in the Roman army, spoke excellent Latin, had the rank of a Roman knight and came to dinner almost every night. Arminius’ father-in-law told Varus that the boy was planning a rebellion, and suggested arresting the pair of them and finding out. Varus took no notice. Everybody knew there was bad blood between those two, because Arminius had got his wife by running off with her.
+
+In September the three legions packed up their summer camp to go back to the Rhine. Arminius mentioned that a small tribe was making trouble. Perhaps they could go round that way?
+--
+So they went round that way. They had wagons with them, and women and children, and weren’t in any kind of order for fighting. There was no road in the forest. They had to cut down trees and build bridges as they went, and the column stretched out for fifteen kilometres. Arminius said that he would go and collect some reinforcements, and rode off.
+
+It started to rain, hard, with a wind that brought branches down. Then the spears started coming out of the trees.
+
+The whole strength of a Roman army was in standing in line. In the open three legions were afraid of nobody, but you can’t stand in line in a wood. Their shields soaked up the water until they could hardly lift them. That night they managed to make a camp. The next day they burned the wagons and went on, and there were fewer of them all the time.
+--
+On the third day they came to a narrow place, with a hill on one side, a great bog on the other, and a strip of sand between. Along the foot of the hill, following the bends of the path, there was a low wall made of turf, and there were people behind it. It hadn’t been put up in a day. Arminius had been in the Roman army for years, and he knew how to build a proper field work.
+
+Varus saw how it was, and fell on his sword, and several of his senior officers did the same. Some of the others surrendered. Some ran, and drowned in the bog. The officers were sacrificed, and their heads were nailed to trees. That was the end of the Seventeenth, Eighteenth and Nineteenth Legions.
+
+For more than nineteen hundred years nobody knew where it had been. Then in 1987 a British officer with some leave and a metal detector was walking about in the fields at Kalkriese and dug up a lot of silver coins. There wasn’t one later than AD 9.
+--
+Arminius sent Varus’ head to another German king, as an invitation to join in. The king politely forwarded it to Rome.
+
+Augustus was seventy-one and had been winning wars all his life. For months, we are told, he didn’t shave or have his hair cut, and sometimes he beat his head against a door and shouted, “Varus, give me back my legions!” The three numbers were never used again.
+
+A few years later a Roman army did come back. It found the wood and buried the bones, won some battles and recovered two of the eagles. Then somebody worked out what it was all costing. The Romans went back to the Rhine, and never again crossed it in earnest.
+
+Arminius tried to become a king, and was killed by his own relations at thirty-seven. The Germans didn’t like kings either.
+
+=== claudius
+@meta 43.45|公元43年|AD 43|b|罗马登陆不列颠|Roman invasion of Britain|||-0.1,51.45|RO
+@zb 士兵们听说要去大海那一头，不肯上船。来劝他们的是一个当过奴隶的秘书。
+@eb The soldiers heard that they were going to the other side of the Ocean and refused to get on the ships. The man sent to talk them round had once been a slave.
+@key Roman Empire|42
+@note 登陆地点有里奇伯勒与南海岸两说，图上取前者。/The landing place is disputed; Richborough is shown.
+@st 不肯上船/Refusing to embark|5月/May|43.38|公元43年5月/May AD 43
+@st 梅德韦河/The Medway|6月/June|43.45|公元43年6月/June AD 43
+@st 皇帝来了/The Emperor arrives|8月/August|43.62|公元43年8月/August AD 43
+@col R=#a8322d B=#3f6b4c
+w|R|7|0|1.62,50.73 1.6,51.0 1.5,51.2 1.36,51.29|普劳提乌斯，四个军团/Plautius, four legions|e d=-10,14 i=quinq,66,.5,56,0,f
+w|R|7|1|1.34,51.29 0.95,51.27 0.55,51.36|第二、第九等军团/The Second, Ninth and others|m d=10,24 i=leg,30,.4,6,46,f
+w|R|4|1|0.62,51.42 0.5,51.42 0.44,51.4|巴达维亚兵泅水过河/Batavians swim across|m d=20,-20 dash
+w|B|5|1|-0.2,51.5 0.15,51.42 0.42,51.37|卡拉塔库斯、托戈杜姆努斯/Caratacus and Togodumnus|m d=-50,-22 i=gaul,32,.3,0,44,n
+x|1|0.49,51.38|梅德韦河/Medway
+w|R|7|2|1.34,51.29 0.9,51.28 0.45,51.38 0.0,51.5 0.35,51.65 0.88,51.88|克劳狄皇帝亲征/The Emperor Claudius|s d=10,16 i=eleph,50,.35,0,52,f
+w|B|4|2|-0.1,51.55 -0.9,51.6 -1.7,51.8|卡拉塔库斯西逃/Caratacus goes west|m d=0,-20 dash
+x|2|0.9,51.89|卡穆洛杜努姆/Camulodunum
+p|里奇伯勒/Richborough|*|1.34,51.29|s d=8,14
+p|布洛涅/Gesoriacum|0|1.6,50.73|s
+p|泰晤士河渡口/Thames crossing|2|-0.08,51.5|e d=-8,16
+g|北唐斯丘陵/North Downs|14|01|0.2,51.27|
+g|泰晤士河口/Thames Estuary|14|*|0.95,51.52|dk
+g|英吉利海峡/English Channel|16|*|0.6,50.75|dk
+c|claudius|R|emp|*|-0.9,51.0|克劳狄/Claudius|罗马皇帝/Roman emperor
+c|caratacus|B|0|1|-0.75,51.95|卡拉塔库斯/Caratacus|卡图维劳尼首领/Catuvellaunian prince
+@tags 登陆/Invasion,罗马扩张/Roman expansion
+@res 罗马军胜/Roman victory
+@A emp 罗马军/Romans;claudius|克劳狄/Claudius|皇帝/Emperor;vespasian|韦斯巴芗/Vespasian|第二军团/Second Legion
+@B b:卡:#3f6b4c:#f3e6c4 不列颠诸部/British tribes;caratacus|卡拉塔库斯/Caratacus|首领/Prince
+@u leg|约 4 万人/c. 40,000|损失不大/Light losses|军队/Army|数万人/Tens of thousands|损失不明/Unknown|gaul
+@u eleph|若干/Some|0|战象/Elephants|没有/None|0|0
+@zh
+克劳狄瘸腿，口吃，流口水，家里人一直把他藏着，不让他当官，母亲骂人笨，就说“比我儿子克劳狄还笨”。也多亏这样，侄子卡利古拉杀亲戚的时候没把他算上。公元 41 年卡利古拉被近卫军砍死，宫里大乱，有个士兵看见窗帘底下露出一双脚，掀开一看，就把他扛到军营里立成了皇帝。
+
+一个被士兵从窗帘后面捡来的皇帝，得赶紧打个胜仗。不列颠正合适：近，而且恺撒打过两次都没打下来。
+
+四个军团开到布洛涅海边，士兵们不走了。罗马人觉得大海是围着世界的一圈水，对面不算世界。僵了几个星期，克劳狄派来了他的秘书纳尔基苏斯，一个释放奴隶。他刚走上讲台要训话，士兵们先愣了，接着有人喊了一声：哟，农神节！农神节是奴隶和主人换衣服玩的日子。全场大笑，笑完了，都上船了。
+--
+对岸的人听说罗马人闹兵变，就回家了，所以登陆那天滩上一个人都没有。
+
+不列颠人在梅德韦河对岸扎营，觉得没有桥罗马人过不来，松松散散的。罗马军里有一队巴达维亚人，老家在莱茵河口，会穿着铠甲泅水，悄悄游过去，不杀人，专砍拉战车的马。第二军团跟着过了河，军团长叫韦斯巴芗，二十六年后他会当上皇帝。
+
+这一仗打了整整两天，在古代很少见。卡拉塔库斯的兄弟托戈杜姆努斯死了，不列颠人退过了泰晤士河。
+--
+到了泰晤士河边，仗其实差不多赢了，普劳提乌斯却停了下来，给罗马写信，说抵抗十分顽强，非请皇帝亲自来不可。这也是早说好的。
+
+克劳狄就来了，从罗马出发，坐船坐车走了两个来月，还带了大象，不列颠人从来没见过这种东西。他在军队前面走了一趟，进了对方的都城卡穆洛杜努姆，十一个国王来投降。他在不列颠待了十六天，然后回家办了一场盛大的凯旋，给儿子改名叫不列颠尼库斯。
+
+卡拉塔库斯在西边山里又打了七八年，被人出卖，锁着送到罗马示众。他看着满城的大理石说，你们有这么多好东西，怎么还惦记我们的茅草棚呢？克劳狄听了挺高兴，把他放了。
+@en
+Claudius limped, stammered and dribbled, and his family had always kept him out of sight. When his mother wanted to say that somebody was stupid she said that he was stupider than her son Claudius. It may have saved his life, because when his nephew Caligula was killing off the relations he didn’t bother with him. In AD 41 Caligula was cut down by his own guards. In the confusion a soldier saw a pair of feet sticking out from under a curtain, pulled it aside, and carried Claudius off to the barracks to be emperor.
+
+An emperor who has been found behind a curtain needs a victory, and soon. Britain was just the thing. It was close, and Julius Caesar had tried it twice and gone home.
+
+Four legions marched to the coast at Boulogne, and there the men stopped. As far as they knew, the Ocean went all the way round the world, so whatever was on the other side of it wasn’t in the world. This went on for weeks. Then Claudius sent his secretary, Narcissus, who was a freed slave. He got up on the general’s platform to give them a talking-to. There was an astonished silence, and then somebody called out, “Io Saturnalia!”, which was the holiday when slaves dressed up as their masters. The whole army laughed until it couldn’t stand up, and then it got on the ships.
+--
+The Britons had heard that the Romans were on strike and had gone home, so there was nobody on the beach.
+
+They made their stand behind the Medway. There was no bridge, and they didn’t think the Romans could get across, so they weren’t being very careful. The Romans had some Batavians with them, from the mouth of the Rhine, who had been trained to swim rivers in full armour. They came out of the water and didn’t touch the men. They went for the chariot horses. The Second Legion followed them over, commanded by a man called Vespasian, who twenty-six years later would be emperor himself.
+
+The battle lasted two whole days, which hardly ever happened in the ancient world. Caratacus’ brother Togodumnus died, and the Britons fell back across the Thames.
+--
+At the Thames it was as good as won. The general, Plautius, stopped there and wrote to Rome to say that he was meeting desperate resistance and that nothing would do but the Emperor in person. This had been arranged beforehand.
+
+So Claudius came. It took him about two months by ship and by road, and he brought elephants, which nobody in Britain had ever seen. He rode at the head of the army into the enemy capital, Camulodunum, and eleven kings surrendered to him. He was in Britain for sixteen days. Then he went home, had an enormous triumph, and named his son Britannicus.
+
+Caratacus went on fighting in the western hills for another seven or eight years until somebody handed him over. He was taken to Rome in chains to be looked at, and he looked at Rome. With all this, he said, what did you want with our huts? Claudius was rather pleased, and let him go.
+
+=== hadrian
+@meta 122.5|公元122年|AD 122|e|修建哈德良长城|Hadrian’s Wall|||-2.36,55.01|RO
+@zb 罗马帝国一直在长大，到哈德良这里他说，够了，然后在不列颠最窄的地方砌了一道墙。
+@eb The Roman Empire had always got bigger. Hadrian decided that it was big enough, and had a wall built across a narrow part of Britain to make the point.
+@key Roman Empire
+@who hadrian|哈德良/Hadrian|罗马皇帝/Roman emperor
+@zh
+罗马人自己的诗里写着，神许给了他们一个没有边界的帝国。到图拉真为止，每个有出息的皇帝都在往外推。图拉真推到了波斯湾，在海边叹气，说自己年纪大了，不然还要学亚历山大去印度。他死在回来的路上，接班的是哈德良。
+
+哈德良上台干的第一件事，是把图拉真刚打下来的一大片地还了回去。元老们脸色很难看。哈德良不在乎，他是个爱走路的皇帝，二十一年里有一半以上的时间在外省转悠，不戴帽子，跟士兵吃一样的饭，走到哪儿看到哪儿，看完就留下一堆规定。
+
+122 年他到了不列颠。北边的部落一直不安生，这地方打下来费钱，打不下来也费钱。他看了看地图，选了个窄的地方，从泰恩河口到索尔威湾，下令修一道墙，照他传记里那句话说，“把罗马人和野蛮人分开”。
+
+墙长一百一十七公里，三个军团的士兵自己动手，修了六年左右。原计划厚三米，修着修着改成了两米四，所以现在还能看见有些地方地基是宽的，墙是窄的。规矩是每隔一罗马里修一座小堡，两座小堡中间修两座塔楼，整整齐齐。有一座小堡的门正对着悬崖，出门就掉下去，但图纸上这儿该有个门，所以有个门。
+
+守墙的不是意大利人，是从帝国各地调来的，有西班牙人、叙利亚人，还有从底格里斯河来的船夫。墙根下的泥里挖出来过不少写字的小木片，有人请同伴来过生日，有人问啤酒什么时候送来，还有人家里寄来了两双凉鞋、两条短裤和几双袜子。不列颠北部的冬天，确实得穿点什么。
+
+这墙挡不住大军，本来也不指望它挡。它管的是谁进谁出、带了什么、交了税没有。哈德良死后，接班的皇帝又往北推了一百多公里，修了第二道，守了二十来年守不住，又退了回来。
+
+后来罗马人走了，墙成了现成的采石场，附近的教堂、农舍和羊圈里，到处是哈德良的石头。它现在也不是英格兰和苏格兰的边界，整道墙都在英格兰境内。可是一直有人这么以为，也难怪，它看着实在太像一条边界了。
+@en
+Rome’s own poet said that the gods had promised it an empire without limits. Up to the time of Trajan every emperor who amounted to anything had been pushing outwards. Trajan got as far as the Persian Gulf, stood on the shore and sighed that if only he were younger he would go on to India, like Alexander. He died on the way home, and Hadrian took over.
+
+The first thing Hadrian did was to give back a large piece of what Trajan had just conquered. The Senate was appalled. Hadrian didn’t mind. He was a great walker. He spent more than half of his twenty-one years in power going round the provinces, bareheaded, eating what the soldiers ate, looking at everything, and leaving a trail of new regulations behind him.
+
+In 122 he came to Britain. The tribes in the north were always restless, and the place cost a lot of money whether one conquered it or not. He looked for a narrow bit, chose the line from the mouth of the Tyne to the Solway, and ordered a wall, “to separate the Romans from the barbarians”, as his biographer puts it.
+
+It was 117 kilometres long, and the men of three legions built it themselves in about six years. It was going to be three metres thick, and partway through this was cut to about two and a half, so that there are places where you can see narrow wall sitting on wide foundations. Every Roman mile there was to be a small fort with a gate, and between each two of these there were to be two turrets. One of the gates opens straight on to a cliff. The plan said that there was a gate there, so there is a gate there.
+
+The men on the wall weren’t Italians. They came from all over: Spaniards, Syrians, bargemen from the Tigris. Hundreds of little wooden letters have come out of the mud beside it. Somebody is inviting a friend to a birthday party. Somebody wants to know when the beer is coming. Somebody has been sent socks from home, with two pairs of sandals and two pairs of underpants, which in Northumberland in winter was thoughtful.
+
+It would never have stopped an army and wasn’t meant to. It was for seeing who came in and who went out, and what they had with them, and whether they had paid on it. The emperor after Hadrian moved the frontier more than a hundred kilometres north and built a second wall there. That lasted about twenty years, and then everybody came back to the first one.
+
+After the Romans left it made a very convenient quarry, and there is some of Hadrian in most of the churches, farmhouses and sheepfolds for miles around. It isn’t the border between England and Scotland, by the way. The whole of it is in England. People go on thinking that it must be, because it looks so much like one.
+
+=== milan
+@meta 313.12|313年2月|February 313|e|《米兰敕令》|The Edict of Milan|||9.19,45.464|RO
+@zb 两位皇帝在一场婚礼上商定，从今往后信什么都行。十年前，信基督是要掉脑袋的。
+@eb Two emperors met at a wedding and agreed that people could worship whatever they liked. Ten years earlier you could lose your head for being a Christian.
+@key Roman Empire
+@who constantine|君士坦丁/Constantine I|西部皇帝/Emperor in the West;licinius|李锡尼/Licinius|东部皇帝/Emperor in the East
+@zh
+303 年，皇帝戴克里先下令拆教堂、烧经书、抓神父，不肯给罗马的神上香的处死。这是最凶的一次迫害，东边前后闹了八九年。发动它的几位皇帝里，最起劲的是伽列里乌斯。311 年他病得很重，浑身溃烂，临死前发了一道诏书，说看来这些人改不过来了，那就随他们去吧，还请他们替他祷告一下。五天以后他死了。
+
+那时罗马同时有好几个皇帝。312 年，西边的君士坦丁带兵南下，去打占着罗马城的马克森提乌斯。他后来跟人讲，行军路上，他和全军都看见太阳上方有一个发光的十字，写着“凭此得胜”。早几年在高卢，他也说过自己看见了阿波罗。不管看见了什么，开战前夜他让士兵在盾牌上画了基督名字的头两个字母。
+
+马克森提乌斯本来可以守城，罗马的城墙很结实。可是他去翻预言书，书上说，这一天罗马的敌人会死。他很高兴，出城去了。背后是台伯河，他拆了桥，换上一座用船搭的，好关键时候断开来坑敌人。打败以后大家一起往回挤，桥果然断了。罗马的敌人当天就淹死在河里。
+
+第二年 2 月，君士坦丁把妹妹嫁给东边的皇帝李锡尼，两个人在米兰办喜事，顺便谈了谈国事。结果就是后人说的《米兰敕令》：基督徒和所有人一样，愿意信什么就信什么；以前没收的教堂和地产，一律无偿归还，谁买了去的，找国库报销。里面有一句写得很小心，说这样一来，天上不管坐着哪一位神，都会对我们满意。
+
+严格说，它不是敕令，也不是在米兰发的。传下来的是李锡尼几个月后在东边发给总督的一封信。它也没有把基督教定成国教，那是六十多年以后的事，到那时候，轮到别的神庙被关掉了。
+
+后来两位亲家还是打了起来，李锡尼输了，投降，妹妹求情，君士坦丁答应饶他一命。过了一年，还是把他绞死了。
+
+君士坦丁本人一直没受洗。他拖到临死才办，据说是因为受洗能洗掉以前的罪，早洗了怕不够用。他这个皇帝当得，确实攒了不少：他杀过自己的大儿子，还杀了妻子。
+@en
+In 303 the emperor Diocletian ordered churches to be pulled down, scriptures burned and priests arrested, and people who wouldn’t burn incense to the Roman gods could be put to death for it. It was the worst persecution there had been, and in the East it went on, with breaks, for eight or nine years. The keenest of the emperors behind it was Galerius. By 311 he was dying, of something horrible that ate him from below. He put out a decree saying that since these people evidently weren’t going to change their minds they might as well be left alone, and would they please pray for him. He was dead within the week.
+
+Rome had several emperors at that moment. In 312 one of them, Constantine, marched on another, Maxentius, who was holding the city. Constantine used to tell people afterwards that on the way he and the whole army had seen a cross of light above the sun, and the words “By this, conquer.” A few years before, in Gaul, he had mentioned seeing Apollo. Whatever it was, the night before the battle he had his men paint the first two letters of Christ’s name on their shields.
+
+Maxentius could have stayed behind the walls, which were very good. But he consulted the prophetic books, and they said that on that day the enemy of Rome would die. This cheered him up, and he went out to fight. Behind him was the Tiber. He had taken down the bridge and put a bridge of boats beside it that could be pulled apart in a hurry, as a trap for the other side. When his army broke they all ran back over it together, and it came apart. So the enemy of Rome was drowned that day, just as the books had said.
+
+The next February Constantine married his sister to Licinius, the emperor in the East. The wedding was in Milan, and the two of them took the chance to talk business. What came of it is what we call the Edict of Milan. Christians, and everybody else, could follow whatever religion they liked. Confiscated churches and land were to be given back free of charge, and anyone who had bought them could apply to the treasury. There is one very careful phrase, to the effect that whatever divinity there may be in heaven might in this way be pleased with us.
+
+Strictly speaking it wasn’t an edict, and it wasn’t issued in Milan. What we have is a letter that Licinius sent to his governors in the East some months later. Nor did it make Christianity the official religion. That took more than sixty years, and by then it was the other temples that were being closed.
+
+The brothers-in-law did fight in the end. Licinius lost and gave himself up. His wife pleaded for him, and Constantine promised to spare his life. About a year later he had him strangled.
+
+Constantine himself put off being baptised until he was on his deathbed. Baptism washed away all your earlier sins, and he seems to have felt that it would be a pity to use it too early. He had a good many by then. He had executed his eldest son, and then his wife.
+
+=== rome410
+@meta 410.65|410年8月24日|24 August 410|e|西哥特人洗劫罗马|The Visigoths sack Rome|||12.496,41.903|RO,Visigoths WG
+@zb 阿拉里克要的是一个官职、一块地和一些粮食，要了好几年。皇帝躲在沼泽后面不答应，他就把罗马城抢了。
+@eb Alaric wanted a job, some land and some corn, and had been asking for years. The Emperor, safe behind his marshes, kept saying no. So Alaric took Rome instead.
+@key Western Roman Empire
+@who alaric|阿拉里克/Alaric|西哥特国王/King of the Visigoths;honorius|霍诺留/Honorius|西罗马皇帝/Western emperor;galla|加拉·普拉西提阿/Galla Placidia|皇帝的妹妹/The Emperor’s sister
+@zh
+三十多年前，哥特人被匈人赶到多瑙河边，求罗马人放他们进来种地。罗马人答应了，然后把发霉的粮食高价卖给他们，据说价钱是一条狗换一个孩子去当奴隶。哥特人反了，在阿德里安堡杀了一个皇帝。后来双方讲和，哥特人替罗马打仗。阿拉里克就是这么一个替罗马打过仗的哥特头领，他觉得自己该升官了。
+
+他要的一直不多：一个将军头衔，每年的粮饷，一块能让族人安家的地方。能跟他谈的只有一个人，西罗马的大将斯提利科，他自己也有一半汪达尔血统。408 年，皇帝霍诺留听信谗言，把斯提利科杀了，城里的罗马人顺手把哥特士兵的家属也杀了一批。三万哥特兵跑去投了阿拉里克。
+
+阿拉里克到了罗马城下，把粮道一断。城里派人来谈，先吓唬他，说我们人多得很，天天操练。阿拉里克笑了，说，草长得越密，越好割。他开的价是全城的金子、银子和所有蛮族奴隶。使者问，那给我们留点什么？他说，留命。最后讲到五千磅黄金、三万磅白银，外加三千磅胡椒。
+
+真正能拍板的霍诺留住在拉文纳，四面都是沼泽，打不进去，所以他一点也不急。阿拉里克一次次降价，最后只要一点粮食和两个边境小省，霍诺留还是不答应，让手下大臣对着他的脑袋发誓，永远不跟阿拉里克讲和。
+
+410 年 8 月 24 日夜里，萨拉里亚门从里面打开了，谁开的到今天也不知道。哥特人在城里抢了三天。跟别的洗劫比，算是有规矩的：阿拉里克信基督，下令不许动使徒的教堂，躲进去的人都没事。但是房子烧了，人也杀了不少，许多人被卖成奴隶，连皇帝的妹妹加拉·普拉西提阿也被带走了。
+
+城破这件事，八百年没有发生过。在伯利恒，圣哲罗姆写到一半写不下去，说那座征服了全世界的城，自己被征服了。异教徒说这是因为你们不拜老神了，奥古斯丁花了十三年写了一部大书来回答他们。
+
+据一位史家说，在拉文纳，太监跑来报告：罗马没了！霍诺留叫起来，怎么会，它刚刚还在我手里吃食呢！他养了一只大公鸡，名字叫罗马。太监赶紧解释，是罗马城没了。皇帝松了口气，说，吓死我了，我还以为是我的鸡。
+
+阿拉里克想去非洲找粮食，走到意大利最南边就病死了。哥特人把一条河改了道，把他和财宝埋在河床里，再把水放回来，挖坑的奴隶全部杀掉。到现在还有人在找。
+@en
+More than thirty years before, the Goths had been driven to the Danube by the Huns and had begged the Romans to let them in to farm. The Romans agreed, and then sold them rotten food at such prices that a dog, it was said, cost one child for slavery. The Goths rebelled and killed an emperor at Adrianople. After that there was a peace, and Goths fought for Rome. Alaric was a Gothic leader who had done a lot of that and thought it was time he was promoted.
+
+He never asked for very much: a general’s title, regular pay and grain, and somewhere for his people to live. The one man he could talk to was the commander in the West, Stilicho, who was half Vandal himself. In 408 the Emperor Honorius listened to some gossip and had Stilicho killed, and Romans in various towns took the opportunity to murder the families of the Gothic soldiers. Thirty thousand of the soldiers went over to Alaric.
+
+Alaric went to Rome and stopped the food getting in. The city sent envoys, who began by warning him that there were a great many Romans and that they had been training. Alaric laughed and said that thick grass is easier to mow. He wanted all the gold in the city, all the silver and all the barbarian slaves. What would that leave them, they asked? “Your lives,” said Alaric. They got him down to five thousand pounds of gold, thirty thousand of silver and, among other things, three thousand pounds of pepper.
+
+But the person who had to agree was Honorius, and Honorius was in Ravenna, with marshes all round him, where nobody could get at him, so he was in no hurry. Alaric kept coming down. In the end he was asking only for some grain and two small provinces on the frontier. Honorius still said no, and made his officials swear on his head that they would never make peace with Alaric.
+
+On the night of 24 August 410 somebody opened the Salarian Gate from the inside. Nobody knows who. The Goths were in Rome for three days. As these things went it was orderly. Alaric was a Christian and gave orders that the churches of the Apostles weren’t to be touched, and people who got into them were safe. But houses burned, and a great many people were killed or sold, and the Goths took the Emperor’s own sister, Galla Placidia, away with them.
+
+It hadn’t happened for eight hundred years. In Bethlehem St Jerome was dictating a letter and couldn’t go on: the city that had taken the whole world was itself taken. Pagans said that this was what came of giving up the old gods. St Augustine began a book to answer them, and it took him thirteen years.
+
+There is a story that in Ravenna a eunuch came running to tell the Emperor that Rome had perished. “But he was eating out of my hand a minute ago!” cried Honorius. He had a very large cockerel called Rome. The eunuch explained that it was the city. The Emperor was greatly relieved.
+
+Alaric set out for Africa, where the grain came from, and died of a fever at the bottom of Italy. The Goths turned a river out of its bed, buried him there with his treasure, let the water back in, and killed the slaves who had done the digging. People are still looking for it.
+
+=== guadalete
+@meta 711.55|711年7月|July 711|b|穆斯林登陆西班牙|Muslim conquest of Spain|阿拉伯扩张|Arab conquests|-5.35,36.12|UM WG
+@zb 塔里克带着七千人过了海峡。对面的西哥特人正忙着跟自己人打仗，国王急忙赶回来，带的兵里有一半盼着他输。
+@eb Tariq crossed the strait with seven thousand men. The Visigoths were busy fighting each other. Their king came hurrying back with an army, half of which was hoping he would lose.
+@key Visigothic Kingdom|710
+@note 决战地点无定论，图上取瓜达莱特河说。/The battlefield is uncertain; the Guadalete is the traditional site.
+@st 塔里克之山/The rock of Tariq|711年4–5月/Apr–May 711|711.33|711年4月/April 711
+@st 瓜达莱特河之战/The Guadalete|711年7月/July 711|711.55|711年7月/July 711
+@st 托莱多与全境/Toledo and beyond|711–714年/711–714|712.6|712年/712
+@col U=#8b7a3a G=#7a4f86
+w|U|6|0|-5.32,35.88 -5.36,36.0 -5.35,36.13|塔里克，约 7,000 人/Tariq, c. 7,000|m d=0,24 i=dromon,60,.4,56,10,n
+w|G|5|0|-1.65,42.8 -2.6,41.2 -3.9,39.9 -4.8,37.95|罗德里克从北方赶回/Roderic hurries south|s d=10,30 i=frk_cav,54,.75,44,0,f
+w|U|6|1|-5.4,36.15 -5.7,36.35 -5.9,36.55|塔里克/Tariq|s d=10,8 i=mamluk,54,.3,60,22,f
+w|G|6|1|-4.8,37.9 -5.3,37.4 -5.75,36.8|罗德里克/Roderic|s d=12,0 i=frk_cav,54,.4,56,0,f
+x|1|-5.85,36.63|瓜达莱特河/Guadalete
+w|U|6|2|-5.7,36.7 -5.0,37.5 -4.3,38.6 -4.03,39.8|塔里克直取托莱多/Tariq to Toledo|s d=20,20 i=mamluk,54,.5,46,10,n
+w|U|5|2|-5.75,36.1 -6.0,37.35 -6.3,38.85 -4.4,39.8|穆萨军/Musa|e d=-10,0
+w|U|4|2|-4.0,39.95 -3.0,40.7 -1.6,41.4|
+x|2|-4.03,39.86|托莱多/Toledo
+p|休达/Ceuta|01|-5.31,35.89|s d=8,14
+p|直布罗陀/Gibraltar|*|-5.35,36.13|s d=8,-4
+p|科尔多瓦/Córdoba|*|-4.78,37.89|s
+p|塞维利亚/Seville|*|-5.99,37.39|e
+p|梅里达/Mérida|2|-6.34,38.92|e
+p|托莱多/Toledo|01|-4.03,39.86|s
+g|直布罗陀海峡/Strait of Gibraltar|13|*|-6.0,35.75|dk
+g|莫雷纳山脉/Sierra Morena|14|*|-5.2,38.35|
+c|tariq|U|uma|*|-3.3,36.2|塔里克/Tariq ibn Ziyad|柏柏尔将领/Berber commander
+c|roderic|G|fvis|01|-6.9,39.6|罗德里克/Roderic|西哥特国王/King of the Visigoths
+c|musa|U|uma|2|-6.9,40.4|穆萨/Musa ibn Nusayr|北非总督/Governor of Africa
+@tags 登陆/Invasion,阿拉伯扩张/Arab conquests
+@res 倭马亚军胜/Umayyad victory
+@A uma 倭马亚军/Umayyads;tariq|塔里克/Tariq ibn Ziyad|将领/Commander;musa|穆萨/Musa ibn Nusayr|总督/Governor
+@B fvis 西哥特王国/Visigoths;roderic|罗德里克/Roderic|国王/King
+@u mamluk|约 7,000–12,000 人/7,000–12,000|阵亡约 3,000 人（一说）/3,000 killed (one account)|军队/Army|可能 1–3 万人/Perhaps 10,000–30,000|国王战死/The King killed|frk_cav
+@unote 几乎没有同时代的详细记载，数字都出自后人。/There is almost no contemporary account; all the figures are later.
+@zh
+西哥特人洗劫罗马以后，辗转到了西班牙，在那儿当了快三百年国王。他们王位不传儿子，靠推举，于是每换一次国王就要打一次，三十来个国王里，被杀或者被赶下台的占了一多半。710 年又换人，贵族推了罗德里克，前任国王的家里人不服。
+
+海峡那一头，阿拉伯人七十年里从麦地那一路打到了大西洋边。传说休达的总督尤利安伯爵把女儿送进托莱多的宫里念书，罗德里克欺负了她，伯爵一怒之下跑去给穆斯林带路，还借了船。这故事出现得很晚，不过船总得是谁借的。
+
+711 年春天，柏柏尔人塔里克分批渡过海峡，在一块大石头底下上了岸。这块石头后来就叫塔里克山，阿拉伯语念贾巴尔·塔里克，念着念着，念成了直布罗陀。传说他上岸就把船烧了，对大家说，前面是敌人，后面是海。船要真是借的，烧了不太合适，早期史书里也没有这一段。
+--
+罗德里克正在最北边打巴斯克人，听到消息，从国土的这头赶到那头，差不多一千公里。他一路叫上各地贵族，其中包括跟他抢过王位的那一家，请他们带两翼。
+
+7 月，两军在瓜达莱特河附近打了几天。打到要紧处，两翼走了。他们大概是这么想的：这些柏柏尔人抢一票就会回去，趁机让罗德里克死在这儿，王位不就回来了。
+
+前半段料对了，罗德里克没有回来，只在河边找到他的白马，陷在泥里，旁边一只绣金线的靴子。后半段没有料到：柏柏尔人不打算回去。
+--
+塔里克接到的命令大概只是过去看看。他看了看，发现前面没人了，就一直走到了首都托莱多。城门开着，贵族和大主教都跑了，犹太人受够了西哥特人的法令，在好几座城里出来帮忙守城门。
+
+他的上司穆萨在北非听说部下打下了一个王国，非常生气，第二年亲自带一万八千人赶过来，沿途另外打了几座城，见面先用鞭子抽了塔里克一顿，问他为什么不听命令。然后两个人合作，三四年拿下了几乎整个半岛。
+
+后来哈里发把他俩一起叫回大马士革对账。据说两人在殿上争一张镶宝石的桌子是谁缴获的，穆萨说是他，塔里克从怀里掏出一条桌腿：那我手里怎么有这个？穆萨被罚了一大笔钱，两个人都没有再回西班牙。
+
+北边山里还剩几百个人，躲在一个山洞附近。据说阿拉伯人觉得，三十个人靠吃蜂蜜过日子，能成什么气候，就没有管。从那个山洞再打回格拉纳达，用了七百七十年。
+@en
+After they sacked Rome the Visigoths moved on, and ended up in Spain, where they had now been kings for nearly three hundred years. They didn’t pass the crown from father to son. They elected, and since the losers never accepted it there was usually a war, and more than half of their kings had been murdered or deposed. In 710 it was Roderic’s turn. The last king’s family didn’t accept it.
+
+On the other side of the water the Arabs had come all the way from Medina to the Atlantic in seventy years. The legend says that Count Julian, who held Ceuta, had sent his daughter to be educated at court in Toledo, that Roderic had wronged her, and that Julian was so angry that he offered the Muslims his services as a guide, and some ships. The story turns up very late. Still, somebody must have lent them the ships.
+
+In the spring of 711 a Berber named Tariq brought his men over a few at a time and landed under a great rock. It became known as Tariq’s mountain, Jabal Tariq, and with use it wore down to Gibraltar. They say that he burned his boats and told his men that the enemy was in front of them and the sea behind. It isn’t in the early histories, and if they were borrowed it wasn’t very polite.
+--
+Roderic was at the far northern end of his kingdom, fighting the Basques. He hurried down the whole length of it, about a thousand kilometres, calling up the nobles as he went. They included the family that thought it ought to have had the crown. He gave them the two wings.
+
+In July the armies fought for several days near the river Guadalete. At the critical moment the wings left. They had presumably worked it out like this: the Berbers would take their plunder and go home, Roderic would get killed, and the throne would be vacant.
+
+They were right about Roderic. All that was found of him was his white horse, stuck in the mud at the river’s edge, and one boot sewn with gold. They were wrong about the Berbers.
+--
+Tariq’s orders were probably just to have a look. He had a look, saw that there was nobody in front of him, and kept walking until he got to the capital. The gates of Toledo were open. The nobles had left, and so had the archbishop. The Jews, who had had enough of Visigothic law, turned out in several cities to hold the gates for the newcomers.
+
+His superior, Musa, was in Africa, and was furious to hear that a subordinate had conquered a kingdom without him. The next year he came over with eighteen thousand men, took some cities of his own on the way, and when he caught up with Tariq he hit him with a whip and asked why he hadn’t obeyed orders. Then they went on together, and in three or four years they had almost the whole peninsula.
+
+The Caliph called them both back to Damascus to explain their accounts. They are supposed to have had an argument in front of him about which of them had captured a certain jewelled table. Musa said that he had. Tariq took a table leg out of his robe and asked how, in that case, he came to have this. Musa was fined an enormous sum, and neither of them saw Spain again.
+
+A few hundred people were still holding out in the northern mountains near a cave. The Arabs are said to have wondered what thirty savages living on honey could possibly do, and to have left them there. It took them 770 years to get from the cave to Granada.
+
+=== tours
+@key Kingdom of the Franks|731
+@note 战场在图尔与普瓦捷之间，确切地点不明。/Somewhere between Tours and Poitiers; the exact place is unknown.
+@st 冲着圣马丁来的/Making for St Martin’s|732年夏秋/Summer–autumn 732|732.7|732年9月/September 732
+@st 干瞪眼七天/Seven days of staring|10月/October|732.79|732年10月/October 732|tours2
+@st 空帐篷/The empty tents|第二天早上/Next morning|732.81|732年10月/October 732
+@col U=#8b7a3a F=#3f569b
+w|U|6|0|-0.5,45.2 -0.2,45.9 0.2,46.45|阿卜杜勒·拉赫曼军/Abd al-Rahman|e d=-10,0 i=mamluk,54,.5,-50,-20,n
+w|F|6|0|1.9,47.9 1.3,47.6 0.75,47.3|查理军/Charles|s d=10,0 i=frk_inf,44,.4,10,-44,f
+b|F|1|f1|0.53,46.835|70,20|12|法兰克步兵方阵/Frankish infantry|m d=0,-28
+b|U|1|u1|0.49,46.735|44,9|12|穆斯林骑兵/Muslim cavalry|e cav d=-34,0
+b|U|1|u2|0.56,46.722|44,9|12|
+w|U|5|1|0.495,46.75 0.505,46.78 0.512,46.805|
+w|U|5|1|0.565,46.74 0.562,46.77 0.556,46.8|
+w|F|4|1|0.7,46.87 0.74,46.75 0.68,46.66 0.6,46.65|奥多袭营/Odo raids the camp|s d=10,-4 dash
+i|frk_inf|56|1|0.45,46.86|
+i|mamluk|60|1|0.44,46.68|
+w|U|5|2|0.45,46.65 0.1,46.2 -0.3,45.6 -0.5,45.1|连夜南撤/South by night|e d=-14,-10 dash i=mamluk,54,.5,-48,0,f
+x|2|0.53,46.8|
+p|图尔/Tours|02|0.69,47.39|s
+p|普瓦捷/Poitiers|02|0.34,46.58|s
+p|穆萨伊拉巴塔耶/Moussais-la-Bataille|1|0.53,46.79|s d=12,14
+g|克兰河/Clain|14|1|0.37,46.62|dk
+g|卢瓦尔河/Loire|15|02|0.2,47.3|dk
+g|维埃纳河/Vienne|14|1|0.55,46.93|r=-60 dk
+c|martel|F|kar|*|1.35,46.95|查理·马特/Charles Martel|法兰克宫相/Mayor of the Palace
+c|abdrahman|U|uma|01|-0.35,46.75|阿卜杜勒·拉赫曼/Abd al-Rahman|安达卢斯总督/Governor of al-Andalus
+@tags 战役/Battle,法兰克/The Franks
+@res 法兰克军胜/Frankish victory
+@A kar 法兰克军/Franks;martel|查理·马特/Charles Martel|宫相/Mayor of the Palace;odo_aq|奥多/Odo|阿基坦公爵/Duke of Aquitaine
+@B uma 倭马亚军/Umayyads;abdrahman|阿卜杜勒·拉赫曼/Abd al-Rahman|总督/Governor
+@u frk_inf|约 1.5–2 万人/15,000–20,000|损失不明/Unknown|军队/Army|约 2 万人/c. 20,000|主帅阵亡/Commander killed|mamluk
+@unote 兵力为现代估计，古代编年史动辄数十万。/Modern estimates; the chronicles deal in hundreds of thousands.
+@zh
+西班牙的新主人每隔几年就翻过比利牛斯山，到高卢去抢一圈。阿基坦公爵奥多挡在路上，为了保平安，他把女儿嫁给了山那边一个闹独立的柏柏尔首领。总督阿卜杜勒·拉赫曼先收拾了这位女婿，接着就来找老丈人。奥多在加龙河边输得很惨，编年史说，死的人只有上帝数得清。
+
+奥多没地方去，只好硬着头皮去求北边的老对头查理。查理是法兰克的宫相，名义上给国王管家，实际上国王给他当摆设：国王一年出来一次，坐在牛车上让大家看一眼，再拉回去。查理答应帮忙，条件是阿基坦以后听他的。
+
+阿卜杜勒·拉赫曼拿下波尔多，烧了普瓦捷城外的一座教堂，继续往北，奔着图尔的圣马丁修道院去。那是全高卢最有钱的地方。他的人一路抢，抢到的东西都带在身上，走得一天比一天慢。
+--
+查理在图尔和普瓦捷之间的一片坡地上等着，步兵挤成一块，前面一排盾。对面多是骑兵。
+
+两边都觉得对方先动手比较好。骑兵不想往坡上冲那堵墙，步兵更不想下到平地去让人冲。于是互相瞪着，瞪了七天。天一天比一天冷，法兰克人裹着狼皮，从南边来的人冻得够呛。
+
+第七天阿卜杜勒·拉赫曼忍不住了。一位西班牙的基督徒编年史家写道，北方人站在那里像一堵墙，像冻在了一起，手起剑落。他还管他们叫“欧洲人”，这个词差不多是头一回这么用。
+
+打到下午，忽然有人喊，营地被抄了！是奥多带人绕到了后面。那营地里堆着一整个夏天抢来的东西。一大批骑兵马上掉头回去保行李，旁边的人以为是撤退，也跟着撤，阿卜杜勒·拉赫曼想把他们拦住，被围起来扎死了。
+--
+第二天早上，法兰克人又排好了队，准备接着打。对面帐篷整整齐齐，一点动静也没有。等了很久，派人过去看，全是空的，人半夜就走了，东西都没拿。法兰克人很高兴地把东西分了，各回各家，也没有去追。
+
+查理得了个外号叫“马特”，锤子。图尔的修道院保住了，不过查理后来自己缺钱养骑兵，把教会的地分给了手下，教士们恨了他一百多年，说他死后下了地狱，坟墓打开，里面只有一条龙。
+
+过去的书上爱说，要是这一仗输了，今天牛津大学就要讲《古兰经》。现在的史家大多觉得没这么悬，对方本来是来抢东西的，几年后他们又来了，倒是柏柏尔人自己在后方造反，才把这件事彻底耽误了。
+
+真正变了样的是查理家。儿子丕平后来写信问教宗：一个没有实权的人当国王，合适吗？教宗说，不合适。孙子也叫查理，个子很高，就是查理曼。
+@en
+Every few years the new owners of Spain came over the Pyrenees and went round Gaul collecting things. Duke Odo of Aquitaine was in the way. For the sake of a quiet life he had married his daughter to a Berber chief in the mountains who was trying to be independent. The governor, Abd al-Rahman, dealt with the son-in-law first and then came for the father-in-law. Odo was beaten so badly on the Garonne that, according to the chronicle, only God knows how many died.
+
+He had nowhere left to go but his old enemy in the north. Charles was Mayor of the Palace to the Franks. In theory he kept house for the king. In practice the king was an ornament, who was brought out once a year in an ox-cart for people to look at and then taken home again. Charles said that he would help, if Aquitaine did as it was told from now on.
+
+Abd al-Rahman took Bordeaux, burned a church outside Poitiers and kept going north, to St Martin’s abbey at Tours, which was the richest place in Gaul. His men were looting all the way, and carrying what they looted, and going a little slower every day.
+--
+Charles waited for them on some rising ground between Tours and Poitiers, with his infantry packed together behind their shields. The other side were mostly horsemen.
+
+Each of them thought it would be better if the other one started. The cavalry didn’t want to ride uphill into that, and the infantry certainly didn’t want to come down. So they stood and looked at each other for seven days. It got colder. The Franks had wolfskins. The men from the south were freezing.
+
+On the seventh day Abd al-Rahman couldn’t stand it any longer and attacked. A Christian chronicler in Spain says that the men of the north stood like a wall, as if they were frozen together, and struck with their swords. He calls them “Europeans”, which hardly anybody had done before.
+
+In the afternoon a shout went up that somebody was in the camp. It was Odo, who had gone round the back. A whole summer’s plunder was in that camp. A large part of the cavalry turned round at once to save it, the men next to them thought it was a retreat and joined in, and Abd al-Rahman, who was trying to stop them, was surrounded and killed.
+--
+Next morning the Franks formed up again, ready for another day of it. The tents opposite were standing in neat rows and nothing was moving. After a long time they sent somebody over to look. There was nobody there. They had left in the night without their things. The Franks shared the things out and went home, and didn’t chase anybody.
+
+Charles was called Martel after this, the Hammer. St Martin’s was saved. Later on he needed money to pay for horsemen, and handed out church land to his men, and the clergy held it against him for a century or so. They said that he had gone to hell, and that when his tomb was opened there was only a dragon in it.
+
+Books used to say that if he had lost, the Koran would be taught at Oxford. Historians now mostly think that it wasn’t as close as that. It was a raid, and the raiders were back a few years later. What really put a stop to it was a Berber revolt behind them.
+
+What changed was Charles’s family. His son Pepin wrote to the Pope to ask whether it was right that a man with no power should be called king. The Pope thought not. The grandson was also called Charles. He was very tall, and is usually known as Charlemagne.
+
+=== lindisfarne
+@key Kingdom of Northumbria
+@who alcuin|阿尔昆/Alcuin|约克学者/Scholar from York
+@zh
+林迪斯法恩是英格兰东北海边的一个小岛，退潮的时候能走过去，涨潮就断了。一百五十年来，岛上的修道院越来越有名。圣卡思伯特埋在这儿，抄出来的福音书漂亮得不像人手画的，国王和贵族排着队来捐东西，求修士替自己祷告。
+
+教堂里金银越堆越多，没有围墙，也没有兵。修士们不觉得有什么不妥，谁会抢上帝的房子呢？再说三面都是海，敌人总不会从海里来。
+
+这么想的人漏掉了一种情况：有人不认识这位上帝，而且船造得特别好。
+
+793 年 6 月 8 日，几条长船从海上开来，直接冲上沙滩。编年史说，那一年早就有凶兆，天上有火龙在飞，接着是饥荒，接着就是“异教徒可悲地毁掉了林迪斯法恩的教堂，抢掠，杀戮”。修士有的被砍死，有的被扔进海里淹死，有的上了锁链带走。祭坛被踩过，值钱的东西全搬上了船。几个小时，船就走了。
+
+消息传到查理曼的宫廷，约克来的大学者阿尔昆写了好几封信。他说，不列颠从来没有遭过这样的恐怖，也从来没人想到，能从海上这么来。写给修士的那封里他顺便问了一句，你们是不是哪儿做错了，衣服太讲究，酒喝得太多？
+
+他说没人想到，也不全对。四年前，有三条船开到英格兰南边的波特兰，当地的官员以为是商人，骑马过去让他们登记交税。那是记载里第一个被维京人杀死的英格兰人，死在办手续的时候。
+
+对维京人来说，这趟买卖实在划算：路不远，没有风险，下一家还多的是。第二年他们去了贾罗，再后来是爱奥那，爱奥那被抢了一次又一次。再过七十年，他们就不回家了，带着大军过冬，把英格兰的四个王国打掉了三个。
+
+林迪斯法恩的修士后来还是搬走了，抬着圣卡思伯特的棺材在北英格兰转了好多年，最后停在达勒姆。那本漂亮的福音书居然还在，有一回掉进海里，据说退潮时又在沙滩上找到了，书页上一点水痕也没有。
+@en
+Lindisfarne is a small island off the north-east coast of England. When the tide is out you can walk across to it, and when it’s in you can’t. In a hundred and fifty years its monastery had become very famous. St Cuthbert was buried there. The Gospels that the monks copied hardly looked as if human hands had done them. Kings and noblemen kept arriving with gifts and asking to be prayed for.
+
+So the gold and silver piled up. There was no wall, and there were no soldiers, and nobody saw anything odd in that. Who would rob the house of God? Besides, there was sea all round it, and you don’t expect enemies to come out of the sea.
+
+What this overlooked was that there might be people who had never heard of this particular god and who were extremely good at building ships.
+
+On 8 June 793 some long ships came in and ran straight up the beach. The chronicle says that there had been signs that year, fiery dragons flying in the air, and after them a famine, and after that “the heathen miserably destroyed God’s church on Lindisfarne, with plunder and slaughter”. Some monks were cut down, some were drowned in the sea, some were taken away in chains. The altars were trampled, and everything worth having was carried down to the ships. In a few hours they were gone.
+
+The news reached Charlemagne’s court, where there was a great scholar from York named Alcuin. He wrote several letters about it. Never had such a terror appeared in Britain, he said, and nobody had thought that anyone could come from the sea like that. In the one to the monks he did just wonder whether they had done something to deserve it. Had they been dressing too well, perhaps, or drinking?
+
+It wasn’t quite true that nobody could have known. Four years earlier three ships had put in at Portland in the south. The King’s officer took them for merchants and rode down to register them and collect the duty. He is the first Englishman recorded as having been killed by Vikings, and he was trying to get them to fill in the paperwork.
+
+From the Vikings’ point of view it was a wonderful piece of business. It was close by, there was no risk, and there were plenty more like it. The next year they did Jarrow. After that they did Iona, and then Iona again, and again. Seventy years later they had stopped going home. They came with an army, stayed for the winter, and knocked out three of the four English kingdoms.
+
+The monks left in the end. They carried St Cuthbert’s coffin round the north of England for years before they set it down at Durham. The beautiful Gospels survived. It is said that they once fell into the sea, and were found on the sand at low tide without a mark on them.
+
+=== charlemagne
+@key Kingdom of the Franks
+@who charlemagne|查理曼/Charlemagne|法兰克国王/King of the Franks;leo3|利奥三世/Leo III|教宗/Pope;irene|伊琳娜/Irene|东罗马女皇/Eastern empress
+@zh
+查理曼一米九上下，嗓门却又尖又细。他当了三十来年国王，差不多年年出去打仗，把西欧大半打成了自己的。他能说拉丁语，听得懂希腊语，枕头底下放着写字板，睡不着就练字，可惜学得太晚，一直没写好。
+
+799 年，教宗利奥三世在罗马街上骑马，被人从马上拽下来，要挖他的眼睛、割他的舌头。动手的是前任教宗的亲戚，嫌他出身低。活儿没干利索，利奥夜里用绳子溜下墙，翻过阿尔卑斯山，一路跑到德意志找查理曼。对头也派人来了，说他通奸，说他发假誓。查理曼先派人把他送了回去，第二年冬天亲自去罗马断案。
+
+可是谁能审教宗？大家翻了半天规矩，说没有人能。于是利奥把手放在福音书上，自己发誓自己没有罪，就算清白了。这是 12 月 23 日。
+
+两天以后是圣诞节。查理曼去圣彼得大教堂望弥撒，跪在祭坛前祷告，刚要站起来，利奥把一顶金冠扣在了他头上，罗马人早就等着了，齐声喊了三遍：查理，奥古斯都，上帝加冕的、伟大的、带来和平的罗马人的皇帝！然后教宗跪下来，按老规矩拜了他。
+
+写查理曼传记的艾因哈德说，皇帝出来以后很不高兴，说要是早知道教宗打算干什么，就算是这么大的节日，他也不进这个教堂。到底是真不知道，还是嫌这顶帽子由教宗来戴不合适，吵了一千两百年。反正他没有摘下来，后来给儿子加冕的时候，他也没有叫教宗来。
+
+罗马不是已经有皇帝了吗？有，在君士坦丁堡，而且从来没断过。只不过那时坐在位子上的是伊琳娜，一个女人，她三年前把自己亲儿子的眼睛弄瞎，才坐上去的。西边的人说，女人不算，所以位子空着。君士坦丁堡听说有个法兰克人自称罗马皇帝，觉得很好笑，又觉得不太好笑。有一种说法是，查理曼干脆派人去向伊琳娜求婚，把两个帝国并成一个。伊琳娜好像也没有不愿意，可是没等谈成，她就被手下的财政大臣推翻了。
+
+西罗马亡了三百二十四年，忽然又有了皇帝。没有罗马人的军团，没有罗马人的税，首都是亚琛，一个可以泡温泉的地方。不过这个头衔从此就在西欧传了下去，一直传到 1806 年。最后一个主动不要它的人，是怕拿破仑来抢。
+@en
+Charlemagne was well over six feet tall and had a thin, high voice. He had been king for about thirty years, had gone to war in nearly all of them, and had made most of western Europe his. He spoke Latin and could follow Greek. He kept writing tablets under his pillow so that he could practise his letters when he couldn’t sleep, but he had started too late and never got the hang of it.
+
+In 799 Pope Leo III was riding through Rome when some men pulled him off his horse and tried to put out his eyes and cut out his tongue. They were relations of the last pope, who thought that this one was common. They didn’t make a good job of it. Leo let himself down a wall on a rope one night, got over the Alps, and went all the way to Germany to find Charlemagne. His enemies sent people after him to say that he was an adulterer and a perjurer. Charlemagne had him escorted home, and the next winter came to Rome himself to settle it.
+
+But who can try a pope? They looked it up, and the answer was that nobody could. So Leo laid his hand on the Gospels and swore that he was innocent, and that made him innocent. This was on 23 December.
+
+Two days later it was Christmas. Charlemagne went to Mass at St Peter’s and knelt down to pray. As he was getting up Leo put a gold crown on his head, and the Romans, who seem to have been ready, shouted three times: “To Charles Augustus, crowned by God, the great and peace-giving emperor of the Romans, life and victory!” Then the Pope went down on his knees to him, as people used to do to the old emperors.
+
+According to Einhard, who wrote his life, the new emperor came out in a bad temper, and said that he would never have set foot in the church, Christmas or no Christmas, if he had known what the Pope meant to do. Did he really not know? Or did he just not like getting it from a pope? They have been arguing about it for twelve hundred years. He didn’t take it off. But when the time came to crown his own son he didn’t send for the Pope.
+
+Wasn’t there a Roman emperor already? There was, in Constantinople, and there always had been. At that moment it was Irene, who was a woman, and who had got the throne three years before by having her own son blinded. In the West they said that a woman didn’t count and so the place was empty. In Constantinople they heard that some Frank was calling himself Emperor of the Romans and thought it very funny, and then not so funny. One chronicler says that Charlemagne sent to ask Irene to marry him and make one empire out of the two. She doesn’t seem to have minded the idea, but before anything came of it her finance minister had overthrown her.
+
+So after 324 years there was an emperor in the West again. He had no legions and no Roman taxes, and his capital was Aachen, which had hot baths. The title was handed down all the same until 1806, when the last man to hold it gave it up of his own accord, in case Napoleon should want it.
+
+=== verdun843
+@meta 843.6|843年8月|August 843|e|《凡尔登条约》|Treaty of Verdun|法兰克|The Franks|5.38,49.16|FK
+@zb 查理曼的帝国传到孙子手里，三兄弟打了三年，然后派一百二十个人去量地，分成了三份。中间那一份，后来的人又抢了一千一百年。
+@eb Charlemagne’s empire came down to three grandsons, who fought over it for three years and then sent out 120 surveyors to divide it. People went on fighting over the middle piece for the next eleven hundred years.
+@key Kingdom of the Franks
+@who lothair|洛泰尔/Lothair I|长子，皇帝/Eldest, Emperor;louisgerman|日耳曼人路易/Louis the German|次子，东部/Second son, the East;charlesbald|秃头查理/Charles the Bald|幼子，西部/Youngest, the West
+@zh
+法兰克人的规矩，爹死了，儿子平分。查理曼本来也打算分成三份，可是两个儿子先死了，只剩下一个虔诚者路易，省事了。
+
+路易不想再分。他早早定下大儿子洛泰尔当皇帝，另外两个给点地方，听大哥的。安排得很妥当，然后他的皇后死了，他娶了年轻漂亮的朱迪丝，又生了一个，叫查理。朱迪丝当然要给自己儿子也弄一份，路易就把分好的饼重新切。前面三个儿子不干了，造反，把亲爹抓起来，逼他当众忏悔；后来互相信不过，又把他放回去；再造反，再放回去。最后一次打仗时，路易的兵一夜之间全跑到儿子那边去了，那块地方后来叫“谎言之野”。
+
+840 年路易死了，其中一个儿子也死了，剩下三兄弟。老大洛泰尔说，我是皇帝，全归我。老二路易和老三查理本来互相看不上，这下联手了。841 年在丰特努瓦打了一仗，法兰克的贵族死了一地。编年史说，从此法兰克人连自己的边境都守不住了。
+
+第二年，路易和查理在斯特拉斯堡当着军队的面发誓，绝不单独跟大哥讲和。为了让对方的兵听懂，路易用罗曼语发誓，查理用德语发誓。这几句话抄了下来，是现存最早的法语。哥儿俩的兵已经要靠翻译了，这个家确实该分了。
+
+洛泰尔只好谈。三方派了一百二十个人，把帝国从头到尾查了一遍，有多少庄园、多少修道院、多少主教。843 年 8 月，在凡尔登签了字。查理拿西边，路易拿东边，洛泰尔保留皇帝头衔，拿中间：从北海一直到意大利，又长又窄的一条，把亚琛和罗马两个首都都串了进去。据说路易在莱茵河西边多要了几个城，因为那儿产葡萄酒。
+
+西边那块后来成了法国，东边那块后来成了德国。中间那块没有天然的边界，没有共同的语言，也没有一个大家都认的名字，洛泰尔一死，又被他三个儿子分了三份。北边的一份给了小洛泰尔，就叫洛泰尔的国家，念着念着，念成了洛林。
+
+然后两边就开始抢。抢到 1870 年，抢到 1914 年，抢到 1940 年。1916 年德国和法国在一座小城外面打了十个月，死了三十万人，那座小城就是签这份条约的凡尔登。
+@en
+When a Frankish king died his sons divided the kingdom equally. That was the custom. Charlemagne had meant to split his into three, but two of the sons died before he did, and Louis the Pious got everything, which saved trouble.
+
+Louis didn’t want it divided again. He settled early on that his eldest son, Lothair, would be emperor, and that the other two would have something smaller and do what Lothair told them. It was a sensible arrangement. Then his wife died, he married a clever and beautiful girl called Judith, and they had a boy named Charles. Naturally Judith wanted something for Charles. Louis started cutting the cake again. The three older sons rebelled, locked up their father and made him do public penance. Then they fell out and let him go. Then they did it all over again. On one occasion Louis’s whole army went over to the other side in the night, and the place has been called the Field of Lies ever since.
+
+Louis died in 840, and one of the sons was dead already, which left three. Lothair said that he was the emperor and it was all his. The other two, Louis and Charles, didn’t like each other, but they liked that even less. In 841 there was a battle at Fontenoy that killed so many Frankish noblemen that, the chronicler says, they could no longer defend their own frontiers.
+
+The next year Louis and Charles met at Strasbourg and swore in front of their armies that neither would make peace with Lothair without the other. So that each other’s men could understand it, Louis swore in Romance and Charles swore in German. Somebody wrote it down, and it is the oldest French there is. The two brothers’ soldiers already needed interpreters. It was high time to break up the household.
+
+Lothair had to give in. A hundred and twenty commissioners went through the whole empire making a list of the estates, the abbeys and the bishoprics, and in August 843 it was signed at Verdun. Charles took the west and Louis took the east. Lothair kept the title of emperor and had the middle, which was a long thin strip from the North Sea to Italy with both his capitals in it, Aachen and Rome. Louis is said to have asked for a few extra towns on the wrong side of the Rhine, for the sake of the wine.
+
+The west became France and the east became Germany. The middle had no natural frontiers, no common language and no name that anyone agreed on. When Lothair died his own three sons divided it into three. The northern part went to another Lothair, so it was Lothair’s kingdom, Lotharingia, and in time that wore down to Lorraine.
+
+And then the other two started pulling at it. They pulled in 1870, in 1914 and in 1940. In 1916 the French and the Germans fought for ten months outside one small town, and about three hundred thousand men were killed. It was the town where the treaty had been signed.
+
+=== paris885
+@meta 885.9|885年11月–886年10月|November 885 – October 886|b|维京人围攻巴黎|Viking siege of Paris|维京入侵|Viking raids|2.347,48.8555|FK VK
+@zb 七百条船堵在塞纳河上，要求借个道。守桥的伯爵手下只有两百来个兵，说不借。
+@eb Seven hundred ships came up the Seine and asked to be let through. The count who held the bridge had about two hundred soldiers, and said no.
+@key West Franks|884
+@note 塔楼与桥按考古推定；当年塞纳河更宽。/Towers and bridges as reconstructed; the Seine was wider then.
+@st 借个道/A request for passage|11月24–26日/24–26 Nov|885.905|885年11月26日/26 November 885
+@st 撞车与火船/Rams and fire ships|886年1–2月/Jan–Feb 886|886.09|886年2月/February 886
+@st 皇帝来了，又走了/The Emperor comes and goes|886年9–11月/Sept–Nov 886|886.85|886年11月/November 886
+@col F=#3f569b V=#7d3b2a
+w|V|7|0|2.268,48.868 2.295,48.8625 2.318,48.863 2.338,48.8588|维京船队/Viking fleet|m d=-10,-22 i=longship,66,.3,-10,44,n
+i|longship|58|*|2.29,48.854|
+i|longship|58|*|2.31,48.856|
+f|F|*|2.3405,48.8565 2.344,48.8578 2.349,48.8572 2.3525,48.8548 2.3535,48.8528 2.35,48.8522 2.346,48.8533 2.342,48.855 2.3405,48.8565|wall
+f|F|*|2.3465,48.8575 2.3472,48.8595|way
+f|F|0|2.3448,48.8535 2.3442,48.852|way
+b|F|*|t1|2.3473,48.8602|12,12|10|北塔/North tower|s d=14,-6
+b|F|01|t2|2.3441,48.8514|11,11|10|南塔/South tower|s d=14,8
+w|V|5|0|2.337,48.866 2.341,48.8635 2.3455,48.8612|西格弗雷德/Siegfried|m d=0,-20 i=vik,36,0,-46,14,n
+w|V|5|1|2.336,48.866 2.341,48.8637 2.3457,48.8612|撞车与投石机/Rams and mangonels|m d=0,-22 i=huscarl,32,0,-44,14,n
+w|V|5|1|2.325,48.8605 2.335,48.8588 2.3455,48.8582|火船/Fire ships|e d=-10,14
+w|V|4|1|2.336,48.8485 2.34,48.85 2.3432,48.851|围攻南塔/The south tower cut off|m d=0,24
+w|F|6|2|2.32,48.892 2.33,48.882 2.3365,48.876|胖子查理的大军/Charles the Fat|s d=12,-4 i=frk_cav,58,.3,-60,10,n
+w|V|5|2|2.33,48.8605 2.337,48.866 2.352,48.8635 2.364,48.854|拖船上岸，绕过巴黎/Ships dragged round Paris|m d=50,-24 dash
+p|西堤岛/Île de la Cité|*|2.347,48.8553|s d=30,2
+p|圣日耳曼德佩/St-Germain-des-Prés|*|2.3335,48.854|e d=-8,14
+p|蒙马特/Montmartre|*|2.343,48.8867|e
+g|塞纳河/Seine|15|*|2.372,48.846|r=30 dk
+c|odo|F|kar|*|2.386,48.868|厄德伯爵/Count Odo|巴黎伯爵/Count of Paris
+c|charlesfat|F|kar|2|2.29,48.886|胖子查理/Charles the Fat|皇帝/Emperor
+c|siegfried|V|rav|01|2.3,48.8745|西格弗雷德/Siegfried|维京首领/Viking leader
+@tags 围城/Siege,维京入侵/Viking raids
+@res 巴黎守住/Paris holds
+@A kar 巴黎守军/Paris;odo|厄德/Odo|伯爵/Count;gozlin|戈兹兰/Gozlin|主教/Bishop
+@B rav 维京军/Vikings;siegfried|西格弗雷德/Siegfried|首领/Leader
+@u frk_inf|约 200 名士兵及市民/c. 200 soldiers and the townsmen|损失不明/Unknown|军队/Army|号称 3 万余人/Said to be over 30,000|损失不明/Unknown|vik
+@u 0|没有/None|0|战船/Ships|号称 700 艘/Said to be 700|0|longship
+@unote 数字出自亲历围城的修士阿博的长诗，今人认为大有夸张。/From the poem of the monk Abbo, who was there. The figures are thought to be much too high.
+@zh
+那时候的巴黎就是塞纳河里的一个小岛，南北各有一座桥，桥头各有一座塔楼，北边那座还没盖完。桥修得矮，船过不去，这正是修它的用意。
+
+885 年 11 月，维京人来了。修士阿博说有七百条船，后面两法里的河面连水都看不见。首领西格弗雷德很客气，先去见戈兹兰主教，说我们不碰巴黎，只想从桥底下过去，到上游去发点财。主教说，皇帝把这城交给我们，是让它保住王国的，不是让它毁掉王国的。要是换了你守在这儿，你放吗？西格弗雷德说，那我该被砍头喂狗。不过你们要是不放，明天我就开始射箭，年年射。
+
+第二天维京人就来打北塔。厄德伯爵和主教带着两百来个兵，加上全城百姓，往下浇滚烫的油、蜡和沥青。有人头发着了火跳进河里，巴黎人在上面喊，去塞纳河里洗洗吧，水凉快！塔本来没盖完，当天夜里大家摸黑又往上加高了一层，维京人早上来一看，塔比昨天高了。
+--
+硬打不行，就想办法。维京人造了带轮子的撞车，造投石机，挖坑道，又把船点着了顺水推过去烧桥，船撞在石头桥墩上，没烧着。他们往护城的浅滩里填东西，填草，填树枝，填牛羊，最后把俘虏杀了也填进去。
+
+2 月 6 日夜里，河水暴涨，把南边的小桥冲断了。南塔里只剩十二个人，岛上的人眼看着，过不去。那十二个人守了一整天，塔烧着了才退到断桥头，维京人答应饶命，他们放下武器，就全被杀了。阿博把他们的名字一个一个写在了诗里。
+
+春天，主教死了，瘟疫也起来了。厄德半夜溜出城，骑马去找皇帝搬救兵，回来的时候，维京人已经堵在北塔门口。他一夹马，从他们中间冲了进去。
+--
+秋天，皇帝终于来了，大军铺满了蒙马特。这位胖子查理是查理曼的重孙，人很胖，常年头疼，靠着亲戚们一个接一个死掉，把整个法兰克帝国又凑齐了。巴黎人在城墙上欢呼，等着看他怎么收拾维京人。
+
+他跟维京人谈了谈，给了七百磅银子，又说，你们想去上游？那边是勃艮第，正好不听我的话，去吧。
+
+巴黎人守了十一个月，就是为了不让他们过去。大家气坏了，还是不许他们从桥底下走。维京人只好把船拖上岸，从陆地上绕过巴黎，再推回水里，去了勃艮第。
+
+第二年，贵族们把胖子查理废了，过了几个月他就死了，查理曼的帝国从此没有再合起来。西边的人推了一位新国王，是巴黎伯爵厄德。他不姓加洛林，他唯一的资格是守过那座桥。一百年以后，他弟弟的曾孙于格·卡佩当了国王，这一家在法国一直坐到了断头台。
+@en
+In those days Paris was an island in the Seine with a bridge on either side, and at the end of each bridge there was a tower. The northern one wasn’t finished. The bridges were low, so that ships couldn’t get under them, and that was the idea.
+
+In November 885 the Vikings came. A monk named Abbo, who was there, says that they had seven hundred ships, and that for two leagues you couldn’t see the water. Their leader, Siegfried, was very civil. He called on Bishop Gozlin and explained that they had no wish to hurt Paris. They only wanted to go under the bridge and do some business further up. The Bishop said that the Emperor had given them this city to protect the kingdom, not to ruin it. If Siegfried had been put in charge of it, would he let them through? “I would deserve to have my head cut off and thrown to the dogs,” said Siegfried. “But if you don’t, I start shooting tomorrow, and I’ll come back and do it every year.”
+
+They attacked the north tower the next morning. Count Odo and the Bishop had about two hundred soldiers and everybody else who lived there, and they poured down boiling oil, wax and pitch. When men jumped into the river with their hair on fire the Parisians shouted after them that the water was lovely. The tower was still only half built. That night they worked on it in the dark, and when the Vikings came back in the morning it was a storey higher.
+--
+So the Vikings tried being clever. They built battering rams on wheels, and catapults, and dug mines. They set fire to some ships and let them drift down on the bridge, and the ships ran into the stone piers and went out. They tried to fill up the shallows, with straw, with branches, with cattle, and at last with their prisoners, whom they killed for the purpose.
+
+On the night of 6 February the river rose and carried away the southern bridge. There were twelve men in the tower on the other side. The people on the island could see them and couldn’t reach them. They held out all day, until the tower was burning, and then fought at the end of the broken bridge. The Vikings promised them their lives, and they put down their weapons and were killed. Abbo wrote all their names in his poem.
+
+In the spring the Bishop died, and there was plague. Odo slipped out one night to ask the Emperor for help. When he came back the Vikings were waiting for him outside the north tower. He put his spurs in and rode straight through them.
+--
+In the autumn the Emperor came at last, and his army covered the whole hill of Montmartre. This was Charles the Fat, Charlemagne’s great-grandson. He was fat, and had terrible headaches. His relations had died off one by one until the whole Frankish empire had come together again in his hands. The Parisians stood on the walls and cheered, and waited to see what he would do to the Vikings.
+
+He had a talk with them. He gave them seven hundred pounds of silver. And if they wanted to go upstream, that was Burgundy, and Burgundy had been giving him trouble, so by all means.
+
+Paris had held out for eleven months in order to stop them doing that. People were so angry that they still wouldn’t let them under the bridge. The Vikings had to drag their ships out of the water, round the city over land and back in again on the other side. Then they went to Burgundy.
+
+The next year the nobles got rid of Charles the Fat, and a few weeks later he was dead, and Charlemagne’s empire was never put together again. The West Franks chose a new king, and it was Odo, Count of Paris. He wasn’t a Carolingian. His qualification was that he had held the bridge. A hundred years later his brother’s great-grandson, or thereabouts, became king, whose name was Hugh Capet. That family stayed on the throne of France until the guillotine.
+
+=== otto
+@key Holy Roman Empire
+@who otto1|奥托一世/Otto I|德意志国王/King of Germany;john12|约翰十二世/John XII|教宗/Pope;adelaide|阿德莱德/Adelaide|意大利王后/Queen of Italy
+@zh
+查理曼的皇冠传到后来，越传越小，924 年最后一个戴它的人在意大利被捅死了，就没有人再捡。东边的德意志倒是出了个能干的国王，奥托。他用了二十年把自家造反的弟弟、儿子、女婿挨个收拾了一遍，955 年又在莱希河边打垮了年年来抢劫的匈牙利人。士兵们把他抬在盾上，喊他皇帝。
+
+意大利那边正乱着。有个二十岁的寡妇叫阿德莱德，前意大利国王的妻子，新国王贝伦加尔想逼她嫁给自己儿子，她不肯，被关在加尔达湖边的城堡里。据说她和侍女挖了条地道逃出来，躲在麦田里、沼泽里，写信向奥托求救。奥托翻过山来，把她娶了，顺便自称意大利国王。
+
+十年以后，又有一个人来求救，这回是教宗约翰十二世。他十八岁当上教宗，因为他爹是罗马的老大，临死前让贵族们发了誓。这位教宗爱打猎，爱喝酒，爱赌钱，掷骰子的时候求朱庇特和维纳斯保佑，拉特兰宫里来往的女人多得让朝圣的妇女不敢进门。至少告他状的人是这么说的。贝伦加尔打到门口了，他只好叫奥托来。
+
+962 年 2 月 2 日，奥托在圣彼得大教堂加冕，阿德莱德也一起戴了冠。奥托心里不踏实，进门前吩咐拿剑的侍卫：我跪下祷告的时候，你把剑举在我头上，别放下，罗马人对我们的前辈可不怎么老实。你要祷告，回营地再祷告。
+
+两边互相发了誓：皇帝保护教会的土地，以后选教宗，要先向皇帝宣誓。教宗签完字就后悔了。奥托前脚走，约翰后脚就写信给贝伦加尔的儿子，还写给匈牙利人，请他们来打奥托。
+
+奥托回来了。约翰带着教堂的金银跑了。奥托开了个会，大家数落教宗的罪状：在马厩里给人授圣职，任命了一个十岁的主教，还把自己的教父弄瞎了。写信叫他来答辩，约翰回了一句话：听说你们要另选教宗，谁选我就把谁开除教籍。这句拉丁文里有个语法错误，会场上专门回信指了出来。
+
+于是另选了一个。奥托一走，约翰又打回来，割了几个对头的鼻子和手指。没过几个月，他死了，史书说是在一个有夫之妇的床上，有的说中风，有的说是丈夫回来了。
+
+这顶皇冠这一回没有再丢。后来人们管它叫神圣罗马帝国，传了八百四十四年。伏尔泰说它既不神圣，也不罗马，也不是帝国。不过在 962 年的那个冬天，头上举着剑的奥托大概觉得，这三样他都挨得上一点。
+@en
+Charlemagne’s crown went to smaller and smaller people, until in 924 the last man who had it was stabbed in Italy and nobody picked it up. In the east, meanwhile, Germany had got a really capable king. Otto had spent twenty years putting down his brother, his son and his son-in-law, one rebellion after another. In 955 he crushed the Hungarians, who used to come raiding every year, on the river Lech, and his soldiers lifted him on their shields and called him emperor.
+
+In Italy things were in a mess. A widow of about twenty called Adelaide, whose husband had been king there, was being pressed by the new king, Berengar, to marry his son. When she wouldn’t he shut her up in a castle on Lake Garda. The story is that she and her maid dug their way out, hid in cornfields and marshes, and got a letter to Otto. He came over the Alps, married her, and called himself King of Italy while he was there.
+
+Ten years later somebody else asked him for help, and this time it was the Pope. John XII had been pope since he was about eighteen, because his father had been the boss of Rome and had made the nobles swear to it on his deathbed. He liked hunting and drinking and gambling, and called on Jupiter and Venus when he threw the dice, and so many ladies went in and out of the Lateran that women pilgrims were afraid to go near it. That, at any rate, is what his enemies said. Now Berengar was on his doorstep, and he had to send for Otto.
+
+On 2 February 962 Otto was crowned in St Peter’s, and Adelaide with him. He wasn’t quite easy about it. Before he went in he told his sword-bearer to hold the sword over his head the whole time he was kneeling, because the Romans hadn’t always behaved well to his predecessors. If the man wanted to pray, he could do it afterwards, in camp.
+
+They exchanged oaths. The Emperor would protect the lands of the Church, and in future a pope would have to swear loyalty to the Emperor before he was consecrated. John was sorry as soon as he had signed. Otto had hardly left before he was writing to Berengar’s son, and to the Hungarians too, inviting them to come and fight him.
+
+Otto came back. John left with the church silver. Otto held a synod, at which people went through what the Pope had done. He had ordained a deacon in a stable. He had made a bishop of a ten-year-old. He had blinded his godfather. They wrote and asked him to come and answer for it. He replied that he heard they were going to make another pope, and that if they did he would excommunicate the lot of them. There was a mistake in his Latin, and the synod wrote back to point it out.
+
+So they made another pope. When Otto left, John came back and cut off various noses and fingers. A few months later he died, by most accounts in bed with somebody’s wife. Some said that it was a stroke, and some said that it was the husband.
+
+This time the crown didn’t get lost. Later on it was called the Holy Roman Empire, and it lasted for 844 years. Voltaire said that it wasn’t holy, or Roman, or an empire. That winter in 962, though, kneeling there with a sword over his head, Otto may have felt that he was doing a little of all three.

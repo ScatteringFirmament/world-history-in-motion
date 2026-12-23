@@ -71,6 +71,16 @@ O.ori=[70,40,'<path fill="#c8202b" d="M0 0h48l22 3-16 5 16 4-16 5 16 3-16 3 16 5
 // 帝国的红底白十字战旗；瑞典三王冠；满者伯夷红白九条；孔雀王朝法轮；阿克苏姆与布列塔尼的十字；阿曼红旗
 O.rfs=cross(60,40,'#d0202b',30,20,[[8,'#fff']]);O.kdu=cross(60,40,'#fff',30,20,[[8,'#141414']]);O.tre=[60,40,R('#1d57a5',60,40)+crown(8,6,18)+crown(34,6,18)+crown(21,23,18)];
 O.maj=H(3,2,...Array(9).fill(0).map((_,i)=>i%2?'#fff':'#b3202a'));O.oma=[60,40,R('#c8202b',60,40)];O.blk=[60,40,R('#0b0b0b',60,40)];O.wht=[60,40,R('#fff',60,40)];O.grn=[60,40,R('#2f7a4c',60,40)];O.yel=[60,40,R('#f2c21a',60,40)];O.sun=[60,40,R('#c8202b',60,40)+'<circle cx="30" cy="20" r="11.500" fill="#f1c232"/>'];
+// 东欧：留里克家族三叉印记（弗拉基米尔钱币）、格季明柱、阿尔帕德双十字、奥特维尔方格斜带、库曼尼亚狮徽、格鲁吉亚红十字、克罗地亚方格
+{const L=(x,y,w,h,c)=>`<svg x="${x}" y="${y}" width="${w}" height="${h}" viewBox="13 0 34 40" preserveAspectRatio="none"><image href="${uri2('leon',{'#cccccc':'#00000000',...c})}" width="60" height="40" preserveAspectRatio="none"/></svg>`;
+O.rur=[60,40,R('#7a1f2b',60,40)+'<g transform="translate(30 20)" fill="#e8b923"><path d="M-11-14C-9-6-9 0-9 5.500H9C9 0 9-6 11-14 5-10 4.500-5 4.500-.500H1.700V-11L0-14.500-1.700-11V-.500H-4.500C-4.500-5-5-10-11-14z"/><path d="M-9 7H9V9.200H3.200L0 15.500-3.200 9.200H-9z"/></g>'];
+O.ged=[60,40,R('#b3202a',60,40)+'<path fill="none" stroke="#f1c232" stroke-width="3.400" d="M15 8v24M15 30h30M45 32V8M24 30V14M36 30V14M24 21h12M30 21V9"/>'];
+O.hux=[60,40,R('#c8202b',60,40)+'<path stroke="#fff" stroke-width="4" d="M30 4v32M21 12h18M17 21h26"/>'];
+O.hau=[60,40,'<clipPath id="hv"><path d="M0 0h16L60 30v10H44L0 10z"/></clipPath>'+R('#1d4e9e',60,40)+'<g clip-path="url(#hv)"><g transform="rotate(34.300)">'+[...Array(20)].map((_,i)=>[-1,0,1,2].map(j=>`<path fill="${(i+j)&1?'#fff':'#c8202b'}" d="M${i*5-8} ${j*5-6}h5.100v5.100h-5.100z"/>`).join('')).join('')+'</g></g>'];
+O.geo1=cross(60,40,'#fff',30,20,[[7,'#c8202b']]);
+O.cro=[50,50,[...Array(25)].map((_,i)=>`<path fill="${i&1?'#fff':'#c8202b'}" d="M${i%5*10} ${(i/5|0)*10}h10.100v10.100h-10.100z"/>`).join('')];
+O.cum=[60,40,R('#b3202a',60,40)+L(12,4,30,32,{'#800080':'#f1c232'})+star(50,9,4,'#fff',6,.45)+'<path fill="#fff" d="M8 6a4.500 4.500 0 1 0 5 6 5 5 0 0 1-5-6z"/>'];
+Object.assign(O,{mosc:fc('moscow'),sile:fc('silesia'),mazo:fc('mazovia'),grpo:fc('greater_poland'),vbul:fc('volga_bulgar')})}
 // 旧日本陆军军旗（联队旗）：日章居中，十六条
 O.ija=[60,40,'<clipPath id="ja"><path d="M0 0h60v40H0z"/></clipPath><path fill="#fff" d="M0 0h60v40H0z"/><g clip-path="url(#ja)" fill="#bc002d">'+[...Array(16)].map((_,i)=>{const a=(i*22.5-5.625)*Math.PI/180,b=a+11.25*Math.PI/180;return `<path d="M30 20L${30+60*Math.cos(a)} ${20+60*Math.sin(a)}L${30+60*Math.cos(b)} ${20+60*Math.sin(b)}z"/>`}).join('')+'<circle cx="30" cy="20" r="9.500"/></g>'];
 O.mau=[60,40,R('#d9822b',60,40)+'<g transform="translate(30 20)" fill="none" stroke="#1e3a78"><circle r="14" stroke-width="2"/><circle r="2.600" fill="#1e3a78"/>'+[...Array(24)].map((_,i)=>`<path stroke-width=".9" d="M0-2V-13" transform="rotate(${i*15})"/>`).join('')+'</g>'];

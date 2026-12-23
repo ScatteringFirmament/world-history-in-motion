@@ -371,7 +371,59 @@ Heian Japan|sun|平安京/Heian-kyō
 Asuka Japan|sun|飞鸟、藤原京/Asuka and Fujiwara-kyō
 Warring States Japan|1468:ash|京都/Kyoto
 Netherlands Antilles|nl
-Greenland|dk`.split('\n');
+Greenland|dk
+Kievan Rus'|rur|基辅/Kyiv|大公/Grand Prince|882 奥列格/Oleg;912 伊戈尔/Igor;945 斯维亚托斯拉夫一世/Sviatoslav I;980 弗拉基米尔一世/Vladimir I;1019 智者雅罗斯拉夫/Yaroslav the Wise;1054 诸王公/Rival princes;1113 弗拉基米尔·莫诺马赫/Vladimir Monomakh;1132 诸王公/Rival princes
+Principality of Kiev|rur|基辅/Kyiv
+Principality of Volhynia|rur|弗拉基米尔（沃里尼亚）/Volodymyr
+Principality of Chernigov|rur|切尔尼戈夫/Chernihiv
+Principality of Rostov-Suzdal|rur|罗斯托夫、苏兹达尔/Rostov, later Suzdal
+Principality of Vladimir-Suzdal|rur|弗拉基米尔/Vladimir
+Principality of Polotsky|rur|波洛茨克/Polotsk
+Principality of Smolensk|rur|斯摩棱斯克/Smolensk
+Principality of Pereyaslavl|rur
+Principality of Ryazan|rur|梁赞/Ryazan
+Principality of Terebovlia|rur
+Principality of Peremyshl|rur
+Principality of Halych|rur
+Principality of Minsk|rur
+Principality of Vitebsk|rur
+Principality of Jersika|rur
+Principality of Koknese|rur
+Principality of Drutsk|rur
+Principality of Galicia-Volhynia|rur
+Halych-Volhynia occupation|rur
+Kingdom of Galicia-Volhynia|rur
+Principality of Turov and Pinsk|rur
+Principality of Turov|rur
+Principality of Pinsk|rur
+Principality of Tver|rur
+Principality of Beloozero|rur
+Nizhny Novgorod|rur
+Grand Principality of Moscow|mosc|莫斯科/Moscow
+Kimek-Kipchak confederation|cum
+Kingdom of Poland|polk|962:格涅兹诺/Gniezno,1040:克拉科夫/Kraków
+Duchy of Masovia|polk
+Duchy of Sandomierz|polk
+Duchy of Greater Poland|polk
+Duchies of Poland|polk
+Duchy of Silesia|hre1
+Duchy of Opole|hre1
+Duchy of Legnica|hre1
+Duchy of Głogów|hre1
+Kingdom of Hungary|1000:hux,1202:hu13,1308:hu14,1387:hu13,1918:hu|1000:埃斯泰尔戈姆/Esztergom,1256:布达/Buda
+Kingdom of Croatia|cro
+Kingdom of Georgia|1010:geo1,1300:geo|1010:库塔伊西/Kutaisi,1122:第比利斯/Tbilisi
+Volga Bulgaria|vbul|博尔加尔/Bolghar
+Second Bulgarian Empire|bul2|特尔诺沃/Tarnovo
+Kingdom of Serbia|1220:ser,1882:sr
+Grand Principality of Serbia|1190:ser
+Grand Duchy of Lithuania|1220:ged,1366:lit|1323:维尔纽斯/Vilnius
+Kingdom of Sicily|1130:hau,1296:sic|巴勒莫/Palermo
+Norman Italy|hau
+Republic of Venice|828:ven|威尼斯/Venice
+Kingdom of Thessalonica|lat|塞萨洛尼基/Thessaloniki
+Margraviate of Brandenburg|fbra
+Tsardom of Russia|1547:mosc,1668:ryl,1693:ru|莫斯科/Moscow`.split('\n');
 const two=s=>{const i=s.indexOf('/');return [s.slice(0,i),s.slice(i+1)]};
 for(const l of rows){const [k,f,c,t,r]=l.split('|'),o=I[k]={...(I[k]||{})};
  if(f==='0')delete o.f;else if(f){if(f[0]==='b')o.f=f;else if(/^-?\d/.test(f))o.f=f.split(',').map(x=>{const m=x.match(/^(-?[\d.]+)[:=](.+)$/);return [+m[1],m[2]==='0'?null:m[2]]});else o.f=f}

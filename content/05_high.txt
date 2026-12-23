@@ -1,0 +1,448 @@
+=== hastings
+@key Kingdom of England|1065
+@note 森拉克岭一带；两军位置据贝叶挂毯与现代考证。/Senlac ridge; positions follow the Bayeux Tapestry and modern research.
+@st 盾墙/The shield wall|10月14日上午/14 Oct, morning|1066.785|1066年10月14日/14 October 1066|hastings2
+@st 公爵没死/The Duke is alive|10月14日中午/14 Oct, midday|1066.7855|1066年10月14日/14 October 1066|hastings2
+@st 盾墙破了/The wall breaks|10月14日傍晚/14 Oct, dusk|1066.786|1066年10月14日/14 October 1066|hastings2
+@col E=#a5262e N=#2f5a9e
+b|E|0|e1|0.4868,50.9128|150,13|-3|英格兰盾墙/English shield wall|m d=0,-26
+b|N|0|n1|0.4785,50.9082|38,10|-8|布列塔尼人/Bretons|e d=-24,10
+b|N|0|n2|0.4868,50.9072|46,10|0|诺曼人/Normans|m d=0,26
+b|N|0|n3|0.4945,50.908|38,10|8|法兰西与佛兰德人/French and Flemings|s d=24,10
+i|sax|42|0|0.482,50.9168|
+i|knight|60|0|0.4868,50.903|
+i|longbow|24|0|0.4925,50.9035|
+b|E|1|e1|0.4872,50.9128|128,13|-3|英格兰军/English|m d=30,-26
+b|E|1|e2|0.4775,50.9098|26,10|-30|追下坡的人/Men chasing downhill|e d=-18,-14
+w|E|4.5|1|0.479,50.912 0.4772,50.9102 0.4762,50.9085|
+b|N|1|n1|0.4752,50.9068|34,10|-30|布列塔尼人溃退/Bretons running|e d=-22,14
+b|N|1|n2|0.4868,50.9082|46,10|0|
+b|N|1|n3|0.4945,50.909|38,10|8|
+w|N|5.5|1|0.4855,50.9072 0.482,50.9075 0.4788,50.9088|威廉反扑/William turns on them|m d=20,26 i=knight,60,.2,30,40,f
+b|E|2|e1|0.4876,50.9128|74,12|-3|哈罗德与近卫/Harold and his housecarls|m d=0,-26
+w|N|5|2|0.4825,50.9095 0.4845,50.911 0.486,50.912|
+w|N|5|2|0.488,50.9085 0.4878,50.9102 0.4877,50.9118|诺曼军总攻/The last assault|m d=0,26 i=knight,60,0,-60,20,n
+w|N|5|2|0.4935,50.9098 0.4915,50.9112 0.4897,50.9122|
+b|N|2|nb|0.4872,50.9068|40,7|0|弓箭手抬高射角/Archers aim high|s d=26,8
+i|huscarl|32|2|0.4835,50.9165|
+g|森拉克岭/Senlac ridge|15|*|0.495,50.9148|r=6
+g|沼泽/Marsh|13|*|0.4865,50.9055|dk
+p|哈罗德的军旗/Harold’s standard|01|0.4876,50.9133|s d=8,-4 nd
+c|harold|E|en|*|0.5005,50.9185|哈罗德/Harold Godwinson|英格兰国王/King of England
+c|william1|N|norm|*|0.474,50.9035|威廉/William|诺曼底公爵/Duke of Normandy
+@tags 战役/Battle,诺曼征服/Norman Conquest
+@res 诺曼军胜/Norman victory
+@A en 英格兰军/English;harold|哈罗德/Harold Godwinson|国王/King
+@B norm 诺曼军/Normans;william1|威廉/William|公爵/Duke;odo_bayeux|厄德/Odo of Bayeux|主教/Bishop
+@u sax|约 7,000 人/c. 7,000|阵亡约 4,000 人/c. 4,000 killed|步兵/Infantry|约 5,000 人/c. 5,000|阵亡约 2,000 人/c. 2,000 killed|longbow
+@u 0|没有/None|0|骑兵/Cavalry|约 2,000 骑/c. 2,000|0|knight
+@unote 双方人数均为现代估计。/All figures are modern estimates.
+@zh
+1066 年 1 月，忏悔者爱德华死了，没有孩子。英格兰最有势力的伯爵哈罗德第二天就加冕当了国王。海峡对面的诺曼底公爵威廉说，这不对，爱德华早答应过传给我，哈罗德自己还当着圣物发过誓。北边的挪威国王哈拉尔听说英格兰的王位有争议，觉得自己也可以有争议。
+
+那个夏天，哈罗德带兵守在南海岸等威廉。威廉的船早造好了，就是没有合适的风。等到 9 月，粮食吃完了，哈罗德让大家回家收庄稼。刚解散，挪威人从北边上岸了。哈罗德四天走了三百公里，在斯坦福桥把挪威人打得只剩二十来条船的人回家，挪威国王也死在那里。
+
+两天以后，风向变了。威廉在南边登陆，据说跳下船时摔了一跤，全军倒抽一口凉气，他抓起两把沙子说，你们看，英格兰已经在我手里了。
+
+哈罗德又往回赶。大家劝他歇几天，等人到齐，他不等。10 月 14 日早上，他的人在一道山岭上排开，肩并肩，盾压着盾，挤得死人都倒不下去。
+--
+仗从九点打起。诺曼人先射箭，可箭是往上坡射的，不是扎在盾上，就是从头顶飞过去。英格兰人几乎没有弓箭手，也就没有箭还回来，诺曼人连捡都没得捡。步兵冲了一轮，骑兵冲了一轮，盾墙后面的长柄斧头连人带马一起劈。
+
+左边的布列塔尼人先撑不住，掉头往山下跑，掉进沼泽里。有人喊，公爵死了！眼看全军都要散，威廉掀起头盔，露出脸来，沿着队伍跑，边跑边喊：看着我！我活着！
+
+一群英格兰人看见对面跑了，兴冲冲追下了坡。到了平地上，没了盾墙，被威廉的骑兵回头包住，一个也没回去。
+
+威廉想，原来这样行。据说后来他又让人假装逃跑了两回，英格兰人又追了两回。
+--
+打到黄昏，盾墙短了一大截，可还立着。威廉让弓箭手把弓抬高，箭从盾墙上面落下去，扎进后头的人堆里。接着所有人一起往上冲。
+
+哈罗德死了。最有名的说法是一支箭射中了眼睛，因为贝叶挂毯上有个人正伸手去拔眼睛里的箭，头上写着“哈罗德国王被杀”。可是旁边还有一个正被骑兵砍倒的人，那几个字也在他头上。到底哪个是他，吵到现在，说不定两个都是。
+
+国王一死，近卫围着军旗打到最后一个人。第二天认尸，脸已经分不出来了，是他的情人伊迪丝凭着身上只有她知道的记号，把他找出来的。
+
+圣诞节威廉在威斯敏斯特加冕，里面的人用两种语言齐声欢呼，外面站岗的诺曼兵以为出事了，慌忙点着了旁边的房子，来宾跑掉一大半，新国王抖得很厉害。从那天起，英格兰的老爷们说了三百年法语。养在圈里的牛叫 cow，端上老爷桌子就叫 beef，到今天还是这样。
+@en
+In January 1066 Edward the Confessor died without children, and the next day the most powerful earl in England, Harold, had himself crowned. Duke William of Normandy, across the Channel, said that there had been a mistake. Edward had promised it to him years ago, and Harold had sworn on holy relics to help him get it. The King of Norway heard that there was some dispute about the throne of England, and thought that in that case he might as well dispute it too.
+
+Harold spent the summer on the south coast with an army, waiting for William. William’s ships were ready and he was waiting for a wind. By September Harold’s men had run out of food, and he sent them home to get the harvest in. They had hardly gone when the Norwegians landed in the north. Harold marched some three hundred kilometres in four days and beat them so thoroughly at Stamford Bridge that two dozen ships were enough to take the survivors home. Their king stayed behind, dead.
+
+Two days later the wind changed. William landed in the south. The story is that he tripped as he jumped ashore, and there was a gasp, and he got up with both hands full of sand and said that he had already got hold of England.
+
+Harold marched all the way back again. People told him to rest and wait for the others to catch up. He wouldn’t. On the morning of 14 October his men were standing along the top of a ridge, shield over shield, so close together that the dead couldn’t fall down.
+--
+It began at nine. The Normans shot arrows, but they were shooting uphill, and the arrows either stuck in the shields or went over the top. The English had hardly any archers, so nothing came back, and the Normans couldn’t even pick up arrows to use again. The infantry went up and came down. The cavalry went up, and there were men behind that wall with long axes that would go through a horse and its rider.
+
+The Bretons on the left broke first and went tumbling back down into the marsh. Somebody shouted that the Duke was dead. The whole army was about to go. William pushed back his helmet to show his face and rode along the line shouting, “Look at me! I’m alive!”
+
+Some of the English had seen the enemy run, and went after them down the hill. On the flat they had no wall. William’s horsemen came round behind them, and none of them got back.
+
+William seems to have found this interesting. We are told that he had his men pretend to run away twice more, and that twice more the English chased them.
+--
+By dusk the wall was a good deal shorter, but it was still there. William told the archers to aim high, so that the arrows came down on the people behind. Then everybody went up the hill at once.
+
+Harold was killed. The famous version is an arrow in the eye, because in the Bayeux Tapestry there is a man pulling an arrow out of his, under the words “King Harold is killed”. But right beside him there is another man being cut down by a horseman, and the words go over his head as well. They have been arguing ever since about which of them is Harold. He may be both.
+
+His housecarls fought round the standard until there weren’t any more of them. The next day nobody could tell which body was the King’s. Edith, who had lived with him for twenty years, found him by marks that only she knew.
+
+William was crowned at Westminster on Christmas Day. When the people inside shouted for him in two languages, the Norman guards outside thought that something had gone wrong and started setting fire to the houses. Most of the congregation ran out to see. The new king was shaking all over. For the next three hundred years the people who owned England spoke French. That is why the animal in the field is a cow, which is English, and what comes to the table is beef.
+
+=== jerusalem
+@key Fatimid Caliphate|1098
+@st 没有梯子的围城/A siege without ladders|6月7–13日/7–13 June|1099.44|1099年6月7日/7 June 1099|jeru2
+@st 拆船造塔/Ships into towers|6月17日–7月13日/17 June – 13 July|1099.52|1099年7月8日/8 July 1099|jeru2
+@st 破城/The city falls|7月14–15日/14–15 July|1099.535|1099年7月15日/15 July 1099|jeru2
+@col C=#a83a3a F=#3f7d45
+f|F|*|35.2285,31.7825 35.2325,31.7832 35.2368,31.7822 35.2372,31.779 35.237,31.7755 35.2345,31.7752 35.232,31.7748 35.2295,31.7732 35.2272,31.7752 35.2275,31.7775 35.2262,31.78 35.2285,31.7825|wall
+w|C|5|0|35.231,31.7872 35.231,31.7857 35.231,31.784|诺曼底的罗贝尔、佛兰德的罗贝尔/The two Roberts|m d=0,-20 i=crusader,30,0,40,0,n
+w|C|5|01|35.2225,31.7825 35.2245,31.7815 35.226,31.7808|戈弗雷/Godfrey|e d=-10,-10 i=knight,60,0,-50,24,n
+w|C|5|01|35.226,31.7705 35.2275,31.7718 35.229,31.7728|图卢兹的雷蒙/Raymond of Toulouse|m d=0,24 i=crusader,30,0,-56,-10,n
+w|C|4.5|1|35.214,31.779 35.218,31.7795 35.222,31.7805|热那亚木料/Genoese timber|m d=0,24
+i|treb|56|1|35.2185,31.7855|
+w|C|6|2|35.2395,31.787 35.237,31.7852 35.2355,31.7834|戈弗雷的攻城塔/Godfrey’s siege tower|s d=12,-8 i=knight,60,0,60,24,f
+w|C|5|2|35.2295,31.786 35.2305,31.7848 35.231,31.7838|坦克雷德/Tancred|e d=-10,-8
+w|C|5|2|35.2285,31.7702 35.2295,31.7715 35.23,31.7726|雷蒙/Raymond|m d=0,24
+w|C|4|2|35.2352,31.7825 35.235,31.7805 35.2352,31.7788|
+x|2|35.2358,31.783|
+p|圣殿山/Temple Mount|*|35.2354,31.778|s d=30,4 nd
+p|圆顶清真寺/Dome of the Rock|*|35.2354,31.778|s d=8,5
+p|圣墓教堂/Holy Sepulchre|*|35.2298,31.7785|m d=0,18
+p|大卫塔/Tower of David|*|35.2278,31.7762|e d=-8,6
+p|大马士革门/Damascus Gate|01|35.2303,31.7817|s d=8,14
+g|汲沦谷/Kidron Valley|14|*|35.2395,31.777|r=-84
+g|橄榄山/Mount of Olives|15|*|35.246,31.7785|
+g|锡安山/Mount Zion|14|01|35.2305,31.771|
+c|godfrey|C|jer|*|35.218,31.7745|布永的戈弗雷/Godfrey of Bouillon|下洛林公爵/Duke of Lower Lorraine
+c|iftikhar|F|fat|01|35.2445,31.7835|伊夫提哈尔/Iftikhar ad-Dawla|法蒂玛总督/Fatimid governor
+@tags 围城/Siege,第一次十字军/First Crusade
+@res 十字军胜/Crusader victory
+@A jer 十字军/Crusaders;godfrey|戈弗雷/Godfrey of Bouillon|公爵/Duke;raymond|雷蒙/Raymond of Toulouse|伯爵/Count;tancred|坦克雷德/Tancred|骑士/Knight
+@B fat 法蒂玛守军/Fatimids;iftikhar|伊夫提哈尔/Iftikhar ad-Dawla|总督/Governor
+@u crusader|约 1.2 万步兵/c. 12,000 foot|损失不明/Unknown|步兵/Infantry|数千人/A few thousand|几乎全部被杀/Nearly all killed|uma_inf
+@u knight|约 1,300 骑/c. 1,300|0|骑兵/Cavalry|约 400 骑/c. 400|放行出城/Allowed to leave|mamluk
+@unote 城内平民死亡人数无可靠统计，各家估计从三千到数万。/Civilian deaths were not reliably recorded; estimates run from 3,000 to tens of thousands.
+@zh
+1095 年教宗乌尔班二世在克莱蒙的野地里讲了一番话，号召大家去夺回圣城，去了就免罪。三年多以后，出发时的几万人走到耶路撒冷，只剩一万多一点。很多人在城外看见它，跪下来哭了。
+
+守城的是埃及法蒂玛王朝的总督。他把附近的水井填了，牲口赶走，树砍了，城里的基督徒也请了出去。十字军来的时候是 6 月，水要走很远去打，有人为一口水打架，有人喝了烂泥里的水病死。
+
+一位隐士告诉他们，明天进攻，上帝会把城给你们。6 月 13 日他们就进攻了。全军只有一架梯子，第一个爬上去的人刚抓住城墙，手就被砍掉了。
+--
+缺的是木头。城外光秃秃的。这时候有几条热那亚船开进了雅法港，埃及舰队随后堵住了港口，船反正走不了，热那亚人就把它们拆了，木料、绳子、钉子和工匠一起送到城下。坦克雷德闹肚子，钻进一个山洞，在里头又发现了四百根现成的木料，是上一次围城的人留下的。
+
+他们造了两座带轮子的攻城塔，还有撞车和投石机。领主们又为别的事吵了起来，有个神父说，死去的主教在梦里告诉他，要像书上的约书亚那样绕城。于是 7 月 8 日，一万多人光着脚，跟着神父和号角，绕着耶路撒冷的城墙走。守军在墙上看着他们笑。
+
+13 日夜里，戈弗雷把他那座塔拆开，搬到一公里外城墙最弱的一段，重新拼上。守军早上醒来，发现塔换了地方。
+--
+7 月 15 日将近中午，塔靠上了东北角的城墙，两个佛兰德兄弟先跳了过去，戈弗雷跟在后面。门打开了，十字军涌进城。
+
+接下来的两天，他们杀人，不分男女老少。逃进阿克萨清真寺的人，得到过坦克雷德的旗子作保证，第二天早上仍然被杀了。犹太人躲进会堂，会堂被点着了。一位参加了这次行动的神父写道，圣殿的门廊里，血没到了膝盖。他写这话的时候是在引用《启示录》，而且是在赞美。总督带着自己的卫队守在大卫塔里，和雷蒙讲好价钱，平安地离开了。
+
+那天晚上，他们去圣墓教堂做了礼拜，哭了。
+
+他们请戈弗雷当国王。他说，在救主戴过荆冠的地方，他不能戴金冠，只肯叫圣墓的守护者。一年以后他死了，他弟弟没有这个顾虑。乌尔班二世在城破两周以后去世，消息还在路上，他没有听到。
+
+八十八年以后，萨拉丁攻下了这座城，他没有杀人。
+@en
+In 1095, in a field at Clermont, Pope Urban II called on the people of the West to go and take back the holy city, and promised that their sins would be forgiven. Tens of thousands set out. More than three years later rather over ten thousand reached Jerusalem. When they saw it from the hills many of them knelt down and wept.
+
+It was held by a governor for the Fatimids of Egypt. He had poisoned or blocked the wells, driven off the cattle, cut down the trees and sent the Christians out of the city. It was June. Water had to be fetched from miles away. Men fought over it, and died of what they drank out of the mud.
+
+A hermit told them to attack the next day and God would give them the city. On 13 June they attacked. They had one ladder. The first man up it had just taken hold of the wall when his hand was cut off.
+--
+What they needed was wood, and there was none. Then a few Genoese ships put in at Jaffa. An Egyptian fleet closed the harbour behind them, and since the ships weren’t going anywhere the Genoese took them to pieces, and brought the timber, the ropes, the nails and themselves up to Jerusalem. Tancred, who had dysentery, went into a cave to be alone and found four hundred beams, ready cut, that somebody had left there after an earlier siege.
+
+They built two siege towers on wheels, a ram and some catapults. The leaders were quarrelling again. A priest announced that a dead bishop had come to him in a dream and told them to go round the city, as Joshua did. So on 8 July the whole army walked round the walls of Jerusalem, barefoot, behind the priests and the trumpets, and the garrison stood on the walls and laughed.
+
+On the night of the 13th Godfrey had his tower taken apart, carried a kilometre to the weakest stretch of wall and put together again. When the garrison woke up it was somewhere else.
+--
+Towards noon on 15 July the tower came up against the wall near the north-east corner. Two brothers from Flanders got across first, and Godfrey was close behind them. A gate was opened, and the army poured in.
+
+For the rest of that day and the next they killed the people they found, men, women and children. Those who had fled to the al-Aqsa mosque had been given Tancred’s banner as a sign of protection. They were killed in the morning. The Jews had gone into their synagogue, and it was burned. A priest who was there wrote that in the porch of the Temple the blood came up to the knees. He was quoting the Book of Revelation, and he meant it as praise. The governor and his guard were in the Tower of David. They came to terms with Count Raymond, and were allowed to leave.
+
+That evening the army went to the Church of the Holy Sepulchre to give thanks, and wept there.
+
+They asked Godfrey to be king. He said that he could not wear a crown of gold where his Saviour had worn a crown of thorns, and would only be called Defender of the Holy Sepulchre. He died a year later, and his brother took the crown. Pope Urban had died two weeks after the city fell. The news had not reached him.
+
+Eighty-eight years later Saladin took Jerusalem. He did not kill the people in it.
+
+=== hattin
+@key Kingdom of Jerusalem|1186
+@note 行军路线据多数史家的推定。/The line of march is the one most historians accept.
+@st 萨拉丁围住太巴列/Tiberias besieged|7月2–3日/2–3 July|1187.503|1187年7月3日/3 July 1187
+@st 没有水的高地/The dry plateau|7月3日夜/Night of 3 July|1187.504|1187年7月3日/3 July 1187|hattin2
+@st 哈丁双角/The Horns of Hattin|7月4日/4 July|1187.505|1187年7月4日/4 July 1187|hattin2
+@col C=#a83a3a A=#b0801e
+w|C|6|0|35.29,32.735 35.33,32.76 35.38,32.775 35.42,32.785|耶路撒冷王国军/Army of Jerusalem|e d=-10,6 i=knight,60,.4,-10,-34,n
+w|A|6|0|35.62,32.68 35.56,32.72 35.53,32.76 35.535,32.785|萨拉丁军/Saladin|s d=10,8 i=mamluk,58,.3,60,-10,f
+w|A|4.5|0|35.5,32.74 35.47,32.765 35.45,32.78|
+w|C|5|1|35.4,32.775 35.42,32.782 35.437,32.788|干渴的行军/Marching without water|m d=-10,24 i=crusader,32,.3,-20,-40,n
+b|C|1|c1|35.44,32.789|30,14|-10|扎营过夜/Camp for the night|m d=0,26
+b|A|1|a1|35.455,32.805|60,9|-20|塔基丁/Taqi al-Din|m cav d=0,-24
+b|A|1|a2|35.475,32.785|50,9|70|萨拉丁/Saladin|s cav d=16,6
+b|A|1|a3|35.43,32.765|56,9|10|格克伯里/Gökböri|m cav d=0,24
+b|C|2|c1|35.4585,32.8|20,12|0|国王的红帐篷/The King’s red tent|m d=0,-24
+b|A|2|a1|35.462,32.815|54,9|-6|
+b|A|2|a2|35.482,32.796|50,9|76|萨拉丁/Saladin|s cav d=16,6
+b|A|2|a3|35.447,32.782|56,9|24|放火烧草/Grass set on fire|m cav d=0,26
+w|C|4|2|35.4565,32.806 35.4635,32.8165 35.472,32.826|雷蒙冲出重围/Raymond breaks out|e d=-12,-8 i=knight,58,.6,-60,-20,n
+w|C|4|2|35.462,32.7985 35.468,32.797 35.474,32.7965|
+i|mamluk|60|2|35.5,32.815|f
+p|萨弗里亚泉/Springs of Saffuriya|0|35.28,32.75|m d=0,-10
+p|太巴列/Tiberias|0|35.53,32.79|s
+p|图兰泉/Turan spring|1|35.385,32.775|e
+p|哈丁双角/Horns of Hattin|12|35.459,32.8|s d=12,-8
+p|哈丁村与泉水/Hattin and its springs|12|35.456,32.808|s d=8,-6
+g|加利利海/Sea of Galilee|17|0|35.6,32.82|dk
+g|加利利海/Sea of Galilee|17|12|35.555,32.81|dk
+c|guy|C|jer|*|35.36,32.84|居伊/Guy of Lusignan|耶路撒冷国王/King of Jerusalem
+c|saladin|A|yel|0|35.7,32.72|萨拉丁/Saladin|阿尤布苏丹/Ayyubid sultan
+c|saladin|A|yel|12|35.52,32.765|萨拉丁/Saladin|阿尤布苏丹/Ayyubid sultan
+@tags 战役/Battle,十字军/Crusades
+@res 萨拉丁胜/Saladin’s victory
+@A jer 耶路撒冷王国军/Army of Jerusalem;guy|居伊/Guy of Lusignan|国王/King;raymond3|雷蒙三世/Raymond III|的黎波里伯爵/Count of Tripoli;reynald|雷纳德/Reynald of Châtillon|外约旦领主/Lord of Oultrejordain
+@B yel 阿尤布军/Ayyubids;saladin|萨拉丁/Saladin|苏丹/Sultan
+@u knight|约 1,200 名骑士/c. 1,200 knights|脱身约 200 人/c. 200 escaped|骑兵/Cavalry|约 1.2 万骑/c. 12,000|损失不大/Light losses|mamluk
+@u crusader|约 1.5–2 万人/15,000–20,000|几乎全部死、俘/Nearly all killed or taken|步兵与轻骑/Foot and light horse|约 1.8 万人/c. 18,000|0|per_arch
+@zh
+雷纳德的城堡在商路边上，过路的穆斯林商队他见一个抢一个，停战协议他当没看见。有人跟他讲条约，他说，让你们的穆罕默德来救你们呀。萨拉丁听说以后发了个誓，要亲手杀了这个人。
+
+萨拉丁带着三万人过了约旦河，围住太巴列。城里只有伯爵夫人和一小队兵，伯爵雷蒙自己在国王的大营里。大营扎在萨弗里亚，有泉水，有树荫。开会的时候雷蒙说，那是我的城，城里是我的老婆，可我还是说别去。从这儿到太巴列一滴水也没有，他就等着我们去。大家都听进去了，散会睡觉。
+
+半夜，圣殿骑士团长杰拉德溜进国王的帐篷，说陛下，您信那个叛徒？居伊国王这个人，谁最后一个跟他说话，他就听谁的。天亮前全军开拔。
+--
+7 月 3 日，太阳很大。骑士们穿着锁子甲，外面罩着布，里面垫着棉，路上弓骑兵围着转，专射马。走到中午，水喝光了。旁边有个泉眼，太小，不够两万人喝，就没停。等他们过去，萨拉丁派人把那个泉占了。
+
+到傍晚，走不动了，在光秃秃的高地上扎了营。雷蒙说，上帝啊，仗打完了，我们是死人了。
+
+那一夜很长。对面的营地离得近，听得见人家在敲鼓，在祷告，还听得见他们把一坛一坛从湖里打来的水，当着面倒在地上。
+--
+早上风朝着西边吹，萨拉丁的人把干草点着了。烟灌进喉咙里，步兵不听命令，自己往一座有两个尖顶的小山上跑，因为从那儿能看见湖。国王叫他们下来打仗，他们说不去，我们渴死了。
+
+雷蒙带着骑兵往外冲，对面的塔基丁很聪明，往两边一让，放他过去，再把口子合上。他回头看了看，没有再冲回来。剩下的骑士从山顶上往下冲了好几回，差一点冲到萨拉丁面前。他的儿子在旁边喊，我们赢了！萨拉丁说，别作声，那顶红帐篷不倒，就还没赢。话刚说完，帐篷倒了。
+
+国王和领主们坐在地上，连投降的力气都没有。萨拉丁把居伊请进自己的帐篷，递给他一杯加了冰的水。居伊喝完，顺手传给了雷纳德。萨拉丁说，这水不是我给他的。按规矩，喝了主人的水就算客人，不能杀。然后他拔出刀，把发过的那个誓办了。居伊吓得发抖，萨拉丁说，坐吧，国王不杀国王。
+
+圣殿骑士和医院骑士两百多人，当场处死。别的俘虏太多了，大马士革的奴隶价钱跌到了底，据说有人拿一个骑士换了一双鞋。王国能打仗的人都在这儿了，三个月以后，耶路撒冷开了门。
+@en
+Reynald’s castle stood beside the caravan road, and he robbed every caravan that went past, truce or no truce. When people reminded him about the truce he told them to ask Muhammad to come and help them. Saladin heard about this, and swore that he would kill the man himself.
+
+He crossed the Jordan with thirty thousand men and besieged Tiberias, which had a countess in it and a few soldiers. Her husband, Count Raymond, was with the King’s army at Saffuriya, where there were springs and shade. “It’s my town,” Raymond told the council, “and that’s my wife in it, and I still say don’t go.” There wasn’t a drop of water on the way, and Saladin was simply waiting for them to try. Everybody saw the point, and they went to bed.
+
+In the middle of the night the Master of the Temple came to the King’s tent and asked him whether he was really going to listen to that traitor. King Guy always agreed with whoever had talked to him last. The army marched before dawn.
+--
+It was 3 July, and very hot. The knights had mail on, with padding under it and cloth over it. Horse archers rode round and round them, shooting at the horses. By midday the water was gone. There was a spring near the road, but it was much too small for so many, and they didn’t stop. When they had passed Saladin sent some men to sit on it.
+
+By evening they couldn’t go any further, and camped on the bare plateau. “Lord God, it’s over,” said Raymond. “We’re dead men.”
+
+It was a long night. The other camp was so close that they could hear the drums and the prayers. They could also hear water, brought up from the lake in jars, being poured out on the ground where they could see it.
+--
+In the morning the wind was blowing in their faces, and Saladin’s men set fire to the dry grass. The infantry had had enough. They climbed up a hill with two peaks, because you could see the lake from there. The King ordered them to come down and fight. They said that they were dying of thirst and weren’t going to.
+
+Raymond charged with his horsemen. The Muslims in front of him stepped neatly aside, let him through and closed up again. He looked back and didn’t return. The knights who were left charged down from the top several times, and once almost reached Saladin himself. “We’ve beaten them!” shouted his young son. “Be quiet,” said Saladin. “We haven’t beaten them until that tent falls.” And as he said it the King’s red tent came down.
+
+The King and his lords were sitting on the ground, too tired even to give up their swords. Saladin had Guy brought to his tent and gave him a cup of iced water. Guy drank, and passed it to Reynald. Saladin pointed out that he hadn’t given that man anything to drink. If you had drunk a man’s water you were his guest, and he couldn’t kill you. Then he drew his sword and kept his promise. Guy was shaking. “Sit down,” said Saladin. “Kings don’t kill kings.”
+
+Two hundred and more Templars and Hospitallers were beheaded. There were so many other prisoners that the price of slaves in Damascus collapsed, and somebody is said to have swapped a knight for a pair of shoes. Every fighting man the kingdom had was there. Three months later Jerusalem opened its gates.
+
+=== fourth
+@meta 1204.28|1203–1204年|1203–1204|b|十字军攻陷君士坦丁堡|Sack of Constantinople|第四次十字军|Fourth Crusade|28.955,41.015|BY VE,Latin Empire FR
+@zb 十字军是去埃及打穆斯林的。因为付不起船钱，他们一路打下来的，是两座基督徒的城。
+@eb The crusade was meant to go to Egypt and fight Muslims. Because it couldn’t pay for its ships, what it took instead was two Christian cities.
+@key Byzantine Empire|1202
+@city 1
+@note 城墙照现存遗迹；海岸去掉了后来的填海，为近似画法。/Walls follow surviving remains; the shoreline is approximate.
+@st 欠船钱的十字军/The debt|1202–1203年/1202–1203|1203.45|1203年6月/June 1203|constantinople
+@st 皇帝跑了/One emperor runs|1203年7月/July 1203|1203.54|1203年7月17日/17 July 1203|constantinople
+@st 翻脸/It turns sour|1203年8月–1204年3月/Aug 1203 – Mar 1204|1204.1|1204年2月/February 1204|constantinople
+@st 破城三日/Three days|1204年4月12–15日/12–15 Apr 1204|1204.28|1204年4月13日/13 April 1204|constantinople
+@col V=#a5363a F=#2f5a9e B=#3b4f9e
+w|V|7|0|28.94,40.985 28.985,40.995 29.012,41.012 29.022,41.03|威尼斯舰队与十字军/Venetian fleet and crusaders|e d=-10,10 i=galley,66,.4,40,24,n
+w|V|6|1|28.995,41.026 28.978,41.021 28.97,41.026 28.958,41.031|冲断铁链入港/Through the chain|s d=12,6 i=galley,60,.3,20,34,f
+w|V|5|1|28.957,41.0335 28.954,41.0322 28.9505,41.031|丹多洛攻海墙/Dandolo at the sea wall|s d=10,-10
+w|F|5.5|1|28.945,41.049 28.937,41.045 28.938,41.0385|法兰西骑士/French knights|e d=-10,-6 i=knight,60,0,-60,6,n
+w|B|4|1|28.931,41.024 28.921,41.029 28.916,41.0365|阿历克塞三世出城又回城/Alexios III marches out and back|e d=-12,14 dash
+w|F|4|2|28.972,41.028 28.965,41.022 28.96,41.0165|两次大火/Two great fires|s d=12,-8 dash
+w|B|4.5|2|28.955,41.027 28.961,41.0285 28.968,41.0275|火船/Fire ships|e d=-10,-10
+i|galley|60|23|28.977,41.0295|f
+w|V|5.5|3|28.967,41.0305 28.962,41.028 28.957,41.0255|威尼斯船靠上海墙/Venetian ships at the wall|s d=10,-10
+w|F|5.5|3|28.959,41.0335 28.9545,41.031 28.951,41.0285|十字军登城/Crusaders over the wall|m d=20,-26 i=crusader,30,0,-40,-10,n
+w|F|4.5|3|28.952,41.027 28.955,41.018 28.972,41.0115|
+x|3|28.9525,41.0275|
+l|东罗马帝国/Eastern Roman Empire|19,13|*|28.9612,41.0085|lab
+p|圣索菲亚大教堂/Hagia Sophia|*|28.9801,41.0086|e d=4,20
+p|加拉塔/Galata|*|28.9741,41.0256|m d=0,-9
+p|布拉赫奈宫/Blachernae|*|28.9395,41.0378|e d=-8,0
+p|大皇宫/Great Palace|3|28.977,41.0055|m d=0,18
+p|金角湾铁链/Harbour chain|01|28.979,41.019|s nd dk
+g|金角湾/Golden Horn|14|*|28.9455,41.0395|r=50 dk
+g|博斯普鲁斯海峡/Bosporus|16|*|29.0015,41.0318|r=-36 dk
+g|马尔马拉海/Sea of Marmara|18|*|28.965,40.9885|dk
+c|dandolo|V|ven|*|29.0,41.055|丹多洛/Enrico Dandolo|威尼斯总督/Doge of Venice
+c|alexios4|B|lab|01|28.9,41.0|阿历克塞四世/Alexios IV|流亡皇子/Exiled prince
+c|murtzuphlos|B|lab|23|28.9,41.0|阿历克塞五世/Alexios V|东罗马皇帝/Eastern Roman emperor
+@tags 围城/Siege,第四次十字军/Fourth Crusade
+@res 十字军胜/Crusader victory
+@A ven 十字军与威尼斯/Crusaders and Venetians;dandolo|丹多洛/Enrico Dandolo|总督/Doge;boniface|博尼法斯/Boniface of Montferrat|统帅/Leader
+@B lab 东罗马帝国/Eastern Romans;alexios4|阿历克塞四世/Alexios IV|皇帝/Emperor;murtzuphlos|阿历克塞五世/Alexios V|皇帝/Emperor
+@u crusader|约 1.2 万人/c. 12,000|损失不大/Light losses|军队/Army|约 1.5 万人/c. 15,000|瓦兰吉卫队约 5,000/Incl. c. 5,000 Varangians|huscarl
+@u galley|约 200 艘/c. 200|0|战船/Ships|约 20 艘/c. 20|年久失修/Rotting|dromon
+@zh
+第四次十字军打算走海路去埃及，向威尼斯订了船：三万三千五百人，四千五百匹马，八万五千马克，一年之内交货。威尼斯停了全部买卖，造了一年船，交货那天一看，十字军只来了一万一千多人，钱也只凑出五万。
+
+威尼斯总督丹多洛已经九十上下，眼睛差不多全瞎了，脑子非常清楚。他说，剩下的钱可以缓一缓，你们先帮我个小忙，把扎拉收回来。扎拉是座基督徒的城，还归一位也发了十字军誓的国王管。教宗写信来，谁敢打就开除谁的教籍。他们打了，都被开除了。
+
+这时来了一个年轻的希腊皇子，叫阿历克塞。他爹本来是皇帝，被亲叔叔弄瞎眼睛赶下了台。他说，谁帮我们把皇位拿回来，我给二十万马克，管你们去埃及的饭，再出一万兵，教会也归罗马教宗管。这么好的条件，唯一的问题是，他手里一样也没有。
+--
+1203 年 6 月，舰队到了君士坦丁堡。很多十字军从没见过这么大的城，编年史家维尔阿杜安说，再大胆的人看了身上也起鸡皮疙瘩。他们把皇子放在船头，沿着城墙划，喊，这是你们的真皇帝！城墙上的人问：谁啊？
+
+威尼斯人派大船撞断了金角湾的铁链，开进港里。7 月 17 日两头一起攻。丹多洛全身披挂站在船头，举着圣马可的旗，说你们要是不把我送上岸，我就自己动手收拾你们。水手们只好跟着上，拿下了二十五座塔楼。
+
+那位叔叔皇帝带着大军出城，走到离法兰西人很近的地方，看了一阵，又带着大军回去了。当天夜里他装上一千磅金子和一个女儿，跑了。城里人把瞎眼的老皇帝从牢里请出来，重新放回宝座上。十字军说，好极了，那么，钱呢？
+--
+新皇帝阿历克塞四世打开国库，里面没多少。他就熔圣像，熔教堂里的灯。凑出来十万，一半归威尼斯，剩下的刚够十字军还船钱。他请十字军多留半年，不然人一走他就得死。
+
+城里人恨透了这帮外来的。有一伙十字军喝了酒，去烧城里的清真寺，火借着风烧了几天，烧掉了一大片城。双方你打我我打你，希腊人半夜放了十七条火船，威尼斯人用钩子一条一条拖开了。
+
+1204 年 1 月，一个眉毛连成一条线的大臣，外号“浓眉”，半夜跑进皇帝卧室，说陛下快走，外面造反了，拿袍子一裹，把他送进了牢里，过几天勒死，自己当了皇帝。欠条上签字的人死了，新皇帝说，这账跟我没关系。
+--
+十字军一算，回不去，也走不了，只剩下一个办法。神父们出来讲道，说希腊人不听教宗的，打他们不算罪。开战前双方连战利品怎么分都写好了，签了合同。
+
+第一次进攻被打了回来。4 月 12 日刮起北风，把两条绑在一起的大船吹到了塔楼边上，有人跳了过去。底下有个神父从墙洞里钻进去，对面站着一大群兵，看见他一个人拔着刀跑过来，居然退了。皇帝当夜就跑了。
+
+第二天早上，全城没有抵抗。接下来是三天。人被杀，修女被强暴。圣索菲亚的祭坛被砍碎分了，骡子牵进教堂驮银器，滑倒了就地捅死，一个妓女坐在牧首的椅子上唱歌。图书馆烧了。竞技场的四匹铜马装船运到威尼斯，现在还在圣马可。
+
+一位希腊史家说，就连穆斯林也比这些肩上缝着十字架的人仁慈些。教宗英诺森三世听到经过，写信说，你们拔剑本来是要打异教徒，剑上滴的却是基督徒的血。
+
+没有一个人去成埃及。十字军在这里立了个拉丁帝国，撑了五十七年。东罗马人后来把城收了回来，但是再也没有缓过来。1453 年那道缺口，有一半是这一次打开的。
+@en
+The Fourth Crusade was going to Egypt by sea. It ordered the ships from Venice: 33,500 men and 4,500 horses, to be delivered in a year, for 85,000 marks. Venice stopped all its other business and built ships. When the day came, some eleven thousand crusaders turned up, and all they could scrape together was fifty thousand.
+
+The Doge, Enrico Dandolo, was about ninety and very nearly blind, and there was nothing whatever wrong with his mind. They could pay the rest later, he said, if they would just do him a small favour on the way and take Zara. Zara was a Christian city, and it belonged to a king who had taken the crusader’s vow himself. The Pope wrote that anybody who attacked it would be excommunicated. They attacked it and were excommunicated.
+
+At this point a young Greek prince called Alexios arrived. His father had been emperor until an uncle had him blinded and took the throne. If they would only put his father back, he said, he would give them 200,000 marks and food for the whole journey, send ten thousand men to Egypt with them, and hand over the Greek Church to the Pope. It was a splendid offer. The only thing wrong with it was that he hadn’t got any of it.
+--
+In June 1203 the fleet came to Constantinople. Hardly any of them had seen a city half the size. Villehardouin, who was there, says that there wasn’t a man so bold that his flesh didn’t creep. They stood the prince up in the front of a galley and rowed him along under the walls, shouting that this was their rightful emperor. The people on the walls asked who he was.
+
+A big Venetian ship broke the chain across the Golden Horn, and on 17 July they attacked from both ends. Dandolo stood in the bows of his galley in full armour with the banner of St Mark in front of him, and told his men that if they didn’t put him ashore he would have them punished. So they put him ashore, and took twenty-five towers.
+
+The uncle came out with a huge army, marched up close to the French, looked at them for a while and marched back in again. That night he packed ten hundredweight of gold and one of his daughters, and left. The citizens fetched the blind old emperor out of prison and set him on the throne. Excellent, said the crusaders. And what about the money?
+--
+The young man, who was now Alexios IV, opened the treasury and found that there wasn’t much in it. He melted down icons, and the lamps out of the churches. He managed a hundred thousand. Half of that went to Venice, and the rest just covered what the crusaders owed for the ships. He begged them to stay another six months, because if they left he would be killed.
+
+By now the city hated the foreigners. Some of them got drunk and went to burn down a mosque, and a wind got up, and the fire burned for days and took a great slice of Constantinople with it. There was fighting in the streets. One night the Greeks sent seventeen fire ships down on the fleet, and the Venetians caught them with hooks and towed them away one by one.
+
+In January a courtier known as Murtzuphlos, because his eyebrows met in the middle, ran into the Emperor’s bedroom at night to tell him that there was a riot and he must come at once. He wrapped him up in a cloak and took him to a dungeon. A few days later he had him strangled and became emperor. The man who had signed for the debt was dead, and the new one said that it was nothing to do with him.
+--
+The crusaders couldn’t stay and couldn’t leave, and that left only one thing. Their priests preached that since the Greeks didn’t obey the Pope it wouldn’t be a sin. Before they began they drew up a contract saying how the plunder would be shared.
+
+The first assault failed. On 12 April a north wind blew two big ships, lashed together, right up against a tower, and somebody jumped across. Lower down, a priest crawled in through a hole in the wall by himself, with a drawn sword, and a large number of soldiers saw him coming and ran away. The Emperor escaped that night.
+
+In the morning there was no resistance. Then there were three days of it. People were murdered. Nuns were raped. In Hagia Sophia they hacked the altar to pieces and shared it out, brought in mules to carry the silver, and stabbed the ones that slipped on the marble, and a prostitute sat in the Patriarch’s chair and sang. Libraries burned. The four bronze horses from the Hippodrome were shipped to Venice, and they are still at St Mark’s.
+
+A Greek historian who lived through it said that even the Muslims would have been kinder than these men with the cross on their shoulders. Pope Innocent wrote that the swords that were meant for the infidel were dripping with Christian blood.
+
+None of the army ever got to Egypt. They set up a Latin Empire, which lasted fifty-seven years. The Eastern Romans did get the city back, but they never really recovered. When the walls gave way in 1453, half of the work had been done here.
+
+=== magnacarta
+@key Kingdom of England
+@who john|约翰王/King John|英格兰国王/King of England;langton|兰顿/Stephen Langton|坎特伯雷大主教/Archbishop of Canterbury;innocent3|英诺森三世/Innocent III|教宗/Pope
+@zh
+约翰有两个外号，一个叫“无地王”，一个叫“软剑”。他爹有一大片法国领地，他哥哥狮心王守住了，传到他手里，几年就丢光了。他想打回来，打仗要钱，他就想各种办法要钱：贵族的儿子继承家产，交钱；寡妇不想改嫁，交钱；有位贵妇为了能跟自己丈夫待一夜，交了两百只鸡。没钱的，把孩子押在他那儿。
+
+1214 年他攒够了钱，又去法国打了一回，又输了。这下大家不想再交了。
+
+第二年春天，一群贵族穿着铠甲来跟他谈。约翰说考虑考虑。伦敦的城门半夜被人打开，放他们进去了。约翰的钱箱子和办公的人都在伦敦，他身边只剩下七个骑士，只好说，好吧，谈。
+
+地点选在泰晤士河边一块叫兰尼米德的草地，两边都是水洼，谁也没法偷偷带大军来。大主教兰顿在中间来回跑，跑了五天。6 月 15 日，约翰在一张羊皮纸上盖了印。盖印，没有签名，那时候国王不签名。
+
+纸上写了六十三条左右，多半是鸡毛蒜皮：泰晤士河上的鱼梁得拆掉，全国的布要一样宽，寡妇不必被逼着改嫁，国王的官不能随便牵走人家的马。夹在中间有这么两句：任何自由人，不经同等地位的人依法判决，不得抓捕、关押、没收财产；我们不向任何人出卖、拒绝或拖延正义。当时没人觉得这两句特别要紧，而且“自由人”也不包括大多数人，大多数人是农奴。
+
+大家真正在意的是最后一条：选二十五个贵族盯着国王，他要是不照办，就可以没收他的城堡。约翰回去以后气得在地上打滚，咬树枝。他写信给教宗，说自己是被逼的。教宗英诺森三世前几年刚跟他吵翻过，现在是他的后台，8 月就宣布这份东西可耻、下流、无效，永远作废。
+
+一共有效了十个星期。内战接着打，贵族们把法国王子请了过来。第二年 10 月，约翰行军穿过沃什湾的滩涂，抄近路，潮水上来，把他的辎重车连同王冠珠宝一起卷走了。几天后他得痢疾死了，据说是桃子和新酿的苹果酒吃多了。
+
+他九岁的儿子即了位，摄政的人想拉拢贵族，就把那张作废的纸翻出来，删掉盯着国王的那条，重新发了一遍。往后一缺钱，国王就再发一遍，发了好几十遍。慢慢地，人们忘了鱼梁，记住了中间那两句。
+@en
+John had two nicknames, Lackland and Softsword. His father had owned half of France, his brother the Lionheart had held on to it, and John lost it in a few years. He wanted it back, and that took money, and he was very inventive about money. If your father died you paid to inherit. If you were a widow you paid not to be married off again. One lady offered him two hundred chickens to be allowed one night with her own husband. People who couldn’t pay left their children with him.
+
+In 1214 he had saved up enough and went and lost another war in France. After that nobody wanted to pay any more.
+
+The next spring a number of barons came to discuss it with him in full armour. John said that he would think it over. Then somebody opened the gates of London to them. That was where he kept his money and his clerks. He was down to seven knights, and agreed to talk.
+
+They met in a meadow by the Thames called Runnymede, which was so wet on both sides that nobody could bring up an army without being noticed. Archbishop Langton went to and fro between them for five days. On 15 June John put his seal on a sheet of parchment. He didn’t sign it. Kings didn’t sign things.
+
+There were about sixty-three clauses, and most of them were very small. Fish weirs were to be taken out of the Thames. Cloth was to be the same width everywhere. Widows couldn’t be made to marry. The King’s officers weren’t to help themselves to people’s horses. In among all this it said that no free man should be arrested, imprisoned or stripped of what he had except by the lawful judgement of his equals or the law of the land, and that to no one would justice be sold, denied or delayed. Nobody at the time thought that was the main part. “Free man” didn’t mean most people, either. Most people were serfs.
+
+What the barons cared about was at the end. Twenty-five of them were going to watch the King, and if he didn’t keep his word they could take his castles. John is said to have gone home and rolled on the floor, chewing sticks. He wrote to the Pope that he had been forced. A few years earlier he and Innocent III hadn’t been on speaking terms, but now the Pope was on his side. In August he declared the thing shameful, demeaning and unjust, and void for ever.
+
+It had been in force for ten weeks. The civil war went on, and the barons invited over a French prince. In October of the next year John took a short cut across the sands of the Wash, and the tide came in and got his baggage train, with the crown jewels in it. A few days later he died of dysentery. They blamed it on peaches and new cider.
+
+His son was nine. The people who were ruling for him wanted the barons back, so they found the cancelled charter, took out the part about watching the King, and issued it again. After that, whenever a king was short of money, he issued it once more. It was confirmed dozens of times. Little by little people forgot about the fish weirs and remembered the two sentences in the middle.
+
+=== baghdad
+@key Abbasid Caliphate|1257
+@st 劝降/The summons|1257年秋/Autumn 1257|1257.8|1257年10月/October 1257
+@st 决堤/The flooded plain|1258年1月/January 1258|1258.045|1258年1月17日/17 January 1258
+@st 陷落/The fall|1月29日–2月10日/29 Jan – 10 Feb|1258.11|1258年2月10日/10 February 1258
+@col M=#3f78ab A=#33373c
+w|M|7|0|45.0,33.75 44.8,33.6 44.62,33.48|旭烈兀中军/Hulegu’s main army|m d=-20,-20 i=mongol,56,.4,30,34,f
+w|M|6|0|43.95,34.0 44.05,33.75 44.15,33.55|拜住西路军/Baiju, from the west|s d=12,0 i=mongol,54,.5,-46,10,n
+w|M|6|0|45.05,32.95 44.85,33.1 44.65,33.25|怯的不花南路军/Kitbuqa, from the south|m d=0,24
+w|A|5|1|44.33,33.38 44.2,33.45 44.1,33.52|哈里发军出击/The Caliph’s cavalry|e d=-10,18 i=mamluk,54,.3,-60,30,f
+w|M|5.5|1|44.0,33.72 44.02,33.6 44.07,33.55|拜住/Baiju|e d=-12,-6 i=mongol,54,0,-50,20,n
+b|M|1|w|44.18,33.6|50,10|30|掘开的堤坝/The broken dyke|s d=30,-14
+w|M|6|2|44.62,33.42 44.52,33.38 44.44,33.35|旭烈兀攻东城/Hulegu, east wall|s d=10,-14 i=treb,60,.3,50,20,f
+w|M|5|2|44.18,33.42 44.27,33.39 44.34,33.36|西路/West bank|e d=-10,-10
+w|M|5|2|44.52,33.15 44.47,33.23 44.43,33.3|南路/South|s d=12,8
+x|2|44.4,33.335|巴格达/Baghdad
+p|巴格达/Baghdad|01|44.4,33.34|s d=10,8
+g|底格里斯河/Tigris|15|*|44.42,33.62|r=60 dk
+g|幼发拉底河/Euphrates|15|*|44.05,33.18|r=50 dk
+c|hulegu|M|ilk|*|44.85,33.32|旭烈兀/Hulegu|蒙古统帅/Mongol commander
+c|mustasim|A|abb|*|44.08,33.32|穆斯台绥木/Al-Musta‘sim|阿拔斯哈里发/Abbasid caliph
+@tags 围城/Siege,蒙古西征/Mongol conquests
+@res 蒙古军胜/Mongol victory
+@A ilk 蒙古军/Mongols;hulegu|旭烈兀/Hulegu|统帅/Commander;baiju|拜住/Baiju|将领/General
+@B abb 阿拔斯王朝/Abbasids;mustasim|穆斯台绥木/Al-Musta‘sim|哈里发/Caliph
+@u mongol|约 12–15 万人/120,000–150,000|损失不明/Unknown|军队/Army|约 5 万人/c. 50,000|几乎全军覆没/Almost all killed|mamluk
+@unote 平民死亡人数各家记载从九万到八十万以上，无法核实。/Accounts of civilian dead range from 90,000 to over 800,000 and cannot be verified.
+@zh
+1257 年秋天，成吉思汗的孙子旭烈兀写信给巴格达的哈里发穆斯台绥木，要他拆掉城墙，亲自来见。那时候的巴格达已经不是《一千零一夜》里的样子，但它仍然是伊斯兰世界名义上的中心，城里有三十六座公共图书馆，哈里发的家族在这里坐了五百年。
+
+哈里发回信说，年轻人，你才十天的运气，就以为自己是世界的主人。从东到西，凡是信真主的人都是我的仆人，我一声令下，他们都会来。
+
+他的宰相劝他送礼讲和，他的掌玺官主张打，两派在宫里互相攻击，说对方通敌。前两年为了省钱，军队裁掉了一大半，很多士兵在集市上讨饭。他没有修城墙，也没有下那一声令。
+--
+1258 年 1 月，蒙古军分三路合拢。军中有汉地来的工匠，有格鲁吉亚和亚美尼亚的骑兵。
+
+哈里发的军队约两万人渡过底格里斯河，向西迎击，起初占了上风。当天夜里，蒙古人掘开了他们背后的堤坝，水漫过营地后面的平地。第二天早上再打的时候，已经没有退路，许多人淹死，逃回城里的不多。
+
+1 月 29 日，蒙古人围着城墙挖了一道壕沟，立起木栅，架好投石机。附近没有石头，他们就砍倒棕榈树，锯成一段一段地抛。
+--
+2 月 5 日，东边的城墙丢了。使者一批一批被派出来讲和，都被退了回去。2 月 10 日，哈里发带着三个儿子和三千名官员、法官、教长出城。旭烈兀客客气气地问他好，请他传话，叫城里的人放下武器出来。他们出来了，被点了数，然后杀掉。
+
+2 月 13 日，军队进城，前后七天，有的记载说四十天。清真寺、王宫、历代哈里发的陵墓都烧了，图书馆里的书扔进了河里。后来的人说，底格里斯河先是流红的，后来流黑的，黑的是墨水。死了多少人，没有人知道，旭烈兀自己给法国国王的信里写的是二十多万。城里的气味让他把营地往上风口搬了一次。
+
+哈里发被带去看自己的宝库。据说旭烈兀把一盘金子放在他面前，叫他吃。他说，金子不能吃。旭烈兀说，那你为什么留着它，不拿去发给你的士兵？2 月 20 日，他们把他裹在毯子里，用马踏死，因为蒙古人忌讳让王族的血流到地上。
+
+灌溉两河之间田地的水渠没有人修了，此后几百年，这里的人口都没有恢复。两年以后，蒙古人在巴勒斯坦的艾因贾鲁特第一次被挡住，停在了那里。
+@en
+In the autumn of 1257 Hulegu, a grandson of Genghis Khan, wrote to the Caliph al-Musta‘sim in Baghdad and told him to pull down his walls and come in person. Baghdad was no longer the city of the Thousand and One Nights. But it was still, in name, the centre of the Islamic world. It had thirty-six public libraries, and the Caliph’s family had been there for five hundred years.
+
+The Caliph answered that Hulegu was a young man who had had ten days of good fortune and took himself for the master of the world. From east to west, everyone who worshipped God was his servant. He had only to give the word and they would come.
+
+His vizier advised him to send presents and make peace. His secretary wanted to fight. Each side told him that the other was in the enemy’s pay. To save money most of the army had been dismissed, and there were soldiers begging in the markets. He did not repair the walls, and he did not give the word.
+--
+In January 1258 the Mongol armies closed in from three directions. They had engineers from China with them, and Georgian and Armenian cavalry.
+
+About twenty thousand of the Caliph’s men crossed the Tigris and went out to meet the army in the west. On the first day they had the better of it. During the night the Mongols broke the dykes behind them, and the plain at their backs filled with water. When the fighting began again in the morning there was nowhere to go. Many drowned. Not many reached the city.
+
+On 29 January the Mongols dug a ditch and put up a palisade all the way round the walls, and brought up their catapults. There was no stone in that country, so they cut down palm trees and threw the trunks.
+--
+By 5 February the eastern wall was lost. The Caliph sent out one embassy after another, and they were sent back. On 10 February he came out himself, with his three sons and three thousand officials, judges and divines. Hulegu asked politely after his health, and requested him to tell the people in the city to lay down their arms and come out. They came out, were counted, and were killed.
+
+On 13 February the army went in. It was there for a week, or by some accounts for forty days. The mosques, the palaces and the tombs of the caliphs were burned, and the books from the libraries were thrown into the river. Later people said that the Tigris had run red and then black, and that the black was ink. Nobody knows how many died. Hulegu himself, in a letter to the King of France, put it at more than two hundred thousand. He had to move his own camp upwind because of the smell.
+
+The Caliph was taken to see his treasure. The story is that Hulegu set a dish of gold in front of him and told him to eat. It could not be eaten, said the Caliph. Then why did you keep it, asked Hulegu, instead of giving it to your soldiers? On 20 February he was rolled in a carpet and trampled to death by horses, since the Mongols would not let royal blood fall on the ground.
+
+Nobody was left to look after the canals that watered the land between the rivers, and for centuries the country did not recover. Two years later, at Ain Jalut in Palestine, a Mongol army was stopped for the first time, and it went no further.

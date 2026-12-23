@@ -1,0 +1,297 @@
+=== punic1
+@meta -264+.5|前264–前241年|264–241 BC|b|第一次布匿战争|First Punic War|布匿战争|Punic Wars|12.35,38.0|RO CA
+@zb 罗马人不会打海战，就在船头装了块带铁钩的跳板，搭上对方的船，把海战改成陆战。
+@eb The Romans were no good at fighting at sea, so they fitted their ships with a drawbridge with a spike in it, hooked on to the enemy and had a land battle.
+@key Roman Republic|-265
+@st 渡过墨西拿海峡/Across the strait|前264–前261年/264–261 BC|-262.5|前262年/262 BC
+@st 乌鸦吊桥/The corvus|前260–前256年/260–256 BC|-258.7|前260年/260 BC
+@st 登陆非洲/Africa|前256–前255年/256–255 BC|-254.6|前255年春/Spring 255 BC
+@st 埃加迪群岛/The Aegates|前249–前241年/249–241 BC|-240.8|前241年3月10日/10 March 241 BC
+@col R=#a8322d C=#6b4a94
+w|R|6|0|15.68,38.35 15.58,38.2 15.35,37.6 14.9,37.2 13.9,37.35|罗马军团/Roman legions|s d=10,-12 k=f:rep i=hast,34,.7,0,-36,f
+w|C|5|0|10.35,36.88 11.6,37.1 13.1,37.2 13.55,37.28|迦太基援军/Carthaginian relief|m d=0,22 i=cart_ship,62,.4,4,26,n
+x|0|13.59,37.31|阿格里真托/Agrigentum
+w|R|6|1|15.56,38.2 15.45,38.32 15.33,38.38|罗马舰队（装乌鸦吊桥）/Roman fleet, with the corvus|s d=14,-10 i=quinq,68,0,60,30,f
+w|C|5|1|13.4,38.2 14.2,38.35 15.1,38.35|迦太基舰队/Carthaginian fleet|m d=0,-22 i=cart_ship,64,.4,0,26,n
+x|1|15.25,38.36|米拉/Mylae
+w|R|6|2|15.6,37.6 14.9,36.7 13.95,36.75 12.4,36.95 11.2,37.1 11.1,36.9|雷古卢斯远征军/Regulus|s d=10,8 i=quinq,66,.55,10,26,f
+w|R|5|2|11.1,36.85 10.6,36.65 10.35,36.72|
+w|C|5|2|10.25,36.85 10.4,36.8 10.55,36.76|桑提普斯/Xanthippus|e d=-10,-8 i=eleph,42,0,-50,30,n
+x|2|13.95,36.95|埃克诺穆斯/Ecnomus
+w|R|6|3|12.45,38.15 12.3,38.08 12.15,38.02|卡图卢斯舰队/Catulus’ fleet|s d=12,-14 i=quinq,66,0,44,34,f
+w|C|5|3|10.3,36.95 10.9,37.4 11.6,37.85 11.95,37.98|迦太基运粮舰队/Carthaginian supply fleet|e d=-10,10 i=cart_ship,64,.45,-20,-30,n
+x|3|12.05,38.02|埃加迪群岛/Aegates Islands
+p|罗马/Rome|*|12.48,41.0|m d=0,-10 nd
+p|迦太基/Carthage|*|10.33,36.85|e
+p|墨西拿/Messana|012|15.56,38.19|s d=10,10
+p|叙拉古/Syracuse|*|15.29,37.06|s
+p|利利俾/Lilybaeum|23|12.44,37.8|s d=8,12
+p|帕诺尔莫斯/Panormus|123|13.36,38.12|s d=8,12
+p|图内斯/Tunes|2|10.18,36.8|e d=-8,18
+g|西西里/Sicily|18|*|14.15,37.65|
+g|第勒尼安海/Tyrrhenian Sea|18|*|12.6,39.7|dk
+g|地中海/Mediterranean Sea|18|*|14.6,35.9|dk
+c|regulus|R|rep|2|16.2,38.9|雷古卢斯/Regulus|罗马执政官/Roman consul
+c|hamilcar|C|cart|3|10.6,39.2|哈米尔卡/Hamilcar Barca|迦太基将军/Carthaginian general
+c|hiero|R|grk|0|16.3,36.6|希耶罗二世/Hiero II|叙拉古国王/King of Syracuse
+@tags 战争/War,布匿战争/Punic Wars
+@res 罗马胜/Roman victory
+@A rep 罗马/Rome;regulus|雷古卢斯/Regulus|执政官/Consul;duilius|杜伊利乌斯/Duilius|执政官/Consul;catulus|卡图卢斯/Catulus|执政官/Consul
+@B cart 迦太基/Carthage;hamilcar|哈米尔卡/Hamilcar Barca|将军/General;xanthippus|桑提普斯/Xanthippus|斯巴达教官/Spartan drillmaster
+@u quinq|前后约 1,000 艘/c. 1,000 in all|损失约 700 艘/c. 700 lost|五桨战船/Quinqueremes|前后约 800 艘/c. 800 in all|损失约 500 艘/c. 500 lost|cart_ship
+@u hast|公民兵与同盟军/Citizens and allies|0|陆军/Army|多为雇佣兵/Mostly mercenaries|0|carth
+@unote 船数据波利比乌斯。罗马的船大半沉于风暴。/Ship numbers from Polybius. Most of the Roman losses were to storms.
+@zh
+墨西拿城里住着一伙意大利退伍兵，自称“战神之子”，当年受雇路过，看这城不错，就把男主人杀了，住了下来。前 264 年叙拉古人要来收拾他们，战神之子同时向两家求救：迦太基和罗马。迦太基人近，先到了。
+
+罗马元老院很为难，帮强盗说不出口。可是不帮，迦太基就占了海峡，离意大利只有三公里。元老院不肯表态，执政官就去问公民，公民一听有战利品，说打。
+
+罗马人从没带兵出过海，船是跟南边的希腊城借的。过了海峡一打，叙拉古的希耶罗国王很快看清了形势，换了边。罗马人又拿下阿格里真托，把那里洗劫了一遍。到这时候大家才发现，这已经跟强盗没关系了，这是在抢西西里。
+--
+西西里是个岛，抢岛要有舰队。迦太基人几百年都在海上讨生活，罗马人连一条像样的战船都没有。
+
+据说有一条迦太基战船搁浅，落在了罗马人手里，他们就照着它一块木板一块木板地抄，六十天造了一百条。船在造，桨手没船可练，就坐在沙滩的长凳上练，对着空气划。
+
+船造出来又笨又慢，罗马人自己也知道比不过。于是有人想了个主意：船头立一块十来米长的跳板，头上带一根大铁钉，靠近了往下一放，钉进对方甲板里，两条船就拴死了，步兵从跳板上走过去。罗马人管它叫“乌鸦”。
+
+前 260 年在米拉，迦太基人看见对面船头都竖着个怪东西，愣了一下，还是冲了上来，结果冲在前面的三十条全被钉住了。执政官杜伊利乌斯从此得了一项特权：晚上吃完饭回家，前面有人举火把，后面有人吹笛子。
+--
+打赢了几场，罗马人胆子大了，干脆去非洲。前 256 年，双方在埃克诺穆斯角外撞上，按古人的说法，一共有将近七百条船、二十九万人，这要是真的，就是历史上人最多的海战。罗马又赢了。
+
+雷古卢斯在非洲登陆，一路打到迦太基城外。迦太基求和，他开的条件太狠，等于让人家自己把自己灭了。迦太基人想，那还不如接着打。
+
+正好这时候来了一个斯巴达雇佣兵，叫桑提普斯，看完说，你们的兵没问题，大象和骑兵也够，就是老在山上打，拿到平地上来呀。迦太基人让他试试。第二年春天，大象从正面踩过去，骑兵从两边一围，雷古卢斯被活捉。
+
+罗马派舰队来接剩下的人，回去的路上遇到风暴，三百六十四条船只剩了八十条。领航员本来劝过走另一条路。有人觉得乌鸦吊桥也有责任，那么重一个东西竖在船头，浪一大就翻。后来就没人再提它了。
+--
+罗马人又造一批，又沉一批。有位执政官开战前占卜，祭司说神鸡不肯吃食，不吉利。他说，不吃，那就喝吧，把鸡全扔进了海里。那天他丢了九十三条船。
+
+两边打到第二十年，都没钱了。迦太基年轻的哈米尔卡占着山头，今天下来打一下，明天下来打一下，谁也拿他没办法，可是他也等不来援兵。罗马国库空了，富人们就自己凑钱，一家出一条，或者几家合出一条，说好打赢了再还。这样又造出两百条，这回没有乌鸦，照着一条好船抄的，桨手也真的练过了。
+
+前 241 年 3 月，迦太基人送粮食来，船上装满了麦子，水手是临时凑的，打算先把粮卸给哈米尔卡，再换他的老兵上船。罗马人没给他们这个工夫，在埃加迪群岛外面截住，沉了五十条，俘虏七十条。
+
+迦太基认输，退出西西里，赔一大笔钱。罗马得了第一个行省。哈米尔卡回到家里，据说后来让九岁的儿子对着祭坛发誓，这辈子跟罗马没完。儿子叫汉尼拔。
+@en
+Messana had been taken over by some retired Italian soldiers who called themselves the Sons of Mars. They had been passing through on a contract, liked the look of the town, killed the men and moved in. In 264 BC the Syracusans came to deal with them, and the Sons of Mars appealed for help to Carthage and also to Rome. Carthage was nearer and got there first.
+
+This was awkward for the Senate. Nobody wanted to be seen helping bandits. But if Rome did nothing Carthage would be sitting on the strait, three kilometres from Italy. The Senate wouldn’t decide, so the consuls asked the people, and mentioned plunder.
+
+The Romans had never taken an army overseas and had to borrow boats. Once they were across, King Hiero of Syracuse saw which way things were going and changed sides. Then they took Agrigentum and sacked it, and by that time everybody could see that it wasn’t about the bandits any more. It was about who got Sicily.
+--
+Sicily is an island, and for an island you need a navy. The Carthaginians had been living off the sea for centuries. The Romans hadn’t a single proper warship.
+
+The story is that a Carthaginian one ran aground, and the Romans copied it plank by plank and built a hundred in sixty days. The rowers had nothing to row in the meantime, so they practised on benches on the beach.
+
+The ships were heavy and slow, and the Romans knew it. So somebody had an idea. At the bow they put up a gangway some ten metres long, with a great iron spike under the end. When you got close enough you let it drop, the spike went through the other ship’s deck, the two were stuck together, and the infantry walked across. They called it the crow.
+
+At Mylae, in 260, the Carthaginians were puzzled by the things sticking up on the Roman ships, but charged anyway. The first thirty were all nailed. The consul Duilius was given a special honour for this: for the rest of his life, whenever he walked home from dinner, a man with a torch went in front of him and a man with a flute came behind.
+--
+After that the Romans grew bold and decided to go to Africa. In 256 the two fleets met off Ecnomus with nearly seven hundred ships and 290,000 men between them, if you believe the ancient figures, which would make it the biggest sea battle there has ever been. Rome won that too.
+
+Regulus landed and got almost to Carthage. The Carthaginians asked for terms, and his were so harsh that they couldn’t see how losing would be any worse.
+
+Just then a Spartan mercenary called Xanthippus arrived and had a look round. There was nothing wrong with the soldiers, he said, and they had plenty of elephants and cavalry. Why did they keep fighting on hills? They let him try it his way. The next spring, on a nice flat plain, the elephants went through the middle, the cavalry came in from the sides, and Regulus was taken prisoner.
+
+A fleet came out to fetch the survivors, and on the way home it met a storm. Out of 364 ships 80 were left. The pilots had advised a different route. It has also been suggested that the crow had something to do with it, since a ship with that much weight standing up at the front doesn’t like waves. Nobody mentions it again.
+--
+Rome built another fleet and lost that as well. One consul took the auspices before a battle and was told that the sacred chickens wouldn’t eat. “Then let them drink,” he said, and had them thrown into the sea. He lost ninety-three ships that day.
+
+By the twentieth year neither side had any money. A young Carthaginian called Hamilcar was holding out on a mountain in Sicily, coming down every so often to hit somebody and going back up, and nobody could do anything about him, but nobody was sending him anything either. The Roman treasury was empty. So the rich clubbed together, a ship each or a ship between several, to be repaid if they won. That made two hundred more, without crows, copied from a good fast one, and this time the rowers had been in the water.
+
+In March 241 a Carthaginian fleet came over with grain for Hamilcar. It was loaded to the top and rowed by whoever had been available, and the plan was to unload it and then take his veterans on board. The Romans didn’t wait for that. They caught it off the Aegates, sank fifty ships and took seventy.
+
+Carthage gave up Sicily and paid a very large sum of money, and Rome had its first province. Hamilcar went home, and later, they say, took his nine-year-old son to an altar and made him swear never to be a friend of Rome. The boy’s name was Hannibal.
+
+=== cannae
+@key Roman Republic|-217
+@note 战场位置与河道据通说推定，奥凡托河下游已多次改道。/The position is the usually accepted one; the river has changed course since.
+@st 列阵/Deployment|8月2日上午/2 Aug, morning|-215.415|前216年8月2日/2 August 216 BC|cannae2
+@st 中军后退/The centre gives way|8月2日中午/2 Aug, midday|-215.414|前216年8月2日/2 August 216 BC|cannae2
+@st 四面合围/Surrounded|8月2日下午/2 Aug, afternoon|-215.413|前216年8月2日/2 August 216 BC|cannae2
+@col R=#a8322d C=#6b4a94
+b|R|0|ri|16.137,41.3115|92,26|24|罗马步兵/Roman infantry|m d=30,-34
+b|R|0|rc|16.113,41.3215|18,8|24|罗马骑兵/Roman cavalry|e cav d=-16,-6
+b|R|0|ra|16.163,41.301|22,8|24|同盟骑兵/Allied cavalry|s cav d=18,-4
+b|C|0|cc|16.128,41.2985|56,8|24|高卢与西班牙步兵/Gauls and Spaniards|m d=-6,30
+b|C|0|c1|16.106,41.3045|16,11|24|
+b|C|0|c2|16.147,41.2885|16,11|24|利比亚重步兵/Libyan heavy infantry|m d=10,26
+b|C|0|ch|16.0985,41.314|24,8|24|哈斯德鲁巴骑兵/Hasdrubal’s cavalry|e cav d=-18,0
+b|C|0|cn|16.158,41.291|22,8|24|努米底亚骑兵/Numidian cavalry|s cav d=18,6
+w|C|5|0|16.1015,41.3155 16.107,41.319 16.111,41.3205|
+b|R|1|ri|16.131,41.3045|74,32|24|罗马步兵挤成一团/Romans packed together|m d=34,-36
+b|C|1|cc|16.1245,41.2935|52,8|24|中军后退/Centre falling back|m d=-10,28
+b|C|1|c1|16.107,41.306|18,11|24|
+b|C|1|c2|16.1465,41.2895|18,11|24|
+w|C|5.5|1|16.104,41.3185 16.12,41.3245 16.143,41.317 16.159,41.306|哈斯德鲁巴骑兵绕后/Hasdrubal rides round the back|m d=0,-22 i=rom_cav,50,.35,0,-34,n
+b|R|1|ra|16.17,41.305|22,8|50|同盟骑兵溃散/Allied cavalry routed|s cav d=16,-10
+b|C|1|cn|16.1615,41.297|22,8|24|
+b|R|2|ri|16.128,41.303|58,30|24|
+b|C|2|cc|16.1245,41.2935|52,8|24|高卢人、西班牙人/Gauls and Spaniards|m d=0,26
+b|C|2|c1|16.1115,41.3085|34,9|100|利比亚步兵/Libyans|e d=-16,0
+b|C|2|c2|16.1445,41.2965|34,9|100|利比亚步兵/Libyans|s d=16,6
+b|C|2|ch|16.1335,41.313|44,8|24|骑兵封住后路/Cavalry closes the back|m cav d=20,-22
+w|C|4|2|16.114,41.308 16.118,41.3065 16.1215,41.305|
+w|C|4|2|16.142,41.2975 16.138,41.299 16.1345,41.3005|
+w|C|4|2|16.132,41.311 16.131,41.309 16.13,41.3065|
+i|carth|40|0|16.089,41.297|
+i|gaul|34|0|16.118,41.29|
+i|hast|34|0|16.162,41.325|f
+i|num|50|2|16.166,41.314|f
+p|坎尼/Cannae|*|16.1535,41.2965|s d=8,14
+g|奥凡托河/Aufidus|16|*|16.168,41.336|r=-18 dk
+c|hannibal|C|cart|*|16.072,41.27|汉尼拔/Hannibal|迦太基统帅/Carthaginian commander
+c|varro|R|rep|*|16.192,41.33|瓦罗/Varro|罗马执政官/Roman consul
+@tags 战役/Battle,第二次布匿战争/Second Punic War
+@res 迦太基军胜/Carthaginian victory
+@A rep 罗马军/Romans;varro|瓦罗/Varro|执政官/Consul;paullus|保卢斯/Paullus|执政官/Consul
+@B cart 迦太基军/Carthaginians;hannibal|汉尼拔/Hannibal|统帅/Commander;hasdrubal_c|哈斯德鲁巴/Hasdrubal|左翼骑兵/Left cavalry;maharbal|马哈巴尔/Maharbal|骑兵/Cavalry
+@u hast|约 8 万人/c. 80,000|阵亡约 5–7 万人/50,000–70,000 killed|步兵/Infantry|约 4 万人/c. 40,000|阵亡约 5,700 人/c. 5,700 killed|carth
+@u rom_cav|约 6,000 骑/c. 6,000|0|骑兵/Cavalry|约 1 万骑/c. 10,000|阵亡约 200 骑/c. 200 killed|num
+@unote 罗马阵亡数：李维约四万八千，波利比乌斯约七万。/Roman dead: about 48,000 in Livy, about 70,000 in Polybius.
+@zh
+汉尼拔翻过阿尔卑斯山以后，两年里连赢罗马两场大的。罗马选了个稳重的费边出来当独裁官，他的办法是跟在后面走，就是不打。这办法很管用，也很丢人，大家给他起了个外号叫“拖延者”。到前 216 年，罗马人忍不下去了，凑了八个军团，加上盟军八万多人，要一次把事情办完。
+
+带兵的是两个执政官，按规矩一人指挥一天。保卢斯觉得这地方太平，对方骑兵又多，不该打。第二天轮到瓦罗。
+
+两军在坎尼外面摆开。罗马人把步兵排得又窄又深，打算像攻城锤一样从正中间撞过去。有个罗马军官看着对面，不由得说人真多。汉尼拔说，有一点你没注意到，这么多人里头，没有一个叫吉斯戈的。那个军官就叫吉斯戈。大家都笑了，对面看见迦太基人临阵还在笑，心里有点没底。
+--
+汉尼拔把中间摆成一个向前凸的弧形，放的是高卢人和西班牙人，最好的利比亚步兵分开，藏在两头。他自己站在中间，因为他要中间的人慢慢往后退，又不能真的垮掉，这种活儿得有人盯着。
+
+罗马人撞了上来，弧形一点一点被压平，又一点一点凹了进去。罗马人越打越高兴，后排拼命往前挤，两边的也往中间靠。
+
+与此同时，哈斯德鲁巴的骑兵已经把河边的罗马骑兵打垮了，从罗马大军的背后绕了整整一圈，又把另一头的盟军骑兵也冲散了。
+--
+罗马人冲得够深了。两头的利比亚兵往里一转身，正对着他们的两肋；哈斯德鲁巴掉过头来，从后面堵上。四面都是迦太基人，中间挤得连剑都举不起来，外圈的一层一层倒下，里圈的只能听着。
+
+杀到傍晚。罗马死了五万人上下，其中有八十个元老院的人。保卢斯不肯骑马逃走，死在石头旁边。瓦罗带着七十个骑兵跑了出去。战后汉尼拔的弟弟回国报信，把从罗马骑士手上捋下来的金戒指倒在议事厅地上，倒了一大堆。
+
+骑兵队长马哈巴尔说，让我先走，五天以后你就可以在罗马吃晚饭了。汉尼拔说要想一想。马哈巴尔说，神没有把所有本事都给同一个人，你会打胜仗，不会用。
+
+罗马呢，禁止妇女在街上哭，把城里剩下的人编了新军团，连奴隶也买来放了自由。瓦罗灰头土脸地回来，元老院带着大家出城迎他，谢谢他没有对国家绝望。换在迦太基，他会被钉十字架。然后他们又把费边请了回来，跟在汉尼拔后面走，走了十几年。
+@en
+In the two years after he came over the Alps, Hannibal beat the Romans twice, badly. They then appointed a careful man named Fabius, whose method was to follow Hannibal about and not fight him. It worked and it was humiliating, and they called him the Delayer. By 216 BC they had had enough of it. They raised eight legions, and as many allies again, more than eighty thousand men, to get the thing over with.
+
+There were two consuls in command, and they took it in turns, a day each. Paullus thought that the ground was too flat, considering how much cavalry the other side had, and that they shouldn’t fight there. The next day was Varro’s.
+
+The Romans drew up their infantry narrow and very deep, to go through the middle like a battering ram. On the other side an officer looked across and remarked on how many of them there were. “There’s one thing you’ve missed,” said Hannibal. “In all that crowd there isn’t one man called Gisgo.” The officer’s name was Gisgo. Everybody laughed, and the Romans, who could see it, wondered what was so funny.
+--
+Hannibal had arranged his centre in a curve, bulging forward, and put Gauls and Spaniards in it. His best infantry, the Libyans, he split in two and kept back at the ends. He stood in the middle himself. The men there had to go backwards slowly without actually breaking, and that isn’t a thing you can leave to people.
+
+The Romans hit it. The curve flattened, and then little by little it began to bend the other way. The Romans were delighted. The back ranks pushed harder, and the ones at the sides crowded in towards the middle to be part of it.
+
+Meanwhile Hasdrubal’s cavalry had smashed the Roman horse by the river, ridden right round behind the whole Roman army, and scattered the allied cavalry at the other end.
+--
+Now the Romans were far enough in. The Libyans at each end simply turned to face inwards, and there were the Roman flanks. Hasdrubal turned his cavalry round and closed the back. In the middle men were packed so tightly that they couldn’t lift their swords. The outside was cut down layer by layer, and the inside could hear it.
+
+It lasted until evening. Some fifty thousand Romans were killed, eighty of them of senatorial rank. Paullus refused a horse and died where he sat. Varro got away with seventy horsemen. When Hannibal’s brother took the news home he tipped out a heap of gold rings on the floor of the council house, all taken from the fingers of Roman gentlemen.
+
+Maharbal, who led the cavalry, asked to be sent on ahead: in five days Hannibal could be having dinner in Rome. Hannibal said he would think about it. “The gods don’t give everything to one man,” said Maharbal. “You know how to win, Hannibal. You don’t know what to do with it.”
+
+In Rome women were forbidden to weep in the street. New legions were made out of whoever was left, including slaves, who were bought and set free for the purpose. When Varro came home the Senate went out to meet him, and thanked him for not having despaired of the Republic. In Carthage he would have been crucified. And then they went back to Fabius’s method, and followed Hannibal about for more than ten years.
+
+=== qin
+@meta -221+.5|前230–前221年|230–221 BC|b|秦统一六国|Qin unifies China|战国|Warring States|108.7,34.3|QI,Han WS,Chu,Yan,Qi
+@zb 二十岁出头的秦王十年里把六个国家一个接一个收了，中间有人揣着匕首来见他，他绕着柱子跑了好几圈。
+@eb The King of Qin swallowed six kingdoms in ten years. In the middle of it a man came to see him with a dagger rolled up in a map, and chased him round and round a pillar.
+@key Qin|-231
+@st 灭韩、破赵/Han and Zhao fall|前230–前228年/230–228 BC|-227.5|前228年/228 BC
+@st 荆轲刺秦王/The assassin|前227–前225年/227–225 BC|-226.3|前227年/227 BC
+@st 六十万人伐楚/600,000 men against Chu|前225–前223年/225–223 BC|-222.4|前223年/223 BC
+@st 六国归一/All six|前222–前221年/222–221 BC|-220.5|前221年/221 BC
+@col Q=#2c3035 Z=#8a7f2c C=#b06a2f Y=#a05f72
+w|Q|6|0|109.0,34.3 111.2,34.6 113.2,34.6|灭韩/Han falls|m d=0,-20 i=qin_h,34,.35,0,-40,n
+w|Q|6|0|109.5,34.6 111.5,36.6 113.4,37.4 114.4,36.7|王翦军/Wang Jian|m d=-24,-18 i=qin_x,24,.45,-20,-30,n
+w|Q|4.5|0|110.4,37.4 112.2,38.6 114.2,38.1|
+x|0|114.48,36.62|邯郸/Handan
+w|Y|3.5|1|116.3,39.8 114.6,37.6 112.0,35.0 108.9,34.4|荆轲入秦/Jing Ke travels to Qin|s d=12,0 dash
+w|Q|6|1|114.4,37.2 115.4,38.6 116.2,39.6|王翦伐燕/Wang Jian against Yan|m d=30,20 i=han_cav,54,.4,50,6,n
+w|Q|5|1|109.5,34.2 112.0,34.4 114.2,34.75|王贲水淹大梁/Wang Ben floods Daliang|m d=0,24
+x|1|108.75,34.36|咸阳/Xianyang
+w|Q|4.5|2|110.4,33.6 113.2,33.4 115.2,33.4|李信二十万/Li Xin, 200,000|m d=0,-20 dash
+w|C|4.5|2|117.2,32.4 116.2,32.9 115.3,33.3|项燕军/Xiang Yan|s d=10,6 k=b:楚:#a5342a:#f6dc8a
+w|Q|7.5|2|109.6,34.1 112.6,32.6 115.6,32.8 116.8,32.6|王翦六十万/Wang Jian, 600,000|m d=0,26 i=qin_x,26,.4,0,40,n
+x|2|116.8,32.55|寿春/Shouchun
+w|Q|5.5|3|116.8,32.4 118.6,31.4 120.4,30.6|
+w|Q|5.5|3|116.4,39.9 119.2,40.6 122.2,41.2|王贲灭燕/Wang Ben ends Yan|m d=0,-20 i=han_cav,52,.5,0,-32,n
+w|Q|6|3|116.6,39.6 117.2,38.2 118.2,37.0|王贲入齐/Wang Ben enters Qi|s d=12,-4
+x|3|118.35,36.85|临淄/Linzi
+p|咸阳/Xianyang|023|108.75,34.36|e
+p|新郑/Xinzheng|0|113.7,34.4|s d=8,12
+p|大梁/Daliang|01|114.35,34.8|s
+p|蓟/Ji|1|116.35,39.9|s
+p|邯郸/Handan|123|114.48,36.62|s
+p|寿春/Shouchun|013|116.8,32.55|s
+p|郢陈/Yingchen|2|114.9,33.7|m d=0,-10
+g|黄河/Yellow River|15|*|110.2,38.6|r=-78 dk
+g|长江/Yangtze|15|*|112.6,30.0|r=12 dk
+g|太行山/Taihang Mts|14|*|113.4,38.6|r=-60
+g|东海/East China Sea|16|*|121.9,33.2|dk
+c|yingzheng|Q|b:秦:#1d1d20:#e9dcc0|0123|106.6,36.6|嬴政/Ying Zheng|秦王/King of Qin
+c|wangjian|Q|b:秦:#1d1d20:#e9dcc0|2|109.4,30.6|王翦/Wang Jian|秦国老将/Qin general
+c|jingke|Y|b:燕:#31486b:#f3e6c4|1|119.0,36.4|荆轲/Jing Ke|刺客/Assassin
+@tags 战争/War,战国/Warring States
+@res 秦灭六国/Qin conquers all six
+@A b:秦:#1d1d20:#e9dcc0 秦/Qin;yingzheng|嬴政/Ying Zheng|秦王/King;wangjian|王翦/Wang Jian|大将/General;lisi|李斯/Li Si|廷尉/Minister of justice
+@B b:楚:#a5342a:#f6dc8a 韩赵魏楚燕齐/Han, Zhao, Wei, Chu, Yan and Qi;xiangyan|项燕/Xiang Yan|楚将/Chu general;limu|李牧/Li Mu|赵将/Zhao general;jingke|荆轲/Jing Ke|刺客/Assassin
+@u qin_x|伐楚 60 万人/600,000 against Chu|0|军队/Army|六国各自为战/Each fought alone|0|qin_h
+@unote 兵数出自《史记》，今人多认为有夸大。/The number is from Sima Qian’s Records and is probably too high.
+@zh
+秦国在最西边，几百年来别的国家都把它当乡下人。乡下人有个好处，干活认真：谁种地多谁有赏，谁砍的头多谁升官，明码标价，童叟无欺。到嬴政接班的时候，六个对手一个一个都比秦弱，加起来却比秦强。所以李斯出的主意很简单：别让他们加起来。
+
+办法是撒钱。各国的大臣，肯收的送金子，不肯收的送刺客。
+
+前 230 年先拿韩国，韩国最小，几乎没费劲。接着是赵国。赵国难办，因为有个李牧，跟秦军打从来没输过。秦国就给赵王的宠臣郭开送了一笔重金。郭开跟赵王说李牧要造反，赵王派人把李牧杀了。三个月以后，王翦进了邯郸。
+--
+秦军到了易水边，对岸就是燕国。燕太子丹小时候和嬴政一块儿在赵国当过人质，知道这个人讲不通道理，就找了一个讲别的道理的：荆轲。
+
+荆轲带了两样见面礼，一颗秦国通缉犯的人头，一幅割地的地图，地图里面卷着一把淬了毒的匕首。副手是个号称十三岁就杀过人的勇士，上了大殿，脸白了，腿也抖，只好留在台阶底下。荆轲一个人把地图展开，展到头，匕首露出来了。他一把抓住嬴政的袖子就刺，袖子断了。
+
+嬴政绕着柱子跑，荆轲在后面追。满殿大臣都没带武器，按规矩谁也不许带；带武器的卫兵都在殿外，按规矩没有命令谁也不许上来。嬴政自己倒是有剑，太长，一着急拔不出来。最后有个御医把药箱砸了过去，旁边人喊：大王，背到背上拔！
+
+剑拔出来了。嬴政后来坐在那儿头晕了好久，然后派王翦去打燕国。第二年王翦的儿子王贲去打魏国，魏国的大梁城墙结实，他就挖开河沟放水泡，泡了三个月，墙自己塌了。
+--
+轮到楚国，这个最大。嬴政问，要多少人？年轻将军李信说，二十万够了。老将王翦说，非六十万不可。嬴政说，王将军老了，胆子小了。王翦就说身体不好，回老家了。
+
+李信带着二十万人去，开头很顺，后来被楚将项燕跟在后面追了三天三夜，丢下两座营垒跑回来了。
+
+嬴政亲自坐车去王翦家里道歉。王翦说，还是六十万。嬴政说，都听你的。六十万差不多是秦国能拿出来的全部，出发那天嬴政送到城外，王翦一路要田要宅子，到了边境还派了五拨人回去要。手下说您也太过分了吧。王翦说，他把全国的兵都交给我了，我不多要点东西，他晚上睡得着吗？
+
+到了楚国，王翦天天让大家洗澡、吃好的，比赛扔石头，就是不打。项燕等得没脾气，带兵往东撤，一撤阵形就散了，王翦这才追上去。前 223 年，楚国没了。项燕有个孙子叫项羽，那年大约十岁。
+--
+剩下的就快了。王贲去辽东收了燕王，回头顺路收了赵国残部。最后还有个齐国，最远，也最安稳，四十多年没跟秦国打过仗，每年互相问好，宰相收秦国的钱收了很多年。前 221 年，王贲的大军从北边进了齐国，没遇上什么抵抗，齐王投降了。别的国家一个一个没的时候，他一次也没有帮过忙。
+
+嬴政觉得“王”这个称呼不够用了，从三皇五帝里各取一个字，叫“皇帝”，自己是第一个，往下就排二世、三世，一直排到万世。
+
+然后他统一了文字、度量衡、车轮的宽窄，把天下的兵器收上来，铸了十二个大铜人。各国贵族十二万户搬到咸阳来住，好看着。
+
+万世没有排到。排到二世，前后一共十五年。烧掉咸阳宫的那个人，就是项燕的孙子。
+@en
+Qin was the furthest west of the kingdoms, and for centuries the others had thought of its people as peasants. The peasants were very thorough. If you grew more grain you were rewarded, if you took more heads you were promoted, and there was a published list of how many. By the time Ying Zheng became king, any one of the six other kingdoms was weaker than Qin, though all six together were stronger. His minister Li Si gave him the obvious advice, which was not to let them get together.
+
+It was done with money. Ministers who took bribes were sent gold. Ministers who didn’t were sent murderers.
+
+Han went first, in 230 BC. It was the smallest and gave hardly any trouble. Zhao was another matter, because it had a general called Li Mu who had never lost to Qin. So Qin gave a great deal of gold to the King of Zhao’s favourite, who told the King that Li Mu was planning to rebel, and the King had him killed. Three months later the Qin army was in Handan.
+--
+That brought it to the border of Yan. The crown prince of Yan had known Ying Zheng when they were both boy hostages, and didn’t think there was any point in talking to him. He sent a man named Jing Ke.
+
+Jing Ke took two presents. One was the head of a general whom Qin badly wanted. The other was a map of the land that Yan was offering, and rolled up in the map was a poisoned dagger. His assistant was supposed to be a famous killer, but when they came into the throne room he turned white and shook, and had to be left at the bottom of the steps. So Jing Ke unrolled the map by himself, and when he came to the end of it, there was the dagger. He caught the King by the sleeve and struck. The sleeve tore off.
+
+Ying Zheng ran round a pillar and Jing Ke ran after him. The courtiers had no weapons, because weapons weren’t allowed in the hall. The guards had weapons and were outside, because they weren’t allowed in without an order. The King did have a sword, but it was so long that he couldn’t get it out. Finally the royal doctor threw his medicine bag, and somebody shouted to the King to push the sword round behind his back.
+
+That worked. Afterwards he sat for a long time feeling dizzy. Then he sent Wang Jian to invade Yan. Wang Jian’s son Wang Ben went to deal with Wei, whose capital had very solid walls. He dug a canal and let the river in, and after three months the walls came down by themselves.
+--
+Next was Chu, the biggest. How many men would it take? A young general, Li Xin, said two hundred thousand. Old Wang Jian said six hundred thousand and not one less. The King said that General Wang was getting old and timid. General Wang said that his health wasn’t good, and retired to the country.
+
+Li Xin set off with his two hundred thousand and did very well until a Chu general called Xiang Yan followed him for three days and nights without stopping and broke into his camps.
+
+The King got into his carriage, went to Wang Jian’s house and apologised. Wang Jian said that it was still six hundred thousand. That was very nearly every soldier Qin had. The King came out of the city to see him off, and all the way Wang Jian kept asking for things: land, houses, gardens. From the frontier he sent back five more messengers with requests. Wasn’t he overdoing it, somebody asked? “He has given me his whole army,” said Wang Jian. “If I didn’t keep asking for things, do you suppose he’d get any sleep?”
+
+In Chu he gave the men good food and plenty of baths, let them have stone-throwing competitions, and would not fight. In the end Xiang Yan gave up and marched off to the east, which got his army out of order, and Wang Jian went after it. In 223 Chu was gone. Xiang Yan had a grandson called Xiang Yu, who was about ten.
+--
+After that it went quickly. Wang Ben collected the King of Yan from the far north-east and what was left of Zhao on the way back. The last was Qi, a long way off and very comfortable. It hadn’t fought Qin for more than forty years. The two courts sent each other polite messages, and Qi’s chief minister had been taking Qin’s money for ages. In 221 Wang Ben came down from the north, met nobody to speak of, and the King of Qi surrendered. He had watched the other five go and hadn’t helped any of them.
+
+Ying Zheng felt that “king” was no longer enough. He made up a new word, huangdi, which we translate as emperor, and called himself the First. The next would be the Second, and so on for ten thousand generations.
+
+He standardised the writing, the weights and measures and the width of cart axles, collected the weapons of the whole country and had them melted down into twelve enormous statues. The great families of the old kingdoms, a hundred and twenty thousand households, had to move to his capital, where he could keep an eye on them.
+
+It didn’t get to ten thousand. It got to the Second, and lasted fifteen years altogether. The man who burned down the palace was Xiang Yan’s grandson.

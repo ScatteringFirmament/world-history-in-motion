@@ -1,0 +1,350 @@
+=== pelop
+@meta -431+.25|前431–前404年|431–404 BC|b|伯罗奔尼撒战争|Peloponnesian War|||23.6,37.6|GR
+@zb 雅典在海上打不输，斯巴达在陆上打不输，于是谁也赢不了，拖了二十七年。最后斯巴达人去找波斯人要了一笔钱，造了船。
+@eb Athens couldn’t be beaten at sea and Sparta couldn’t be beaten on land, so nobody won for twenty-seven years. Then Sparta asked the Persians for some money and bought a navy.
+@key Greek City-States|-432
+@st 躲进长墙/Behind the walls|前431–前429年/431–429 BC|-430|前430年夏/Summer 430 BC
+@st 斯巴达人投降/Spartans surrender|前425年/425 BC|-424.4|前425年8月/August 425 BC
+@st 西西里远征/The Sicilian Expedition|前415–前413年/415–413 BC|-412.3|前413年9月/September 413 BC
+@st 羊河之战/Aegospotami|前405–前404年/405–404 BC|-404.3|前405年9月/September 405 BC
+@col A=#2b5a9e S=#a8322d Z=#7b3a7e
+a|S|*|21.1,37.75 21.4,37.0 21.7,36.75 22.2,36.45 22.5,36.6 22.8,36.45 23.15,36.5 22.95,37.1 22.75,37.45 23.0,37.75 23.1,37.95 22.8,38.0 22.2,38.18 21.6,38.2 21.3,38.0
+a|A|*|23.35,38.0 23.7,37.85 24.05,37.65 24.1,38.0 24.0,38.25 23.6,38.25 23.35,38.12
+w|S|6|0|22.43,37.08 22.6,37.5 22.95,37.92 23.35,38.08 23.68,38.12|斯巴达军年年来犯/Spartans, every summer|e d=-8,14 i=spar,34,.45,-34,-14,n
+w|A|4|0|23.62,37.92 23.5,37.4 23.2,36.75 22.6,36.3|雅典舰队袭扰沿岸/Athenian fleet raids the coast|s d=14,-6 i=trireme,60,.55,42,8
+w|A|6|1|23.62,37.9 23.45,37.0 22.9,36.2 22.0,36.2 21.6,36.75|雅典舰队/Athenian fleet|s d=12,8 i=trireme,60,.5,4,24,f
+w|S|4.5|1|22.43,37.08 22.05,37.0 21.72,36.95|斯巴达援军/Spartan relief force|s d=10,-14
+x|1|21.66,36.93|皮洛斯/Pylos
+w|A|6|2|23.6,37.88 23.1,36.3 21.5,36.6 20.0,38.6 18.2,39.6 16.9,38.4 15.6,37.3|雅典远征军/Athenian expedition|s d=12,6 i=trireme,62,.42,6,26,f
+w|S|4|2|22.75,37.8 21.0,37.85 18.0,37.9 15.8,37.8 15.3,37.35|吉利普斯援军/Gylippus|m d=-20,24 dash
+x|2|15.29,37.06|叙拉古/Syracuse
+w|S|6|3|27.25,37.95 26.4,38.8 25.95,39.7 26.4,40.2 26.7,40.35|来山得舰队/Lysander’s fleet|s d=10,8 i=trireme,60,.35,34,0,n
+w|S|5|3|26.1,39.9 25.4,39.3 24.4,38.2 23.75,37.75|封锁雅典/Blockade of Athens|e d=-14,-22 dash
+x|3|26.55,40.33|羊河/Aegospotami
+w|Z|4|3|28.05,38.45 27.7,38.25 27.4,38.05|波斯的钱/Persian money|m d=0,-20
+p|雅典/Athens|*|23.7275,37.9715|s d=8,-6
+p|斯巴达/Sparta|*|22.43,37.08|e
+p|科林斯/Corinth|023|22.88,37.905|e d=-6,-8
+p|叙拉古/Syracuse|01|15.29,37.06|s
+p|塞吉斯塔/Segesta|2|14.6,37.9|m
+p|以弗所/Ephesus|3|27.34,37.94|s d=8,14
+p|比雷埃夫斯/Piraeus|0|23.64,37.94|s d=10,16
+g|伯罗奔尼撒/Peloponnese|17|*|22.15,37.5|
+g|爱琴海/Aegean Sea|18|*|25.3,38.7|dk
+g|爱奥尼亚海/Ionian Sea|18|*|18.6,37.0|dk
+g|西西里/Sicily|15|*|14.7,37.4|
+c|pericles|A|grk|0|25.4,37.2|伯里克利/Pericles|雅典首席将军/Leading Athenian general
+c|cleon|A|grk|1|24.9,37.1|克里昂/Cleon|雅典政客/Athenian politician
+c|alcibiades|A|grk|2|17.6,36.1|亚西比德/Alcibiades|雅典将军/Athenian general
+c|lysander|S|grk|3|24.6,40.6|来山得/Lysander|斯巴达舰队司令/Spartan admiral
+@tags 战争/War,希腊内战/Greeks against Greeks
+@res 斯巴达胜/Spartan victory
+@A grk 雅典及提洛同盟/Athens and her allies;pericles|伯里克利/Pericles|将军/General;alcibiades|亚西比德/Alcibiades|将军/General;nicias|尼基阿斯/Nicias|将军/General
+@B grk 伯罗奔尼撒同盟/Peloponnesian League;lysander|来山得/Lysander|舰队司令/Admiral;brasidas|伯拉西达/Brasidas|将军/General
+@u trireme|约 300 艘/c. 300|几乎全部损失/Nearly all lost|三层桨战船/Triremes|约 100 艘/c. 100|战争初年/At the start|trireme
+@u hop|重步兵 1.3 万/13,000 hoplites|瘟疫病死约三分之一/About a third died of plague|陆军/Army|约 3 万人/c. 30,000|0|spar
+@unote 兵力为开战时的数字，主要依据修昔底德。/Strengths are for the start of the war, mostly from Thucydides.
+@zh
+打退波斯以后，雅典拉着爱琴海上的小城邦结了个同盟，说大家出钱，我出船，防着波斯人回来。波斯人没再回来，钱还是照收，后来金库也搬到了雅典，盖起了帕特农神庙。有谁说不想参加了，雅典的船就开过去请他再想想。斯巴达越看越不踏实。写这段历史的修昔底德说，雅典强大起来，斯巴达害怕了，仗就非打不可了。
+
+前 431 年，斯巴达人打进阿提卡，把庄稼和橄榄树一通砍，等着雅典人出城决战。伯里克利不出。他把乡下人全搬进城里，从城里到港口有两道长墙，粮食从海上来，墙外头爱砍什么砍什么。算得一点没错，只漏了一样：几十万人挤在墙里，第二年从港口上来的除了粮食，还有瘟疫。前后死了大约三分之一，伯里克利自己也在里面。
+--
+仗照打，每年夏天斯巴达人来砍树，雅典的船去烧对方的海边。前 425 年，一支雅典舰队被风刮到了皮洛斯，将军德摩斯梯尼说反正走不了，不如修个堡垒。斯巴达人赶来拔钉子，结果自己有四百二十人被困在了对面的小岛上。
+
+僵了两个多月。雅典城里，政客克里昂天天说前线将军没本事，换他去，二十天就解决。将军尼基阿斯站起来说：好，那你去。克里昂这才发现人家是认真的，连忙往回缩，可底下的人已经喊起来了：去！去！他只好去了。
+
+二十天之内，他真的把人押了回来，活的二百九十二个。全希腊都惊呆了，因为大家一直以为，斯巴达人是不投降的。有人故意问一个俘虏：那战死的才是真好汉吧？那人说，箭要是能挑好汉，那可太贵重了。
+--
+中间讲和歇了几年。前 415 年，西西里有个小城来求援，说我们有的是钱。雅典使者去看了，顿顿金杯银盏，回来一说，大家就动了心。其实那几套杯子是全城借来的，在每家请客之前先送到下一家。
+
+最想打的是亚西比德，又漂亮又能说，没人管得了他。最不想打的是尼基阿斯，他想吓退大家，就说真要打，得派多得多的兵。大家听了觉得有理，就派了多得多的兵，并且让他带队。出发前夜，全城的赫尔墨斯神像被人砸了脸，亚西比德有嫌疑，船到西西里他就被召回受审，半路上他跑了，跑去了斯巴达，建议他们派个能干的将军去救叙拉古。
+
+斯巴达听了他的。雅典军本来差点围死叙拉古，反倒被人堵在了港里。该撤了，偏偏那天夜里月食，尼基阿斯问了占卜师，占卜师说等二十七天。他就等了。
+
+等完，谁也没走成。四万来人出去，剩下的七千关进了采石场，每天半斤粮、一小杯水，关了八个月。据说有几个人放了回来，因为会背欧里庇得斯的戏，叙拉古人爱听。
+--
+按说雅典该完了，可它又撑了九年，连打几个胜仗。有一回赢了海战，因为风浪大没去捞落水的人，回来的六个将军全被判了死刑。那天的会议主席里有个石匠出身的老头不同意，叫苏格拉底，没人理他。
+
+斯巴达终于想通了一件事：在海上打，得有船，造船得有钱，钱在波斯人手里。当年联手挡过波斯的两家，现在一家拿着波斯的钱来打另一家。统帅来山得和波斯王子交上了朋友，桨手的工钱从此比雅典多一个子儿。
+
+前 405 年，两支舰队在赫勒斯滂海峡隔水相望，雅典人停在羊河的沙滩上。连着四天，雅典人开出来挑战，来山得不动，雅典人就回去上岸找饭吃。流亡在附近的亚西比德骑马过来提醒，说这地方不行，没港口，买饭又远。将军们说，现在是我们带兵，不是你。第五天，等他们又散开去买饭，来山得过来了。一百七八十条船，几乎全在沙滩上被捡了去。
+
+第二年雅典投降，长墙拆掉，旁边有吹笛子的姑娘伴奏，大家都说希腊的自由从今天开始了。自由了没几年，新的一轮又打起来了。
+@en
+After the Persians were driven off, Athens gathered the little cities of the Aegean into an alliance. They would supply money, Athens would supply ships, and together they would be ready when the Persians came back. The Persians didn’t come back. The money was collected anyway, and in due course the treasury moved to Athens and the Parthenon went up. When a city said that it would like to leave, Athenian ships called to help it think again. Sparta watched this with growing discomfort. Athens grew powerful, says Thucydides, and Sparta grew afraid, and after that the war was only a matter of time.
+
+In 431 BC the Spartans marched into Attica, cut down the olive trees and waited for the Athenians to come out and fight. Pericles didn’t come out. He had moved everybody inside the walls, which ran all the way down to the harbour, and the grain arrived by sea. They could cut down what they liked. It was a perfectly good plan that overlooked one thing, which was what happens when you put that many people in one place. In the second summer plague came in through the harbour with the grain. It killed about a third of them, and Pericles too.
+--
+So it went on. Every summer the Spartans came and chopped at trees, and Athenian ships went and burned bits of the Peloponnese. In 425 a storm blew an Athenian fleet into Pylos, and since nobody could leave, a general called Demosthenes suggested building a fort. The Spartans hurried over to deal with it, and ended up with 420 of their own men cut off on the island opposite.
+
+There they sat for two months. In Athens a politician called Cleon said that the generals were useless and that he could do it himself in twenty days. The general, Nicias, stood up and said that in that case he should. Cleon realised that he meant it and started to back out, but by now the whole assembly was shouting at him to go. He went.
+
+Within twenty days he was back with 292 live prisoners. Greece was amazed, because everybody had believed that Spartans didn’t surrender. Somebody asked one of them, unkindly, whether the brave ones were the ones who had been killed. He said it would be a very clever arrow that could tell.
+--
+There was a peace, of sorts. Then in 415 a small town in Sicily asked Athens for help and mentioned that it was extremely rich. Athenian envoys went to look, and were given dinner off gold and silver in one house after another. It was the same gold and silver. It had been borrowed from all over town and was being carried round ahead of them.
+
+The man who most wanted to go was Alcibiades, who was handsome and clever and could not be told anything. The man who least wanted to go was Nicias. He tried to put people off by saying that they would need a much bigger army. The assembly thought that was very sensible, voted for a much bigger army and put him in charge of it. Just before it sailed, somebody went round Athens in the night and smashed the faces of the statues of Hermes. Alcibiades was suspected, and was called home from Sicily to be tried. He got off the ship on the way and went to Sparta, where he advised them to send a good general to Syracuse.
+
+They did. The Athenians had very nearly walled Syracuse in, and now they were shut up in its harbour. It was time to go. That night there was an eclipse of the moon. Nicias asked the soothsayers, who said to wait twenty-seven days, and he agreed to wait.
+
+After that nobody was going anywhere. Some forty thousand men had come out. The last seven thousand were put in the stone quarries on half a pound of grain and a cup of water a day, and kept there for eight months. A few are said to have been let go because they knew some Euripides by heart, and the Syracusans were fond of Euripides.
+--
+That ought to have finished Athens. It held out for another nine years and even won some battles. After one of them there was a storm, and the shipwrecked sailors weren’t picked up, so the assembly condemned to death the six generals who had come home. One of the presiding committee that day refused to agree to it, an old stonemason’s son called Socrates. Nobody listened.
+
+By now Sparta had worked out that to win at sea you needed ships, that for ships you needed money, and that the money was in Persia. The two cities that had once stood together against the Persians were now fighting each other on a Persian allowance. The Spartan commander, Lysander, made friends with the Persian prince, and his rowers were soon getting a little more a day than the Athenian ones.
+
+In 405 the two fleets faced each other across the Hellespont. The Athenians were on an open beach at Aegospotami. Four days running they rowed out and offered battle, Lysander didn’t move, and they rowed back and went off to look for lunch. Alcibiades, who was living in exile nearby, rode down to tell the generals that it was a bad place, with no harbour and a long walk to the shops. They told him that they were in command now. On the fifth day, when the crews had wandered off as usual, Lysander came across. He collected about 170 ships, most of them off the beach.
+
+Athens gave in the next year. The walls were pulled down to the music of flute girls, and everyone said that this was the first day of freedom for Greece. It lasted for a few years, and then they started again.
+
+=== socrates
+@key Greek City-States
+@who socrates|苏格拉底/Socrates|哲学家/Philosopher;plato|柏拉图/Plato|学生/Pupil
+@zh
+前 399 年，苏格拉底七十岁。三个公民把他告上法庭，罪名是不敬城邦所信的神，引进新神，败坏青年。
+
+雅典刚输掉一场打了二十七年的战争，又经历了一次血腥的政变。得势的“三十僭主”里，为首的克里提亚斯曾经跟苏格拉底往来；把舰队带向毁灭的亚西比德，年轻时也常在他身边。大赦令规定旧事不许再提，所以诉状里没有提，但是在场的人都想得到。
+
+审判他的是五百个抽签选出来的公民，上午开庭，日落以前必须有结果。苏格拉底没有请人写辩护词，也没有把孩子带上来哭求。他说自己一生做的事，不过是找那些自认为有智慧的人谈话，发现他们并没有，而他至少知道自己不知道。他说他像一只牛虻，叮在一匹又大又懒的马身上。
+
+第一轮投票，大约二百八十票对二百二十票，有罪。按雅典的规矩，接下来由原告和被告各提一种刑罚，陪审团选一个。原告提的是死刑。苏格拉底说，照他对城邦的贡献，应该让他在公共食堂终身免费吃饭；后来朋友们劝他，他才改成一笔罚款。第二轮投票，赞成死刑的人比刚才认为他有罪的还要多。
+
+那时正好有一条船去提洛岛祭神，船回来之前，城里不能处死人。他在狱中等了大约一个月，每天和朋友谈话。克里同已经打点好了狱卒，请他逃走。他不走。他说，他在这座城里住了七十年，接受了它的法律，不能因为这一次的判决对他不利，就把法律毁掉。
+
+船回来了。那天傍晚，妻子和孩子来过，又被送走了。他接过那杯毒芹汁，喝了下去，在屋里来回走，直到两腿发沉，然后躺下。朋友们哭了起来，他说，安静些，要勇敢。凉意从脚往上走。他最后说的一句话是：克里同，我们还欠阿斯克勒庇俄斯一只公鸡，别忘了还。
+
+阿斯克勒庇俄斯是医神，病好了的人，会献给他一只公鸡。
+
+他自己一个字也没有写过。柏拉图当时二十八岁，那天病了，不在场。后来他用一生写下这位老师说过的话。
+@en
+In 399 BC Socrates was seventy. Three citizens brought him to court, charged with not recognising the gods of the city, with introducing new ones, and with corrupting the young.
+
+Athens had just lost a war that had gone on for twenty-seven years, and had then lived through a bloody coup. Critias, who led the Thirty Tyrants, had once kept company with Socrates. So, when he was young, had Alcibiades. An amnesty forbade anyone to bring up the past, and the charge did not bring it up. Everyone in the court would have thought of it.
+
+He was tried by some five hundred citizens chosen by lot, between the morning and sunset of one day. He had no speech written for him, and he did not bring in his children to weep. He told them that he had spent his life talking to people who were thought to be wise, and had found that they were not; he at least knew that he did not know. The city, he said, was like a large and rather lazy horse, and he was the gadfly.
+
+By about 280 votes to 220 they found him guilty. The prosecution now had to propose a penalty, and the defendant had to propose another. The prosecution asked for death. Socrates said that what he deserved was free meals for life in the public dining hall. When his friends pressed him he offered a fine instead. More men voted for his death than had voted for his guilt.
+
+A sacred ship had just sailed for Delos, and until it came back no one in the city could be put to death. He waited for about a month, and talked with his friends every day. Crito had arranged for him to escape. He would not go. He had lived under the laws of the city for seventy years, he said, and could not break them now because they had once gone against him.
+
+The ship came back. That evening his wife and children came and were sent home. He took the cup of hemlock and drank it, walked about until his legs grew heavy, and lay down. His friends had begun to weep, and he asked them to be quiet and to be brave. The cold rose from his feet. The last thing he said was, “Crito, we owe a cock to Asclepius. See that it is paid.”
+
+Asclepius was the god of healing. People who had recovered from an illness gave him a cock.
+
+Socrates never wrote anything down. Plato, who was twenty-eight, was ill that day and was not there. He spent the rest of his life writing what his teacher had said.
+
+=== alexander
+@meta -334+.35|前334–前323年|334–323 BC|b|亚历山大东征|Alexander’s campaigns|||44,34|MK PE GR
+@zb 二十二岁出门，说是替希腊人报仇。仇在第四年就报完了，他又往东走了七年，走到士兵们说什么也不肯再走为止。
+@eb He left home at twenty-two to avenge the Greeks. That was done by the fourth year. He kept going east for another seven, until his soldiers sat down and refused to go any further.
+@key Macedonian Empire|-335
+@note 路线为主要进军方向，略去支线。/Main lines of march only.
+@st 渡海与伊苏斯/Into Asia, and Issus|前334–前333年/334–333 BC|-332.15|前333年11月/November 333 BC
+@st 埃及与波斯腹地/Egypt and Persia|前332–前330年/332–330 BC|-329.6|前330年5月/May 330 BC
+@st 中亚与印度/Central Asia and India|前330–前326年/330–326 BC|-325.6|前326年5月/May 326 BC
+@st 回头与巴比伦/The way back, and Babylon|前326–前323年/326–323 BC|-322.55|前323年6月11日/11 June 323 BC
+@col M=#b07f1e P=#7b3a7e I=#4f7f4a
+w|M|6|0123|22.5,40.8 25.0,40.9 26.4,40.2 27.3,38.6 28.6,36.9 32.6,39.65 34.9,36.9 36.2,36.85|亚历山大军/Alexander’s army|m d=-30,-20 k=mac
+w|M|6|123|36.2,36.85 35.6,33.6 34.4,31.5 31.2,30.1 29.9,31.2 29.5,29.4|
+w|M|6|123|31.2,30.1 35.6,33.3 38.8,36.2 43.3,36.4 44.4,32.6 48.3,32.2 52.9,29.9|
+w|M|6|23|52.9,29.9 48.5,34.8 53.5,36.0 59.5,36.3 62.2,34.35 65.7,31.6 69.2,34.9 66.9,36.75 66.95,39.65 69.6,40.3|
+w|M|6|23|69.2,34.5 71.8,34.1 72.8,33.7 73.7,32.7 75.4,31.6|
+w|M|6|3|75.4,31.6 73.7,32.6 71.5,30.2 68.3,26.5 67.4,24.8|
+w|M|6|3|67.4,24.8 63.5,25.6 60.2,27.2 57.2,28.2 52.9,29.8 48.3,32.1 44.6,32.5|
+w|P|5|0|44.4,32.5 40.5,35.5 37.2,37.0|大流士三世/Darius III|s d=10,4 k=f:pe
+x|0|36.2,36.85|伊苏斯/Issus
+x|1|43.25,36.36|高加美拉/Gaugamela
+x|2|73.4,32.7|海达斯佩斯河/Hydaspes
+i|alex|54|01|33.4,41.6|
+i|alex|54|2|63.8,38.6|
+i|eleph|46|2|75.6,34.4|f
+i|phal|34|3|61.5,29.8|f
+i|quinq|52|3|60.6,24.6|f
+w|M|4|3|67.0,24.7 62.0,24.9 57.0,26.2 51.5,28.4 48.6,30.2|尼阿库斯舰队/Nearchus’ fleet|m d=6,26 dash
+p|佩拉/Pella|0123|22.52,40.76|m d=0,-10
+p|戈尔迪乌姆/Gordium|0|32.0,39.65|m d=0,-10
+p|推罗/Tyre|1|35.2,33.27|s d=8,12
+p|亚历山大港/Alexandria|123|29.9,31.2|e d=-8,0
+p|锡瓦/Siwa|1|25.5,29.2|m d=0,18
+p|巴比伦/Babylon|*|44.42,32.54|e d=-8,16
+p|波斯波利斯/Persepolis|123|52.9,29.93|s d=6,18
+p|撒马尔罕/Samarkand|23|66.97,39.65|e d=-8,-4
+p|塔克西拉/Taxila|23|72.8,33.75|m d=0,-12
+p|希法西斯河/Hyphasis|23|75.4,31.6|s d=8,8
+p|巴克特拉/Bactra|2|66.9,36.75|e d=-8,4
+g|阿拉伯沙漠/Arabian Desert|17|*|45.5,26.0|
+g|格德罗西亚沙漠/Gedrosian Desert|14|3|62.8,27.2|
+g|印度河/Indus|13|23|70.2,28.6|r=-58 dk
+g|里海/Caspian Sea|14|*|51,41.2|r=60 dk
+c|alexander|M|mac|0|23.8,34.6|亚历山大/Alexander|马其顿国王/King of Macedon
+c|alexander|M|mac|1|58.5,41.0|亚历山大/Alexander|马其顿国王/King of Macedon
+c|alexander|M|mac|2|56.0,41.0|亚历山大/Alexander|马其顿国王/King of Macedon
+c|alexander|M|mac|3|56.0,38.4|亚历山大/Alexander|马其顿国王/King of Macedon
+c|darius3|P|pe|01|58.5,33.6|大流士三世/Darius III|波斯国王/King of Persia
+c|porus|I|0|2|69.8,42.2|波鲁斯/Porus|印度国王/Indian king
+@tags 远征/Campaign,亚历山大/Alexander
+@res 马其顿军胜/Macedonian victory
+@A mac 马其顿与希腊/Macedon and the Greeks;alexander|亚历山大/Alexander|国王/King;parmenion|帕曼纽/Parmenion|副统帅/Second in command
+@B pe 波斯帝国/Persian Empire;darius3|大流士三世/Darius III|国王/King;porus|波鲁斯/Porus|印度国王/Indian king
+@u phal|约 3.2 万人/c. 32,000|出发时/On setting out|步兵/Infantry|每战约 5–10 万人/50,000–100,000 a battle|0|per_arch
+@u alex|约 5,000 骑/c. 5,000|0|骑兵/Cavalry|可能 3–4 万骑/Perhaps 30,000–40,000|0|horse_arch
+@u 0|没有/None|0|战象/Elephants|85–200 头（波鲁斯）/85–200 (Porus)|0|eleph
+@unote 波斯方面的数字是现代估计，古代作家写得大得多。/Persian figures are modern estimates. Ancient writers give far larger ones.
+@zh
+马其顿国王腓力花了二十年，练出一支最好的军队，把希腊收拾服帖，正准备去打波斯，在女儿的婚礼上被人捅死了。接班的亚历山大二十岁。老师是亚里士多德，枕头底下压着一本《伊利亚特》和一把匕首。
+
+前 334 年，他带着三万多人、大约三十天的粮食和一屁股债过了海。船快靠岸时他把长矛扔到沙滩上，说亚洲我收下了。波斯总督们先在河边拦了他一回，没拦住。
+
+在戈尔迪乌姆，有一辆老牛车，车辕上的绳结谁也解不开，据说解开的人能当亚洲的主人。亚历山大摆弄了一会儿，也解不开，就拔剑把它砍了。
+
+第二年秋天，大流士三世亲自来了，选了伊苏斯海边一块窄地方，兵多得摆不开。亚历山大带着骑兵直接朝他本人冲过去。大流士跑得很快，把战车、弓、斗篷，还有母亲、妻子和孩子全落下了。
+--
+按说该追，亚历山大却往南走，他要先把波斯海军的港口一个一个拿掉。推罗建在岛上，不肯开门，他就往海里填土石，填了七个月，把岛变成了半岛。今天去看，它还是半岛。
+
+大流士来信讲和，愿意割让幼发拉底河以西，外加一大笔钱和一个女儿。老将帕曼纽说，我要是亚历山大，我就答应。亚历山大说，我要是帕曼纽，我也答应。
+
+埃及没打就开了门，他在海边划了一座城，用自己的名字命名。这个习惯后来一发不可收拾，一路上起了十几二十座亚历山大。随后他回头东进，在高加美拉把波斯最后一支大军打散，进了巴比伦、苏萨，最后是波斯波利斯。在那里喝了一夜酒，王宫就着了火。有人说是替雅典人报一百五十年前的仇，有人说是喝多了。
+
+大流士又跑了，这回被自己的总督捅死在路边。亚历山大追上的时候，他刚断气。
+--
+仇报完了，希腊兵可以领钱回家。亚历山大没有回家的意思。他现在是波斯国王，穿起了波斯衣服，还想让马其顿人见了他也跪。老弟兄们觉得别扭。有一回喝酒，克雷塔斯当面说他忘了本，这人几年前刚在战场上救过他的命。亚历山大抓起一支长矛把他扎死了，然后在帐篷里哭了三天。
+
+中亚的山里没有大军可打，只有打不完的小仗，耗了快三年。他在那儿娶了一个叫罗克珊娜的姑娘。
+
+前 326 年他翻过山进了印度，在一条涨水的河边碰上了国王波鲁斯，一个骑在大象上的大高个，身后还有上百头象。那是他打得最费劲的一仗。打完他问波鲁斯，想要我怎么待你？波鲁斯说，像待一个国王。亚历山大很高兴，把国还给了他，又添了一块。
+
+再往前走，听说还有更大的河、更多的大象。雨已经连着下了七十天。走到希法西斯河，士兵们坐下了，不闹，也不走。亚历山大在帐篷里生了三天气，出来占了一卦，卦象说不宜过河。全军欢呼。
+--
+回去的路他没走来时的那条。他分出一队人坐船沿海岸走，自己带人穿过格德罗西亚沙漠，走了六十来天，死的人比打仗打死的还多。有人给他找来一头盔水，他当着大家的面倒在了沙子里。
+
+回到苏萨，他一口气给军官们办了集体婚礼，八十来个马其顿人娶波斯贵族的女儿，他自己又娶了两个。然后是下一个计划：环绕阿拉伯，修路，造一千条船，再往西看看。
+
+前 323 年 6 月，他在巴比伦喝了两场大酒，发起烧来。士兵们不放心，排着队从他床边走过，他已经不能说话，只能用眼睛一个一个地看过去。十几天后他死了，还差一个月满三十三岁。
+
+据说有人问他，江山留给谁？他说，留给最强的那个。这句话有没有说过没人知道，反正将军们都觉得说的是自己，接着打了四十年。
+@en
+Philip of Macedon spent twenty years building the best army in the world and bringing the Greeks to order. He was all ready to invade Persia when somebody stabbed him at his daughter’s wedding. His son Alexander was twenty. His tutor had been Aristotle, and he slept with a copy of the Iliad and a dagger under his pillow.
+
+In 334 BC he crossed into Asia with rather more than thirty thousand men, about thirty days’ food and a great many debts. As the ship came in he threw his spear into the beach and announced that he accepted Asia. The local Persian governors tried to stop him at a river, and couldn’t.
+
+At Gordium there was an old ox-cart tied up with a knot that nobody could undo, and whoever undid it would be master of Asia. Alexander fiddled with it for a while, couldn’t undo it either, and cut it with his sword.
+
+The next autumn Darius III came in person, and picked a strip of shore at Issus that was too narrow for his own army. Alexander rode straight at him. Darius left at such speed that he forgot his chariot, his bow, his cloak, his mother, his wife and his children.
+--
+You might have expected Alexander to chase him. He went south, to take the Persian navy’s harbours away one by one. Tyre was on an island and wouldn’t open its gates, so he filled in the sea. It took seven months. It is still a peninsula today.
+
+Darius wrote and offered him everything west of the Euphrates, a great deal of money and a daughter. “I should accept, if I were Alexander,” said old Parmenion. “So should I,” said Alexander, “if I were Parmenion.”
+
+Egypt let him in without a fight. He marked out a city on the coast and named it after himself, and once he had started he found it hard to stop: there were somewhere between a dozen and twenty Alexandrias by the end. Then he turned east, broke the last big Persian army at Gaugamela, and took Babylon, Susa and finally Persepolis, where after a long evening’s drinking the palace caught fire. Some said that it was revenge for Athens, a hundred and fifty years late. Others said it was the drink.
+
+Darius had run away again, and this time one of his own governors stabbed him and left him by the road. Alexander reached him just too late.
+--
+So the Greeks had been avenged, and their soldiers could take their pay and go home. Alexander showed no sign of going home. He was King of Persia now. He had begun to wear Persian clothes, and wondered if the Macedonians would mind bowing down to him. They minded. One night over the wine Cleitus, who had saved his life in his first battle, told him to his face that he had forgotten where he came from. Alexander grabbed a spear and killed him, and then lay in his tent and wept for three days.
+
+In the mountains of Central Asia there were no great armies to beat, only an endless supply of small ones, and that took nearly three years. He married a girl there called Roxana.
+
+In 326 he crossed into India, and on a river in flood he met King Porus, who was enormous, and sat on an elephant, and had a hundred or so more behind him. It was the hardest battle he ever had. When it was over he asked Porus how he wished to be treated. “Like a king,” said Porus. Alexander was delighted, gave him his kingdom back and added a bit.
+
+Ahead there were said to be bigger rivers and a great many more elephants. It had been raining for seventy days. At the Hyphasis the soldiers sat down. They didn’t riot. They just weren’t going. Alexander sulked in his tent for three days, then came out and took the omens, which turned out to be against crossing. The whole army cheered.
+--
+He didn’t go back the way he had come. He sent some of them round by sea and took the rest through the Gedrosian desert, for about sixty days, and lost more men there than in his battles. Somebody found him a helmetful of water. He looked at the men, who had none, and poured it out on the sand.
+
+At Susa he held a wedding for his officers, eighty or so of them at once, all to Persian noblemen’s daughters. He took two more wives himself. Then he got on with the next plan, which was to sail round Arabia, build some roads and a thousand warships, and see what there was in the west.
+
+In June 323, in Babylon, he sat through two long drinking parties and came down with a fever. The soldiers insisted on seeing him, and filed past his bed one at a time. He couldn’t speak by then, but he looked at each of them. A few days later he died, a month short of thirty-three.
+
+They say he was asked whom he was leaving it all to, and said, “To the strongest.” Whether he said it or not, every one of his generals supposed that he was the one meant, and they fought about it for forty years.
+
+=== gaugamela
+@key Achaemenid Empire|-332
+@note 战场据阿里安与现代考证推定在高梅尔山以西，阵形为示意。/The site is inferred from Arrian and modern research; formations are schematic.
+@st 选好的战场/A prepared battlefield|9月/September|-330.28|前331年9月底/Late September 331 BC
+@st 向右斜行/Sidling to the right|10月1日上午/1 Oct, morning|-330.253|前331年10月1日/1 October 331 BC|gaugamela2
+@st 冲进缺口/Through the gap|10月1日中午/1 Oct, midday|-330.252|前331年10月1日/1 October 331 BC|gaugamela2
+@st 大流士出逃/Darius flees|10月1日下午/1 Oct, afternoon|-330.251|前331年10月1日/1 October 331 BC
+@col M=#b07f1e P=#7b3a7e
+w|M|6|0|42.45,36.95 42.75,36.72 43.05,36.52 43.3,36.4|亚历山大军/Alexander’s army|s d=10,-10 k=mac i=phal,34,.45,-20,-34
+w|P|6|0|44.02,35.8 44.05,36.1 43.75,36.28 43.52,36.36|大流士军/Persian army|s d=10,6 k=f:pe i=horse_arch,46,.4,40,-10,f
+p|阿贝拉/Arbela|03|44.01,36.19|s
+p|底格里斯河渡口/Tigris crossing|0|42.6,36.8|e d=-10,14
+g|底格里斯河/Tigris|15|0|42.95,36.3|r=40 dk
+g|扎格罗斯山/Zagros|16|03|44.0,36.85|
+b|P|1|p1|43.45,36.372|52,10|14|巴克特里亚骑兵/Bactrian cavalry|m cav d=-4,-20
+b|P|1|p2|43.485,36.364|46,12|14|大流士与禁卫军/Darius and the Guard|m d=22,-26
+b|P|1|p3|43.52,36.356|52,10|14|马扎亚斯骑兵/Mazaeus’ cavalry|s cav d=26,-6
+b|M|1|m1|43.437,36.342|26,8|8|亚历山大近卫骑兵/Companion cavalry|e cav d=-22,0
+b|M|1|m2|43.468,36.334|54,11|8|马其顿方阵/Phalanx|m d=0,24
+b|M|1|m3|43.499,36.327|26,8|8|帕曼纽左翼/Parmenion’s wing|s cav d=22,12
+w|M|4.5|1|43.46,36.35 43.445,36.352 43.425,36.355|
+b|P|2|p1|43.412,36.366|44,9|40|被引开的骑兵/Cavalry drawn away|e cav d=-28,-16
+b|P|2|p2|43.487,36.365|46,12|14|大流士/Darius|s d=20,-20
+b|P|2|p3|43.525,36.348|50,10|40|
+b|M|2|m1|43.444,36.349|30,9|-40|
+b|M|2|m2|43.466,36.337|50,11|-6|
+b|M|2|m3|43.505,36.329|26,8|24|帕曼纽告急/Parmenion hard pressed|s cav d=20,16
+w|M|6|2|43.448,36.352 43.462,36.3585 43.48,36.3635|近卫骑兵/Companions|e d=-20,16 i=alex,54,.35,-54,30,n
+w|P|4.5|2|43.522,36.354 43.516,36.34 43.508,36.331|
+w|P|5|3|43.5,36.36 43.75,36.28 43.98,36.2 44.25,36.35|大流士东逃/Darius flees east|m d=0,-22
+w|M|5|3|43.42,36.34 43.7,36.2 43.98,36.14|亚历山大追击/Alexander in pursuit|m d=0,24 i=alex,50,.55,0,30
+w|M|5|3|43.98,36.1 43.9,35.85 43.8,35.72|往巴比伦/To Babylon|e d=-12,10
+x|3|43.44,36.36|高加美拉/Gaugamela
+c|alexander|M|mac|03|42.75,36.05|亚历山大/Alexander|马其顿国王/King of Macedon
+c|alexander|M|mac|12|43.415,36.308|亚历山大/Alexander|马其顿国王/King of Macedon
+c|darius3|P|pe|0|43.45,36.72|大流士三世/Darius III|波斯国王/King of Persia
+c|darius3|P|pe|12|43.56,36.395|大流士三世/Darius III|波斯国王/King of Persia
+@tags 战役/Battle,亚历山大东征/Alexander’s campaigns
+@res 马其顿军胜/Macedonian victory
+@A mac 马其顿军/Macedonians;alexander|亚历山大/Alexander|国王/King;parmenion|帕曼纽/Parmenion|左翼/Left wing
+@B pe 波斯军/Persians;darius3|大流士三世/Darius III|国王/King;bessus|贝苏斯/Bessus|左翼/Left wing;mazaeus|马扎亚斯/Mazaeus|右翼/Right wing
+@u phal|约 4 万人/c. 40,000|阵亡数百人/A few hundred killed|步兵/Infantry|约 5–10 万人/50,000–100,000|损失不明/Losses unknown|imm
+@u alex|约 7,000 骑/c. 7,000|0|骑兵/Cavalry|约 3.5–4 万骑/35,000–40,000|0|horse_arch
+@u 0|没有/None|0|战车、战象/Chariots and elephants|200 辆、15 头/200 and 15|0|eleph
+@unote 古代作家说波斯军有二十五万到一百万人，今人多不采信。/Ancient writers give the Persians from 250,000 to a million men, which few now believe.
+@zh
+伊苏斯那次，大流士输在地方太窄，兵多摆不开。他吸取了教训，花了将近两年重新凑出一支大军，从里海一直凑到印度，还亲自挑了个好地方：高加美拉，一马平川。嫌不够平，又派人把土包铲掉，把灌木拔了，专门留出三条跑道，好让两百辆装着大镰刀的战车跑得顺。
+
+亚历山大不慌不忙地从西边走过来，过底格里斯河时居然没人拦。开战前夜，他在山头上望见对面平原上全是火光，望不到头。帕曼纽建议夜里偷袭。亚历山大说，我不偷胜利。
+
+大流士偏偏料定他要偷，叫全军穿着铠甲在原地站了一夜。亚历山大睡得很好，第二天早上是被帕曼纽叫醒的。
+--
+对面的阵线比他长出一大截，正面打，两头肯定被包。亚历山大把两翼向后斜着收起来，背后还藏了第二道阵线，万一被包，后排转个身接着打。
+
+然后他没有往前走，他带着全军斜着往右挪。大流士看着奇怪，也只好跟着往左挪。挪着挪着，大流士发现不对了：再挪下去，就要挪出他花了那么多工夫铲平的那块地了。战车可怎么办？
+
+他赶紧派左翼的骑兵绕过去堵，又叫战车马上冲。战车跑得倒是挺顺。马其顿人早有准备，标枪手先射马，剩下冲到跟前的，方阵往两边一让，让它从中间过去了，后面有马夫等着接。
+--
+左翼的骑兵被引走，中央被带偏，大流士的阵线上裂开了一道口子。亚历山大等的就是这个。他把近卫骑兵和身边的步兵排成一个楔子，从口子里插了进去，照着大流士本人杀过去，跟上回一样。
+
+大流士也跟上回一样，掉转车头跑了。
+
+这时候帕曼纽在左边快撑不住了，对面的马扎亚斯人多得多。有一股波斯骑兵从方阵中间漏了过去，一路冲到马其顿人的营地，开始抢行李。要是这时候回头包抄，事情还难说。他们没回头，行李实在很多。
+--
+帕曼纽派人求救，亚历山大只好先放下大流士，掉头回来，跟正往回撤的波斯骑兵撞个正着，那天最狠的一场混战就在这里，他身边的近卫死了六十个。等他打完赶到，帕曼纽那边已经自己缓过来了。
+
+再去追，大流士早没影了，据说又把战车、弓和盾留在了路上。亚历山大连夜赶到阿贝拉，只追到了钱。
+
+大流士还想在东边再凑一支军队，可这回没人来了。几个月以后，在这一仗里替他带左翼的贝苏斯把他捅死，自己当了国王。那位抢了半天行李、打得最好的马扎亚斯，打开巴比伦的城门投了降，亚历山大让他接着当总督。
+@en
+At Issus Darius had lost because there was no room for his army. He learned from this. He took nearly two years to collect a new one, from everywhere between the Caspian and India, and he picked the ground himself: Gaugamela, which was as flat as a table. It wasn’t quite flat enough for him, so he had the bumps levelled and the bushes pulled up, with three special runways for two hundred chariots that had scythes on their wheels.
+
+Alexander came along from the west in no particular hurry, and crossed the Tigris without anyone trying to stop him. The night before the battle he stood on a hill and looked at the fires on the plain, which had no end. Parmenion suggested attacking in the dark. Alexander said that he wasn’t going to steal his victory.
+
+Darius was sure that he was, and kept his whole army standing in its armour all night. Alexander slept so well that in the morning Parmenion had to go in and wake him.
+--
+The Persian line was far longer than his. If he went straight at it, it would fold round him at both ends. So he slanted both his wings back, and put a second line behind the first that could simply turn about if anyone got round.
+
+Then, instead of going forward, he began to walk the whole army off to the right. Darius was puzzled, and moved left to keep up with him. After a while he noticed the problem. If this went on, everybody would be off the piece of ground he had gone to so much trouble to flatten, and what would the chariots do then?
+
+He sent the cavalry of his left wing round to stop it, and ordered the chariots to charge at once. They had a lovely smooth run. The javelin men shot the horses, and when the rest arrived the infantry stepped aside and let them go through. There were grooms waiting at the back to catch them.
+--
+With the left wing drawn off and the centre pulled sideways, a gap had opened in the Persian line. This was what Alexander had been waiting for. He formed his Companions and the nearest infantry into a wedge, went in through the gap and made straight for Darius, as he had the last time.
+
+Darius, as he had the last time, turned his chariot round and left.
+
+Meanwhile Parmenion, on the other wing, was in real trouble, with far too many of Mazaeus’ horsemen in front of him. Some Persian cavalry got clean through the middle of the phalanx and as far as the Macedonian camp. If they had turned round then, it might have gone differently. They had found the baggage, and there was a great deal of it.
+--
+Parmenion sent for help. Alexander had to leave Darius and turn back, and ran straight into the Persian cavalry on its way home. That was the worst fighting of the day, and sixty of his Companions were killed in it. When he reached Parmenion, Parmenion had already sorted himself out.
+
+By then Darius was long gone, and is said to have left his chariot, bow and shield behind him again. Alexander rode all night to Arbela and caught up with the treasure.
+
+Darius meant to raise another army in the east, but nobody came. Some months later Bessus, who had led his left wing in this battle, had him killed and called himself king. Mazaeus, who had fought better than anyone on that side, opened the gates of Babylon, and Alexander let him go on being governor.
