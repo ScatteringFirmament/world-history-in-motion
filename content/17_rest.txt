@@ -27,6 +27,7 @@ c|baiqi|Q|b:秦:#1d1d20:#e9dcc0|12|112.42,35.92|白起/Bai Qi|秦军主将/Qin c
 @B b:赵:#5c4a3a:#f3e6c4 赵军/Zhao;lianpo|廉颇/Lian Po|先为主将/First commander;zhaokuo|赵括/Zhao Kuo|接任主将/His successor
 @u qin_x|数十万，确数不详/Hundreds of thousands, number unknown|史载“死者过半”/“More than half died”, says the Shiji|兵力/Troops|史载约 45 万/c. 450,000 in the Shiji|史载约 45 万，仅 240 人获释/c. 450,000; 240 were let go|horse_arch
 @unote 人数出自《史记》，今人多认为偏高。高平永录乡发现过成批的尸骨坑。/The numbers are Sima Qian’s, and are generally thought too high. Pits full of bones have been found at Yonglu, near Gaoping.
+g|赵军壁垒/Zhao walls|12|0|112.92,35.8|r=88 dk
 @zh
 秦国打韩国，韩国把上党那块地割给它。上党的太守不愿意，转手送给了赵国。赵王的弟弟说，这是白捡的便宜，要；有个大臣说，无缘无故的好处最可怕。赵王要了。秦王算了算，是我打的仗，你收的地。
 

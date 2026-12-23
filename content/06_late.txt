@@ -421,6 +421,7 @@ c|bedford|E|en|3|-0.4,48.4|贝德福德公爵/Duke of Bedford|英格兰摄政/En
 @A fra 法军/French;joan|贞德/Joan of Arc|“圣女”/“The Maid”;dunois|迪努瓦/Dunois|守将/Commander;charles7|查理七世/Charles VII|王太子/Dauphin
 @B en 英军/English;bedford|贝德福德/Duke of Bedford|摄政/Regent;talbot|塔尔博特/John Talbot|将领/Commander
 @u knight15|约 6,400 名士兵及市民/c. 6,400 soldiers and townsmen|损失约 2,000 人/c. 2,000 lost|军队/Army|约 5,000 人/c. 5,000|损失约 4,000 人/c. 4,000 lost|longbow
+g|奥尔良城墙/City walls|12|1|1.9075,47.9065|dk
 @zh
 栋雷米村的贞德十三岁起听见有人跟她说话。她说是天使长米迦勒，还有两位女圣徒。他们一开始只叫她做个好姑娘，后来叫她去把英格兰人赶走，带太子去加冕。她说我不会骑马也不会打仗。他们说，去。
 

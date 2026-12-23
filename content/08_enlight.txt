@@ -34,6 +34,7 @@ c|starhemberg|H|hab|0|16.41,48.215|施塔勒姆贝格/Starhemberg|维也纳守�
 @u ot_inf|约 12–15 万人/120,000–150,000|战场损失约 1.5 万人/c. 15,000 lost in the battle|军队/Army|援军约 7 万，守军约 1.5 万/c. 70,000 and c. 15,000 in the city|战场损失约 4,500 人/c. 4,500 lost in the battle|musk17
 @u ot_gun|约 130 门，缺重炮/c. 130, few heavy|全部丢失/All lost|火炮/Guns|守军约 312 门/c. 312 in the city|0|gun_siege
 @u mamluk|含克里米亚骑兵/With Crimean horsemen|0|骑兵/Cavalry|傍晚冲锋约 1.8 万骑/c. 18,000 in the charge|0|hussar_w
+g|维也纳城防/City defences|12|*|16.3725,48.2175|dk
 @zh
 一百五十四年以后，奥斯曼人又来了。苏丹本来只批准打两座边境小城，走到半路，大维齐尔卡拉·穆斯塔法开会说，我想去维也纳。他管着十几万人，谁也没好意思说不。皇帝利奥波德听说以后，带着全家连夜出了城。走的时候老百姓在路边骂。
 

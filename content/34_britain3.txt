@@ -1,0 +1,419 @@
+=== gunpowder1605
+@meta 1605.85|1605年11月5日|5 November 1605|e|火药阴谋|The Gunpowder Plot|斯图亚特王朝|The Stuarts|-0.1247,51.4993|EN SC
+@pid crystal
+@zb 三十六桶火药放在议会底下。有人不忍心，给亲戚写了封信，叫他那天别去。
+@eb There were thirty-six barrels of gunpowder under Parliament. Somebody wrote to a relation and told him not to go.
+@key Kingdom of England|1605
+@who james1|詹姆斯一世/James I|英格兰与苏格兰国王/King of England and Scotland;fawkes|盖伊·福克斯/Guy Fawkes|退伍军人/Ex-soldier;catesby|罗伯特·凯茨比/Robert Catesby|主谋/Leader of the plot;cecil|罗伯特·塞西尔/Robert Cecil|国务大臣/Secretary of State
+@zh
+伊丽莎白一世没有结婚。她最怕的亲戚是苏格兰女王玛丽，逃难来投奔她，关了十九年，1587 年砍了头。砍完了，刽子手提起头发，头发是假的，头掉在地上；裙子底下还钻出来一只小狗。1603 年伊丽莎白死了，接位的正是玛丽的儿子詹姆斯，一个人戴两顶王冠，英格兰的，苏格兰的。
+
+天主教徒本来盼着他，他母亲是为信仰死的嘛。他也说过几句好听的，后来照样罚款，不去国教教堂的，一个月二十英镑。
+
+罗伯特·凯茨比，三十来岁，高个子，谁见了都喜欢。1604 年 5 月，他在河边一家客店里跟四个朋友说，把议会炸了吧，国王、王后、主教、贵族都在里头，一次了结。他们租了议会隔壁一间房，后来干脆把上议院正底下的地窖租了下来，本来是堆煤的，没有人管。火药晚上从河那边划船运过来，三十六桶，上面盖着柴火跟煤。
+
+管火药的是盖伊·福克斯，约克人，红胡子，在西班牙军队里当过十年兵，懂引线。他对外说自己叫约翰·约翰逊。
+
+议会因为闹瘟疫，一推再推，推到 11 月 5 日。知道的人慢慢多到十三个。10 月 26 日晚上，天主教贵族蒙蒂格尔在吃饭，有人送来一封没有名字的信，说，为了您的性命，请您找个借口不要去开会，他们要挨一记可怕的打击，却看不见是谁打的。他有个亲戚就在那十三个人里。他把信交给了大臣塞西尔。
+
+塞西尔等国王打猎回来给他看。国王的父亲就是给火药炸死的，他看了两遍说，会不会是指火药？
+
+4 日夜里搜了一遍，看见一个高个子守着一大堆柴，说是主人家的。半夜又去，把柴搬开。福克斯穿着斗篷跟马刺，口袋里有火柴跟一块表。国王问他，为什么要弄这么多火药？他说，好把你们这些苏格兰叫花子轰回老家去。
+
+上了刑，三天才说。他的签名还在，头一个写得好好的，后来那个几笔歪着，像没有骨头。凯茨比那几个跑到乡下，火药淋湿了，摊在炉子前面烤，自己炸了自己，第二天给围住打死了，他跟一位朋友背靠背站着，一颗子弹打中了两个人。
+
+福克斯在绞架上往下一跳，把脖子摔断了，省了后头的那些。
+
+那天晚上伦敦人点了火堆庆祝，后来年年点，扎一个穿旧衣服的假人放在上头烧，孩子们推着他满街要钱，说，给盖伊一个便士吧。“guy”后来就成了“家伙”的意思。
+
+每年开会以前，卫兵还提着灯笼下地窖去看一看。有人算过，那些火药要是响了，方圆几百米什么都不会剩。
+@en
+Elizabeth I never married. The relation whom she feared most was Mary, Queen of Scots, who had come to her for shelter and been locked up for nineteen years. In 1587 Mary was beheaded. The executioner lifted the head by the hair, and it was a wig. There was a little dog under her skirts. When Elizabeth died in 1603, the next in line was Mary’s son James. He had two crowns, one from England and one from Scotland.
+
+The Catholics had hoped for something. His mother had died for her religion, after all. He said a few pleasant things, and then the fines went on as before, twenty pounds a month for not going to church.
+
+Robert Catesby was in his thirties, tall, and everybody liked him. In May 1604, at an inn by the river, he told four friends that they should blow up Parliament. The King, the Queen, the bishops and the lords would all be there, and it could be done in one go. They rented the house next door. Then they found that they could rent the cellar right under the House of Lords. It had been used for coal, and nobody took any notice of it. The powder came over the river by night, thirty-six barrels, and was covered with firewood.
+
+The man in charge of it was Guy Fawkes, from York. He had a reddish beard, and had been a soldier for Spain for ten years, and knew about fuses. If anybody asked, his name was John Johnson.
+
+There was plague, and Parliament was put off again and again, until 5 November. By now thirteen people knew. On the evening of 26 October Lord Monteagle, a Catholic, was at supper, when a letter was brought in with no name on it. As he valued his life, it said, he should find some excuse not to go. “They shall receive a terrible blow this Parliament, and yet they shall not see who hurts them.” One of the thirteen was his brother-in-law. He took it to Robert Cecil, the Secretary of State.
+
+Cecil waited until the King came back from hunting. James’s own father had been blown up. He read it twice. Might it be gunpowder, he asked.
+
+On the night of the 4th they went through the cellars, and found a tall man with a great deal of firewood. It was his master’s, he said. At midnight they went back and moved the wood. Fawkes was in a cloak and spurs, and had matches in his pocket, and a watch. What had he wanted with so much powder, the King asked him. To blow the Scotch beggars back to their own mountains, he said.
+
+He held out for three days under torture. There are two of his signatures. The first is quite firm, and the second hardly looks like writing. Catesby and the others had ridden into the country. Their powder was wet. They spread it in front of the fire to dry, and blew themselves up. The next day they were surrounded. He and a friend stood back to back, and one bullet went through both.
+
+On the gallows Fawkes jumped, and broke his neck, and missed the rest of it.
+
+That night people in London lit bonfires, and they have done it every year since. They put a figure in old clothes on the top. Children used to wheel him round and ask for a penny for the guy. That is how a “guy” came to be anybody at all.
+
+Before Parliament opens the guards still go down to the cellars with lanterns. Somebody has calculated that if it had gone off, there would have been nothing left for hundreds of yards.
+
+=== naseby1645
+@meta 1645.45|1645年6月14日|14 June 1645|b|纳斯比战役|The battle of Naseby|英国内战|The English Civil War|-0.99,52.415|EN
+@zb 国王的骑兵打赢了，追着抢行李去了。议会的骑兵打赢了，停了下来，转了个弯。
+@eb The King’s cavalry won, and went off after the baggage. Parliament’s cavalry won, and stopped, and turned.
+@key Kingdom of England|1645
+@st 两翼冲锋/The two charges|上午十点/10 am|1645.449|1645年6月14日/14 June 1645
+@st 克伦威尔回身/Cromwell turns|上午十一点/11 am|1645.45|1645年6月14日/14 June 1645
+@col P=#a8322d K=#2b4f9e
+b|K|0|k1|-0.99,52.422|54,14|4|王军步兵/Royalist infantry|m d=0,-22 k=f:en
+b|K|0|k2|-1.015,52.42|28,10|4|鲁珀特亲王/Prince Rupert|e cav d=-20,-4
+b|K|0|k3|-0.965,52.423|28,10|4|兰代尔/Langdale|s cav d=20,-4
+b|P|0|p1|-0.988,52.41|54,14|4|费尔法克斯，新模范军/Fairfax, New Model Army|m d=0,24
+b|P|0|p2|-1.013,52.409|28,10|4|艾尔顿/Ireton|e cav d=-20,8
+b|P|0|p3|-0.963,52.411|30,10|4|克伦威尔/Cromwell|s cav d=20,8
+w|K|7|0|-1.015,52.418 -1.014,52.41 -1.01,52.398|一路追到行李队/On to the baggage train|e d=-14,14
+w|P|7|1|-0.963,52.413 -0.965,52.421 -0.975,52.425 -0.987,52.422|克伦威尔攻步兵侧背/Cromwell takes the infantry in the flank|s d=14,-10
+b|K|1|k1|-0.99,52.419|46,14|4|王军步兵投降/The King’s infantry surrenders|e d=-40,-14 k=f:en
+b|P|1|p1|-0.988,52.411|54,14|4|费尔法克斯/Fairfax|m d=0,24
+w|K|5|1|-0.99,52.43 -1.0,52.445 -1.02,52.46|国王逃往莱斯特/The King to Leicester|e d=-14,-6 dash
+x|1|-0.989,52.418|
+p|纳斯比/Naseby|*|-0.988,52.396|m d=0,16
+c|fairfax|P|0|*|-0.935,52.4|费尔法克斯/Thomas Fairfax|议会军统帅/Commander for Parliament
+c|charles1|K|en|*|-0.945,52.44|查理一世/Charles I|国王/King
+@tags 战役/Battle,英国内战/English Civil War
+@res 议会军胜/Victory for Parliament
+@A 0 议会军/Parliament;fairfax|费尔法克斯/Thomas Fairfax|统帅/Commander;cromwell|奥利弗·克伦威尔/Oliver Cromwell|骑兵/Cavalry
+@B en 王军/Royalists;charles1|查理一世/Charles I|国王/King;rupert|鲁珀特亲王/Prince Rupert|骑兵/Cavalry
+@u musk17|约 14,000–15,000/14,000–15,000|约 400/c. 400|军队/Army|约 9,000–10,000/9,000–10,000|阵亡约 1,000，被俘约 4,500–5,000/c. 1,000 killed, 4,500–5,000 captured|pike
+@zh
+詹姆斯的儿子查理一世，个子小，说话口吃，相信国王只对上帝负责。议会不给钱，他就十一年不开议会，自己想办法收，连不靠海的地方也收造船税。后来他要苏格兰人照他的祈祷书祷告，爱丁堡有位卖菜的大娘听了，把板凳朝主教扔过去，苏格兰就打过来了。打仗要钱，只好又开议会。
+
+议会先算旧账。1642 年 1 月，他带着四百个兵走进下议院要抓五个人，五个人已经坐船走了。他问议长他们在哪里，议长跪下说，我在这里没有眼睛看，也没有舌头说，除非议会叫我看，叫我说。他看了一圈说，我看鸟都飞了。
+
+夏天就打起来了。乡绅们有的站在这边，有的站在那边，一家子兄弟也有各站一边的。打了三年，谁也没有打垮谁。议会里有位剑桥来的乡下议员，叫奥利弗·克伦威尔，四十三岁才头一回打仗，他说，我宁可要一个穿粗布衣服、知道自己为什么打、也喜欢自己知道的东西的队长。他练出一队骑兵，不喝酒，不骂人，骂一句罚十二便士，唱着赞美诗上阵。议会照这个样子练了一支新军，发红军装，按时发钱，看本事升官。王军那边笑他们，叫“新面条军”。
+
+1645 年 6 月 14 日，在英格兰正中间的纳斯比，国王有九千来人，对面一万四千。打以前，克伦威尔看着对面整整齐齐地走过来，自己这边一群穷人，他后来说，我忍不住对着上帝笑了，因为我知道能赢。
+
+国王的外甥鲁珀特亲王，二十五岁，冲锋最快，带着一条白狮子狗，议会那边的人说那狗是妖怪。他从右边一冲就冲垮了对面，然后接着跑，跑到后面三公里的行李队去了。
+--
+另一边，克伦威尔也冲垮了对面。他只派了几队人去追，剩下的叫停，排好，转过来，打国王步兵的侧面。别人的骑兵冲出去就收不回来，他的能，这是他练了三年的一件事。
+
+国王还有一支后备，要亲自带着上，有位苏格兰伯爵抓住他的马缰绳，骂了一句，说，您要去送死吗？马一转头，后面的人以为是撤，全跑了。
+
+步兵放下了兵器，四千五百人。鲁珀特回来的时候，已经没有什么可救的了。
+
+国王的马车里有一箱私人信件，议会把它们印了出来，题目叫《打开的国王的柜子》，里头写着他怎么请爱尔兰的天主教军队、怎么请外国人来帮忙。这比打输仗还要糟。议会的兵在后面营地里杀了一百来个跟着军队的女人，说她们是爱尔兰的婊子，其实多半是威尔士人，说的话他们听不懂。
+
+第二年国王投降了。他想，只要把议会、军队跟苏格兰人挑拨起来，总有一家要来求我。他试了两年半。1649 年 1 月，他在自己宫殿窗户外面给砍了头。
+@en
+James’s son, Charles I, was small and had a stammer, and believed that a king answers only to God. Parliament wouldn’t give him money. So for eleven years he did without a Parliament and found it himself. Even inland counties had to pay for ships. Then he wanted the Scots to pray out of his prayer book. In Edinburgh a woman who sold vegetables threw her stool at the preacher, and presently there was a Scottish army in England. That cost money, and he had to call Parliament again.
+
+Parliament began with the past. In January 1642 he walked into the House of Commons with four hundred soldiers, to arrest five members. They had already left by boat. Where were they, he asked the Speaker. The Speaker went down on his knees. He had neither eyes to see nor tongue to speak in this place, he said, but as the House directed him. The King looked round. “I see all the birds are flown,” he said.
+
+By the summer it was war. Some gentlemen were on one side and some on the other, and so were brothers. After three years neither had beaten the other. There was a country member from near Cambridge called Oliver Cromwell, who was forty-three when he first saw a battle. He would rather have a plain russet-coated captain, he said, who knows what he fights for and loves what he knows. He trained a troop of horse who didn’t drink. They paid twelve pence if they swore, and sang psalms on the way in. Parliament had a whole army made on that pattern. It had red coats and regular pay, and people were promoted because they were good. The Royalists called it the New Noddle.
+
+On 14 June 1645 they met at Naseby, in the very middle of England. The King had nine or ten thousand, and there were some fourteen thousand on the other side. Cromwell watched the enemy march up in gallant order, and thought of his own poor ignorant men. He couldn’t but smile out to God, he wrote afterwards, because he was sure of victory.
+
+The King’s nephew, Prince Rupert, was twenty-five, and nobody charged faster. He used to have a white poodle, which the other side believed was a witch. On the right he swept away everything in front of him, and then he kept going. He got to the baggage, two miles behind.
+--
+On the other wing Cromwell had won as well. He sent a few troops after the enemy, and made the others stop, form up, and turn. They rode into the side of the King’s infantry. Other people’s cavalry went out and couldn’t be got back. His could. It had taken him three years to teach them that.
+
+The King had a reserve, and was going to lead it himself. A Scottish earl swore at him and caught hold of his bridle. Did he want to go to his death? The horse turned, and the men behind took it for an order, and they all rode off.
+
+The infantry put down their weapons, four and a half thousand of them. When Rupert came back there wasn’t much left to save.
+
+In the King’s coach there was a cabinet of private letters. Parliament had them printed, with the title “The King’s Cabinet Opened”. One could read how he had been trying to get an Irish Catholic army, and foreigners. It did him more harm than the battle. In the camp the soldiers killed a hundred or so of the women who followed the army. They said that they were Irish whores. Most of them were probably Welsh, and had been shouting in a language that nobody understood.
+
+The next year he gave himself up. If he could only set Parliament, the army and the Scots against each other, he thought, one of them would have to come to him. He tried it for two and a half years. In January 1649 he was beheaded in front of his own palace.
+
+=== fire1666
+@meta 1666.67|1666年9月2–6日|2–6 September 1666|e|伦敦大火|The Great Fire of London|斯图亚特王朝|The Stuarts|-0.0855,51.5117|EN
+@pid crystal
+@zb 市长半夜给叫起来看火，说，这么点火，一个女人撒泡尿就浇灭了。回去接着睡。
+@eb The Lord Mayor was woken up to look at it. A woman could piss it out, he said, and went back to bed.
+@key Kingdom of England|1666
+@who charles2|查理二世/Charles II|英格兰国王/King of England;pepys|塞缪尔·佩皮斯/Samuel Pepys|海军官员、日记作者/Navy official and diarist;wren|克里斯托弗·雷恩/Christopher Wren|建筑师/Architect
+@zh
+砍了国王以后，英格兰当了十一年共和国，克伦威尔管着，关戏院，禁过圣诞节。他死了，大家把国王的儿子请了回来，查理二世，情人很多，狗很多，戏院又开了。
+
+1665 年伦敦闹鼠疫，死了将近十万人。有钱的都走了。第二年大家说，1666，里头有三个六，恐怕还要出事。
+
+9 月 2 日，星期天，凌晨一点多，布丁巷，国王的面包师法里纳家起了火。他说自己睡前把炉子熄了。一家人从楼上窗户爬到隔壁，女仆不敢爬，是头一个死的。那年夏天很旱，房子是木头的，涂着柏油，楼上一层比一层往外伸，隔着巷子能亲嘴。旁边河岸的仓库里全是油、白酒、麻绳、煤。刮着很大的东风。
+
+救火的办法是把房子拉倒，隔出一条空地。市长布拉德沃思来看了，说房子拉倒了谁赔，又说了那句话，回去睡了。
+
+海军部有个官员叫佩皮斯，每天写日记。女仆三点钟把他叫醒，他从窗户看了看，觉得还远，也回去睡了。早上再看，三百座房子没有了。他坐船去宫里告诉国王，国王叫他传话，拉房子，不要心疼。他在街上碰见市长，脖子上围着手绢，像个快晕倒的女人，说，主啊，我能怎么办？我累死了，人家不听我的，房子拉得没有火烧得快。
+
+佩皮斯晚上在花园里挖了个坑，把酒埋进去，还有他的帕尔马奶酪。他写道，鸽子舍不得离开窝，在窗子边上转，翅膀烧着了掉下来。
+
+烧了四天。圣保罗大教堂外面正好搭着修房子的木架子，卖书的人把书都搬到教堂地下，以为那里最保险，屋顶的铅化了，像河一样流下来，书烧了一个星期。国王跟弟弟站在水里传水桶，衣服都湿了，身上带着一袋金币赏给干活的人。最后用火药炸房子，风也停了。
+
+一万三千二百座房子，八十七座教堂，八万人里七万没有了家。记下来的死人只有六个，烧成灰的大概没有人记。
+
+大家说是法国人放的，是荷兰人放的，是天主教徒放的，见了外国人就打。有个脑子不大清楚的法国钟表匠说是他扔的火球，就把他吊死了，后来才知道，着火两天以后他才到的英国。
+
+天文学教授雷恩，三十三岁，灰还热着就画了一张新伦敦的图，大马路，圆广场。没有用上，各家都要在自己原来的地方盖。不过只准用砖跟石头了。五十来座教堂是他重修的，圣保罗修了三十五年，他七十多岁还坐在篮子里让人吊上去看。他葬在里头，墓上写着，要找他的纪念碑，请看看周围。
+
+从那年以后，伦敦再也没有闹过鼠疫。为什么，没有人说得准。
+@en
+After the King’s head was cut off England was a republic for eleven years. Cromwell ran it. He shut the theatres, and there was no Christmas. When he was dead they fetched back the King’s son. Charles II had a great many mistresses and a great many dogs, and the theatres opened again.
+
+In 1665 there was plague in London, and nearly a hundred thousand people died. The rich had left. The next year had three sixes in it, and people thought that something else would happen.
+
+At about one in the morning on Sunday 2 September a fire began in Pudding Lane, in the house of Farriner, the King’s baker. He had raked out his oven before he went to bed, he said. The family climbed out of a window to the house next door. The maid was afraid to, and was the first to die. It had been a dry summer. The houses were made of timber and pitch, and every floor stuck out further than the one below, so that you could kiss somebody across the lane. In the warehouses by the river there was oil, spirits, hemp and coal, and there was a strong east wind.
+
+What one did about a fire was to pull down houses and make a gap. Bludworth, the Lord Mayor, came to look, and wanted to know who would pay for them. Then he said the thing about the woman, and went home.
+
+A man at the Navy Office called Pepys kept a diary. His maid woke him at three. He looked out of the window, thought that it was far enough off, and went back to bed. When he looked again in the morning three hundred houses had gone. He went by boat to tell the King. The King said that they must pull down houses and spare none. Pepys found the Lord Mayor in the street with a handkerchief round his neck, like a fainting woman. “Lord, what can I do? I am spent!” he cried. “People will not obey me.”
+
+That evening Pepys dug a pit in the garden and put his wine in it, and his Parmesan cheese. The poor pigeons, he wrote, were loth to leave their houses. They hovered about the windows until they burned their wings and fell down.
+
+It went on for four days. St Paul’s was being repaired, and there was wooden scaffolding all round it. The booksellers had put their stock in the crypt, because it was the safest place in London. The lead ran down from the roof into the streets in a stream, and the books burned for a week. The King and his brother stood in the water and passed buckets, and he had a bag of gold coins for the men who worked. In the end they blew up houses with gunpowder, and the wind dropped.
+
+There were 13,200 houses gone, and eighty-seven churches. Of eighty thousand people seventy thousand had no home. Only six deaths were written down. The ones who had been burned to ashes were probably not counted.
+
+It was the French, people said, or the Dutch, or the Catholics, and they beat any foreigner whom they met. A French watchmaker who wasn’t quite right in the head said that he had thrown a fireball, and they hanged him. Afterwards it was found that he had only come to England two days after it began.
+
+Christopher Wren was thirty-three, and a professor of astronomy. The ashes were still hot when he drew a plan of a new London, with avenues and circles. It wasn’t used. Everybody wanted his house back where it had been. But now they had to be made of brick or stone. He rebuilt about fifty of the churches. St Paul’s took thirty-five years, and when he was over seventy he still had himself pulled up in a basket to look at it. He is buried there. If you seek his monument, it says, look around you.
+
+There was never plague in London again. Nobody is sure why.
+
+=== culloden1746
+@meta 1746.29|1746年4月16日|16 April 1746|b|卡洛登战役|The battle of Culloden|汉诺威王朝|The Hanoverians|-4.095,57.477|EN SC
+@zb 高地人走了一夜去偷袭，天亮了还没走到，又走回来。那天早上，每人分到一块饼干。
+@eb The Highlanders marched all night to make a surprise attack. By dawn they hadn’t got there, and marched back. Breakfast was one biscuit.
+@key Kingdom of Great Britain|1746
+@st 炮击/The guns|下午一点/1 pm|1746.289|1746年4月16日/16 April 1746
+@st 高地冲锋/The Highland charge|一点半/1.30 pm|1746.29|1746年4月16日/16 April 1746
+@col B=#a8322d J=#2b5a9e
+b|J|0|j1|-4.103,57.476|60,13|75|高地各氏族/The clans|e d=-18,-10 k=f:sc
+b|B|0|b1|-4.087,57.4785|64,14|75|坎伯兰的步兵与大炮/Cumberland’s infantry and guns|s d=18,-10 k=f:uk1
+b|B|0|b2|-4.092,57.472|24,9|60|坎贝尔民兵与龙骑兵/Campbells and dragoons|s cav d=16,10
+i|gun18|56|0|-4.084,57.4745|d=14,14 f
+w|J|8|1|-4.102,57.4775 -4.096,57.4778 -4.089,57.478|端着剑跑过沼泽/Across the bog with swords|e d=-14,-12 k=f:sc
+b|B|1|b1|-4.087,57.4785|64,14|75|排枪与霰弹/Volleys and grapeshot|s d=18,-12 k=f:uk1
+w|B|5|1|-4.095,57.471 -4.102,57.4715 -4.107,57.4745|从石墙后侧射/Fire from behind a wall|s d=6,18
+w|J|6|1|-4.106,57.478 -4.13,57.48 -4.16,57.478|退向因弗内斯/Back towards Inverness|e d=-14,-10 dash
+x|1|-4.09,57.478|
+g|卡洛登荒原/Culloden Moor|14|*|-4.11,57.468|
+g|马里湾/Moray Firth|15|*|-4.08,57.497|dk
+c|charlie|J|sc|*|-4.14,57.485|“小王子”查理/Charles Edward Stuart|斯图亚特王子/Stuart prince
+c|cumberland|B|uk1|*|-4.055,57.482|坎伯兰公爵/Duke of Cumberland|政府军统帅/Government commander
+@tags 战役/Battle,詹姆斯党/Jacobites
+@res 政府军胜/Government victory
+@A uk1 英国政府军/Government army;cumberland|坎伯兰公爵/Duke of Cumberland|统帅/Commander
+@B sc 詹姆斯党/Jacobites;charlie|“小王子”查理/Charles Edward Stuart|王子/Prince;murray|乔治·默里/Lord George Murray|将军/General
+@u grenadier|约 7,000–8,000/7,000–8,000|约 300/c. 300|军队/Army|约 5,000–7,000/5,000–7,000|约 1,500–2,000/1,500–2,000|huscarl
+@zh
+1688 年给赶走的詹姆斯国王，儿子孙子都住在国外，每次举杯都说，为海那边的国王。英国后来请了德意志汉诺威家来当国王，头一位连英语都不会说。
+
+1745 年夏天，詹姆斯的孙子查理，二十四岁，长得好看，在意大利长大，没有告诉父亲，坐一条小船，带着七个人在苏格兰西边的荒岛上了岸。有位首领劝他回家，他说，我已经到家了，先生。高地的氏族们商量了一阵，一个个来了，一半是因为这家人从前是苏格兰的国王，一半是因为面子。
+
+他进了爱丁堡，每晚跳舞，9 月里早上打了一仗，十分钟赢了。然后往伦敦走，走到德比，离伦敦两百公里，伦敦的银行门口挤满了取钱的，国王把船都备好了。将军们说，没有英格兰人来投奔我们，回去吧。他气得哭了。那天是 12 月 6 日。
+
+过了一个冬天，坎伯兰公爵从比利时调了回来，在卡洛登的荒地上追到了他们。
+
+4 月 15 日是公爵二十五岁生日，给每个兵发了白兰地。查理说，他们今晚一定喝醉了，去偷袭。五千人摸黑走了十九公里，好多人两天没有吃东西，走着走着倒在路边睡着了，天亮还差三公里，只好往回走。
+
+将军默里说，这块地太平，不能打。查理说，就在这里打。
+--
+雨夹雪，迎着脸。大炮先打了二十来分钟，高地人站在那里挨着，一排一排倒下，等命令，命令不来，传令的人半路给打死了。后来他们自己冲了。
+
+从前这一招没有失过手，放一排枪，扔下枪，拔出大剑，喊着跑过去，对面的新兵一看就散。这一回对面不是新兵。沼泽里跑不快，往右边挤成一团，霰弹一扫倒一片。公爵还教过一个新办法，刺刀别扎自己正前面的，扎右边那一个，他举起胳膊的时候正好没有盾牌。
+
+冲到了一两处，里头的人没有一个出来。一共四十来分钟。
+
+公爵下命令，不留活口。躺在地上的，躲在谷仓里的，都杀了，后来有人叫他屠夫。伦敦给他办庆祝会，亨德尔写了一首曲子，《看，英雄凯旋来了》。
+
+查理在山里躲了五个月，悬赏三万英镑，没有一个人告发他。有位姑娘弗洛拉·麦克唐纳，叫他装成自己的女仆，叫贝蒂，坐船过海，他走路步子太大，裙子提得太高。后来他在罗马喝酒，喝到六十七岁。
+
+议会定了法律，不准穿格子裙，不准带剑，首领不再是首领，地都变成了自己的地。再过几十年，首领们发现养羊比养人划算，就把人赶上船，去了加拿大跟澳大利亚。
+
+到了 1822 年，国王访问爱丁堡，穿了一条格子裙，里头是粉红色的紧身裤。大家觉得，苏格兰真浪漫。
+@en
+King James was driven out in 1688. His son and his grandson lived abroad, and their friends in Britain drank to the king over the water. The British had meanwhile sent for a family from Hanover. The first of them didn’t speak English.
+
+In summer 1745 the grandson, Charles, was twenty-four. He was very handsome, and had grown up in Italy. He didn’t tell his father. He landed on an island in the west of Scotland with seven men. One of the chiefs advised him to go home. “I am come home, sir,” he said. The Highland clans talked it over, and one after another they came. It was partly because his family had once been kings of Scotland, and partly because it would have looked bad not to.
+
+He took Edinburgh, and there was dancing every night. One morning in September he won a battle in ten minutes. Then he marched on London. He got to Derby, a hundred and twenty miles away. There was a crowd in front of the Bank, and the King had his ships ready. But no English were joining them, said the generals, and they had better go back. He wept with rage. That was on 6 December.
+
+After the winter the Duke of Cumberland was there, back from Belgium, and he caught up with them on Culloden Moor.
+
+15 April was the Duke’s twenty-fifth birthday, and he gave every man some brandy. They would all be drunk tonight, said Charles. Five thousand men set off in the dark on a march of twelve miles to surprise them. Many hadn’t eaten for two days, and lay down by the road and slept. At dawn there were still two miles to go, and they had to turn back.
+
+The ground was too flat to fight on, said Lord George Murray, who was the only good general they had. They would fight here, said Charles.
+--
+There was sleet in their faces. The guns fired for twenty minutes or so. The clans stood there and were knocked down, and waited for the order, and it didn’t come. The man who was bringing it had been killed. In the end they went without it.
+
+It had never failed before. They fired once, threw down their guns, drew their swords, and came on screaming, and raw soldiers took one look and ran. These weren’t raw soldiers. One couldn’t run fast in the bog, and they were crowded together to one side, and the grapeshot cut lanes in them. The Duke had also taught his men something. They mustn’t use the bayonet on the man in front, but on the one to the right of him, who would have his sword arm up and no shield there.
+
+In one or two places they got in, and nobody came out. It had taken about forty minutes.
+
+The Duke said that there would be no quarter. The men who lay on the field were killed, and the ones who had hidden in barns. Later on he was called the Butcher. In London there were celebrations, and Handel wrote “See, the Conqu’ring Hero Comes”.
+
+Charles was in the hills for five months. There was thirty thousand pounds on his head, and nobody gave him away. A young woman, Flora MacDonald, took him over the sea as her maid, Betty Burke. He walked with great strides and lifted his skirts too high. After that he drank, mostly in Italy, until he was sixty-seven.
+
+Parliament forbade the kilt and the sword. The chiefs weren’t chiefs any more, but the land was now simply theirs. A few decades later they found that sheep paid better than people. The people were put on ships to Canada and Australia.
+
+In 1822 the King came to Edinburgh in a kilt, with pink tights underneath. Everybody thought that Scotland was wonderfully romantic.
+
+=== plassey1757
+@meta 1757.48|1757年6月23日|23 June 1757|b|普拉西战役|The battle of Plassey|英国在印度|The British in India|88.25,23.8|EN MU IN
+@zb 三千人打五万人。五万人里头，有三万多已经跟对面谈好了价钱。
+@eb Three thousand men against fifty thousand. But more than thirty thousand of the fifty had already agreed on a price.
+@key Kingdom of Great Britain|1757
+@st 芒果林/The mango grove|上午/Morning|1757.478|1757年6月23日/23 June 1757
+@st 雨后/After the rain|下午/Afternoon|1757.48|1757年6月23日/23 June 1757
+@col B=#a8322d N=#3f7350 M=#8a7f2c
+b|B|0|b1|88.25,23.785|40,16|0|克莱武，芒果林里/Clive, in the mango grove|m d=0,28 k=f:eic
+b|N|0|n1|88.25,23.805|40,13|0|米尔·马丹与法国炮手/Mir Madan and the French gunners|e d=-24,-8
+b|N|0|n2|88.255,23.82|50,14|0|纳瓦布的营地/The Nawab’s camp|m d=0,-20
+b|M|0|m1|88.285,23.8|20,60|-20|米尔·贾法尔，三万多人，没有动/Mir Jafar, over 30,000, not moving|s d=18,-6
+i|gun18|56|0|88.243,23.795|d=-30,0 n
+w|B|7|1|88.25,23.788 88.25,23.8 88.252,23.815|英军前进/The British advance|e d=-14,8 k=f:eic i=grenadier,34,.4,-34,0,n
+b|M|1|m1|88.29,23.79|20,60|-10|米尔·贾法尔还在看/Mir Jafar, still watching|s d=18,-6
+w|N|6|1|88.255,23.82 88.262,23.845 88.27,23.87|纳瓦布骑骆驼逃走/The Nawab escapes on a camel|s d=14,-6 dash
+x|1|88.251,23.808|
+g|帕吉勒提河/Bhagirathi|14|*|88.225,23.805|r=80 dk
+c|clive|B|eic|*|88.205,23.785|罗伯特·克莱武/Robert Clive|东印度公司军官/East India Company officer
+c|siraj|N|0|*|88.21,23.835|西拉杰·道拉/Siraj ud-Daulah|孟加拉纳瓦布/Nawab of Bengal
+@tags 战役/Battle,东印度公司/East India Company
+@res 东印度公司胜/Victory for the East India Company
+@A eic 英国东印度公司/East India Company;clive|罗伯特·克莱武/Robert Clive|指挥官/Commander
+@B 0 孟加拉/Bengal;siraj|西拉杰·道拉/Siraj ud-Daulah|纳瓦布/Nawab;mirjafar|米尔·贾法尔/Mir Jafar|将军/General
+@u grenadier|约 3,000/c. 3,000|阵亡 22，负伤 50/22 killed, 50 wounded|军队/Army|约 50,000，真正参战约 12,000/c. 50,000, of whom c. 12,000 fought|约 500/c. 500|mamluk
+@zh
+1600 年伊丽莎白女王给一伙伦敦商人发了张执照，准他们去东边做买卖。一百五十年以后，这家公司在印度有几个码头，买棉布、丝绸、硝石，自己雇了些兵看仓库。印度的皇帝是莫卧儿人，住在德里，已经管不了多远，各地的长官自己说了算。
+
+孟加拉最富。1756 年新上来的纳瓦布叫西拉杰·道拉，二十来岁，脾气大，他说，你们修炮台问过我吗？带兵把加尔各答拿了。那天夜里，抓住的英国人关在一间小屋子里，六月天，两扇小窗户，第二天早上死了好多。一个活下来的人写书说，关了一百四十六个，死了一百二十三个，今天多数人认为没有这么多，大概六十几个里死了四十几个。这间屋子叫“黑洞”，英国人记了两百年。
+
+公司派来罗伯特·克莱武，三十一岁，小时候爬教堂塔楼，爬到滴水兽上坐着，还收过铺子的保护费。家里嫌他没有出息，送到印度去记账，他拿手枪对自己打了两回，都没有响，他说，看来我得干点什么。
+
+他先把加尔各答拿回来，然后跟纳瓦布手下的人谈。大将米尔·贾法尔想当纳瓦布，银行家贾加特·塞特嫌这位年轻人侮辱过他。中间人要三十万英镑封口，克莱武就写了两份合同，白纸的是真的，没有他的份，红纸的是假的，给他看，一位海军将军不肯在假的上签字，克莱武就替他签了。
+--
+1757 年 6 月 23 日，在普拉西村边一片芒果林里，公司这边三千人，两千多是印度兵，八门炮。对面五万，五十三门炮，几个法国人在帮着打，还有大象。
+
+早上打炮，英国人躲在土堤后面。中午下了一场大雨，下了一个钟头。公司的人拿油布盖着火药，对面没有盖。雨停了，对面以为大家都湿了，骑兵冲过来，炮响了。大将米尔·马丹，是真打的那一位，给打断了腿，抬到纳瓦布帐篷里死了。
+
+纳瓦布慌了，把米尔·贾法尔请来，把头巾摘下来放在他脚前，说，你要护着它。米尔·贾法尔说一定，回去就给克莱武写信，说现在冲。他带着三万多人站在旁边，从早到晚没有动过。
+
+下午五点就完了。克莱武死了二十二个人。
+
+纳瓦布装成平常人逃走，几天后给一个从前叫他割了耳朵的人认了出来，杀了。米尔·贾法尔坐上位子，照合同给公司付钱，国库的银子装了七十五条船，打着鼓顺河运到加尔各答。克莱武自己拿了二十三万英镑。后来议会查他，他说，先生们，我想起那时候，自己都奇怪怎么拿得那么少。
+
+中间人看见真合同，据说当场就疯了。
+
+八年以后，皇帝把孟加拉收税的权给了公司。一家公司，管两千万人，收他们的税，拿这个钱买他们的布，运回去卖。1770 年孟加拉大旱，饿死了几百万人，那年公司的税收得比平常还多。
+
+克莱武四十九岁在伦敦自杀，第三回总算响了。他留下的那套办法，用了整整一百九十年。
+@en
+In 1600 Queen Elizabeth gave some London merchants a licence to trade in the east. A hundred and fifty years later the Company had a few harbours in India, where it bought cotton, silk and saltpetre, and it had hired some soldiers to look after the warehouses. The Mughal emperor lived in Delhi and couldn’t reach very far any more, and the governors did as they liked.
+
+Bengal was the richest. In 1756 it had a new Nawab, Siraj ud-Daulah, who was in his twenties and hot-tempered. Had they asked him before they built forts, he said, and he came and took Calcutta. That night the English prisoners were shut in a small room. It was June, and there were two little windows. In the morning many of them were dead. One who lived wrote that there had been 146 and that 123 had died. Most historians now think that it was about forty out of sixty-odd. The room was called the Black Hole, and the British remembered it for two hundred years.
+
+The Company sent Robert Clive, who was thirty-one. As a boy he had climbed the church tower and sat on a gargoyle, and had run a protection racket among the shopkeepers. His family sent him to India to be a clerk. There he put a pistol to his head, twice, and it didn’t go off either time. So he must be meant for something, he said.
+
+He took back Calcutta, and then he talked to the Nawab’s own people. The general, Mir Jafar, would have liked to be Nawab himself. The banker, Jagat Seth, had been insulted by the young man. A go-between wanted three hundred thousand pounds to keep quiet. Clive had two treaties written. The one on white paper was real, and the man wasn’t in it. The one on red paper was for showing to him. An admiral wouldn’t sign that one, and Clive had it signed for him.
+--
+On 23 June 1757 the Company had three thousand men in a mango grove by the village of Plassey. More than two thousand of them were Indians. There were eight light guns. On the other side were fifty thousand men, fifty-three guns, some Frenchmen, and elephants.
+
+In the morning there was a cannonade, and the British lay behind a bank. At noon it rained for an hour. The Company’s men had tarpaulins over their powder. The others hadn’t. When it stopped they thought that everybody’s must be wet, and charged, and the guns went off. Mir Madan, the general who was really fighting, lost a leg, and died in the Nawab’s tent.
+
+The Nawab was frightened. He sent for Mir Jafar, and laid his turban on the ground in front of him. He must defend it, he said. Mir Jafar promised, and went back and wrote to Clive that this was the time to attack. He had stood to one side with more than thirty thousand men since the morning, and hadn’t moved.
+
+By five it was finished. Clive had lost twenty-two men killed.
+
+The Nawab fled in disguise. A man whose ears he had once had cut off recognised him, and he was killed. Mir Jafar had the throne, and paid as agreed. The silver went down the river to Calcutta in seventy-five boats, with drums. Clive himself took more than two hundred thousand pounds. When Parliament asked him about it later, he said that as he looked back he was astonished at his own moderation.
+
+When the go-between was shown the real treaty he is said to have gone out of his mind.
+
+Eight years later the Emperor gave the Company the right to collect the taxes of Bengal. A company was governing twenty million people. It took their taxes, bought their cloth with the money, and sold it at home. In 1770 the rains failed and millions starved. The Company collected more that year than usual.
+
+Clive killed himself in London at forty-nine. The arrangement that he left behind lasted for a hundred and ninety years.
+
+=== cook1770
+@meta 1770.33|1770年4月29日|29 April 1770|e|库克登陆澳大利亚东岸|Cook lands in Australia|探险|Exploration|151.217,-34.005|EN CW
+@zb 国王派他去塔希提看金星从太阳前面走过。信封里还有第二封信，到了那儿才能拆。
+@eb He was sent to Tahiti to watch Venus cross the sun. There was a second letter, and he couldn’t open it until afterwards.
+@key Kingdom of Great Britain|1770
+@who cook|詹姆斯·库克/James Cook|船长/Captain;banks|约瑟夫·班克斯/Joseph Banks|植物学家/Botanist;tupaia|图帕亚/Tupaia|塔希提领航人/Navigator from Tahiti
+@zh
+詹姆斯·库克是约克郡雇农的儿子，在运煤船上长大，自己学数学，快三十岁才进海军当水手。他测绘过圣劳伦斯河，就是靠他那张图，军舰才在夜里开到了魁北克。
+
+1768 年，天文学家们说，明年 6 月 3 日，金星要从太阳前面过去，全世界各处一起看，就能算出太阳离我们多远，错过了得再等一百零五年。塔希提正合适。海军买了一条运煤船，又圆又慢，结实，叫“奋进”号，让库克当船长。船上还有一位有钱的年轻人，班克斯，二十五岁，自己掏钱带了画家、仆人、两条猎狗，来采花。
+
+塔希提很好，岛上的人和气，就是喜欢铁钉子，水手们把船上的钉子都拔下来送给姑娘，再拔船就要散了。金星看见了，边上糊糊的，几个人记的时间不一样。
+
+库克拆开第二封信，海军部写的，有理由相信南边有一块大陆，去找，要是有，在当地人同意之下，用国王的名义占住，要是没有人住，就直接占。
+
+他往南走，没有。绕着新西兰走了一圈，画了张图，今天拿来比，差不了多少。塔希提的祭司图帕亚跟着船，他脑子里有一张海图，一百多座岛，在新西兰他说的话毛利人都听得懂。
+
+往西，1770 年 4 月，看见一条没有人画过的海岸。29 日，船停在一个海湾里，两个当地人拿着矛站在石头上喊，不让上岸，喊了一刻钟。库克扔过去几颗钉子跟珠子，又放了枪，打在一个人腿上，他们退了。小船先让太太的表弟跳下去，说，艾萨克，你头一个。班克斯采的花太多，这里就叫植物湾。
+
+再往北走，夜里撞在大堡礁上，卡住了。他们把六门大炮、压舱石、烂了的淡水桶全扔进海里，五十吨，趁着涨潮拖出来，拿一张缝了羊粪跟麻的旧帆从船底兜过去，贴在破洞上。修船修了七个星期，看见一种跳着走的动物，灰的，跟狗一样大，问那是什么，人家说，gangurru。
+
+8 月 22 日在最北头的一座小岛上升了旗，把整个东海岸归了国王，说这地方没有主人。他在日记里倒是写过，这里的人看着可能是世上最可怜的，其实比我们欧洲人快活得多，他们不知道有那些多余的东西，也就不想要。
+
+十八年以后，英国监狱满了，美国独立以后没有地方送犯人，班克斯说，植物湾不错。十一条船，七百多个犯人。船到的时候，岸上的人又喊了，跟上次喊的一样，走开。
+
+库克又出去两趟，一直往南，走进冰里，证明那块大陆要是有，也冻得没法住。1779 年在夏威夷，为了一条给人划走的小船，他去抓国王当人质，在海边上给打死了。
+@en
+James Cook was the son of a farm labourer in Yorkshire. He grew up on coal ships, taught himself mathematics, and was nearly thirty when he joined the Navy as an ordinary seaman. He charted the St Lawrence. It was thanks to that chart that the warships got up to Quebec at night.
+
+In 1768 the astronomers said that on 3 June the next year Venus would pass in front of the sun. If people watched it from all over the world one could work out how far away the sun was. If they missed it, the next one was in a hundred and five years. Tahiti would be a good place. The Navy bought a coal ship, round, slow and strong, called her the Endeavour, and gave her to Cook. There was also a rich young man on board, Joseph Banks, who was twenty-five and wanted flowers. He had paid for himself, and brought artists, servants and two greyhounds.
+
+Tahiti was very pleasant, and so were the people. What they liked was iron nails. The sailors gave them to the girls, and pulled so many out of the ship that it had to be stopped before she fell to pieces. They saw Venus. The edges were blurred, and no two of them had written down the same time.
+
+Cook opened the second letter. There was reason to believe that a great continent lay to the south, said the Admiralty. He was to look for it. If there was one he was to take possession of convenient situations in the name of the King, with the consent of the natives. If nobody lived there, he could just take it.
+
+He went south, and there wasn’t one. He sailed right round New Zealand and made a map, and it is hardly different from a modern one. A priest from Tahiti called Tupaia had come with them. He had a chart of the ocean in his head, with more than a hundred islands. When he spoke in New Zealand the Maori understood him.
+
+In April 1770, further west, there was a coast that nobody had drawn. On the 29th they were in a bay. Two men stood on the rocks with spears and shouted at them to go away, for a quarter of an hour. Cook threw them nails and beads. Then he fired, and hit one in the legs, and they went back. “Isaac,” he said to his wife’s cousin in the boat, “you shall land first.” Banks collected so many plants there that they called it Botany Bay.
+
+Further north they ran on to the Great Barrier Reef at night and stuck. They threw fifty tons overboard, six guns, the ballast, and old casks, and pulled her off at high tide. An old sail was covered with wool and sheep dung and drawn under the ship like a plaster over the hole. The repairs took seven weeks. There was a grey animal there the size of a greyhound that went along in jumps. What was it called? “Gangurru,” they were told.
+
+On 22 August, on a small island at the northern tip, he put up a flag and claimed the whole east coast. It belonged to nobody, as he saw it. In his diary he had also written that the people might seem to be the most wretched on earth, but in reality they were far happier than Europeans. They didn’t know about superfluous things, and didn’t want them.
+
+Eighteen years later the English prisons were full, and since America was independent there was nowhere to send people. Botany Bay was very nice, said Banks. Eleven ships came with over seven hundred convicts. The people on the shore shouted the same thing as the last time. It meant “go away”.
+
+Cook went out twice more. He went south until he was among the ice, and proved that if there was a continent, nobody would want to live on it. In 1779 somebody in Hawaii took one of his boats. He tried to take the king there hostage, and was killed on the beach.
+
+=== railway1830
+@meta 1830.71|1830年9月15日|15 September 1830|e|利物浦—曼彻斯特铁路通车|The Liverpool and Manchester Railway|工业革命|The Industrial Revolution|-2.63,53.45|EN
+@zb 世界上第一条城际铁路通车的那天，一位议员下车去跟首相握手。
+@eb On the day that the first inter-city railway opened, an MP got out to shake hands with the Prime Minister.
+@key United Kingdom|1830
+@who stephenson|乔治·斯蒂芬森/George Stephenson|工程师/Engineer;huskisson|威廉·赫斯基森/William Huskisson|利物浦议员/MP for Liverpool;wellington|威灵顿/Wellington|首相/Prime Minister;kemble|范妮·肯布尔/Fanny Kemble|女演员/Actress
+@zh
+曼彻斯特织布，利物浦卸棉花，两座城五十公里，中间靠运河，船慢，运河公司价钱又高，有时候棉花从美国过大西洋用二十天，从利物浦到曼彻斯特用一个月。
+
+乔治·斯蒂芬森是煤矿上烧锅炉的，十八岁才学会写自己的名字，会修各种机器。商人们请他修一条铁路，拿蒸汽机拉。议会里的律师盘问他，要是有头牛走到铁轨上，不是很糟吗？他带着乡下口音说，是啊，对牛来说很糟。又有人说，火车跑过，母鸡就不下蛋，马要绝种，人坐那么快会喘不过气来。
+
+最难的是中间一片沼泽，叫查特沼泽，扔什么下去沉什么。他拿树枝、石楠跟棉花包一层层铺上去，让铁路漂在上面，今天火车还在上头漂着。
+
+用什么机器呢？1829 年 10 月在雷恩希尔比了一回，奖金五百英镑，一万五千人来看。来了五台，有一台里头是一匹马在踩踏板。斯蒂芬森父子的“火箭”号，黄身子白烟囱，跑到四十多公里一个钟头，别的都坏在半路上。
+
+通车以前，他带了一位二十岁的女演员范妮·肯布尔坐车头，她写信说，这匹小马喝水吃煤，我站起来，摘了帽子，喝着风，闭上眼，像飞一样，一点也不怕，我还爱上了这位司机，他可真丑。
+
+1830 年 9 月 15 日通车，八列车，六百位客人，首相威灵顿坐在一节有红布顶跟金柱子的车厢里。走到一半，停下来加水，车上说了请大家不要下去，好多人下去了。利物浦的议员赫斯基森，跟威灵顿吵过架，心想这是和好的时候，走过去握了握手。这时候有人喊，火车来了！另一条轨道上开过来的是“火箭”号，还没有装刹车。别人爬上去，贴着车厢站着。他腿不好，慌了，抓住车厢的门，门往外开，把他带到了那条轨道上。
+
+斯蒂芬森自己开着车头送他去看医生，一个钟头五十八公里，那是人类跑得最快的一回。晚上九点他死了。
+
+全英国的报纸都登了，于是大家都知道了，有一种东西能跑得这样快。
+
+公司本来想运货，没有想到大家都要坐。头一年坐了四十六万人。二十年以后，英国有了一万公里铁路。从前每座城的钟都不一样，布里斯托比伦敦晚十分钟，火车没法排班，只好全国用一个时间。乡下的孩子头一回看见了海。
+
+威灵顿不喜欢铁路，他说，这会让下等人到处乱跑。
+@en
+Manchester wove cotton and Liverpool unloaded it. It was thirty miles from one to the other by canal. The boats were slow, and the canal companies charged what they liked. Sometimes a bale took twenty days to cross the Atlantic, and a month from Liverpool to Manchester.
+
+George Stephenson had stoked the engines at a coal mine. He was eighteen before he could write his name, and could mend anything. The merchants asked him for a railway, with steam engines on it. In Parliament the lawyers cross-examined him. Suppose that a cow got on the line, wouldn’t that be very awkward? “Aye,” he said in his Northumbrian accent, “very awkward for the coo.” It was said that hens would stop laying, horses would die out, and at such a speed nobody would be able to breathe.
+
+The worst part was a bog called Chat Moss. Whatever one threw in, it sank. He put down branches, heather and cotton bales, layer upon layer, until the railway floated. It is still floating.
+
+What engine should they use? In October 1829 there was a competition at Rainhill for five hundred pounds, and up to fifteen thousand people came to watch. Five machines turned up. One of them had a horse inside on a treadmill. The Stephensons’ Rocket was yellow with a white chimney. It got up to nearly thirty miles an hour, and the others all broke down.
+
+Before the opening he took an actress of twenty, Fanny Kemble, for a ride on the engine. She wrote to a friend about the snorting little animal, which lived on coal and water. She stood up and took off her bonnet and drank the air. When she closed her eyes it was like flying, and she wasn’t in the least afraid. She was horribly in love with the driver, she said, though he was quite plain.
+
+It was opened on 15 September 1830, with eight trains and six hundred guests. The Prime Minister, Wellington, had a carriage with gold pillars and a crimson roof. Halfway they stopped for water. The passengers had been asked not to get out, and a good many got out. Huskisson, the member for Liverpool, had quarrelled with Wellington. This seemed the moment to make it up, and he went over and shook hands. Then somebody shouted that an engine was coming. It was the Rocket, on the other line, and it didn’t have brakes. The others climbed up, or stood flat against the carriage. Huskisson had a bad leg, and lost his head. He held on to the door, and the door swung out over the rails with him.
+
+Stephenson took him to a doctor on his own engine, at thirty-six miles an hour. Nobody had ever travelled as fast. He died at nine that evening.
+
+It was in every newspaper in the country, and so everybody knew that there was now something that could go at that speed.
+
+The company had been thinking of goods, and hadn’t expected so many people to want to go. In the first year there were four hundred and sixty thousand. Twenty years later Britain had over six thousand miles of railway. Until then every town had had its own time, and Bristol was ten minutes behind London. One couldn’t run trains like that, and the whole country had to have the same. Children from inland saw the sea.
+
+Wellington didn’t like railways. They would only encourage the lower classes to move about, he said.

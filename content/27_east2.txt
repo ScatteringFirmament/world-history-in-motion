@@ -1,0 +1,372 @@
+=== vandal533
+@meta 533.7|533年9月13日|13 September 533|b|收复北非：十里碑战役|The battle of Ad Decimum|查士丁尼时代|The age of Justinian|10.24,36.78|BY
+@zb 贝利撒留带一万五千人坐船去打汪达尔人。国王刚好把舰队派走了，国王的弟弟又来早了。
+@eb Belisarius sailed against the Vandals with fifteen thousand men. The King’s fleet was away, and the King’s brother was early.
+@key Byzantine Empire|533
+@st 三路合围失败/A trap that closed too soon|9月13日上午/13 Sept, morning|533.698|533年9月13日/13 September 533
+@st 占领迦太基/Into Carthage|9月13–15日/13–15 Sept|533.7|533年9月15日/15 September 533
+@col B=#3b4fa0 V=#8a5a2b
+w|B|7|0|10.46,36.66 10.38,36.7 10.32,36.735|贝利撒留沿海北上/Belisarius, up the coast road|s d=14,8 k=f:lab i=rom_cav,56,.3,0,34,f
+w|V|5|0|10.27,36.82 10.265,36.79 10.27,36.765|阿玛塔从城里出击，来早了/Ammatas from the city, too early|s d=14,-10 
+w|V|5|0|10.12,36.75 10.17,36.752 10.22,36.755|吉巴蒙德走西路/Gibamund, from the west|e d=-10,16
+w|V|7|0|10.33,36.62 10.3,36.66 10.29,36.7|盖利默国王跟在后面/King Gelimer, behind|s d=14,10 
+x|0|10.27,36.758|
+w|B|7|1|10.3,36.75 10.29,36.8 10.31,36.84|进入迦太基/Into Carthage|s d=14,0 k=f:lab i=rom_cav,56,.4,46,0,n
+w|V|6|1|10.28,36.73 10.18,36.7 10.05,36.68|汪达尔军西逃/The Vandals flee west|e d=-10,-14 dash
+x|1|10.325,36.852|
+p|迦太基/Carthage|*|10.325,36.853|s d=10,-4
+p|十里碑/Tenth milestone|*|10.262,36.748|e d=-10,0
+g|突尼斯湾/Gulf of Tunis|16|*|10.45,36.82|dk
+c|belisarius|B|lab|*|10.42,36.6|贝利撒留/Belisarius|东罗马统帅/Roman commander
+c|gelimer|V|0|*|10.1,36.62|盖利默/Gelimer|汪达尔国王/King of the Vandals
+@tags 战役/Battle,查士丁尼/Justinian
+@res 东罗马胜/Roman victory
+@A lab 东罗马帝国/Eastern Roman Empire;justinian|查士丁尼一世/Justinian I|皇帝/Emperor;belisarius|贝利撒留/Belisarius|统帅/Commander
+@B 0 汪达尔王国/Vandal Kingdom;gelimer|盖利默/Gelimer|国王/King
+@u rom_cav|约 15,000/c. 15,000|很少/Light|军队/Army|约 11,000/c. 11,000|约 2,000/c. 2,000|frk_cav
+@zh
+尼卡暴动过去才一年，查士丁尼又有了新主意。西边丢了的地，他想拿回来。第一个是非洲，迦太基那一带让汪达尔人占了快一百年。这些人是从莱茵河那边一路走过去的，在那儿学会了享福，天天洗澡，穿丝绸，看戏打猎，打仗的手艺剩得不多。
+
+大臣们都怕，说六十多年前派过一千条船去，全给烧了。有位主教说他做梦，神说可以去。皇帝就派了贝利撒留，三十来岁，刚打完波斯人。五百条运输船，一万五千人。管后勤的大臣为了省柴火，叫人把面包拿到澡堂的炉子上烤，没有烤熟，到了半路发霉了，吃死了五百人。
+
+正好汪达尔国王盖利默把舰队跟五千精兵派去撒丁岛平乱，海上一条船也没有。贝利撒留上了岸，走十天，每天走十几公里，不准偷老百姓的果子，老百姓照常开市。
+
+盖利默算好了，在离迦太基十里的地方，自己从后面，侄子从西边，弟弟阿玛塔从城里出来，三面同时打。那时候没有表。弟弟早到了四个钟头，只带了几个人，碰上贝利撒留的先头队，死了，后面的人三三两两赶来，一拨一拨跑掉。侄子那两千人碰上了六百个匈人，匈人打仗以前先出来一个人单独站在阵前，汪达尔人看得发愣，然后就全没了。
+--
+国王自己倒是打赢了。他带着大队冲过来，把前面的罗马人冲散了，要是接着追，贝利撒留就完了。可是他看见了弟弟的尸体，下马抱着哭，要先把弟弟好好埋了。等他哭完，贝利撒留已经把跑散的人骂回来，重新排好了。
+
+第二天晚上，迦太基城门大开，满街点着灯。贝利撒留怕有诈，在外面睡了一夜才进去。他坐在国王的椅子上，吃了头一天给国王预备的那顿饭，还是热的，伺候的也是国王的仆人。没有人抢东西，铺子照常开。
+
+盖利默后来又输了一仗，躲到山上，跟柏柏尔人住在一起，吃没有磨过的大麦。罗马人围了他三个月，写信叫他投降。他回信说，请给我送三样东西，一个面包，因为好久没有见过；一块海绵，我眼睛哭肿了；一把竖琴，我写了一首讲自己倒霉的歌，要弹着唱。都送去了。
+
+第二年在君士坦丁堡游行，盖利默穿着紫袍走在俘虏里，看见皇帝高高坐在赛马场上，不哭也不喊，只是一遍一遍念《圣经》里的一句，虚空的虚空，都是虚空。他得了一座庄园。队伍里有几件东西，是当年提图斯从耶路撒冷圣殿抢到罗马、又给汪达尔人从罗马抢到迦太基的。有个犹太人说，这东西放在哪儿，哪儿就倒霉。查士丁尼听了，赶紧叫人送回耶路撒冷去了。
+@en
+The Nika riots had been only a year before, and Justinian had a new idea. He wanted the west back. He would begin with Africa. For nearly a hundred years Carthage had belonged to the Vandals, who had walked there from beyond the Rhine. They had learned to enjoy life. They had a bath every day, wore silk, and went hunting and to the theatre, and were no longer very good at war.
+
+His ministers were frightened. Sixty years before, a thousand ships had been sent, and burned. Then a bishop said that he had dreamed that it would be all right. The Emperor sent Belisarius, who was about thirty and had just been fighting Persia, with fifteen thousand men in five hundred transports. The minister of supply wanted to save firewood, and had had the bread baked in the furnace of the public baths. It wasn’t baked through. On the way it went mouldy, and five hundred men died of it.
+
+As it happened, Gelimer, the King of the Vandals, had sent his fleet and five thousand of his best men to Sardinia to put down a revolt, and there was nobody at sea at all. Belisarius landed and marched for ten days, about ten miles a day. Nobody was allowed to steal so much as an apple, and the local people brought him their goods to sell.
+
+Gelimer had worked it out. At the tenth milestone from Carthage he would attack from behind, his nephew from the west, and his brother Ammatas from the city, all at the same moment. There were no clocks. The brother came four hours early with a handful of men. He ran into the advance guard and was killed. His people were following in twos and threes, and they ran away in twos and threes. The nephew had two thousand men and met six hundred Huns. The Huns always sent out one man to stand alone in front before a battle. The Vandals stared at him, and then it was over.
+--
+The King himself was winning. He came up with the main body and scattered the Romans in front of him. If he had gone on, that would have been the end of Belisarius. But he came to the place where his brother was lying. He got off his horse and wept, and wouldn’t go on until there had been a proper burial. By then Belisarius had shouted at the ones who were running, and lined them up again.
+
+The next evening the gates of Carthage were open, and there were lamps burning in all the streets. Belisarius thought that it might be a trick, and slept outside. Then he went in, and sat on the King’s throne, and ate the dinner that had been made for the King the day before. The King’s servants waited on him. There was no looting. The shops stayed open.
+
+Gelimer lost another battle and hid on a mountain among the Berbers, who ate raw barley. The Romans surrounded it for three months and wrote to him to give himself up. He wrote back that he would like three things. One was a loaf of bread, because he hadn’t seen one for so long. One was a sponge for his eyes, which were swollen with crying. And one was a harp, because he had composed a song about his misfortunes and wanted to play it. They sent them up.
+
+The next year there was a procession in Constantinople. Gelimer walked in it in his purple. He saw the Emperor sitting high up in the Hippodrome, and he didn’t weep or cry out. He only said, over and over, “Vanity of vanities, all is vanity.” They gave him an estate. Among the treasures were some things that Titus had taken from the Temple in Jerusalem to Rome, and that the Vandals had taken from Rome to Carthage. They brought bad luck, a Jew remarked, wherever they were kept. Justinian heard of it, and sent them back to Jerusalem in a hurry.
+
+=== plague542
+@meta 542.35|542年春|Spring 542|e|查士丁尼瘟疫|The Plague of Justinian|查士丁尼时代|The age of Justinian|28.98,41.008|BY
+@pid constantinople
+@zb 运粮的船从埃及来，带来了粮食、老鼠和跳蚤。
+@eb The grain ships came from Egypt with grain, and rats, and fleas.
+@key Byzantine Empire|542
+@who justinian|查士丁尼一世/Justinian I|皇帝/Emperor;theodora|狄奥多拉/Theodora|皇后/Empress;procopius|普罗科匹乌斯/Procopius|历史学家/Historian
+@zh
+贝利撒留拿下了非洲，又去打意大利，罗马城也收回来了。查士丁尼再用几年，也许就能把从前的帝国补全。这时候城里有五十万人，吃的粮食每年从埃及用船运来。
+
+541 年，埃及的港口贝鲁西亚有人病倒，发烧，第二天腹股沟或者胳肢窝鼓起一个包。第二年春天，病到了君士坦丁堡。
+
+历史学家普罗科匹乌斯当时在城里。他说，头几天死的人跟平常差不多，后来一天五千，又到一天一万，还多。有的人身上起了豆子大的黑泡，当天就死；有的昏睡，有的发狂，往海里跑。医生看不出道理，说能活的死了，说会死的活了。伺候病人的不一定得病，这让人更害怕。
+
+开始是各家埋各家的人，后来随便往别人的坟里放，再后来没有人埋了。皇帝派了一位官员专管这件事，拿了国库的钱雇人。坟地满了，把海对岸塔楼的屋顶揭开，把人往里扔，装满了再盖上。风从那边吹过来的时候，全城都闻得到。
+
+街上没有人，铺子不开门，做面包的也没有了。出门的人在身上挂一块牌子，写着名字跟地址，好让人知道该把自己送到哪里。
+
+皇帝自己也病了，腹股沟肿了一个包。皇后狄奥多拉管着事。外面的将军们在一起吃饭，说要是他死了，我们可不认城里随便选出来的人，这话有人传到皇后耳朵里，贝利撒留就给叫了回来，解了职。皇帝后来好了。
+
+四个月以后，病慢慢退了。死了多少人，没有准数，普通的估计是城里四成左右。它跟着船跟着军队走，去了意大利、高卢、波斯，过些年又回来一趟，前后两百年，来了十几回。
+
+税照原来的数收。邻居死了，地没有人种，他那份税由活着的邻居交，这是普罗科匹乌斯说的，他恨皇帝，但是法令也留了下来。兵越来越难招。意大利那场仗又拖了十几年，打完的时候，罗马城里只剩几万人，水道断了，澡堂干了。查士丁尼拿回来的地方，后来的人一块一块地又守不住了。
+
+普罗科匹乌斯写道，那时候差不多整个人类都要没有了。别的事情，他总能找个道理，或者找个人来骂。这一件他说，没有办法解释，只能说是神的意思。
+
+2013 年前后，有人从德国南部一处六世纪的坟地里，牙齿里面，找到了那种细菌。跟八百年以后坐船到墨西拿的，是同一种。
+@en
+Belisarius had taken Africa, and gone on to Italy, and had got back Rome. A few more years, and Justinian might have had the old empire complete. There were half a million people in Constantinople. Every year their grain came from Egypt by ship.
+
+In 541 people fell ill at Pelusium, a port in Egypt. They had a fever, and the next day there was a swelling in the groin or under the arm. The next spring it was in Constantinople.
+
+The historian Procopius was in the city. For the first days, he says, not many more died than usual. Then it was five thousand a day, and then ten thousand, and then more than that. Some came out in black blisters the size of a lentil, and those died the same day. Some fell into a deep sleep. Others raved and ran towards the sea. The doctors could make nothing of it. Patients whom they had given up got well, and the ones who were sure to live died. People who nursed the sick didn’t always catch it, which was somehow more frightening.
+
+At first each family buried its own. Then people put their dead into other people’s graves, and then nobody was burying anybody. The Emperor gave the job to an official, with money from the treasury. When the cemeteries were full he had the roofs taken off the towers of the wall across the harbour. The dead were thrown in until the towers were full, and the roofs were put back. When the wind came from that side you could smell it all over the city.
+
+The streets were empty. The shops were shut, and so were the bakeries. People who went out wore a tag with their name and address, so that somebody would know where to take them.
+
+The Emperor caught it too, and had the swelling. The Empress Theodora ran things. The generals at the front were talking at dinner. If he died, they said, they weren’t going to accept just anybody whom the city picked. This got back to the Empress, and Belisarius was recalled and lost his command. The Emperor recovered.
+
+After four months it went away slowly. Nobody knows how many had died. The usual guess for the city is about four in ten. It travelled with ships and armies to Italy and Gaul and Persia. Every so often it came back, a dozen times or more in two hundred years.
+
+The taxes stayed as they were. If your neighbour was dead and his land lay empty, you paid his share. That is what Procopius says, who hated the Emperor, but the laws have come down to us too. It was harder and harder to find soldiers. The war in Italy went on for more than ten years. When it was over there were a few tens of thousands left in Rome, and the aqueducts were cut, and the baths were dry. The lands that Justinian had won back were lost again, piece by piece, by the people who came after him.
+
+The whole human race, wrote Procopius, came near to being wiped out. For everything else in his books he has an explanation, or somebody to blame. For this, he says, there is none, and one can only put it down to God.
+
+In our own time the germ was found in Germany, inside the teeth of people who had been buried in the sixth century. It is the same one that came to Messina on the ships, eight hundred years later.
+
+=== nineveh627
+@meta 627.95|627年12月12日|12 December 627|b|尼尼微战役|The battle of Nineveh|罗马与波斯的最后一战|The last war of Rome and Persia|43.2,36.33|BY SS
+@zb 皇帝冬天带兵走进了波斯。四百年来，罗马跟波斯总算要分出胜负了。
+@eb In the middle of winter the Emperor marched into Persia. After four hundred years Rome and Persia were about to settle it.
+@key Byzantine Empire|627
+@st 深入两河/Into Mesopotamia|秋冬/Autumn–winter|627.9|627年12月初/Early December 627
+@st 雾中决战/A battle in the mist|12月12日/12 December|627.95|627年12月12日/12 December 627
+@col B=#3b4fa0 P=#7b3a7e
+w|B|7|0|43.45,36.62 43.3,36.52 43.15,36.42 43.12,36.3|希拉克略过大扎卜河/Heraclius crosses the Great Zab|s d=14,-8 k=f:lab i=rom_cav,56,.5,-44,0,n
+w|P|6|0|43.62,36.45 43.5,36.35 43.32,36.27|拉赫扎德紧追/Rahzadh follows|s d=10,14 k=f:sas i=imm,34,.4,30,26,f
+b|B|1|b1|43.19,36.345|70,14|24|希拉克略军/Heraclius|e d=-34,-14 k=f:lab
+b|P|1|p1|43.225,36.312|66,14|24|波斯军/Persians|s d=34,12 k=f:sas
+w|B|7|1|43.185,36.355 43.2,36.335 43.215,36.32|皇帝骑马冲在最前/The Emperor rides in front|e d=-16,-50 i=rom_cav,58,.1,-44,10,f
+x|1|43.208,36.328|
+w|B|5|1|43.23,36.28 43.4,36.05 43.6,35.8|继续南下/On to the south|s d=14,4 dash
+p|尼尼微废墟/Ruins of Nineveh|*|43.155,36.36|e d=-10,-4
+g|底格里斯河/Tigris|16|*|43.08,36.24|dk
+g|大扎卜河/Great Zab|14|*|43.52,36.25|dk
+c|heraclius|B|lab|*|42.98,36.4|希拉克略/Heraclius|东罗马皇帝/Roman emperor
+c|rahzadh|P|sas|*|43.6,36.2|拉赫扎德/Rahzadh|波斯将军/Persian general
+@tags 战役/Battle,波斯/Persia
+@res 东罗马胜/Roman victory
+@A lab 东罗马帝国/Eastern Roman Empire;heraclius|希拉克略/Heraclius|皇帝/Emperor
+@B sas 萨珊波斯/Sasanian Persia;khosrow2|库思老二世/Khosrow II|国王/King;rahzadh|拉赫扎德/Rahzadh|将军/General
+@u rom_cav|约 25,000–50,000/25,000–50,000|不明/Unknown|军队/Army|约 12,000/c. 12,000|约 6,000/c. 6,000|imm
+@zh
+阿瓦尔人跟波斯人一起围君士坦丁堡，没有围下来，这是去年的事。那时候皇帝希拉克略不在城里，他在高加索。
+
+这场仗打了二十多年了。波斯国王库思老二世把叙利亚、耶路撒冷、埃及都拿走了，把真十字架也搬到了波斯。罗马的国库空了，希拉克略一度想搬到迦太基去住，船都装好了，沉了。大主教拉着他到圣索菲亚发誓不走，又把教堂里的金银器皿借给他铸钱，算是借款，要还利息的。
+
+前面几百年没有哪位皇帝自己上战场。希拉克略自己去了，每天看兵书，带着人在操场上分成两队，拿木头剑打。他不去救丢掉的地方，坐船绕到黑海东边，从背后往波斯里头打。库思老写信来，自称天下最高的神，管他叫“我那没有脑子的奴隶”。他叫人在军队跟前大声念了一遍，效果很好。
+
+627 年秋天，他又找来四万突厥骑兵，突厥人看天冷了，回去了。他没有回，带着自己的人翻过山，走进了两河平原。波斯将军拉赫扎德在后头追，吃他吃剩下的。
+--
+12 月 12 日，在古城尼尼微旁边，这座城已经荒了一千二百年。他挑了一块平地，掉过头来等着。早上有雾，波斯人的弓箭手看不清。
+
+写书的人说，波斯将军跑到阵前喊，叫皇帝出来单打，希拉克略就骑着他那匹叫多尔孔的马出去了，一剑把他的头砍了下来，接着又砍了两个，自己嘴唇上挨了一矛。他五十二岁。从早上打到天黑，波斯人死了一半，剩下的站在一箭远的地方，看着罗马人在战场上喂马，到半夜才走。
+
+他接着往南，在国王的宫里过了圣诞节，里头有三百面从前抢去的罗马军旗，还有吃不完的鸵鸟、羚羊和野猪。库思老头一天听说他要来，从后墙挖了个洞跑了，晚上躲在一个种地的人家里。他嫌将军们没有用，把死掉的拉赫扎德的尸体撒上盐送回来，叫人抽了一顿。
+
+第二年春天，他的儿子跟大臣把他抓起来，关在他存金子的地窖里，说你就吃金子吧，饿了几天，用箭慢慢射死。新国王求和，拿走的地全还，十字架也还。630 年，希拉克略脱了鞋，自己扛着十字架走进耶路撒冷。
+
+四百年的仗打完了，两边都只剩半口气。那几年，南边沙漠里有人听说罗马人先输后赢的消息，那里有个人在讲一位神，名字叫穆罕默德。六年以后，从沙漠里来的骑兵到了叙利亚，希拉克略在雅尔穆克把打回来的全输掉了。波斯输得更彻底，连国家也没有了。他坐船离开的时候说，再见了，叙利亚，这块地给敌人多好啊。
+@en
+The Avars and the Persians had besieged Constantinople together, and hadn’t got in. That was the year before. The Emperor Heraclius hadn’t been there. He was in the Caucasus.
+
+The war had been going on for more than twenty years. Khosrow II of Persia had taken Syria, Jerusalem and Egypt, and had carried off the True Cross. The Roman treasury was empty. At one point Heraclius had meant to move to Carthage, and the ship with his valuables was already loaded, and sank. The Patriarch took him into Hagia Sophia and made him swear not to go. Then he lent him the church plate to make into coins. It was a proper loan, with interest.
+
+For more than two hundred years no emperor had gone to war in person. Heraclius went. He read books on tactics, and divided his men into two sides and made them fight each other with wooden swords. He didn’t try to save the places that he had lost. He sailed round to the far end of the Black Sea and went into Persia from behind. Khosrow, who called himself the greatest of the gods, sent him a letter addressed to “our vile and brainless slave”. Heraclius had it read aloud to the army. It did them a great deal of good.
+
+In the autumn of 627 he had forty thousand Turks with him. When it got cold they went home. He didn’t. He took his own men over the mountains and down into the plain of the Tigris. A Persian general called Rahzadh followed him, and lived on what he left.
+--
+On 12 December he was beside Nineveh, which had been a ruin for twelve hundred years. He picked some level ground, turned round and waited. There was a mist, and the Persian archers couldn’t see.
+
+According to the chronicle, the Persian general rode out and called for the Emperor to come and fight him. Heraclius came, on a horse called Dorkon, and cut off his head. He killed two more, and got a spear in the lip. He was fifty-two. It lasted from the morning until dark, and half the Persians were dead. The rest stood a bowshot away and watched the Romans watering their horses on the battlefield, and left about midnight.
+
+He went on south, and spent Christmas in one of the King’s palaces. There were three hundred Roman standards in it, and more ostriches, antelopes and wild boar than they could eat. Khosrow had heard that he was coming. He made a hole in the back wall and got away through it, and spent the night in a farmer’s hut. He was displeased with his generals. He had Rahzadh’s body sent to him packed in salt, and had it flogged.
+
+In the spring his son and his ministers arrested him. They shut him in the cellar where he kept his gold, and told him to eat that. After some days they shot him slowly with arrows. The new king asked for peace, and gave back all the land, and the Cross. In 630 Heraclius took off his shoes and carried it into Jerusalem himself.
+
+A war of four hundred years was over, and both of them could hardly stand. News of it had reached a town in the desert to the south, where a man was teaching people about the one God. His name was Muhammad. Six years later horsemen came out of that desert into Syria. At the Yarmouk Heraclius lost everything that he had won back. Persia did worse, and ceased to exist. “Farewell, Syria,” he is supposed to have said, as his ship left. “What a fine country for the enemy.”
+
+=== iconoclasm730
+@meta 730.05|730年1月|January 730|e|圣像破坏运动|The breaking of the icons|东罗马帝国|The Eastern Roman Empire|28.98,41.008|BY PO
+@pid constantinople
+@zb 皇帝说，我们老打败仗，是因为画像拜得太多。派人搭梯子去摘宫门口的耶稣像。
+@eb The Emperor thought that they kept losing because they prayed to pictures. He sent a man up a ladder to take one down.
+@key Byzantine Empire|730
+@who leo3e|利奥三世/Leo III|皇帝/Emperor;john_d|大马士革的约翰/John of Damascus|神学家/Theologian;theodora9|狄奥多拉/Theodora|九世纪的皇后/Empress, a century later
+@zh
+叙利亚、埃及、非洲都让阿拉伯人拿走了，帝国剩下小亚细亚跟巴尔干的一点边。718 年利奥三世在城下把阿拉伯人打退了，可是人家年年还来。大家问，神为什么不帮我们了？
+
+那时候每家都有圣像，挂在床头，带去打仗。有人刮下像上的颜料兑在水里当药喝，有人请圣像给孩子当教父。皇帝从小在东边长大，那里的犹太人跟穆斯林都说不能拜画出来的东西，十诫里也是这么写的。726 年，圣托里尼岛底下的火山炸了，灰飘到小亚细亚，利奥说，看，这就是神在生气。
+
+他先派了一个军官去摘皇宫铜门上头的那幅耶稣像。军官刚爬上梯子，底下一群女人把梯子拽倒了，把他打死了。730 年 1 月，下了正式的命令，圣像都要毁掉。大主教说，这得开大会才能定，把披肩一脱，辞职了。
+
+教宗在罗马写信来骂。皇帝派船去抓他，船沉了。皇帝就把意大利南边的教产收了，教宗从此不大指望君士坦丁堡，眼睛往北边看，看见了法兰克人。
+
+有个人写了三本书专门说圣像是对的，叫约翰，他说我拜的不是木头，是木头上的那一位。他住在大马士革，在哈里发那儿当官，皇帝管不着他。穆斯林的国王保护着基督教的画。
+
+利奥的儿子更厉害，教堂的墙刷白，画上树跟鸟，不肯改的修士给割了鼻子，有的给逼着在赛马场里跟修女手拉手走一圈。他很会打仗，士兵们很服他，所以修士们说他小时候受洗，把洗礼池弄脏了，给他起了个外号，叫“粪便君士坦丁”，一直叫到今天。
+
+来来回回一百一十多年。一位皇后把圣像请回来过，她为了自己当皇帝，把亲儿子的眼睛弄瞎了，教会还是把她封成了圣人。后来又禁了一回。最后一位反对圣像的皇帝，家里的小丑有天撞见皇后在亲几块木板，跑去告诉他，皇后说，那是玩具娃娃。
+
+843 年他死了，这位皇后叫狄奥多拉，把圣像都请了回来，3 月里头一个星期日，大家抱着圣像在圣索菲亚走了一圈。东正教堂今天每年还过这个节。
+
+因为这件事，六世纪以前的圣像差不多一幅也没有剩，除了沙漠里西奈山的一座修道院。那地方在哈里发的国家里，君士坦丁堡的命令送不到。
+@en
+The Arabs had Syria, Egypt and Africa. What was left of the empire was Asia Minor and an edge of the Balkans. In 718 Leo III had driven the Arabs away from the walls, but they came back into Asia Minor every year. Why, people asked, had God stopped helping them?
+
+Everybody had icons. They hung over the bed and were taken into battle. People scraped off the paint and drank it in water as medicine. Some had an icon as godfather to their children. The Emperor had grown up in the east, where the Jews and the Muslims both said that you mustn’t worship anything that was painted. It was in the Ten Commandments too. In 726 the volcano under Santorini blew up, and the ash came down on Asia Minor. There, said Leo. God was angry.
+
+First he sent an officer to take down the picture of Christ over the bronze gate of the palace. The man had hardly got up the ladder when some women pulled it away and killed him. In January 730 it was made official, and all the icons were to go. That was a matter for a council of the whole Church, said the Patriarch, and he took off his robe and resigned.
+
+The Pope wrote furious letters from Rome. The Emperor sent ships to arrest him, and they sank. Then he took away the Pope’s estates in the south of Italy. After that the popes no longer expected much from Constantinople. They began to look north, and there were the Franks.
+
+One man wrote three books in defence of icons. He didn’t worship the wood, he said, but the one who was on it. His name was John, and he lived in Damascus and had worked for the Caliph, and so the Emperor couldn’t touch him. A Muslim ruler was protecting Christian pictures.
+
+Leo’s son was worse. He had the churches whitewashed and painted with trees and birds. Monks who wouldn’t obey lost their noses. Others were made to walk round the Hippodrome hand in hand with nuns. He won a great many battles, and the soldiers worshipped him, so the monks had to find something else. They said that as a baby he had dirtied the font at his own christening. They called him Constantine the Dung-named, and he is still called that.
+
+It went backwards and forwards for more than a hundred and ten years. One empress brought the icons back. In order to rule by herself she had her own son blinded, and the Church made her a saint all the same. Then they were forbidden again. The last emperor who was against them had a jester, and one day the jester found the Empress kissing some pieces of wood, and told him. Those were her dolls, said the Empress.
+
+He died, and in March 843 she brought them all back. Her name was Theodora. On the first Sunday in Lent they carried the icons round Hagia Sophia. The Orthodox churches still keep the day.
+
+Because of all this there are hardly any icons left from before that time. The exception is a monastery in the desert, under Mount Sinai. It was in the Caliph’s country, and the orders from Constantinople never got there.
+
+=== rus988
+@meta 988.6|988年夏|Summer 988|e|罗斯受洗|The baptism of Rus|东罗马帝国|The Eastern Roman Empire|30.5234,50.4501|KR BY
+@zb 基辅大公派人去各国看看哪种宗教好。有一家不让喝酒，他说那不行。
+@eb The Prince of Kiev sent people out to compare religions. One of them didn’t allow drink, and that was out of the question.
+@key Kievan Rus'|988
+@who vladimir|弗拉基米尔/Vladimir|基辅大公/Grand Prince of Kiev;basil2|巴西尔二世/Basil II|东罗马皇帝/Eastern Roman emperor;annap|安娜/Anna|皇帝的妹妹/The Emperor’s sister
+@zh
+基辅的大公们祖上是从北边坐船来的维京人，过一阵就要去君士坦丁堡城下喊一喊，要点丝绸跟金子。到了弗拉基米尔，他在山上立了一排木头神像，雷神的头是银的，胡子是金的，书上说他有五位太太，八百个小老婆分在三个村子里。
+
+他觉得别的大国都信一个神，自己也该挑一个。消息传出去，各家都派了人来。
+
+伏尔加河的保加尔人是穆斯林，说死后有七十个美女，这一条他听得很高兴，又说不能吃猪肉，不能喝酒。弗拉基米尔说，罗斯人的快乐就是喝酒，没有酒可活不下去。德国人说要守斋，他说，我们祖宗没有收你们这一套。哈扎尔的犹太人来了，他问，你们的国家在哪儿？说在耶路撒冷，不过神生气了，把我们赶散了。他说，那你们还来教别人？
+
+最后来了个希腊人，讲了半天，拿出一幅画，画着最后的审判，右边的人上天堂，左边的人下地狱。弗拉基米尔叹了口气说，右边的好。
+
+他又派十个人出去看。回来说，保加尔人的庙里味道不好；德国人的教堂，看不出有什么漂亮；在君士坦丁堡，他们把我们领进圣索菲亚，我们不知道自己是在天上还是在地上，世上没有这样的地方，忘不掉。这一段是一百多年以后基辅的修士写的，大概有一半是故事。
+
+另一半是买卖。皇帝巴西尔二世那年快完了，一位将军造反，已经打到海峡对岸，他向弗拉基米尔借兵。弗拉基米尔说，可以，六千人，不过我要娶你妹妹安娜。罗马的公主从来不嫁外国人，德意志的皇帝来求过，也没有给。巴西尔说，那你得先受洗，把别的太太都送走。
+
+六千个维京人到了，叛军正在吃早饭。这些人后来留下来当了皇帝的卫队，就是瓦兰吉卫队。公主不肯去，说不如死了，哥哥求她，说你一个人可以救大家。她哭着上了船。
+
+988 年，弗拉基米尔回到基辅，把雷神像从山上拖下来，绑在马尾巴上，派十二个人拿棍子打，扔进第聂伯河，还派人跟着，到急流以前不准它靠岸。然后贴出告示，明天早上全城的人都到河边来，不来的就是我的敌人。大家站在水里，有的到脖子，有的抱着孩子，神父在岸上念。
+
+弗拉基米尔据说真的变了，给穷人送饭，送到走不动的人家门口，连强盗也不肯杀，主教们说，陛下，强盗还是可以杀的。每个星期日照样请客，蜂蜜酒管够。
+
+从那以后，俄罗斯、乌克兰、白俄罗斯用的字母，盖的教堂，过的节，都是从君士坦丁堡来的。五百年后君士坦丁堡没有了，莫斯科的修士写信给大公说，两个罗马倒了，第三个站着，不会有第四个。
+@en
+The princes of Kiev had come down from the north in Viking ships. Every now and then they turned up under the walls of Constantinople and shouted, and went home with silk and gold. Prince Vladimir had set up a row of wooden gods on the hill. The thunder god had a silver head and a gold moustache. The chronicle says that Vladimir had five wives, and eight hundred concubines spread over three villages.
+
+He thought that all the great countries had one God, and that he had better choose one as well. Word got about, and they all sent somebody.
+
+The Bulgars from the Volga were Muslims. There would be seventy beautiful women after death, they said, and he listened to that with pleasure. Then they said that there would be no pork and no wine. “Drinking is the joy of the Rus,” said Vladimir. “We can’t live without it.” The Germans mentioned fasting. His fathers had never held with that, he said. Then came some Jews from the Khazars. Where was their country? In Jerusalem, they said, but God had been angry and scattered them. And they had come to teach other people, he asked.
+
+Last came a Greek, who talked for a long time, and then took out a picture. It was the Last Judgement. The people on the right were going to heaven, and the people on the left weren’t. Vladimir sighed. “It is well with those on the right,” he said.
+
+He sent out ten men to look for themselves. In the Bulgars’ temple, they reported, there was a bad smell. In the German churches they had seen nothing beautiful. In Constantinople they had been taken into Hagia Sophia, and hadn’t known if they were in heaven or on earth. There was no such sight in the world, and they couldn’t forget it. A monk in Kiev wrote this down more than a century later, and about half of it is a good story.
+
+The other half was business. The Emperor Basil II was nearly finished that year. A general had rebelled, and his army was already on the other side of the straits. Basil asked Vladimir for soldiers. He could have six thousand, said Vladimir, if he could marry Basil’s sister Anna. Roman princesses didn’t marry foreigners. A German emperor had asked, and had been refused. In that case, said Basil, he must be baptised, and send away his other wives.
+
+The six thousand Vikings arrived while the rebels were having breakfast. Afterwards they stayed on as the Emperor’s bodyguard, which was the Varangian Guard. The Princess said that she would rather die. Her brother told her that she could save everybody. She went on board in tears.
+
+In 988 Vladimir went home to Kiev. The thunder god was dragged down the hill at a horse’s tail, with twelve men beating him with sticks, and thrown into the Dnieper. Some people walked along the bank, to see that he didn’t land before the rapids. Then a notice went up. The next morning everybody was to come to the river, and whoever didn’t would be the Prince’s enemy. They stood in the water, some of them up to the neck, some with children in their arms, and the priests on the bank said the prayers.
+
+It is said that he really did change. He had food taken to the poor, and to the door if they couldn’t walk. He stopped executing robbers, until the bishops told him that robbers were quite all right. He still gave a feast every Sunday, and there was plenty of mead.
+
+The alphabet, the churches and the holidays of Russia, Ukraine and Belarus all come from Constantinople. Five hundred years later there was no more Constantinople, and a monk in Russia wrote to the Grand Prince of Moscow. Two Romes had fallen, he said. The third was standing, and there wouldn’t be a fourth.
+
+=== myriokephalon1176
+@meta 1176.71|1176年9月17日|17 September 1176|b|密列奥塞法隆战役|The battle of Myriokephalon|东罗马与突厥人|Eastern Rome and the Turks|30.530,38.15|BY SJ
+@zb 皇帝带着围城用的三千辆大车进了山沟。车一停，前后都走不了。
+@eb The Emperor took three thousand wagons into a mountain pass. When the wagons stopped, so did everybody.
+@key Byzantine Empire|1176
+@st 进入山口/Into the pass|上午/Morning|1176.708|1176年9月17日/17 September 1176
+@st 队伍被截断/The column is cut|下午/Afternoon|1176.71|1176年9月17日/17 September 1176
+@col B=#3b4fa0 S=#3f7350
+w|B|7|0|30.380,38.11 30.460,38.13 30.530,38.15 30.600,38.165|前锋先出了山口/The vanguard gets through|e d=-10,18 k=f:lab i=rom_cav,56,.2,0,34,f
+b|B|0|b2|30.480,38.137|40,12|-20|辎重车三千辆/Three thousand wagons|m d=20,26
+b|B|0|b3|30.420,38.12|34,12|-20|曼努埃尔皇帝/The Emperor Manuel|e d=-24,-8 k=f:lab
+b|S|0|s1|30.500,38.17|60,11|-20|塞尔柱军埋伏在两侧/Seljuks on the heights|m d=0,-22 k=f:fsel
+b|S|0|s2|30.550,38.13|60,11|-20||
+w|S|7|1|30.480,38.18 30.485,38.16 30.490,38.145|从山上冲下/Down from the heights|e d=-14,-10 k=f:fsel i=horse_arch,56,.1,-40,-14,f
+w|S|7|1|30.550,38.12 30.535,38.13 30.520,38.142||
+b|B|1|b1|30.610,38.168|30,12|-20|前锋，已扎营/Vanguard, in camp|s d=20,6
+b|B|1|b2|30.505,38.144|44,12|-20|车队堵死道路/The wagons block the road|s d=-10,30
+b|B|1|b3|30.440,38.125|34,12|-20|皇帝带人突围/The Emperor fights his way through|e d=-24,-6 k=f:lab
+x|1|30.495,38.142|
+g|弗里吉亚山地/Phrygian mountains|15|*|30.440,38.2|
+c|manuel1|B|lab|*|30.350,38.17|曼努埃尔一世/Manuel I|东罗马皇帝/Eastern Roman emperor
+c|kilij2|S|fsel|*|30.620,38.1|基利杰·阿尔斯兰二世/Kilij Arslan II|罗姆苏丹/Sultan of Rum
+@tags 战役/Battle,塞尔柱/Seljuks
+@res 塞尔柱胜/Seljuk victory
+@A lab 东罗马帝国/Eastern Roman Empire;manuel1|曼努埃尔一世/Manuel I|皇帝/Emperor;andronikosk|安德罗尼库斯·康托斯特法诺斯/Andronikos Kontostephanos|将军/General
+@B fsel 罗姆苏丹国/Sultanate of Rum;kilij2|基利杰·阿尔斯兰二世/Kilij Arslan II|苏丹/Sultan
+@u rom_cav|约 25,000–40,000/25,000–40,000|很大，右翼几乎全灭/Heavy; the right wing was destroyed|军队/Army|不明/Unknown|不明/Unknown|horse_arch
+@note 战场的确切位置有几种说法，地图取其一。/The exact site is disputed; the map follows one of the suggestions.
+@zh
+曼齐刻尔特以后，小亚细亚的高地上住满了突厥人，苏丹的都城在科尼亚。科穆宁家三代皇帝，阿历克塞，约翰，曼努埃尔，花了将近一百年，一点一点把海边的地方拿回来，修城堡，让突厥人待在山上。
+
+曼努埃尔喜欢西方那一套，办比武大会，自己披挂上场，把骑士打下马来，修士们看得直摇头。他在位三十多年，到处打仗，到处请客。苏丹基利杰·阿尔斯兰二世年轻时来君士坦丁堡住过八十天，每天两顿饭用金盘子银盘子端上来，吃完了盘子归他。他带来的一个突厥人说会飞，穿了一件缝了好多撑子的大白袍，爬上赛马场的塔楼，大家等了好久，喊，飞呀，飞呀，他跳了，摔死了。
+
+苏丹答应还的城一直没有还。1176 年，曼努埃尔五十八岁，决定把科尼亚整个拿下来，一次了结。他带着大军，还有拆开装在三千辆大车上的攻城机器。苏丹派人来说和，条件很好，老将军们都说接受吧。年轻的贵族说，仗还没有打呢。皇帝听了年轻人的。
+
+到科尼亚要过一道山口，旁边有座荒了的城堡，叫密列奥塞法隆。老人们说，山口两边的高地没有占，大车不能先进去。
+--
+前锋轻装，边打边走，过去了，在那头扎了营。右翼跟着进来，走散了，全死在里头，领头的是皇后的哥哥。然后是大车，牛给箭射倒，车横在路上，山沟窄得只能过一辆，前面的回不来，后面的过不去。突厥人站在两边山坡上往下射。这时候刮起大风，沙子迷眼，两边都看不见，见人就砍，有的杀的是自己人。
+
+有个突厥兵拿长矛挑着一个头走来走去，是皇帝的侄子。曼努埃尔看见了，说不出话来，好一会儿站着不动，等着完。身边的人推他，他才戴上头盔往前冲，盾牌上扎了三十多支箭。坐在一棵野梨树底下歇的时候，旁边已经没有一个卫兵了。
+
+晚上他到了前锋的营地，头一句话是说要偷偷跑掉。将军们听见，愣住了。帐篷外头有个普通士兵大声说，是谁把我们带到这个鬼地方来的？你现在要把我们扔给狼？他就没有跑。
+
+第二天早上，苏丹自己来讲和，送来一匹马，一把剑，条件只是把两座新城堡拆掉。他也没有想到会这样，也不想把这位邻居逼急了。
+
+军队回来了大半，看着没有丢什么地。可是攻城机器全没有了，再也没有造过。皇帝自己说，这跟一百零五年前的曼齐刻尔特是一回事。他从前爱笑，从那天以后大家很少看见他笑，四年后死了。再也没有哪位皇帝带兵去过小亚细亚中间那片高地。过了二十八年，城里自己乱成一团，十字军的船就来了。
+@en
+Since Manzikert the high plateau of Asia Minor had been full of Turks, and their Sultan lived at Konya. Three emperors of one family, Alexios, John and Manuel, had spent nearly a hundred years getting the edges back, bit by bit, and building castles, so that the Turks stayed up there.
+
+Manuel liked western ways. He gave tournaments, and rode in them himself, and knocked knights off their horses while the monks shook their heads. He had ruled for more than thirty years, and had fought everywhere and entertained everybody. The Sultan, Kilij Arslan II, had once come to stay for eighty days. Twice a day he was served on gold and silver plates, and he was allowed to keep the plates. One of the Turks with him said that he could fly. He got up on a tower of the Hippodrome in a huge white robe with rods in it. The crowd waited a long time, and shouted at him to fly. He jumped, and was killed.
+
+The Sultan had promised to give back some towns, and hadn’t. In 1176 Manuel was fifty-eight, and he decided to take Konya and be done with it. He had a great army, and siege engines in pieces on three thousand wagons. The Sultan sent an offer. It was a good one, and the old generals were for taking it. But they hadn’t fought yet, said the young nobles. The Emperor listened to the young nobles.
+
+The road to Konya went through a pass, by a ruined castle called Myriokephalon. The old men said that one shouldn’t send in the wagons before the heights on both sides were taken.
+--
+The vanguard was travelling light. It fought its way through, and camped on the far side. The right wing came next, lost its order and was wiped out, with the Empress’s brother at its head. Then came the wagons. The oxen were shot and the wagons slewed across the road. There was room for only one at a time. The people in front couldn’t come back, and the people behind couldn’t get past, and the Turks stood on the slopes and shot down at them. Then a wind got up and blew sand. Nobody could see. They hit whoever was next to them, and sometimes it was their own side.
+
+A Turk was carrying a head about on a lance. It was the Emperor’s nephew. Manuel saw it. For some time he didn’t speak or move, and only waited for the end. The people round him pushed him, and at last he put on his helmet and charged. There were thirty arrows in his shield. When he stopped to rest under a wild pear tree he hadn’t a single guard left.
+
+In the evening he reached the vanguard’s camp. The first thing he said was that he was thinking of slipping away. The generals were speechless. Outside the tent a common soldier said in a loud voice, “Who was it that brought us here? And now you want to leave us to the wolves?” He stayed.
+
+The next morning the Sultan offered peace himself. He sent a horse and a sword, and asked only that two new castles should be pulled down. He hadn’t expected this either, and he didn’t want to drive his neighbour too far.
+
+Most of the army got home, and it didn’t look as if any land had been lost. But the siege engines were gone, and they were never replaced. It was Manzikert over again, said the Emperor himself, a hundred and five years later. He had been a cheerful man. After that day people seldom saw him smile, and in four years he was dead. No emperor ever led an army on to the plateau again. Twenty-eight years later, when everybody in the city was quarrelling with everybody else, the ships of the crusaders came.
+
+=== reconquest1261
+@meta 1261.56|1261年7月25日|25 July 1261|e|收复君士坦丁堡|Constantinople is recovered|东罗马帝国|The Eastern Roman Empire|28.98,41.008|BY VE GE
+@pid constantinople
+@zb 八百个人路过城外，听说城里的兵都出门了。当天夜里就把都城拿了回来。
+@eb Eight hundred men were passing by. They heard that the garrison was out, and took back the capital that night.
+@key Nicaean Empire|1261
+@who michael8|米哈伊尔八世/Michael VIII|尼西亚皇帝/Emperor at Nicaea;strategopoulos|斯特拉特戈普洛斯/Alexios Strategopoulos|将军/General;baldwin2|鲍德温二世/Baldwin II|拉丁皇帝/Latin emperor
+@zh
+1204 年十字军把城占了，立了一位自己的皇帝。东罗马的贵族跑到海对面的尼西亚，另立一个朝廷，种地，存粮，养鸡，有位皇帝卖鸡蛋攒的钱给皇后打了一顶王冠，叫“鸡蛋王冠”。五十七年里，他们把外面的地方一块一块收了回来，就差这座城。
+
+城里的拉丁皇帝鲍德温二世，穷得没有办法，把耶稣的荆棘冠押给了威尼斯人，后来是法国的圣路易去赎的。把宫殿屋顶上的铅揭下来卖，把木梁拆了烧火，把自己的儿子也押给威尼斯商人当抵押。他一辈子大半时间在西欧各个宫廷里走，跟人借钱。
+
+1261 年 7 月，尼西亚的皇帝米哈伊尔八世派一位老将军，斯特拉特戈普洛斯，带八百人去保加利亚边境转一转，顺路到城外吓一吓拉丁人。城外种菜的农民是希腊人，跟他说，里头没有人了，威尼斯的船跟兵都去黑海打一座小岛了。又说，城墙上有个洞，可以钻一个人，还有口枯井底下通到里面。
+
+老将军犹豫，皇帝没有叫他打，这么一点人进去，万一他们回来呢？农民说，不去就没有第二回了。
+
+7 月 24 日夜里，十几个人钻了进去，把睡着的哨兵从墙上扔下来，从里面拿斧头把泉水门劈开，在城头喊皇帝的名字，这是说好的暗号。外面的人就进来了。
+
+天亮以后，老将军看见有拉丁兵集合，又想撤，是种菜的农民不答应。鲍德温皇帝在另一头的宫里睡觉，听见喊声，跑到海边，坐上一条商船走了，跑得太急，王冠跟剑都掉在地上。威尼斯的舰队得了信往回赶，老将军叫人把海边威尼斯人的房子点着，三千人从船上看见老婆孩子站在码头上举着手，后面是火，顾不上打仗，把人接上就开走了。有的船上没有水，路上渴死不少。
+
+米哈伊尔在海峡那边的营地里睡觉，他姐姐捏着他的脚趾头把他叫醒，说，起来，神把君士坦丁堡给你了。他不信，等人把鲍德温丢下的王冠拿来，才信了。
+
+8 月 15 日他走路进城，前面抬着圣母像。城里到处是空地，长着草，当年五十万人，剩了三万五。他修墙，修教堂，拿钱请人搬回来住。
+
+跟他一起当皇帝的，本来还有一个孩子，十一岁，是先前那一家的。那年圣诞节，孩子过生日，他叫人把孩子的眼睛弄瞎了。大主教把他赶出教会好几年。这一家后来又坐了一百九十二年，最后一位叫君士坦丁十一世。
+
+城是回来了，皇帝搬回了海这边，亚洲那边的山里就没有人管了。几十年以后，那儿的边境上，有个叫奥斯曼的小头领，手下几百个骑兵。
+@en
+In 1204 the crusaders had taken the city and put in an emperor of their own. The Roman nobles crossed the water to Nicaea and set up another court. They farmed and saved. One emperor there sold eggs, and with the money he bought his wife a crown, which was called the egg crown. In fifty-seven years they got back most of the country round about, bit by bit. What they didn’t have was the city.
+
+The Latin emperor in it was Baldwin II, and he was desperately poor. He pawned the Crown of Thorns to the Venetians, and St Louis of France redeemed it. He took the lead off the palace roof and sold it, and burned the beams for firewood. He left his own son with some Venetian merchants as security for a loan. He spent much of his life going from court to court in the west, asking for money.
+
+In July 1261 Michael VIII, the Emperor at Nicaea, sent an old general called Strategopoulos to have a look at the Bulgarian frontier, with eight hundred men. On the way he might give the Latins a fright. The people who grew vegetables outside the walls were Greeks. There was nobody in there, they told him. The Venetians had taken the ships and the garrison to attack an island in the Black Sea. And there was a hole in the wall, big enough for one man, and a dry well that led inside.
+
+The old man hesitated. The Emperor hadn’t told him to do this. What would eight hundred men do in there if the others came back? If he didn’t do it now, said the gardeners, there wouldn’t be another time.
+
+On the night of 24 July a dozen or so crept in. They threw the sleeping sentries off the wall, broke open the Gate of the Spring with axes from the inside, and shouted the Emperor’s name from the top, which was the signal. The rest came in.
+
+When it was light the general saw Latin soldiers forming up, and wanted to go. The gardeners wouldn’t let him. Baldwin was asleep in the palace at the other end of the city. He heard the shouting, ran down to the shore, and got away on a merchant ship. He was in such a hurry that he dropped his crown and his sword. The Venetian fleet had heard, and was on its way. The general had the Venetian houses along the harbour set on fire. From the ships the men saw their wives and children on the quay, holding out their arms, with the flames behind them. They forgot about fighting, took them on board and left. There wasn’t enough water, and many died of thirst on the voyage.
+
+Michael was asleep in his camp on the other side of the straits. His sister woke him by pinching his toes. Get up, she said, God has given you Constantinople. He didn’t believe it until somebody brought him Baldwin’s crown.
+
+He walked in on 15 August behind an icon of the Virgin. There were fields inside the walls. Half a million people had once lived there, and now there were thirty-five thousand. He repaired the walls and the churches, and paid people to come back.
+
+There was another emperor who was supposed to be ruling with him, a boy of eleven, from the family that had been there before. On the boy’s birthday, which was Christmas Day, Michael had him blinded. The Patriarch kept him out of the Church for years. His own family ruled for another hundred and ninety-two years. The last of them was Constantine XI.
+
+They had the city back, and the emperors lived in Europe again. Nobody looked after the hills on the Asian side any more. A few decades later there was a chief on that frontier called Osman, who had some hundreds of horsemen.

@@ -4,7 +4,7 @@ from shapely.geometry import Polygon,MultiPolygon,Point,box
 from shapely.ops import unary_union
 R=__import__('os').environ.get('WHM_WORK','work')+'/'
 D=json.loads(subprocess.check_output(['node','-e',"const d=require('./bld/dump.js'),s=require('./bld/side.js');const o={};for(const k in d.SCENES){const c=d.SCENES[k];o[k]={st:c.st.map(q=>q.pid||k),n:c.st.length,cl:c.o.filter(x=>'way blk'.includes(x.k)).map(x=>x.c)}}console.log(JSON.stringify({s:o,side:s,P:d.PATCH}))"],cwd=R)); SC=D['s']; SIDE=D['side']; PAT=D['P']
-MAN=dict(avar626={'#7b3a7e':'A'},talas751={'#7a4a2a':'A'},levounion1091={'#b8860b':'A','#7a4a2a':'B'},kalka1223={'#b8860b':'B'},nicopolis1396={'#a5342a':'B'},siege718={'#7a4a2a':'B'},constantinople={'#8ea0e6':'B'},kursk={'#17191c':'A','#a3121b':'B'},yellow={'#5a6067':'A','#234a9c':'B','#17191c':'A'},singapore={'#8ea0e6':'B'},fourth={'#2f5a9e':'A'},hundred={'#7a4f86':'A'},orleans={'#7a4f86':'B'},frederick={'#3f7350':'B','#2f6ea5':'B'},somme={'#23408a':'A'},stalingrad={'#7d6a3a':'B'},chalons={'#3f6b4c':'A'},roncevaux={'#7a4a2a':'A'},bouvines={'#a83a2c':'B'},crecy={'#5b6b73':'B'},blenheim={'#8a6a1f':'A'})
+MAN=dict(plassey1757={'#8a7f2c':'B'},gallipoli1915={'#2b4f9e':'A'},solferino1859={'#3f7350':'A'},leipzig1813={'#3a3f45':'A','#3f7350':'A','#2f6ea5':'A'},chaeronea338={'#5b7f8c':'B'},milvian312={'#7b3a7e':'A','#a8322d':'B'},breitenfeld1631={'#3f7350':'A'},marchfeld1278={'#3f6b4c':'A'},avar626={'#7b3a7e':'A'},talas751={'#7a4a2a':'A'},levounion1091={'#b8860b':'A','#7a4a2a':'B'},kalka1223={'#b8860b':'B'},nicopolis1396={'#a5342a':'B'},siege718={'#7a4a2a':'B'},constantinople={'#8ea0e6':'B'},kursk={'#17191c':'A','#a3121b':'B'},yellow={'#5a6067':'A','#234a9c':'B','#17191c':'A'},singapore={'#8ea0e6':'B'},fourth={'#2f5a9e':'A'},hundred={'#7a4f86':'A'},orleans={'#7a4f86':'B'},frederick={'#3f7350':'B','#2f6ea5':'B'},somme={'#23408a':'A'},stalingrad={'#7d6a3a':'B'},chalons={'#3f6b4c':'A'},roncevaux={'#7a4a2a':'A'},bouvines={'#a83a2c':'B'},crecy={'#5b6b73':'B'},blenheim={'#8a6a1f':'A'})
 for k,v in MAN.items(): SIDE.setdefault(k,{}).update(v)
 json.dump(SIDE,open(R+'bld/side.json','w')); print(subprocess.check_output(['node','bld/face.js'],cwd=R).decode().split('\n')[0],'个剪影换向'); FACE=json.load(open(R+'bld/face.json'))
 T=json.load(open(R+'app/data/borders.json')); G=T['objects']['p']['geometries']; A=T['arcs']; tr=T.get('transform')
@@ -81,12 +81,13 @@ for f in os.listdir(R+'ev'):
         m=re.search(r'^@col (.*)$',b,re.M); COL[b.split('\n')[0].strip()]=dict(x.split('=') for x in m[1].split()) if m else {}
 COL['yellow']=dict(U='#1f3b82',D='#45494e'); COL['kursk']=dict(R='#b5202a',D='#45494e')
 for b in re.split(r'^=== ',open(R+'fr/fronts.txt').read(),flags=re.M)[1:]:
-    L=b.split('\n'); id=L[0].strip(); C=COL[id]; FR[id]=[]; pl=[]; mi=[]; box_=None; spec=False; ocs=False
+    L=b.split('\n'); id=L[0].strip(); C=COL[id]; FR[id]=[]; pl=[]; mi=[]; fl=[]; box_=None; spec=False; ocs=False
     for l in L[1:]:
         if l.startswith('clip'):
             for t in l[4:].split(';'):
                 t=t.strip()
                 if t=='*': ocs=True; continue
+                if t.startswith('fill'): q=pts(t[4:]); fl.append(box(*q[0],*q[1])); continue
                 if t.startswith('poly'): q=Polygon(pts(t[4:])).buffer(0); box_=q if box_ is None else box_.union(q); spec=True; continue
                 m=re.match(r'^([+-])(-?\d{3,4}) (.*)$',t)
                 if m: mode,yr,t=m[1],int(m[2]),m[3]; spec=True
@@ -103,13 +104,14 @@ for b in re.split(r'^=== ',open(R+'fr/fronts.txt').read(),flags=re.M)[1:]:
         if pl: z=z.intersection(unary_union(pl).buffer(.06))
         if mi: z=z.difference(unary_union(mi))
         if box_: z=z.intersection(box_)
+        if fl: z=unary_union([z]+fl)
         AR[f'{id}/{pid}']=rings(z,pid)
 # 其余战役：控制区只裁海岸
 XO={}
 for l in open(R+'fr/zones.txt'):
     a=l.strip().split('|')
     if len(a)==3 and a[1] in('on','off'): XO.setdefault(a[0],{})[a[1]]=a[2]
-NAVAL='lepanto armada trafalgar midway pearl britain40 kursk weser spain'.split(); ZN={}
+NAVAL='yalu1894 sumter1861 opium1841 boxer1900 warsaw1944 medway1667 lexington1775 washington1814 santiago1898 jutland1916 preveza1538 chesma1770 navarino1827 suez1956 larochelle1628 hafrsfjord872 svolder1000 salamis480 actium31 spartacus lepanto armada trafalgar midway pearl britain40 kursk weser spain'.split(); ZN={}
 for id,s in SC.items():
     if id=='singapore' or id in NAVAL: continue
     c={}
@@ -117,6 +119,7 @@ for id,s in SC.items():
     sd=SIDE.get(id,{}); m={}
     for x,n in sorted(c.items(),key=lambda q:-q[1]):
         if x in sd: m.setdefault(sd[x],x)
+    if s['st'][0] not in PAT: continue
     v=PAT[s['st'][0]]['v']; km=(v[2]-v[0])*111*math.cos(math.radians((v[1]+v[3])/2)); ZN[id]=dict(sd=sd,c=[m.get('A','#555'),m.get('B','#888')],**XO.get(id,{}))
     if id not in NAVAL:
         for pid in dict.fromkeys(s['st']):

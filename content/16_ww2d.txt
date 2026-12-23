@@ -201,7 +201,7 @@ In January the Americans pressed in from both sides. The snow was up to their wa
 Nineteen thousand Americans had been killed. They had no bloodier battle in that war. The Germans had spent the last of what they had. The Russians attacked in the east while it was still going on, and there was nothing left to stop them with.
 
 === budapest
-@meta 1944.98|1944年12月26日–1945年2月13日|26 December 1944 – 13 February 1945|b|布达佩斯围城战|Siege of Budapest|第二次世界大战|Second World War|19.04,47.5|HU DE RU RO
+@meta 1944.98|1944年12月26日–1945年2月13日|26 December 1944 – 13 February 1945|b|布达佩斯围城战|Siege of Budapest|第二次世界大战|Second World War|19.04,47.5|HU DE RU,Kingdom of Romania
 @zb 平安夜，布达佩斯人在买圣诞树，电车开到终点站，司机看见了苏联坦克。
 @eb On Christmas Eve people in Budapest were out buying trees. A tram got to the end of the line, and there were Soviet tanks.
 @key Hungary|1944

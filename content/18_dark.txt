@@ -148,7 +148,7 @@ Forty days later Justinian began to build a new church where the old one had bur
 Twenty-one years later there was an earthquake and it fell in. A nephew of one of the mathematicians built it again, six metres higher, and that one is still there. It has been a church for nine hundred years and a mosque for four hundred and eighty.
 
 === yarmouk
-@meta 636.63|636年8月|August 636|b|雅尔穆克战役|Battle of the Yarmouk|阿拉伯人扩张|The Arab conquests|35.95,32.8|BY AR
+@meta 636.63|636年8月|August 636|b|雅尔穆克战役|Battle of the Yarmouk|阿拉伯人扩张|The Arab conquests|35.95,32.8|BY,Rashidun Caliphate
 @zb 打了六天，最后一天，东罗马军队的背后是一道峡谷。从那以后叙利亚就不归罗马了。
 @eb It lasted for six days, and on the last of them the Eastern Roman army had a ravine behind it. After that Syria was never Roman again.
 @key Rashidun Caliphate|635
@@ -264,7 +264,7 @@ c|charlemagne|F|kar|*|-0.98,43.18|查理曼/Charlemagne|法兰克王/King of the
 c|roland|F|kar|1|-1.62,43.14|罗兰/Roland|布列塔尼边区长官/Warden of the Breton March
 @tags 战役/Battle,法兰克/The Franks
 @res 巴斯克人胜/Basque victory
-@A b:巴:#7a4a2a:#f3e6c4 巴斯克人/Basques
+@A 0 巴斯克人/Basques
 @B kar 法兰克军/Franks;charlemagne|查理曼/Charlemagne|国王/King;roland|罗兰/Roland|后卫将领之一/One of the rearguard
 @u gaul|不详/Unknown|不详/Unknown|军队/Army|后卫，人数不详/The rearguard, number unknown|全部战死/All killed|frk_inf
 @zh
@@ -310,7 +310,7 @@ w|S|5|0|-2.17,51.42 -2.45,51.25 -2.85,51.08|阿尔弗雷德退入沼泽/Alfred w
 i|sax|32|0|-2.95,51.14|f
 w|S|6|1|-2.88,51.06 -2.6,51.08 -2.38,51.12|阿尔弗雷德出沼泽/Alfred comes out|e d=-10,14 i=sax,32,.5,0,34,f
 w|S|5|1|-1.75,51.0 -2.0,51.06 -2.25,51.12|汉普郡民兵/Men of Hampshire|s d=12,6
-w|S|7|1|-2.32,51.15 -2.25,51.22 -2.17,51.27|三个郡的民兵/The levies of three shires|e d=-14,-6 k=b:威:#a5342a:#f3e6c4
+w|S|7|1|-2.32,51.15 -2.25,51.22 -2.17,51.27|三个郡的民兵/The levies of three shires|e d=-14,-6
 w|D|6|1|-2.12,51.43 -2.13,51.37 -2.14,51.31|古思伦/Guthrum|s d=14,-6 k=f:rav i=vik,32,.2,44,-4,n
 x|1|-2.145,51.28|埃丁顿/Edington
 p|阿塞尔纳/Athelney|*|-2.93,51.06|e d=-8,-8
@@ -319,11 +319,11 @@ p|温切斯特/Winchester|*|-1.31,51.06|s
 p|韦德莫尔/Wedmore|1|-2.81,51.23|e
 g|威塞克斯/Wessex|20|*|-2.3,50.88|
 g|麦西亚/Mercia|17|*|-1.7,51.85|
-c|alfred|S|b:威:#a5342a:#f3e6c4|*|-3.3,51.3|阿尔弗雷德/Alfred|威塞克斯王/King of Wessex
+c|alfred|S|0|*|-3.3,51.3|阿尔弗雷德/Alfred|威塞克斯王/King of Wessex
 c|guthrum|D|rav|*|-1.35,51.55|古思伦/Guthrum|丹麦人首领/Leader of the Danes
 @tags 战役/Battle,维京/Vikings
 @res 威塞克斯胜/Wessex wins
-@A b:威:#a5342a:#f3e6c4 威塞克斯/Wessex;alfred|阿尔弗雷德/Alfred the Great|国王/King
+@A 0 威塞克斯/Wessex;alfred|阿尔弗雷德/Alfred the Great|国王/King
 @B rav 丹麦人/Danes;guthrum|古思伦/Guthrum|首领/Leader
 @u sax|约 2,000–4,000/2,000–4,000|不详/Unknown|军队/Army|约 2,000–4,000/2,000–4,000|“大批被杀”/“Great slaughter”|vik
 @unote 两边人数都是现代推测。/Both figures are modern guesses.
@@ -568,7 +568,7 @@ The dukes were furious. They chose another king anyway, and there was civil war 
 It dragged on for another thirty-eight years. In 1122 they settled it, and each of them had half. Eight hundred years after Canossa Bismarck was having a quarrel with the Pope. “Have no fear,” he told the Reichstag. “We shall not go to Canossa.”
 
 === bouvines
-@meta 1214.57|1214年7月27日|27 July 1214|b|布汶战役|Battle of Bouvines|卡佩王朝|The Capetians|3.187,50.578|FR EN HR FL
+@meta 1214.57|1214年7月27日|27 July 1214|b|布汶战役|Battle of Bouvines|卡佩王朝|The Capetians|3.187,50.578|FR EN HR,County of Flanders
 @zb 星期天不该打仗，可是对面追上来了。法国国王给钩子钩下了马，差点没命。那天以后，法国才像个国家。
 @eb You weren’t supposed to fight on a Sunday, but they had caught up with him. The King of France was pulled off his horse with a hook and very nearly killed. By the end of the day France was a country.
 @key Kingdom of France|1213
@@ -631,7 +631,7 @@ By the evening they had taken five counts. Ferrand of Flanders was brought into 
 Otto lost his crown. John went home to England. He had spent all the money and lost the war, and the barons felt that they ought to have a talk with him. The following year, in a meadow, he put his seal to Magna Carta. When Philip became king people did as he told them in the country round Paris, and not much further. When he died there was several times as much of it. He used to be called King of the Franks. Now they had begun to say King of France.
 
 === crecy
-@meta 1346.65|1346年8月26日|26 August 1346|b|克雷西战役|Battle of Crécy|百年战争|Hundred Years’ War|1.9,50.26|EN FR CZ
+@meta 1346.65|1346年8月26日|26 August 1346|b|克雷西战役|Battle of Crécy|百年战争|Hundred Years’ War|1.9,50.26|EN FR BO
 @zb 法国骑士嫌自己的弩手碍事，从他们身上踩过去冲锋，冲了十五六回。盲眼的波希米亚国王也叫人把马拴在一起，带他去砍一剑。
 @eb The French knights found their own crossbowmen in the way and rode over them, and then charged fifteen or sixteen times. The King of Bohemia was blind. He had his horse tied to his friends’, so that he could strike one blow.
 @key Kingdom of England|1345

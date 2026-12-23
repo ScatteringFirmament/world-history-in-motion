@@ -1,0 +1,441 @@
+=== zhangqian
+@meta -125|前138–前126年|138–126 BC|e|张骞出使西域|Zhang Qian goes west|丝绸之路|The Silk Road|69.6,38.6|HA,Xiongnu,Yuezhi,Greco-Bactrian Kingdom
+@zb 皇帝派一百个人去西边找盟友。十三年以后回来了两个。
+@eb The Emperor sent a hundred men west to find an ally. Thirteen years later two of them came back.
+@key Han Dynasty|-125
+@who wudi|汉武帝/Emperor Wu|汉朝皇帝/Emperor of Han;zhangqian|张骞/Zhang Qian|使者/Envoy;ganfu|堂邑父/Ganfu|向导，匈奴人/Guide, a Xiongnu
+@zh
+秦始皇修了长城，可是匈奴人还是年年来。汉朝的头一位皇帝在白登给围了七天，后来几代人只好送公主，送丝绸，送酒。到了汉武帝，十六岁，听投降的匈奴人说，西边有个大月氏，国王的脑袋给匈奴单于做成了酒杯，恨得不行，只是没有人跟他们一起打。
+
+武帝就招人去联络。大月氏在哪里，没有人知道，要去还得先穿过匈奴。一个当郎官的小官张骞报了名，公元前 138 年带着一百来个人出发，向导是个匈奴俘虏堂邑父，箭射得好。
+
+出门没多久就给匈奴人抓住了。单于说，月氏在我们北边，你们凭什么过去？我要是派人穿过汉朝去南越，你们让吗？把他留了十年，给他娶了太太，生了孩子。他一直藏着那根出使用的节杖。
+
+有一天看得松了，他带着几个人往西跑，走了几十天，翻过帕米尔，没有吃的就靠堂邑父打鸟。先到大宛，今天的费尔干纳，那里的人种葡萄，有一种马，流的汗像血。大宛派人把他送到大月氏。
+
+大月氏已经搬到阿姆河边上，占了希腊人留下来的大夏，就是亚历山大的兵当年住下来的那地方，土地肥，又没有强盗，女王，也有说是老国王的儿子，不想报仇了，说汉朝太远。张骞劝了一年多，没有劝动。
+
+他在大夏的市场上看见两样东西吃了一惊，四川的竹杖跟蜀布。问哪来的，说是商人从身毒买来的，身毒在东南几千里，那里的人骑着大象打仗。身毒就是印度。
+
+回来又给匈奴抓了一年多，趁单于死了内乱，带着太太跟堂邑父跑回长安。前后十三年，去的一百多，回来的两个男的。
+
+他要办的事一件也没有办成。可是他跟武帝讲了一遍，大宛、康居、大夏、安息，安息就是帕提亚，拿银子铸钱，上面是国王的脸，写字横着写在皮上，再往西还有条支。这是中国人头一回知道，天底下另外一头也有城，也有写字的人，有几十个国家。
+
+武帝喜欢那种马，派兵去打了两回大宛。以后每年派出去的使团大的几百人，小的一百来人，带着丝绸。葡萄跟苜蓿种在长安的宫边上。丝绸一站一站往西，过了一百年，罗马的太太们穿上了，老普林尼算账说，每年要流出去一亿银币。
+
+后来的使者怕人家不信，都自称是博望侯派来的，那是张骞的封号，外国人一听就信。
+@en
+The First Emperor had built a wall, and the Xiongnu still came every year. The first Emperor of Han was once surrounded by them for seven days. After that they were sent princesses, silk and wine. Emperor Wu came to the throne at sixteen. Some captured Xiongnu told him about a people in the west called the Yuezhi. The Xiongnu chief had made a drinking cup out of their king’s skull. They hated him for it, and had nobody to help them.
+
+The Emperor asked for volunteers to go and talk to them. Nobody knew where they were, and one had to go through the Xiongnu to get there. A minor official called Zhang Qian put his name down. In 138 BC he left with about a hundred men. The guide, Ganfu, was a Xiongnu prisoner and a good shot.
+
+Before long the Xiongnu had caught them. The Yuezhi were beyond them, said the chief, and how could Han send an envoy there? If he wanted to send one through Han to the far south, would they let him? He kept him for ten years, and gave him a wife, and there was a child. All that time Zhang Qian hid the staff which showed that he was an envoy.
+
+One day they weren’t watching, and he got away to the west with a few others. They walked for weeks and crossed the mountains, and when there was nothing to eat Ganfu shot birds. First they came to Ferghana. They grew grapes there, and had horses that sweated blood. The people there sent him on to the Yuezhi.
+
+These had moved to the Oxus. They had taken Bactria from the Greeks, the descendants of Alexander’s soldiers who had stayed there. It was good land, and quiet, and they didn’t want revenge any more. Han was too far away, they said. He talked to them for over a year, and it was no use.
+
+In the market in Bactria he saw two things that astonished him, bamboo sticks and cloth from Sichuan. Where had they come from? Merchants had bought them in Shendu, he was told, thousands of li to the south-east, where people rode into battle on elephants. That was India.
+
+On the way back the Xiongnu caught him again. After a year their chief died and they fought each other, and he got home to Chang’an with his wife and Ganfu. It had been thirteen years. Of a hundred men, two came back.
+
+He hadn’t managed to do anything that he had been sent for. But he told the Emperor about it all, Ferghana, Bactria, and Parthia, where they made silver coins with the king’s face on them and wrote sideways on leather. It was the first time that the Chinese heard that at the other end of the world too there were cities, and people who could write.
+
+The Emperor liked the sound of the horses, and sent an army for them, twice. After that there were embassies every year, of a hundred men or several hundred, and they took silk. Grapes and lucerne were planted beside the palace. The silk went west from one market to the next. A century later the ladies in Rome were wearing it, and Pliny worked out that it cost the empire a hundred million sesterces a year.
+
+Later envoys always said that they came from the Marquis of Broad Vision. It had been Zhang Qian’s title, and the foreigners trusted it.
+
+=== xuanzang629
+@meta 629.7|629–645年|629–645|e|玄奘西行|Xuanzang goes to India|丝绸之路|The Silk Road|85.443,25.137|TA,Harsha's Empire
+@zb 有个和尚没有通行证，夜里偷偷出了关。十六年以后，皇帝到城外接他。
+@eb A monk had no pass and slipped over the border at night. When he came back sixteen years later the whole capital turned out.
+@key Tang Dynasty|629
+@who xuanzang|玄奘/Xuanzang|和尚/Monk;harsha|戒日王/Harsha|北印度的国王/King in northern India;taizong|唐太宗/Emperor Taizong|唐朝皇帝/Emperor of Tang
+@zh
+玄奘是洛阳附近读书人家的儿子，十三岁出家，把当时能找到的经都念了，发现翻译得互相打架，同一句话有好几个意思。他说，那得去印度看原来的。
+
+那是唐朝刚开始，跟突厥在打，边境关着，谁也不许出去。629 年他夹在逃荒的人里往西走，白天躲着，晚上走。凉州的长官叫他回去，瓜州接到了抓他的公文，当差的李昌信佛，当着他的面把公文撕了，说师父快走。
+
+找了一个向导，半夜拔出刀走过来，又走回去了，第二天说不去了。他一个人一匹瘦老马进了八百里沙漠，头一天就把水袋打翻了。往回走了十几里，想起来自己发过誓，不到印度不往东一步，又掉头往西。五天四夜没有水，倒在沙子上，夜里起风，马自己找到了水草。
+
+高昌国王太喜欢他，不放他走，他绝食三天，国王跟他拜了兄弟，给了二十四封信，每封带一匹绸子，三十匹马。翻天山，雪里冻死了三四成的人。撒马尔罕、巴米扬，他看见那两尊大佛，身上还贴着金，2001 年给人炸了。
+
+在恒河上给强盗抓住，看他长得端正，要杀了祭神，他坐下来念经，忽然刮起大风，强盗害怕，放了他。
+
+631 年他到了那烂陀，一座大学，一万个学生，每天开一百堂课。院长戒贤据说一百零六岁了，收他当学生，读了五年。他把印度走了一圈，回来，戒日王在曲女城开了一个大会，来了十八位国王，几千个和尚，他把论点挂在门口，说谁要能驳倒一个字，砍我的头。十八天没有人来。
+
+他要回家了，带着六百五十七部经，一百五十粒佛的舍利，几尊像，一头大象。过印度河的时候船翻了，丢了五十卷，大象也淹死了。到了于阗他写信给皇帝，说我当年偷着出去的，对不起。唐太宗说，你能回来，高兴得很。
+
+645 年正月进长安，街上的人挤得走不动。皇帝跟他谈了好几天，说你还俗来当官吧，他不肯，皇帝说，那你把路上看见的写下来。就是《大唐西域记》，一百多个国家，走多少里，种什么，国王叫什么，人老实不老实。
+
+剩下的十九年他都在翻译，每天半夜三点起来，用红笔点好当天要翻的，翻了一千三百多卷，死的时候六十出头。
+
+一千两百年以后，英国人在印度挖古迹，什么书也没有记，就拿着他的书，走多少里，挖下去，真的有。那烂陀也是这么找到的。
+
+中国的小孩都认得他，不过那是另外一本书，里头他有一只猴子。
+@en
+Xuanzang came from a family of scholars near Luoyang. He became a monk at thirteen, and read every scripture that he could find. The translations contradicted each other. He would have to go to India, he said, and look at the originals.
+
+The Tang dynasty was new, and at war with the Turks, and nobody was allowed over the border. In 629 he went west with people who were running from a famine. He hid by day and walked at night. One governor told him to go home. At the next town the order for his arrest had arrived. The official, Li Chang, was a Buddhist, and tore it up in front of him. He had better go quickly, he said.
+
+He hired a guide, who got up one night, came towards him with a knife, went back again, and said the next day that he wasn’t coming. So he went into the desert by himself with a thin old horse. On the first day he spilled the waterskin. He turned back, and after a few miles he remembered that he had sworn not to take one step east until he had seen India, and he turned round. For four nights and five days he had no water. He was lying in the sand when a wind got up in the night, and the horse found a pool.
+
+The King of Turfan liked him so much that he wouldn’t let him go. He stopped eating for three days. The King made him his brother, and gave him twenty-four letters, with a roll of silk for each, and thirty horses. In the Heavenly Mountains a third of the party froze to death. He saw Samarkand, and the two great Buddhas of Bamiyan, still covered with gold. They were blown up in 2001.
+
+On the Ganges he was caught by pirates. He was good-looking, and they were going to sacrifice him to their goddess. He sat down and meditated. A great wind arose, and they were frightened and let him go.
+
+In about 631 he came to Nalanda. It was a university with ten thousand people and a hundred lectures a day. The head of it was said to be a hundred and six, and took him as a pupil. He read there for five years, and then went all round India. King Harsha held an assembly for him with eighteen kings and thousands of monks. He hung his thesis on the gate. If anybody could refute a word of it, he wrote, they could cut off his head. Nobody came for eighteen days.
+
+He went home with 657 texts, relics, statues, and an elephant. In the Indus a boat went over and fifty manuscripts were lost, and later the elephant drowned. From Khotan he wrote to the Emperor. He had left without permission, he said, and he was sorry. The Emperor was delighted that he was coming.
+
+In 645 the streets of Chang’an were so full that nobody could move. Emperor Taizong talked to him for days, and wanted him to give up being a monk and be a minister. He wouldn’t. Then he should write down what he had seen, said the Emperor. That is the Record of the Western Regions, with more than a hundred countries, how far it was, what grew there, what the king was called, and whether the people were honest.
+
+He spent the other nineteen years translating. He got up at three in the morning and marked in red what was to be done that day. When he died, in his sixties, there were more than thirteen hundred scrolls.
+
+Twelve hundred years later the British were looking for the ruins of ancient India, about which hardly anything had been written down. They took his book, measured so many li, and dug, and there it was. That was how they identified Nalanda.
+
+Every Chinese child knows him. But that is from another book, in which he has a monkey.
+
+=== marcopolo1275
+@meta 1275.4|约1275年|c. 1275|e|马可·波罗到上都|Marco Polo at Xanadu|丝绸之路|The Silk Road|116.185,42.358|MO YU VE
+@zb 威尼斯商人的儿子在大汗那里待了十七年。回来他讲给狱友听，大家叫他“百万”。
+@eb A Venetian merchant’s son spent seventeen years with the Great Khan. Back home he told it to a man in prison, and people called him Million.
+@key Yuan Dynasty|1276
+@who marco|马可·波罗/Marco Polo|威尼斯人/Venetian;kublai|忽必烈/Kublai Khan|大汗、元朝皇帝/Great Khan and Emperor of Yuan;rustichello|鲁斯蒂谦/Rustichello of Pisa|写骑士小说的/Writer of romances
+@zh
+成吉思汗的孙子们把从高丽到匈牙利的地都占了，打的时候很可怕，打完了路倒通了，据说一个姑娘头上顶着金盘子，从东走到西也没有人碰她。一路上有驿站，几十里一个，几百匹马。
+
+威尼斯的波罗兄弟做珠宝生意，本来只想到伏尔加河，后面打仗回不去，就往前走，走到了忽必烈跟前。忽必烈头一回见拉丁人，问了好多，请他们带信给教宗，要一百个有学问的人来跟我的人辩一辩，再要一点耶稣墓前灯里的油。
+
+1271 年他们又出发，带了油，带了信，一百个学者没有，只有两个修士，走到亚美尼亚听说打仗，回去了。带了一个十七岁的孩子，尼科洛的儿子，叫马可。走了三年半，波斯，帕米尔，罗布沙漠，他写，晚上落在后头的人，会听见鬼叫他的名字。
+
+1275 年前后到了上都，忽必烈的夏天的都城，大理石的宫殿，还有一座竹子搭的，用两百根绸绳拉着，拆了可以搬走。英国诗人柯尔律治后来吸了鸦片，梦见的就是这个地方，醒来写诗，写到一半有人来敲门收账，剩下的忘了。
+
+大汗喜欢马可，因为别的使者回来只说公事，他还说一路看见的稀奇事。派他到处去。他看见有人烧一种黑石头，看见拿树皮做的纸当钱用，不收要杀头，看见杭州，一万两千座桥，全世界最好的城，女人漂亮，什么都有。他还说自己在扬州当过官，中国的书里没有找到他的名字。长城、筷子、喝茶，他一个字也没有提，所以有人说他没有去过；可是别的他说对得太多，纸钱的大小、盐税的数目，都对得上，多数人还是相信去过。
+
+住了十七年，大汗舍不得他们走，正好有位公主要嫁到波斯去，陆上打仗，就请他们坐船送。六百人上船，两年到了，剩下十八个，公主好好的，那位国王已经死了，嫁给了他儿子。
+
+1295 年回到威尼斯，走了二十四年，亲戚认不出来，故事里说他们把破衣服拆开，掉出来一地红宝石。
+
+过了三年他坐船跟热那亚人打仗，当了俘虏，牢里认识了一位比萨人，写骑士小说的，他讲，人家写，写成一本书，抄了一百多种，每种都不大一样。威尼斯人笑他什么都是几百万，叫他百万先生。1324 年他快死了，朋友劝他把书里编的收回去，他说，我看见的，我还没有讲出一半。
+
+哥伦布有一本，拉丁文的，边上写满了字，在讲香料跟珍珠的地方画了线。
+@en
+The grandsons of Genghis Khan had everything from Korea to Hungary. While they were taking it, it had been terrible. Afterwards the roads were open. It was said that a girl could walk from one end to the other with a gold plate on her head, and nobody would touch her. Every twenty-five miles or so there was a post house, with hundreds of horses.
+
+The brothers Polo of Venice dealt in jewels. They had only wanted to go as far as the Volga. A war shut the road behind them, and they went on until they were standing in front of Kublai Khan. He had never seen a Latin, and asked a great deal. They were to take a letter to the Pope. He would like a hundred learned men, to argue with his own, and some oil from the lamp at the tomb of Jesus.
+
+In 1271 they left again. They had the oil. Instead of a hundred scholars they had two friars, who heard of a war in Armenia and went home. They also had a boy of seventeen, Niccolò’s son Marco. It took three and a half years, through Persia and the Pamirs and the desert of Lop. If one falls behind there at night, he wrote, one hears spirits call one’s name.
+
+In about 1275 they were at Shangdu, where Kublai spent the summer. There was a marble palace, and another one of bamboo, held up by two hundred silk cords, which could be taken down and moved. The English poet Coleridge dreamed about the place after taking opium, and called it Xanadu. When he woke he was writing it down, and somebody came to the door on business, and he forgot the rest.
+
+The Khan liked Marco. Other envoys came back and reported on their business, and he told him all the odd things that he had seen. He was sent everywhere. He saw people who burned black stones. He saw money made from the bark of trees, and whoever refused it was put to death. He saw Hangzhou, with twelve thousand bridges, the finest city in the world. He also said that he had governed Yangzhou. No Chinese book mentions him. He doesn’t mention the Great Wall, or chopsticks, or tea, and so some people think that he was never there. But he has too many other things right, such as the size of the notes and the figures of the salt tax, and most people believe him.
+
+They stayed for seventeen years. The Khan didn’t want to part with them. Then a princess had to be married in Persia, and there was fighting on the land road, so they were asked to take her by ship. Six hundred people went on board. It took two years, and eighteen arrived. The Princess was well. The king whom she was to marry had died, and she married his son.
+
+In 1295 they were back in Venice, after twenty-four years, and their relations didn’t know them. It is told that they cut open the seams of their old coats, and rubies rolled over the floor.
+
+Three years later he was in a sea battle against the Genoese and was taken prisoner. In prison he met a man from Pisa who wrote romances about knights. One of them talked, and the other wrote. There are about a hundred and fifty manuscripts, and no two are quite alike. In Venice they said that with him everything was millions, and called him Il Milione. In 1324 he was dying, and his friends begged him to take back what he had made up. He hadn’t told the half of what he saw, he said.
+
+Columbus had a copy in Latin. The margins are full of notes.
+
+=== zhenghe1405
+@meta 1405.53|1405年7月|July 1405|e|郑和下西洋|The voyages of Zheng He|大航海|The Age of Discovery|121.1,31.45|MI,Vijayanagara Empire
+@zb 六十几条大船，两万七千多人，一直开到非洲。然后不去了，船图也找不到了。
+@eb More than sixty great ships and twenty-seven thousand men sailed as far as Africa. Then they stopped going, and the logbooks disappeared.
+@key Ming Dynasty|1405
+@who zhenghe|郑和/Zheng He|太监、船队正使/Eunuch, admiral of the fleet;yongle|永乐皇帝/The Yongle Emperor|明朝皇帝/Emperor of Ming;mahuan|马欢/Ma Huan|翻译/Interpreter
+@zh
+郑和本来姓马，云南的回民，父亲跟爷爷都去过麦加。明朝军队打到云南，他十来岁，给抓去做了太监，分给皇帝的第四个儿子燕王。他长大了个子很高，声音响，会打仗。燕王从侄子手里抢了皇位，就是永乐皇帝，侄子的宫里着了火，人有没有死，谁也说不准。有人说派船队出去，一半是为了找他。
+
+永乐还想叫全世界都知道现在是他当皇帝。1405 年 7 月，六十二条大船，加上小的两百多条，两万七千八百人，从刘家港开出去。书上写最大的宝船长四十四丈，合一百二十多米，现在造船的人看了都摇头，觉得木头船造不了那么大，打个对折也还是当时世上最大的。哥伦布八十几年以后去美洲，三条船，八十八个人。
+
+船上有大夫一百八十位，有算天气的，有种豆芽的，所以不得坏血病。带着丝绸、瓷器、铁锅，跟人换胡椒、宝石、香料。他先到占城、爪哇、苏门答腊，把一个海盗头子抓了回来，再到印度的古里，就是卡利卡特。
+
+以后又去了六回，最远到霍尔木兹、亚丁、麦加跟东非的马林迪。通常不打仗，锡兰的国王想抢他，他带两千人绕到城里把国王抓了，送到南京，皇帝又放了回去。在锡兰他立了一块碑，三种文字，中文敬佛祖，泰米尔文敬毗湿奴，波斯文敬真主，每一位送的礼一样多。
+
+1414 年从非洲带来一头长颈鹿，索马里话叫 girin，听着像麒麟，麒麟是只有好皇帝在位才出来的，大臣们都写诗道喜。
+
+永乐死了，他孙子又派了一回，1433 年郑和大概死在回来的路上，六十出头。然后就停了。读书人当的大臣说，花几十万几百万，换回来些没有用的宝贝，蒙古人还在北边呢。过了四十几年有位太监想再去，找当年的航海图，兵部的刘大夏把图藏起来了，也有说烧了的，说，那种事好在哪里，就是图还在，也该毁掉。两根桅杆以上的船，一段时间里造了都犯法。
+
+1498 年葡萄牙人达·伽马到了同一个古里，四条船。那里的老人说，八十年前来过一些人，白白的，留着长头发，坐着很大的船，每两年来一回，后来就不来了。
+@en
+Zheng He’s family were Muslims from Yunnan, and both his father and his grandfather had been to Mecca. When the Ming army came to Yunnan he was about ten. They made a eunuch of him, and he was given to the Emperor’s fourth son. He grew up very tall, with a loud voice, and was a good soldier. The fourth son took the throne from his nephew and became the Yongle Emperor. The nephew’s palace had burned down, and nobody was sure that he was dead. Some say that the fleets were sent out partly to look for him.
+
+Yongle also wanted the whole world to know who was Emperor now. In July 1405 sixty-two great ships and many smaller ones left with 27,800 men. According to the books the biggest treasure ships were over four hundred feet long. People who build ships shake their heads at that, and don’t think that one can do it in wood. If one halves it they were still the biggest in the world. When Columbus went to America eighty-seven years later he had three ships and about ninety men.
+
+They had a hundred and eighty doctors and people to foretell the weather. It’s said that they grew bean sprouts on board, and nobody got scurvy. They took silk, porcelain and iron pots, and brought back pepper, precious stones and spices. The first voyage went to Champa, Java and Sumatra, where he caught a pirate chief, and on to Calicut in India.
+
+There were six more. They got to Hormuz, Aden, Mecca, and Malindi in East Africa. As a rule they didn’t fight. The King in Ceylon tried to rob him. Zheng He went round with two thousand men, captured the King in his own capital, and took him to Nanjing, and the Emperor sent him home. In Ceylon he put up a stone in three languages. In Chinese it honours the Buddha, in Tamil Vishnu, and in Persian Allah, and each of them was given the same amount.
+
+In 1414 the Emperor was sent a giraffe from Africa. In Somali it is called girin, and that sounded like qilin, an animal that only appears when there is a good emperor. The officials wrote poems to congratulate him.
+
+After Yongle’s death his grandson sent one more fleet. Zheng He probably died on the way back in 1433, in his early sixties. Then it stopped. It cost a fortune, said the scholars at court, and brought back curiosities, and the Mongols were still there in the north. Some forty years later a eunuch wanted to go again, and asked for the old charts. An official at the Ministry of War had hidden them, and some say that he burned them. What was the good of it, he said. Even if they still existed they ought to be destroyed. For a time it was a crime to build a ship with more than two masts.
+
+In 1498 Vasco da Gama came to the same Calicut with his few small ships. Old people there told the Portuguese about some men with fair skins and long hair who had come about eighty years before, in very large ships. They used to come every two years, and then they stopped.
+
+=== ricci1601
+@meta 1601.07|1601年1月|January 1601|e|利玛窦进北京|Matteo Ricci in Peking|东西方相遇|East meets West|116.391,39.9163|MI PO
+@zb 意大利教士送给皇帝两座钟。皇帝没有见他，可是钟得有人上发条。
+@eb An Italian priest gave the Emperor two clocks. The Emperor never met him. But somebody had to wind the clocks.
+@key Ming Dynasty|1601
+@who ricci|利玛窦/Matteo Ricci|耶稣会士/Jesuit;xuguangqi|徐光启/Xu Guangqi|学者、大臣/Scholar and minister;wanli|万历皇帝/The Wanli Emperor|明朝皇帝/Emperor of Ming
+@zh
+利玛窦是意大利人，父亲开药铺，想叫他学法律，他跑去当了耶稣会士。1582 年到澳门，那是葡萄牙人向明朝租来晒货的一小块地。那时候进中国传教有句话，说比带月亮回来还难。
+
+他先学中国话。头几年剃了光头穿和尚衣服，以为这样大家就尊敬他，后来发现读书人看不上和尚，就留起胡子，穿绸袍，戴高帽子，说自己是西方来的读书人，叫利玛窦。他记性好，几百个字看一遍，顺着背一遍，倒着再背一遍，考科举的人全来请他教。他也背四书，拿孔子的话讲上帝。
+
+他带来一张世界地图。中国人看了不高兴，天下怎么只有这么一点，还在边上？他就重画了一张，把中国放到中间来。皇帝后来叫人刻了十二张大的挂在屏风上。
+
+等了十八年，走了一半又给太监扣住，1601 年 1 月才进了北京。礼物单子里有圣母像，有西洋琴，有两座会自己响的钟，一座大一座小。万历皇帝有二十来年没有上朝了，有人说是懒，有人说是跟大臣赌气。他看见画像吓一跳，说这是活菩萨。钟停了，他急着叫人把那两位洋人找来，派四个太监学了三天，皇帝说得让他们待在北京，万一又停了呢。
+
+他就这样住了下来，每个月领一份钱。在宫门口对着一把空椅子磕过头。皇帝一次也没有见过他，想知道长什么样，叫画师去画了一张，看了说，是回回。
+
+有位上海人徐光启，考进士考了好些年，跟他一起翻译欧几里得的《几何原本》，每天下午利玛窦口讲，他笔写，改了三遍。点、线、面、直角、平行，今天中国小学生用的这些词，都是那时候定的。六卷翻完，徐光启想把剩下的都翻完，利玛窦说先看看有没有用，后面九卷是两百五十年以后才有人翻的。
+
+1610 年他累死了，五十七岁，客人太多，天天吃饭。皇帝赐了一块地埋他，外国人里他是头一个。大臣们问凭什么，有人说，单凭翻译了几何这一本，就该。
+
+信教的到他死的时候两千来人。后来教宗跟皇帝为了中国人能不能拜祖宗吵了一百年，康熙说，那以后就别来传了。
+
+上海有个地方叫徐家汇，徐光启的坟在那里，现在是个很大的地铁站。
+@en
+Ricci was an Italian, and his father kept a pharmacy. He was to have studied law, and ran off and became a Jesuit. In 1582 he got to Macao, a small piece of land that the Portuguese had been allowed to dry their goods on. It was easier to get to the moon, people said, than to preach in China.
+
+First he learned Chinese. For some years he shaved his head and dressed as a Buddhist monk, because he thought that this was respected. Then he noticed that the scholars looked down on monks. He grew his beard, put on silk and a tall hat, and was a man of letters from the West. He had a wonderful memory. He could read several hundred characters once, and say them forwards and then backwards. Everybody who had an examination coming wanted to know how. He also knew Confucius by heart, and used him to talk about God.
+
+He had brought a map of the world. The Chinese weren’t pleased. Were they really as small as that, and at the edge? He drew another one, with China in the middle. The Emperor had a dozen big copies made for his screens.
+
+He waited for eighteen years. Once on the way a eunuch held him up for months. In January 1601 he was in Peking. The presents included a picture of the Virgin, a spinet, and two clocks that struck by themselves, a big one and a small one. The Wanli Emperor hadn’t held an audience for years. Some say that he was lazy, and some that he was sulking with his ministers. The picture startled him. It was a living Buddha, he said. Then the clock stopped, and he sent for the foreigners in a hurry. Four eunuchs learned about it for three days. The priests had better stay in Peking, thought the Emperor. It might stop again.
+
+And so he stayed, and was given an allowance. He bowed at the palace to an empty throne. The Emperor never saw him, and wondered what he looked like. He had a painter do a portrait, and said that it must be a Muslim.
+
+A man from Shanghai called Xu Guangqi, who had needed many years to pass the highest examination, translated Euclid with him. In the afternoons Ricci talked, and Xu wrote, and they went over it three times. The Chinese words for point, line, right angle and parallel are theirs, and children use them today. They did six books. Xu wanted to go on. They should first see if it was of any use, said Ricci. The other nine were translated two hundred and fifty years later.
+
+In 1610 he died of overwork, at fifty-seven. There were too many visitors, and too many dinners. The Emperor gave a piece of ground for his grave, which no foreigner had had before. Why him, asked some of the court. For translating Euclid alone, was the answer, he deserved it.
+
+There were about two thousand five hundred Christians when he died. Later the popes and the emperors quarrelled for a hundred years about whether the Chinese could honour their ancestors. In that case, said the Kangxi Emperor, they needn’t come and preach.
+
+There is a part of Shanghai called Xujiahui, after Xu Guangqi, who is buried there. It is a very large underground station.
+
+=== nerchinsk1689
+@meta 1689.68|1689年9月7日|7 September 1689|e|尼布楚条约|The Treaty of Nerchinsk|东西方相遇|East meets West|116.58,51.98|QN RU
+@zb 中国跟俄国头一回谈边界，用的是拉丁文。翻译是两位耶稣会士，一位还顺便写日记。
+@eb China and Russia settled their border for the first time. They did it in Latin, and the interpreters were two Jesuits.
+@key Qing Dynasty|1689
+@who kangxi|康熙皇帝/The Kangxi Emperor|清朝皇帝/Emperor of Qing;songgotu|索额图/Songgotu|清朝使臣/Qing envoy;golovin|戈洛文/Fyodor Golovin|俄国使臣/Russian envoy;gerbillon|张诚/Jean-François Gerbillon|法国耶稣会士，翻译/French Jesuit, interpreter
+@zh
+俄国人从乌拉尔山往东走，六十年走到了太平洋，为的是貂皮。领头的是哥萨克，几十个人，几条船，一条河接一条河，在河边钉个木头寨子，叫当地人交皮子。1643 年有一队走到黑龙江，粮食没有了，吃了些不该吃的，这一带的人管他们叫罗刹，就是吃人的鬼。
+
+那时候满洲人正忙着进关，坐了北京的龙椅，回头一看，老家后院里住着人。在雅克萨，俄国人修了一座寨子，种了一千亩麦子，自己选了头。康熙写信给沙皇，前后好多封，沙皇没有回，因为莫斯科没有人看得懂满文跟中文，信收在箱子里，三十年以后才翻出来。
+
+康熙那时候二十几岁，三藩平了，台湾也拿了，1685 年派三千人带着红衣大炮去雅克萨，把寨子打下来，放了里头的人走，麦子没有割。俄国人回来割了麦子，又修了一座，土墙更厚。第二年又围，围了好几个月，八百人剩六十几个，这时候沙皇的信使到了，说咱们谈吧。
+
+1689 年夏天，在尼布楚。索额图带了一万来人，坐船骑马来，说是使团。俄国的戈洛文带两千人，很不高兴，说好人数一样的。两边在草地上各搭一顶大帐篷，挨着，椅子一样高，兵站得一样远，剑可以带，枪不许，互相搜了身。
+
+用什么话呢？本来想用蒙古话，后来索额图带来的两位耶稣会士，法国的张诚跟葡萄牙的徐日升，说拉丁话，俄国那边有个波兰人也会拉丁文。两位神父来回跑，一会儿说谈不下去了，一会儿又谈了，张诚晚上写日记，两边都觉得他们是自己人。
+
+9 月 7 日签了，满文、俄文、拉丁文，拉丁文算准的。以外兴安岭跟额尔古纳河为界，雅克萨拆掉，黑龙江两边归清朝；往西那些没有人谈得清楚的先放着；两边做买卖，拿着护照就可以过。没有中文本，那时候朝廷觉得这是满洲人自己的事。
+
+中国头一回跟一个欧洲国家当两个一样大的国家来签约，下一回要隔一百七十年，那一回就不一样大了，这里头的北边半边，1858 年跟 1860 年给了俄国。
+
+以后每隔几年就有俄国商队走到北京，带皮子来，带茶叶回去。骆驼走十六个月，路上篝火熏着，俄国人觉得茶就该有烟味，现在还有一种茶叫俄国商队茶。北京城里还住下来几十个雅克萨抓来的俄国兵，编进了旗，娶了媳妇，修了座小教堂，几代以后只剩下眼睛有点颜色。
+@en
+The Russians had set out from the Urals, and in sixty years they were at the Pacific. It was for sable. The first were Cossacks, a few dozen men with a few boats, who went from one river to the next, put up a wooden fort, and made people pay in furs. In 1643 one party got to the Amur, ran out of food, and ate what one shouldn’t. The people there called them man-eating demons.
+
+The Manchus were busy just then with moving to Peking. When they were on the throne they looked round, and there was somebody living in their back garden. At Albazin on the Amur the Russians had a fort and a thousand acres of grain. The Kangxi Emperor wrote to the Tsar several times and had no answer. Nobody in Moscow could read Manchu or Chinese. The letters were put in a chest and were translated thirty years later.
+
+In 1685 he sent three thousand men and some heavy guns to Albazin. They took the fort, let the people go, and left the grain standing. The Russians came back and harvested it, and built a new fort with thicker walls. The next year it was besieged again for months, and of eight hundred men sixty or so were left. Then a messenger came from the Tsar to say that they would talk.
+
+They met at Nerchinsk in the summer of 1689. Songgotu came with some ten thousand men, by boat and on horseback, and called it an embassy. Golovin, the Russian, had two thousand and was very put out, because they had agreed on equal numbers. Two big tents were pitched in a meadow side by side. The chairs were the same height and the guards stood the same distance off. Swords were allowed and guns weren’t, and they searched each other.
+
+What were they to speak? They had thought of Mongolian. But Songgotu had brought two Jesuits, Gerbillon, a Frenchman, and Pereira, a Portuguese. They spoke Latin, and there was a Pole on the other side who did too. The fathers ran to and fro. It was broken off, and then it was on again. Gerbillon wrote his diary at night, and each side thought that he was really theirs.
+
+It was signed on 7 September in Manchu, Russian and Latin, and the Latin counted. The border was the mountains to the north and the river Argun. Albazin was pulled down, and the Amur was the Emperor’s. Some parts that nobody could make out were left for another time. Merchants with a passport could cross. There was no Chinese text. The court regarded it as Manchu business.
+
+It was the first time that China signed a treaty with a European country as one equal with another. The next one like it, a hundred and seventy years later, wasn’t between equals, and in 1858 and 1860 Russia got the northern half of what had been settled here.
+
+After that every few years a Russian caravan came to Peking with furs and went home with tea. The camels took a year and more, past a great many campfires, and the Russians came to think that tea should taste of smoke. One can still buy Russian Caravan. Some dozens of the men captured at Albazin had stayed in Peking. They were enrolled in the Emperor’s guard, married, and had a little church. After a few generations there was only something about the eyes.
+
+=== macartney1793
+@meta 1793.7|1793年9月14日|14 September 1793|e|马戛尔尼见乾隆|Macartney meets the Emperor|东西方相遇|East meets West|117.94,40.99|QN EN
+@zb 英国人带来六百箱礼物，想做买卖。先为了膝盖弯几下，吵了一个多月。
+@eb The British brought six hundred cases of presents and wanted to trade. First they argued for more than a month about how to bend the knee.
+@key Qing Dynasty|1793
+@who qianlong|乾隆皇帝/The Qianlong Emperor|清朝皇帝，八十二岁/Emperor of Qing, aged 82;macartney|马戛尔尼/Lord Macartney|英国使臣/British envoy;stauntonj|小斯当东/George Thomas Staunton|十二岁的侍童/Page, aged 12;heshen|和珅/Heshen|大臣/Minister
+@zh
+英国人迷上了喝茶，一年喝掉两千万磅，全从广州买，只许在广州买，只许跟十几家指定的商人买，外国人不许进城，不许带太太，不许学中国话。茶叶钱付的是银子，因为英国有的东西，中国人不大要。
+
+国王乔治三世派了马戛尔尼勋爵，当过驻俄国的公使、马德拉斯的总督，坐六十四门炮的军舰，带着天文学家、画家、五个德国乐师，说是给乾隆皇帝祝寿。礼物六百箱，天象仪，望远镜，韦奇伍德的瓷器，大炮，一辆马车，还有一个热气球本来想放给皇帝看的，没有放成。一路往北，中国人在他们船上插了旗子，写着，英吉利国贡使，马戛尔尼装作没看见。
+
+见皇帝要三跪九叩，跪三回，每回头碰地三下。马戛尔尼说，我见自己的国王单腿跪，亲手，要我磕头，请一位跟我一样大的官，先对着我国王的像磕。谈了一个多月，太监拿自己给他做示范，大臣说他的裤子膝盖上绑了带子，想是跪不下去。最后说单腿跪，手免了亲。
+
+1793 年 9 月 14 日天没亮，在热河的大帐篷里，八十二岁的皇帝坐着轿子出来。马戛尔尼写，他看上去六十来岁，很精神，很客气。他单腿跪下，双手举着一个镶钻石的金盒子，里头是国王的信。中国人的记录写的是他到了皇帝面前，不由得双膝跪倒。
+
+使团里谁会说中国话？皇帝问。副使的儿子小斯当东，十二岁，船上跟两位中国神父学的，走上去说了几句，皇帝很高兴，把腰上的黄绸荷包解下来给他。这孩子四十七年以后坐在英国议会里，投票赞成打鸦片战争。
+
+要的东西一样没有给，在北京住一位公使，开放宁波跟天津，给个小岛放货。信里回答说，天朝物产丰盈，无所不有，原不藉外夷货物以通有无。这封信在他们见面以前就写好了。
+
+他们给客客气气地送走了。马戛尔尼路上看得很仔细，日记里写，中华帝国是一条破旧的头等大军舰，靠运气跟几位能干的军官，漂了一百五十年，只是靠个头吓唬邻居，要是换个不行的人上去指挥，它不会马上沉，会漂一阵子，然后在岸上撞碎。
+
+那些礼物堆在圆明园里。六十七年以后英国兵跟法国兵打进来，看见那两门英国大炮还在，炮弹也在，没有动过，就又运回英国去了。
+@en
+The British had taken to tea, and got through twenty million pounds of it a year. All of it came from Canton. One could only buy it there, and only from about a dozen merchants. Foreigners weren’t allowed in the city, couldn’t bring their wives, and weren’t to learn Chinese. They paid in silver, because there wasn’t much that the Chinese wanted from Britain.
+
+George III sent Lord Macartney, who had been envoy in Russia and Governor of Madras. He sailed in a ship of sixty-four guns with an astronomer, painters and five German musicians. It was for the Emperor’s birthday, they said. There were six hundred cases of presents, with a planetarium, telescopes, Wedgwood china, cannon, and a coach. They had also thought of a balloon. On the way north the Chinese put flags on their boats. Envoy bringing tribute from the country of England, it said on them. Macartney pretended not to have noticed.
+
+Anybody who came before the Emperor knelt three times, and each time touched the ground with his forehead three times. To his own King, said Macartney, he went down on one knee and kissed his hand. If he was to do the other thing, then let a mandarin of his own rank do it first to a portrait of King George. They discussed it for more than a month. One of the officials thought that the garters must prevent him from bending. In the end it was one knee, without the kiss.
+
+Before dawn on 14 September 1793, in a great tent at Jehol, the Emperor was carried in. He was eighty-two and looked sixty, wrote Macartney, a very fine old gentleman, and affable. He went down on one knee and held up a gold box with diamonds on it and the King’s letter inside. In the Chinese version he fell on both knees as soon as he saw the Emperor.
+
+Did any of them speak Chinese, asked the Emperor. The deputy’s son, George Staunton, was twelve and had learned some on the ship from two Chinese priests. He went up and said a few sentences. The Emperor was charmed, and gave him the yellow silk purse from his own belt. Forty-seven years later the boy sat in Parliament, and spoke for the Opium War.
+
+They got nothing that they had asked for, no ambassador in Peking, no trade at Ningbo or Tientsin, and no small island for their goods. Our Celestial Empire possesses all things in prolific abundance, wrote the Emperor to the King. There was therefore no need to import the manufactures of outside barbarians. The letter had been drafted before they met.
+
+They were sent off very politely. Macartney looked about him on the way. The Empire of China, he wrote in his journal, was an old, crazy, first-rate man-of-war, which had kept afloat for a hundred and fifty years by luck and a few able officers, and had overawed her neighbours merely by her bulk. With an insufficient man in command she might not sink outright. She might drift for some time as a wreck, and then be dashed to pieces on the shore.
+
+The presents were stored in the Summer Palace. Sixty-seven years later British and French soldiers broke in. The two English guns were still there with their ammunition. Nobody had touched them, and they were shipped back to England.
+
+=== opium1841
+@meta 1841.4|1840年6月–1842年8月29日|June 1840 – 29 August 1842|b|鸦片战争|The Opium War|东西方相遇|East meets West|117.5,30.5|QN EN
+@zb 英国人用鸦片换茶叶。钦差大臣把两万多箱鸦片化在石灰池里，舰队就来了。
+@eb The British paid for their tea with opium. A commissioner dissolved twenty thousand chests of it in pits of lime, and the fleet came.
+@key Qing Dynasty|1841
+@st 广州与虎门/Canton|1841年1–5月/Jan–May 1841|1841.4|1841年5月/May 1841
+@st 沿海北上/Up the coast|1841年8月–1842年6月/Aug 1841 – June 1842|1842.4|1842年6月/June 1842
+@st 进长江，订约/Up the Yangtze to Nanking|1842年7–8月/July–Aug 1842|1842.65|1842年8月29日/29 August 1842
+@col B=#a8322d Q=#c9952a
+w|B|8|0|114.8,20.9 114.2,21.8 113.7,22.8|英国舰队/The British fleet|s d=10,16 k=f:uk
+x|0|113.62,22.8|虎门炮台/The Bogue forts
+b|Q|0|q1|113.3,23.4|44,11|0|琦善、奕山/Qishan and Yishan|e d=-20,-14 k=f:qing
+w|B|8|1|114.6,21.6 117.0,22.6 118.3,24.2|厦门/Amoy|s d=14,14 k=f:uk
+w|B|8|1|118.6,24.3 120.8,26.8 122.3,29.6|定海、镇海、宁波/Chusan, Chinhai, Ningpo|s d=14,8 k=f:uk
+b|Q|1|q2|120.7,29.7|44,11|0|奕经，反攻失败/Yijing’s counter-attack fails|e d=-20,10 k=f:qing
+x|1|121.7,29.95|
+w|B|8|2|122.4,31.3 121.0,31.9 119.6,32.25 118.9,32.15|七十多条船开进长江/Over seventy ships enter the Yangtze|s d=10,14 k=f:uk
+x|2|119.45,32.2|镇江/Chinkiang
+p|广州/Canton|*|113.26,23.13|e d=-8,8
+p|香港/Hong Kong|*|114.17,22.28|s d=8,8
+p|南京/Nanking|*|118.78,32.05|e d=-10,0
+p|北京/Peking|*|116.4,39.9|e d=-8,-4
+g|东海/East China Sea|16|*|123.6,28.4|dk
+g|南海/South China Sea|16|*|117.6,20.6|dk
+c|gough|B|uk|*|124.0,24.8|郭富/Hugh Gough|英国陆军统帅/British army commander
+c|linzexu|Q|qing|*|110.6,26.0|林则徐/Lin Zexu|钦差大臣/Imperial commissioner
+@tags 战争/War,东西方相遇/East and West
+@res 英国胜，订《南京条约》/British victory. Treaty of Nanking
+@A uk 英国/Britain;gough|郭富/Hugh Gough|陆军/Army;pottinger|璞鼎查/Henry Pottinger|全权代表/Plenipotentiary
+@B qing 清朝/Qing China;linzexu|林则徐/Lin Zexu|钦差大臣/Commissioner;guantp|关天培/Guan Tianpei|水师提督，阵亡/Admiral, killed
+@u 0|约 19,000/c. 19,000|战斗阵亡约 70，病死更多/c. 70 killed in action, many more by disease|军队/Army|分散各省，总数约 200,000/c. 200,000 over all the provinces|伤亡约 18,000–20,000/18,000–20,000 casualties|0
+@unote 清军伤亡为估计数。/The Qing casualties are estimates.
+@zh
+茶叶钱得有个办法付。东印度公司在孟加拉有地，种罂粟，做成鸦片球，在加尔各答拍卖，私商运到广州外海，快蟹船来接，付银子，银子再买茶。1800 年一年四千箱，1838 年四万箱。中国的银子往外流，县官抽，兵也抽，轿夫也抽。皇帝早就不许了，不许了一百年。
+
+道光皇帝派林则徐去广州，福建人，做官不收钱。1839 年他把外国人的商馆围起来，停了水跟厨子，叫他们交货，交了两万多箱，在虎门海边挖了三个池子，放水，放盐，放石灰，煮了二十三天，流进海里，他还先写了一篇文章祭海神，请鱼虾先搬家。又给维多利亚女王写信，说听说贵国也不许抽，那怎么好意思卖给别人呢？信没有送到她手里，后来登在《泰晤士报》上。
+
+伦敦的议会吵了三天，年轻的格莱斯顿说，没有听说过比这更不体面的仗，投票，赞成的多九票。
+
+1841 年 2 月打虎门。清军的大炮是两百年前的样子，嵌在石头里，转不动。英国有一条铁皮的轮船叫“复仇女神”号，用蒸汽，不用等风，水浅也能进。水师提督关天培六十一岁，先把自己掉的几颗牙跟旧衣服装在箱子里寄回家，然后死在炮台上。
+--
+广州城外付了六百万两赎城钱，三元里的农民拿着锄头跟英国兵在雨里打了一场，火药湿了。林则徐已经给撤了，发到伊犁去修水渠。
+
+英国换了位能干的璞鼎查，不要银子要条约，沿着海岸一座城一座城往北打，厦门，定海，镇海，宁波。定海守了六天，三位总兵一天里死了。皇帝派侄子奕经来反攻，他先叫幕僚们写捷报，比谁写得好，挑了虎年虎月虎日虎时，请属虎的将军带头，下大雨，走进宁波的城门洞里，大炮等在里头。
+--
+1842 年夏天他们不沿海走了，开进长江，掐住镇江，那里运河过江，北京吃的米都从那里走。镇江一千多旗人打到最后，先杀了家里的女人孩子，自己再死。恩格斯写文章说，要是处处都这样抵抗，他们到不了南京。
+
+8 月 29 日，在南京江上的军舰“康华丽”号里签了字。割香港岛，开五个口岸，赔两千一百万银元。鸦片两个字，条约里一个也没有提。
+
+英国外交大臣嫌璞鼎查要的香港只是一块光秃秃的石头，上头差不多没有一间房子。
+
+读书人魏源拿着林则徐给他的材料编了一本《海国图志》，说要学他们的长处来对付他们。中国没有多少人看，日本人翻印了二十几回。
+@en
+The tea had to be paid for somehow. The East India Company had land in Bengal, and grew poppies there. The opium was auctioned in Calcutta, private merchants took it to the coast off Canton, and fast rowing boats came out for it with silver. The silver bought the tea. In 1800 it was four thousand chests a year, and in 1838 it was forty thousand. Silver was pouring out of China. Magistrates smoked, and soldiers, and sedan bearers. The emperors had forbidden it for a hundred years.
+
+The Daoguang Emperor sent Lin Zexu to Canton, who was known for not taking bribes. In 1839 he surrounded the foreigners’ warehouses and stopped their cooks and their water until they handed it over. There were more than twenty thousand chests. He had three pits dug by the sea, and they put in water, salt and lime, and stirred it for twenty-three days. First he had written a prayer to the god of the sea, and asked him to tell the fish to move away for a while. He wrote to Queen Victoria too. He understood that opium was strictly forbidden in her own country, he said. She never got the letter, but The Times printed it.
+
+Parliament debated for three days. A war more unjust in its origin he did not know, said young Mr Gladstone, nor one more calculated to cover the country with disgrace. It was carried by nine votes.
+
+In February 1841 they attacked the forts below Canton. The Chinese guns were of a pattern two hundred years old, and were set in the masonry, and couldn’t be turned. The British had an iron steamer, the Nemesis, which didn’t need any wind and could go where it was shallow. Admiral Guan Tianpei was sixty-one. He had packed up some of his old clothes and a few teeth that he had lost, and sent them home. He was killed in his fort.
+--
+Canton paid six million dollars not to be stormed. Outside the city, at Sanyuanli, farmers with hoes fought the British in the rain, when the muskets were wet. Lin had been dismissed by then, and was sent to Central Asia, where he dug canals.
+
+Pottinger took over for the British. He didn’t want a ransom, but a treaty. They took one town after another up the coast, Amoy, Chusan, Chinhai and Ningpo. Chusan held out for six days, and three generals died on the last one. The Emperor sent his nephew to drive them out. He first had his staff compose the announcement of the victory, and gave a prize for the best. The attack was fixed for a tiger hour on a tiger day in a tiger month in the year of the tiger, and a general who was born in a tiger year led it. It was pouring. They got in through the gate of Ningpo, and the guns were waiting in the street.
+--
+In the summer of 1842 they left the coast and went up the Yangtze. At Chinkiang the Grand Canal crosses the river, and all the rice for Peking went that way. Fifteen hundred Manchus held the town to the end. They killed their wives and children first, and then themselves. If the invaders had met with the same resistance everywhere, wrote Friedrich Engels, they would never have reached Nanking.
+
+On 29 August it was signed on board the Cornwallis, off Nanking. China gave up Hong Kong island, opened five ports, and paid twenty-one million dollars. Opium wasn’t mentioned.
+
+Hong Kong was a barren island with hardly a house upon it, Lord Palmerston had complained.
+
+A scholar called Wei Yuan took Lin’s papers and made a book about the countries overseas. One should learn from the barbarians in order to control them, he said. Not many people in China read it. In Japan they reprinted it more than twenty times.
+
+=== boxer1900
+@meta 1900.62|1900年6月20日–8月14日|20 June – 14 August 1900|b|八国联军进北京|The siege of the legations|帝国主义时代|The age of empire|116.4,39.9|QN EN JP RU US FR DE AT IT
+@zb 太后向十一个国家一起宣了战。使馆街守了五十五天。
+@eb The Empress Dowager declared war on eleven countries at once. The legation quarter held out for fifty-five days.
+@key Qing Dynasty|1900
+@st 西摩尔折返/Seymour turns back|6月10–26日/10–26 June|1900.48|1900年6月20日/20 June 1900
+@st 攻取天津/Tientsin|6月17日–7月14日/17 June – 14 July|1900.53|1900年7月14日/14 July 1900
+@st 联军进京/To Peking|8月4–14日/4–14 Aug|1900.62|1900年8月14日/14 August 1900
+@col A=#a8322d Q=#c9952a
+w|A|7|0|117.2,39.13 116.95,39.4 116.72,39.52|西摩尔，两千人坐火车/Seymour, 2,000 men by train|s d=14,8 k=f:uk
+b|Q|0|q1|116.65,39.6|34,11|-40|义和团与董福祥的甘军/Boxers and Dong Fuxiang’s troops|e d=-18,-8 k=f:qing
+b|A|*|a0|116.405,39.902|16,16|0|使馆区/The legations|s d=16,-16
+w|A|8|1|117.95,38.85 117.7,38.98 117.35,39.08|联军自大沽登陆/The Allies land at Taku|s d=10,10 k=f:jp
+b|Q|1|q2|117.15,39.18|40,12|0|聂士成守天津/Nie Shicheng holds Tientsin|e d=-18,-10 k=f:qing
+x|1|117.2,39.12|
+w|A|8|2|117.2,39.2 116.95,39.55 116.65,39.88 116.46,39.92|日、俄、英、美、法，两万人/Japanese, Russians, British, Americans, French, 20,000 men|s d=16,6 k=f:uk
+w|Q|6|2|116.36,39.95 116.15,40.1 115.85,40.3|太后与皇帝西逃/The court flees west|e d=-8,-10 dash k=f:qing
+x|2|116.43,39.91|
+p|北京/Peking|*|116.39,39.91|e d=-10,-12
+p|天津/Tientsin|*|117.19,39.12|s d=12,-8
+p|大沽/Taku|*|117.7,38.98|s d=10,-8
+g|渤海/Bohai Sea|15|*|118.1,38.75|dk
+c|seymour|A|uk|0|117.75,39.5|西摩尔/Edward Seymour|英国海军中将/British vice-admiral
+c|gaselee|A|uk|12|117.75,39.55|盖斯利/Alfred Gaselee|英国将军/British general
+c|cixi|Q|qing|*|115.8,39.75|慈禧太后/Empress Dowager Cixi|清朝掌权者/Ruler of Qing
+@tags 战役/Battle,围城/Siege
+@res 八国联军胜/Allied victory
+@A uk 八国联军/Eight-Nation Alliance;gaselee|盖斯利/Alfred Gaselee|英国将军/British general;fukushima|福岛安正/Fukushima Yasumasa|日本将军/Japanese general;linevich|利涅维奇/Nikolai Linevich|俄国将军/Russian general
+@B qing 清朝与义和团/Qing China and the Boxers;cixi|慈禧太后/Empress Dowager Cixi|掌权者/Ruler;niesc|聂士成/Nie Shicheng|将军，阵亡/General, killed;ronglu|荣禄/Ronglu|统帅/Commander
+@u 0|进京约 20,000/c. 20,000 on the march to Peking|约 2,500–3,000/2,500–3,000|军队/Army|官军与团民约 100,000 以上/Over 100,000, soldiers and Boxers|数万/Tens of thousands|0
+@u 0|约 400 名守军，约 900 名外国平民，约 2,800 名中国教民/c. 400 guards, 900 foreign civilians and 2,800 Chinese Christians|约 55–70 名守军阵亡/55–70 guards killed|使馆区/Legations|0|0|0
+@zh
+打输了日本以后，各国都来要一块，德国要青岛，俄国要旅顺，英国要威海，法国要广州湾，报上画了张画，几位国王拿着刀围着一块大饼。1898 年年轻的光绪皇帝想学日本改一改，改了一百零三天，姨妈慈禧太后把他关在湖中间的小岛上。
+
+山东发大水，又是大旱。农民说，是铁路跟教堂惹了神仙，雨下不来。他们结了社，叫义和拳，练一套拳，念咒，请孙悟空、关公上身，说这样刀枪不入，烧教堂，拆铁路，杀传教士，杀信教的中国人，杀得最多的是这些人。
+
+太后先是要剿，后来有人给她看了一张照会，说外国人要她把权还给皇帝，那是假的。她说，今天是他们先逼我的。1900 年 6 月 21 日，向英国、美国、法国、德国、意大利、日本、俄国、西班牙、比利时、荷兰、奥匈，一起宣战。南边几位总督互相拍电报，说这是乱命，不算，跟外国人讲好各管各的。
+
+6 月 10 日西摩尔中将带两千人从天津坐火车去救使馆，铁轨给拆了，走到半路走不动，又退回来，刚好碰上一座军火库，躲在里头。20 日，德国公使克林德坐轿子去衙门讲理，给一个旗兵在街上打死了。当天下午，使馆街给围了。
+--
+联军攻大沽炮台，打天津。守天津的聂士成是新式军队，前几天还在打义和团，这会儿两边一起打他，他穿着黄马褂骑马站在桥上，肚子打穿了还不下来。天津 7 月 14 日丢了。
+
+北京的使馆区里，九百个外国人，四百来个兵，两千八百个中国教民，拿绸缎缝沙袋，吃马肉喝香槟，用捡来的一根旧炮管跟别人的炮架拼了一门炮，叫“国际大炮”，意大利的炮弹，俄国人装，美国人放。慈禧又想打又不想打，中间停了十几天，派人送来西瓜跟面粉。荣禄有新式大炮，没有拿出来用，悄悄说过，打下使馆，以后怎么收场呢？
+--
+8 月 4 日两万人从天津出发，日本人最多，一百二十公里，天热得好些人走死在高粱地里。14 日，说好第二天一起攻，俄国人抢先了，大家就都抢，英国人找到一条水沟，从城墙底下钻进使馆，衣服还没有破，里头的人换了礼服，在草地上迎接。
+
+第二天天没亮，太后剪了指甲，穿着蓝布衣服，梳了个农妇的头，坐骡车往西走，走以前叫人把皇帝最喜欢的珍妃推到井里。路上两天，吃了两个鸡蛋。
+
+联军在北京抢了好些天，各国分了区。德国统帅瓦德西来得最晚，兵派得最远，见人就杀，德皇威廉在码头上送他们，说要像匈奴人一样，叫中国人一千年不敢斜眼看德国人，后来两次大战里英国人就管德国兵叫匈奴人。
+
+1901 年签约，赔四亿五千万两，正好一个中国人一两，分三十九年还。美国后来把多要的一部分还回来，办了一所学校，送学生去留学，就是清华。
+@en
+After China had lost to Japan everybody came for a piece. Germany wanted Tsingtao, Russia Port Arthur, Britain Weihaiwei, and France a bay in the south. In a famous cartoon some crowned heads sit round a cake with knives. In 1898 the young Guangxu Emperor tried to do what Japan had done. He did it for a hundred and three days. Then his aunt, the Empress Dowager Cixi, shut him up on an island in a lake.
+
+In Shandong there were floods, and then no rain. The railways and the churches had offended the spirits, said the farmers, and that was why. They formed bands called the Righteous and Harmonious Fists. They did exercises and said spells, and the Monkey King came into them, and then no bullet could hurt them. The foreigners called them Boxers. They burned churches, tore up the railway, and killed missionaries. Mostly they killed Chinese who were Christians.
+
+At first Cixi was going to put them down. Then somebody showed her a note in which the foreigners demanded that she should give the power back to the Emperor. It was a forgery. On 21 June 1900 she declared war on Britain, America, France, Germany, Italy, Japan, Russia, Spain, Belgium, Holland and Austria-Hungary. The governors in the south telegraphed to each other that this couldn’t be a proper order, and agreed with the foreigners to leave one another alone.
+
+On 10 June Admiral Seymour had left Tientsin with two thousand men, by train, to save the legations. The rails had gone. He got half-way, and had to go back, and luckily came on an arsenal in which they could shelter. On the 20th the German minister, Ketteler, set out in his sedan chair to complain, and a soldier shot him in the street. That afternoon the legations were surrounded.
+--
+The Allies took the forts at Taku and fought for Tientsin. General Nie Shicheng, who defended it, had modern troops. Only a few days before he had been fighting the Boxers, and now both of them were shooting at him. He sat on his horse on a bridge in his yellow jacket, hit in the stomach, and wouldn’t come down. Tientsin fell on 14 July.
+
+In the legations there were nine hundred foreigners, four hundred guards and 2,800 Chinese Christians. They sewed sandbags out of silk curtains, and had pony meat and champagne. They made a gun out of an old barrel that they had found and somebody else’s carriage. The Russians had shells for it, an American fired it, and it was called the International. Cixi couldn’t decide whether she wanted to win. In the middle there was a truce, and she sent them melons and flour. Ronglu had modern guns and didn’t bring them out. If they took the legations, he had hinted, how was it going to end?
+--
+On 4 August twenty thousand men started from Tientsin. The Japanese were the most numerous. It was seventy-five miles, and so hot that men died in the millet. They were all to attack together on the 15th. The Russians went early, and then everybody rushed. The British found a drain under the wall and came up through it into the legation quarter. The people inside had dressed for the occasion, and received them on the lawn.
+
+Before dawn on the next day Cixi cut her long nails, put on a blue cotton dress, did her hair like a peasant, and left for the west in a mule cart. Before she went, it is said, she had the Emperor’s favourite, the Pearl Concubine, thrown down a well. In two days they had a couple of eggs.
+
+The Allies plundered Peking for days, and divided it into districts. The German commander, Waldersee, came last, and his soldiers went furthest, and shot people as they went. The Kaiser had seen them off on the quay. They should behave like the Huns, he said, so that for a thousand years no Chinese would dare to look askance at a German. The British remembered the word in two world wars.
+
+In 1901 China signed. It was to pay 450 million taels, one for every Chinese, over thirty-nine years. America gave part of its share back later, and it was used to send students abroad. The school that prepared them is Tsinghua University now.

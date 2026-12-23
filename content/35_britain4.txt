@@ -1,0 +1,410 @@
+=== balaclava1854
+@meta 1854.82|1854年10月25日|25 October 1854|b|巴拉克拉瓦战役|The battle of Balaclava|克里米亚战争|The Crimean War|33.63,44.53|EN RU OT FR
+@zb 一道写得不清楚的命令，六百多名骑兵朝着大炮冲进了山谷。
+@eb An order was badly worded, and six hundred horsemen rode down a valley at the guns.
+@key United Kingdom|1854
+@st 俄军夺取高地/The Russians take the heights|清晨/Early morning|1854.818|1854年10月25日/25 October 1854
+@st 轻骑兵冲锋/The Charge of the Light Brigade|上午十一点/11 am|1854.82|1854年10月25日/25 October 1854
+@col B=#a8322d R=#3f7350 F=#2b4f9e
+w|R|8|0|33.72,44.56 33.69,44.54 33.665,44.525|利普兰季军/Liprandi’s corps|s d=12,-8 k=f:ru
+b|B|0|b0|33.655,44.523|44,9|10|高地上的土耳其守军/Turkish redoubts|m d=0,-18 k=f:ott
+w|R|6|0|33.67,44.535 33.645,44.525 33.62,44.513|俄国骑兵/Russian cavalry|s d=14,-12 i=cossack,58,.3,0,-28,n
+b|B|0|b1|33.61,44.508|26,9|20|第93高地团，“细细的红线”/93rd Highlanders, the thin red line|e d=-20,10 k=f:uk
+w|B|6|0|33.6,44.518 33.61,44.518 33.622,44.52|重骑兵旅/Heavy Brigade|e d=-14,-10
+b|B|1|b2|33.605,44.53|24,9|90|卢肯与重骑兵/Lucan and the Heavy Brigade|e d=-14,16
+w|B|8|1|33.612,44.532 33.635,44.537 33.66,44.542|轻骑兵旅，六百余骑/Light Brigade, about 670 horse|m d=0,26 k=f:uk
+b|R|1|r1|33.668,44.544|10,34|-10|俄军炮兵/Russian battery|s d=14,0 k=f:ru
+i|gun18|56|1|33.675,44.549|d=20,-14 n
+b|R|1|r2|33.64,44.548|44,9|10|北侧高地的大炮/Guns on the north side|m d=0,-20
+b|R|1|r3|33.65,44.527|44,9|10|南侧高地的大炮/Guns on the south side|s d=30,14
+w|F|5|1|33.61,44.545 33.62,44.549 33.63,44.55|法国骑兵解围/French cavalry help|e d=-14,-6 k=f:fr
+x|1|33.664,44.543|
+p|巴拉克拉瓦/Balaclava|*|33.6,44.5|e d=-10,8
+g|北谷/North Valley|13|1|33.625,44.531|r=-8
+g|黑海/Black Sea|16|*|33.57,44.48|dk
+c|raglan|B|uk|*|33.565,44.54|拉格伦勋爵/Lord Raglan|英军统帅/British commander
+c|liprandi|R|ru|*|33.74,44.54|利普兰季/Pavel Liprandi|俄军将军/Russian general
+@tags 战役/Battle,克里米亚战争/Crimean War
+@res 不分胜负/Indecisive
+@A uk 英、法、土/British, French and Turks;raglan|拉格伦勋爵/Lord Raglan|统帅/Commander;lucan|卢肯伯爵/Earl of Lucan|骑兵师长/Cavalry Division;cardigan|卡迪根伯爵/Earl of Cardigan|轻骑兵旅/Light Brigade
+@B ru 俄军/Russians;liprandi|利普兰季/Pavel Liprandi|将军/General
+@u dragoon|约 20,000/c. 20,000|约 615/c. 615|军队/Army|约 25,000/c. 25,000|约 627/c. 627|cossack
+@u hussar_w|约 670 骑/c. 670|阵亡约 110，负伤约 160/c. 110 killed, c. 160 wounded|轻骑兵旅/Light Brigade|0|0|0
+@zh
+俄国皇帝说，土耳其是个病人，我们得商量商量后事。1853 年，为了伯利恒教堂的钥匙归哪一派的修士管，俄国跟土耳其打了起来。英国怕俄国一直走到地中海，法国的拿破仑三世要跟教宗搞好关系，两家一起来帮土耳其，帮到最后，在黑海边上围起了俄国的军港塞瓦斯托波尔。
+
+英军统帅拉格伦，滑铁卢丢了右胳膊，四十年没有打过仗，老是管敌人叫“法国人”，旁边的法国将军就假装没听见。骑兵师长是卢肯伯爵，手下的轻骑兵旅长是卡迪根伯爵，两个人是郎舅，互相不说话。卡迪根住在自己的游艇上，每晚吃法国大菜，自己花钱给兵做制服，樱桃色的裤子，紧得弯不下腰。
+
+1854 年 10 月 25 日清早，俄国人来端英国人的码头，先拿下了土耳其人守的几座小高地，把英国大炮也缴了。骑兵朝码头冲，路上只有苏格兰高地团五百多人，团长说，从这里没有退路，你们就死在这里。他们只站了两排，没有结方阵，放了几枪，俄国人转弯走了。《泰晤士报》的记者在山上看着，写道，一道细细的红线。
+--
+上午，拉格伦在山顶上看见俄国人在往回拖那几门缴来的炮，写了一张条子，骑兵赶快前进，跟着敌人，不要让他们把炮拖走。送信的是诺兰上尉，马骑得最好，最看不起这两位伯爵。
+
+拉格伦在山上什么都看得见，卢肯在谷底，什么都看不见。他问，进攻？攻什么？什么炮？诺兰不耐烦，胳膊往前一挥说，那儿，爵爷，就是您的敌人，那儿就是您的炮。他指的方向，是山谷的尽头，两公里外，俄国人的炮兵阵地，左右山上也全是炮。
+
+卡迪根听了命令说，请允许我提醒您，谷里三面都是大炮。卢肯说，我知道，可是拉格伦勋爵要这样。卡迪根敬了个礼，自己说，好吧，布鲁德内尔家最后一个人去了。他一个人骑在最前头，没有回头看过。
+
+走了几百步，诺兰忽然从旁边冲到前面，挥着剑喊，大概是想说方向错了，头一颗炮弹打中了他。
+
+六百七十个人从走到跑，两边山上往下打，前头也打，倒下一片，后头的说，往中间靠，补上。法国将军博斯凯在山上看，说，真壮观，可这不是打仗，这是发疯。
+
+他们真的跑到了，在烟里砍倒了炮手，后面还有几千俄国骑兵，只好再从同一条谷里跑回来。前后二十来分钟。回来点名，骑在马上的一百九十五个。死了将近五百匹马。
+
+卡迪根一个人先骑了回来，跟大家说，弟兄们，这是个疯主意，不怪我。回到游艇上，洗了澡，喝了一瓶香槟，睡了。
+
+俄国将军问俘虏，你们是不是喝醉了？
+
+几个星期以后，诗人丁尼生在报纸上看见了，几分钟写了一首诗，六百人骑进死亡的山谷，他们不去问为什么。小学生背到今天。那年冬天，没有大衣，没有柴火，死在医院里的比死在山谷里的多几十倍。有位南丁格尔小姐带着三十八个护士来，先叫人买了两百把刷子。
+@en
+Turkey was a sick man, said the Tsar, and one ought to discuss the funeral. In 1853 Russia and Turkey went to war over which monks should have the key to the church in Bethlehem. The British were afraid that the Russians would come right through to the Mediterranean. Napoleon III wanted to be on good terms with the Pope. So they both helped the Turks, and it ended with their besieging the Russian naval port of Sebastopol, on the Black Sea.
+
+The British commander was Lord Raglan. He had lost his right arm at Waterloo and hadn’t been in a battle for forty years. He kept calling the enemy “the French”, and the French general beside him pretended not to notice. The cavalry was under the Earl of Lucan. Its Light Brigade was under the Earl of Cardigan, who was his brother-in-law, and they weren’t on speaking terms. Cardigan lived on his own yacht with a French cook. He had bought his men their uniforms himself, with cherry-coloured trousers so tight that they couldn’t bend.
+
+Early on 25 October 1854 the Russians came for the British harbour. They took some small hills that the Turks were holding, and the guns on them. Then their cavalry rode for the port. There was nobody in the way but five hundred or so Highlanders. There was no retreat from here, their colonel told them, and they must die where they stood. They didn’t form a square. They stood in two ranks and fired, and the Russians swung round and went away. The man from The Times was watching from a hill, and wrote about a thin red streak.
+--
+Later in the morning Raglan saw from his hilltop that the Russians were taking away the captured guns. He sent a note. The cavalry was to advance rapidly, follow the enemy, and try to prevent him carrying away the guns. Captain Nolan took it down. He was the best rider they had, and despised both of the earls.
+
+From the hill Raglan could see everything. Lucan was down in the valley and could see nothing. Attack what? What guns? Nolan was impatient, and flung out his arm. “There, my lord, is your enemy,” he said. “There are your guns.” It was the end of the valley that he was pointing at, more than a mile off, where the Russians had a battery. There were more guns on the hills on both sides.
+
+Cardigan pointed out that there were batteries on three sides of the valley. Lucan knew it, he said, but Lord Raglan would have it. Cardigan saluted. “Well, here goes the last of the Brudenells,” he said to himself. He rode in front, all alone, and never looked round.
+
+When they had gone a little way Nolan came galloping across the front, shouting and waving his sword. Perhaps he had seen that it was the wrong way. The first shell hit him.
+
+There were about six hundred and seventy of them. They went from a walk to a trot to a gallop, and were shot at from both sides and from in front, and when there was a gap somebody said “Close in.” General Bosquet was watching. “It is magnificent,” he said, “but it isn’t war. It is madness.”
+
+They got there. They cut down the gunners in the smoke. Behind them were thousands of Russian cavalry, and there was nothing for it but to go back through the same valley. The whole thing took twenty minutes. At the roll call a hundred and ninety-five were still on their horses. Nearly five hundred horses were dead.
+
+Cardigan had ridden back by himself. It was a mad-brained trick, he told the men, but no fault of his. He went back to the yacht, had a bath and a bottle of champagne, and went to bed.
+
+A Russian general asked the prisoners if they had been drunk.
+
+A few weeks later Tennyson read about it in the paper, and wrote a poem in a few minutes. Theirs not to reason why, it says. That winter there were no greatcoats and no firewood, and far more men died in the hospitals than in the valley. A Miss Nightingale arrived with thirty-eight nurses. The first thing that she ordered was two hundred scrubbing brushes.
+
+=== boer1900
+@meta 1900.07|1900年1月23–24日|23–24 January 1900|b|斯皮恩山战役|The battle of Spion Kop|布尔战争|The Boer War|29.517,-28.65|EN CW
+@zb 英国人半夜摸上了山顶，挖好战壕。太阳出来，雾散了，他们发现这不是山顶。
+@eb In the night the British took the summit and dug in. In the morning the mist lifted, and it wasn’t the summit.
+@key United Kingdom|1900
+@st 雾中登顶/Up in the mist|1月23日夜/Night of 23 Jan|1900.066|1900年1月23日夜/Night of 23 January 1900
+@st 山顶受围/On the hilltop|1月24日/24 Jan|1900.07|1900年1月24日/24 January 1900
+@col B=#a8322d V=#5b6b2f
+w|B|8|0|29.53,-28.69 29.522,-28.672 29.518,-28.655|伍德盖特，1,700 人摸黑上山/Woodgate, 1,700 men, in the dark|s d=14,8 k=f:uk i=uk_inf,34,.4,34,0,f
+b|V|0|v1|29.505,-28.625|80,10|-10|布尔人/Boers|m d=0,-20 k=f:tra
+b|B|1|b1|29.517,-28.651|24,10|10|英军，战壕只有四十厘米深/The British, in shallow trenches|s d=20,14 k=f:uk
+w|V|6|1|29.5,-28.63 29.508,-28.638 29.513,-28.645|布尔志愿兵爬上来/Boer volunteers climb up|e d=-14,-8 k=f:tra
+w|V|5|1|29.55,-28.64 29.535,-28.646 29.523,-28.65|双峰方向的步枪/Rifles from the east|s d=14,-6 dash
+w|V|5|1|29.47,-28.63 29.49,-28.64 29.508,-28.648|远处的大炮/Guns, far off|e d=-12,-6 dash
+i|gun70|52|1|29.468,-28.624|d=0,-18 n
+w|B|5|1|29.522,-28.66 29.528,-28.675 29.533,-28.69|夜里撤下山/Down again in the night|s d=14,8 dash
+x|1|29.517,-28.65|
+g|图盖拉河/Tugela|15|*|29.5,-28.705|dk
+c|buller|B|uk|*|29.57,-28.69|布勒/Redvers Buller|英军统帅/British commander
+c|botha|V|tra|*|29.56,-28.615|博塔/Louis Botha|布尔军指挥/Boer commander
+@tags 战役/Battle,布尔战争/Boer War
+@res 布尔人胜/Boer victory
+@A uk 英军/British;buller|布勒/Redvers Buller|统帅/Commander;woodgate|伍德盖特/Edward Woodgate|少将/Major-general
+@B tra 布尔人/Boers;botha|博塔/Louis Botha|指挥/Commander
+@u uk_inf|约 20,000，山顶约 1,700–2,700/c. 20,000, with 1,700–2,700 on the hill|约 1,500/c. 1,500|军队/Army|约 8,000/c. 8,000|约 335/c. 335|0
+@zh
+荷兰人的公司在非洲最南头种菜给路过的船吃，种着种着住了下来，后代叫布尔人，就是农民的意思。英国人拿了那块地，还废了奴隶，布尔人不高兴，坐着牛车往北走，自己立了两个小国。1886 年，那儿地底下挖出来金子，全世界最大的一处，外国人一拥而上，多半是英国人。英国说，你们得给他们选举权。布尔人的总统克鲁格，相信地是平的，他说，你们要的不是选举权，你们要的是我的国家。
+
+1899 年 10 月打起来了。一边是地球上四分之一的地，一边是一群种地的，没有军装，没有工钱，骑着自己的马，带着德国的新步枪，从小打羚羊。维多利亚女王在过八十岁生日，大家说圣诞节以前就回来了。到了 12 月，一个星期里英国输了三仗，叫黑色的一周。
+
+莱迪史密斯城里围着一万多英国兵。布勒将军去救，要过一条河，河那边的山叫斯皮恩山，意思是瞭望山。他说得把它拿下来。参谋问，拿下来做什么？他想了想说，待在上面。
+
+1 月 23 日夜里，一千七百人手拉着手，不出声，在小雨里爬了上去，有条狗跟着，怕它叫，拿步枪带拴着让人牵下山了。凌晨三点到顶，有个哨兵问口令，一刺刀。大家喊了三声万岁，挖战壕，下面全是石头，二十把铁锹，挖了四十厘米深。
+--
+八点多，雾散了。这才看见，山顶还有一截在前头，自己在一块平台的中间，三面的山上都是布尔人，都比他们看得清楚。
+
+一亩多一点的地方，挤着一千多人，炮弹一分钟落下来七八颗。带队的将军头一批中弹。布尔人从坡底下爬上来，隔着几十米打，打得英国人一整条战壕倒在里头，后来就用那条沟当了坟。太阳晒着，没有水。谁在指挥也弄不清了，山下的人一天里派了四个人当头，互相都不知道。
+
+有位二十五岁的随军记者，又当中尉又写稿，叫丘吉尔，爬上来爬下去送了两回信，他说，伤员一路上躺着，尸体到处是，有的炸成了碎块。抬担架的是当地的印度人，一千来个，领头的是位三十岁的律师，叫甘地。
+
+天黑以后，山上的英国上校说，撑不住了，下山，今晚好好下去六个营，好过明早让人扫干净。他们走了。
+
+同一个时候，布尔人也觉得输了，也下了山，牛车都套好了。只有博塔一个人骑着马跑来跑去，叫大家回去。天亮，有两个布尔人上去找朋友的尸体，看见山顶上只有他们自己，挥起帽子来。
+
+后来英国调来五十万人。布尔人打游击，英国人就烧农庄，把女人孩子关进铁丝网围起来的营里，叫集中营，没有药，没有干净水，死了两万八千布尔人，多半是孩子，还有两万以上的黑人，那时候没有人好好数。
+
+1902 年讲和。八年以后南非成了一个国家，头一位总理就是博塔。黑人没有份。利物浦足球场有一面看台很陡，工人们说像那座山，就叫它 Kop，现在还这么叫。
+@en
+The Dutch East India Company grew vegetables at the bottom of Africa for passing ships. The gardeners stayed. Their descendants are called Boers, which means farmers. The British took the place, and abolished slavery. The Boers didn’t like it, and went north in ox wagons and founded two small republics. In 1886 somebody found gold there, more than anywhere else in the world, and foreigners poured in, most of them British. They must have the vote, said Britain. The Boer President, Kruger, believed that the earth was flat. “It isn’t the vote that you want,” he said. “It’s my country.”
+
+It began in October 1899. On one side was a quarter of the land on earth. On the other were farmers, who had no uniforms and no pay. They came on their own horses, with new German rifles, and had been shooting antelope since they were boys. It would be over by Christmas, people said. In December the British lost three battles in six days, and that was called Black Week.
+
+More than ten thousand British soldiers were shut up in Ladysmith. General Buller was going to get them out. He had to cross a river, and on the other side was a hill called Spion Kop, which means Lookout Hill. It must be taken, he said. And what were they to do up there, asked one of his staff. Buller thought. “It has got to stay there,” he said.
+
+On the night of 23 January seventeen hundred men climbed it in a drizzle without a sound, holding on to each other. A dog had followed them, and since it might bark a boy led it down on a rifle sling. At three they were at the top. A sentry asked for the password and got a bayonet. They gave three cheers and began to dig. It was rock, and there were twenty spades. The trench was sixteen inches deep.
+--
+After eight the mist lifted. The hill went on in front of them. They were in the middle of a flat piece, and there were Boers on three sides, who could see it all much better than they could.
+
+More than a thousand men were on a space not much bigger than a football pitch. Seven or eight shells fell on it every minute. The general was one of the first to be hit. Boers climbed up the slope and fired from a few yards away. In one trench nearly everybody was dead, and later on they were simply covered over where they lay. The sun was hot, and there was no water. Nobody knew who was in command. In the course of the day four different men were told that they were.
+
+There was a war correspondent of twenty-five who was also a lieutenant, and went up and down twice with messages. The bodies lay here and there, he wrote, and some had been torn to pieces by the shells. His name was Churchill. The stretchers were carried by Indians from Natal, about a thousand of them. They had been got together by a lawyer of thirty called Gandhi.
+
+After dark the colonel on the hilltop said that they couldn’t hold it. Better six good battalions safely down the hill tonight, he said, than a mop-up in the morning. They went.
+
+At the same time the Boers had decided that they had lost, and had come down too. The wagons were already packed. Only Botha rode about and told them to go back. At daybreak two Boers went up to look for a friend’s body. There was nobody there but themselves, and they waved their hats.
+
+In the end nearly half a million men came from all over the empire. The Boers fought on in small bands. The British burned the farms, and put the women and children behind barbed wire, and called it concentration camps. There was no medicine and the water was bad. Twenty-eight thousand Boers died there, and most of them were children. More than twenty thousand Africans died as well, and nobody counted those properly at the time.
+
+There was peace in 1902. Eight years later South Africa was a country, and Botha was the first Prime Minister. The Africans had no part in it. In Liverpool there is a very steep stand at a football ground. The workmen thought that it was like that hill, and it is still called the Kop.
+
+=== gallipoli1915
+@meta 1915.31|1915年4月25日–1916年1月|25 April 1915 – January 1916|b|加里波利战役|Gallipoli|第一次世界大战|The First World War|26.28,40.2|EN CW OT FR
+@zb 军舰没能闯过海峡，就让步兵上岸。唯一打得漂亮的一段是撤退。
+@eb The ships couldn’t get through, so they landed the army. The only part that went well was leaving.
+@key Ottoman Empire|1915
+@st 强闯海峡/Forcing the straits|1915年3月18日/18 March 1915|1915.21|1915年3月18日/18 March 1915
+@st 登陆/The landings|4月25日/25 April|1915.31|1915年4月25日/25 April 1915
+@st 僵持与撤离/Stalemate and evacuation|8月–1916年1月/Aug 1915 – Jan 1916|1915.98|1915年12月20日/20 December 1915
+@col B=#a8322d T=#3f7350 F=#2b4f9e
+w|B|8|0|26.0,39.98 26.15,40.03 26.3,40.08|英法舰队，十八艘主力舰/British and French fleet, 18 battleships|s d=14,16 k=f:uk
+f|T|0|26.33,40.09 26.4,40.13|chain
+f|T|0|26.3,40.045 26.33,40.08|chain
+x|0|26.33,40.06|水雷区/Minefield
+w|B|7|1|26.05,40.02 26.13,40.035 26.18,40.05|英军，赫勒斯角/British, Cape Helles|e d=-10,14 k=f:uk i=uk_inf,34,.3,0,-28,f
+w|B|7|1|26.15,40.25 26.22,40.245 26.28,40.24|澳新军团/The Anzacs|e d=-12,-10 k=f:au
+w|F|5|1|26.09,39.965 26.14,39.98 26.19,40.0|法军，库姆卡莱/French, Kum Kale|e d=-10,14 k=f:fr
+w|T|7|1|26.4,40.28 26.35,40.26 26.31,40.245|凯末尔的第19师/Kemal’s 19th Division|s d=12,-10 k=f:ott i=ot_inf,34,.3,30,-10,f
+b|B|2|b1|26.21,40.07|26,10|-30|赫勒斯/Helles|e d=-18,8 k=f:uk
+b|B|2|b2|26.285,40.25|14,34|15|澳新湾/Anzac Cove|e d=-16,10 k=f:au
+b|T|2|t1|26.24,40.09|30,10|-30|奥斯曼军/Ottoman army|s d=18,-4 k=f:ott
+b|T|2|t2|26.315,40.245|14,40|15||
+w|B|6|2|26.26,40.32 26.23,40.33 26.17,40.34|苏弗拉湾撤离/Evacuation from Suvla|e d=-12,-8 dash
+w|B|6|2|26.275,40.245 26.23,40.25 26.17,40.26|一夜之间全部撤走/All gone in one night|e d=-12,12 dash
+p|恰纳卡莱/Çanakkale|*|26.405,40.15|s d=10,4
+g|达达尼尔海峡/Dardanelles|15|*|26.42,40.22|r=60 dk
+g|爱琴海/Aegean Sea|17|*|26.08,40.16|dk
+c|hamilton|B|uk|*|26.02,40.3|汉密尔顿/Ian Hamilton|协约国军统帅/Allied commander
+c|kemal|T|ott|*|26.5,40.32|穆斯塔法·凯末尔/Mustafa Kemal|第19师师长/19th Division
+@tags 战役/Battle,一战/First World War
+@res 奥斯曼胜/Ottoman victory
+@A uk 英、澳、新、法/British, Anzacs and French;hamilton|汉密尔顿/Ian Hamilton|统帅/Commander;churchill|丘吉尔/Winston Churchill|海军大臣/First Lord of the Admiralty
+@B ott 奥斯曼帝国/Ottoman Empire;liman|利曼·冯·桑德斯/Liman von Sanders|德国籍统帅/German commander;kemal|穆斯塔法·凯末尔/Mustafa Kemal|师长/Divisional commander
+@u uk_inf|前后约 490,000/c. 490,000 in all|约 190,000–250,000，含病员/190,000–250,000, incl. sick|军队/Army|前后约 315,000–500,000/315,000–500,000 in all|约 250,000/c. 250,000|ot_inf
+@zh
+西线挖成了两条沟，谁也过不去。英国海军大臣丘吉尔，四十岁，说，难道就叫大家一直啃铁丝网吗？从达达尼尔海峡开进去，打下君士坦丁堡，把土耳其打出局，还能给俄国送炮弹。海军有好些旧军舰，沉了也不心疼。
+
+海峡最窄的地方一公里多。1915 年 3 月 18 日，十八条大军舰一起往里开，两边炮台慢慢不响了。中午以后，法国的一条转弯的时候忽然炸了，两分钟就不见了，六百多人。接着又是两条英国的。有一条小小的土耳其布雷船，十天前的夜里在这个弯上悄悄多放了二十颗水雷，谁也没有发现。海军说，那得先让陆军上去。
+
+等陆军来，又过了五个星期。土耳其人一直在挖战壕，指挥的是德国人利曼·冯·桑德斯，他说，英国人给了我四个星期。
+--
+4 月 25 日天没亮，英国人在半岛尖上靠岸，有一条运煤船叫“克莱德河”号，肚子上开了门，两千人从跳板上往下走，机枪等着，海水红了五十米。旁边有一处海滩没有人守，上了岸的坐下来喝茶，没有接到命令往前走。
+
+澳大利亚人跟新西兰人在北边，合起来叫澳新军团，多半是头一次打仗。小船划错了一公里多，面前不是平地，是刀削一样的山。他们爬上去了。山那边是土耳其第十九师，师长穆斯塔法·凯末尔，三十四岁中校，听见枪声，没有等上级，带着一个团跑过来，碰见往下跑的兵，他问跑什么，说没有子弹了。他说，没有子弹有刺刀，趴下！对面看他们趴下，也趴下了，就差这一会儿。他跟团里说，我不是命令你们进攻，我命令你们去死，我们死的时候，别的部队就能赶到。那个团没有剩下人。
+
+傍晚澳新军的将军想撤，司令汉密尔顿在船上回了一封信，说最难的你们已经做完了，现在只要挖，挖，挖。
+--
+挖了八个月。有的地方两边的沟隔着五米，扔手榴弹，扔回来，也扔过香烟跟罐头。夏天死人没有法子埋，苍蝇多得张嘴就进去，十个人里八个拉肚子。5 月停过一天火，两边一起埋人，对着抽了支烟。8 月又上了一批人，又在海滩上坐着等命令，山头让凯末尔拿了回去，一块弹片打在他胸口上，打碎了怀表。
+
+10 月，冬天要来了，换了一位将军看了看，说走吧。估计要死一半。12 月里，每天夜里悄悄走一些，白天照样生火，照样牵着骡子来回走，枪架在沟上，拿两个罐头盒，一个滴水滴到另一个里头，满了就把扳机扯响。最后一夜走了两万人，一个也没有死。
+
+丘吉尔丢了官，去法国挖战壕了。凯末尔出了名。两边死了十万人以上，还有更多的病号。澳大利亚跟新西兰的人后来说，我们是在那里才觉得自己是一个国家的，每年 4 月 25 日天不亮，大家起来站着。
+
+那片海滩上现在有一块石头，写着，把儿子送来的母亲们，擦干眼泪吧，他们躺在我们怀里，安息了。大家都说那是凯末尔的话。
+@en
+In the west there were two trenches, and nobody could get across. Were they just to go on chewing barbed wire, asked Winston Churchill, who was First Lord of the Admiralty and forty. They could sail up the Dardanelles to Constantinople and knock Turkey out, and send shells to the Russians. The Navy had plenty of old battleships that nobody would miss.
+
+At the narrowest place it is less than a mile across. On 18 March 1915 eighteen big ships went in together, and one after another the forts stopped firing. In the afternoon a French ship blew up as she was turning. In two minutes she was gone, with over six hundred men. Then it was two British ones. Ten nights before, a small Turkish minelayer had put down twenty extra mines in just that bend, and nobody had noticed. The Navy said that they would need the Army first.
+
+That took five weeks more. The Turks dug all the time. Their commander was a German, Liman von Sanders. The British had been good enough to give him four weeks, he said.
+--
+Before dawn on 25 April the British came ashore at the tip of the peninsula. There was a coal ship called the River Clyde with doors cut in her sides. Two thousand men walked down the gangways, and the machine guns were waiting. The sea was red for fifty yards. At another beach close by there was nobody at all. The men sat down and made tea, since they had no orders to go on.
+
+Further north were the Australians and New Zealanders, the Anzacs. For most of them it was the first battle. The boats had come in more than a mile from where they ought to have been, and in front of them were cliffs. They climbed them. Behind the hills was the Turkish 19th Division, under Mustafa Kemal, a lieutenant-colonel of thirty-four. He heard the firing, and didn’t wait for orders. He came running with one regiment, and met some men who were running the other way. Why? They had no ammunition. They had bayonets, he said, and told them to lie down. When the Anzacs saw them lie down they did the same, and that was the moment that he needed. “I don’t order you to attack,” he told the regiment. “I order you to die. By the time that we are dead other troops will have come.” There was nobody left of that regiment.
+
+In the evening the Anzac generals wanted to go. Sir Ian Hamilton, on board ship, wrote back that they had got through the difficult business. Now they had only to dig, dig, dig.
+--
+They dug for eight months. In some places the trenches were five yards apart. They threw bombs at each other, and also cigarettes and tins of beef. In the summer the dead couldn’t be buried. If you opened your mouth there were flies in it, and eight men out of ten had dysentery. One day in May there was a truce, and both sides buried people and had a smoke together. In August more men landed, and sat on the beach and waited for orders. Kemal took back the heights. A piece of shrapnel hit him in the chest and broke his watch.
+
+In October another general came and looked at it, and said that they should leave. It was thought that half of them would be lost. In December they went a few at a time, at night. By day they lit the same number of fires and led the same mules up and down. They left rifles behind that went off by themselves, when water had dripped from one tin into another. Twenty thousand left on the last night, and nobody was killed.
+
+Churchill lost his post, and went to France and lived in a trench. Kemal was famous. More than a hundred thousand men were dead. It was there, Australians and New Zealanders say, that they first felt that they were a nation. On 25 April every year they get up before it is light, and stand.
+
+On that beach there is now a stone. You mothers who sent your sons from far away countries, it says, wipe away your tears. They are lying in our bosom and are in peace. Everybody says that these are Kemal’s words.
+
+=== jutland1916
+@meta 1916.415|1916年5月31日–6月1日|31 May – 1 June 1916|b|日德兰海战|The battle of Jutland|第一次世界大战|The First World War|5.9,56.8|EN DE
+@zb 两边都说自己赢了。英国损失的船多，德国舰队回了港，差不多再也没有出来。
+@eb Both sides said that they had won. The British lost more ships. The Germans went home, and hardly came out again.
+@key United Kingdom|1916
+@st 战列巡洋舰交战/The battlecruisers|5月31日下午/31 May, afternoon|1916.413|1916年5月31日/31 May 1916
+@st 丁字横头/Crossing the T|5月31日傍晚/31 May, evening|1916.414|1916年5月31日/31 May 1916
+@st 夜里回港/Home in the dark|6月1日凌晨/1 June, before dawn|1916.415|1916年6月1日/1 June 1916
+@col B=#a8322d G=#3a3f45
+w|B|7|0|2.0,56.2 3.6,56.6 5.0,56.75 5.7,56.5|贝蒂的战列巡洋舰/Beatty’s battlecruisers|e d=-12,14 k=f:uk i=us_dd,72,.4,0,-24,n
+w|G|7|0|7.6,55.0 6.9,55.9 6.3,56.7|希佩尔/Hipper|s d=14,4 k=f:gem
+w|G|7|0|7.9,54.4 7.2,55.4 6.6,56.1|舍尔的公海舰队/Scheer, High Seas Fleet|s d=14,4 k=f:gem
+w|B|8|0|0.5,58.2 2.6,57.9 4.8,57.5|杰利科的大舰队/Jellicoe, the Grand Fleet|s d=14,-12 k=f:uk
+b|B|1|b1|6.0,57.15|96,10|22|大舰队排成一条十公里长的弧/The Grand Fleet in a line six miles long|m d=0,-20 k=f:uk
+w|G|7|1|6.4,56.4 6.2,56.7 6.05,56.95|德国舰队一头撞进来/The Germans run into it|s d=14,8 k=f:gem
+w|G|5|1|6.0,56.9 5.7,56.75 5.6,56.5|全体同时掉头/All turn about together|e d=-14,6 dash
+x|1|6.05,57.02|
+w|G|7|2|6.2,56.3 7.0,55.8 7.9,55.2 8.0,54.2|从英国人身后穿过去/Across behind the British|s d=12,-12 k=f:gem dash
+w|B|6|2|6.0,56.7 6.1,56.0 6.0,55.2|杰利科等在南边/Jellicoe waits further south|e d=-14,0 k=f:uk
+p|威廉港/Wilhelmshaven|*|8.12,53.52|e d=-8,8
+p|斯卡帕湾/Scapa Flow|*|-3.1,58.9|s d=8,4
+g|北海/North Sea|18|*|3.0,55.4|dk
+g|日德兰半岛/Jutland|15|*|9.0,56.2|
+c|jellicoe|B|uk|*|1.6,57.2|杰利科/John Jellicoe|英国大舰队司令/Grand Fleet
+c|scheer|G|gem|*|9.4,55.0|舍尔/Reinhard Scheer|德国公海舰队司令/High Seas Fleet
+@tags 海战/Naval battle,一战/First World War
+@res 战术上德国占优，战略上英国占优/German tactical, British strategic success
+@A uk 英国皇家海军/Royal Navy;jellicoe|杰利科/John Jellicoe|大舰队/Grand Fleet;beatty|贝蒂/David Beatty|战列巡洋舰/Battlecruisers
+@B gem 德国海军/Imperial German Navy;scheer|舍尔/Reinhard Scheer|公海舰队/High Seas Fleet;hipper|希佩尔/Franz Hipper|战列巡洋舰/Battlecruisers
+@u us_dd|151 艘/151|14 艘/14|军舰/Ships|99 艘/99|11 艘/11|0
+@u 0|约 60,000/c. 60,000|阵亡 6,094/6,094 killed|官兵/Men|约 45,000/c. 45,000|阵亡 2,551/2,551 killed|0
+@zh
+德国皇帝喜欢军舰，小时候在外婆维多利亚女王那里看见的，他也要。英国说，你造一条我造两条，十几年造下来，两个国家都快没有钱了。真的打起来，又谁也舍不得拿出去打。德国的在港里待着，英国的守在苏格兰，封着北海。丘吉尔说过，杰利科是两边唯一一个能在一个下午输掉整场战争的人。
+
+1916 年 5 月 31 日，德国的舍尔想拿几条船当饵，引一小队英国船出来吃掉。英国人破了他的密码，比他还早两个钟头出了港，全体。舍尔不知道。两边一共二百五十条船，十万人，在海上谁也看不见谁。
+
+下午两点，中间有一条丹麦货船停下来放汽，两边都派小船去看看，就这样碰上了。
+
+贝蒂帽子歪戴着，带着六条战列巡洋舰去追希佩尔的五条。德国人打得准。四点零二分，“不倦”号炸了，一千零一十九个人，活下来两个。二十多分钟以后，“玛丽王后”号断成两截，一千二百多人。贝蒂跟旁边的舰长说，咱们这些该死的船今天好像有点毛病。毛病是为了放炮快，火药库的防火门都开着，火药堆在过道里。
+--
+他掉头往北跑，德国舰队在后面追，追得很高兴，下午六点多，雾里头，一整条天边都亮了。杰利科二十四条战列舰刚刚排成一条线，横在他们前头，每一条都能开炮，德国人只有领头的能还手。这叫丁字横头，海军的人一辈子就盼一回。
+
+舍尔叫全体同时掉头，这一招他们练过，烟里头三分钟就不见了。过了半个钟头，不知道怎么想的，他又转回来，又撞在同一条线上。他叫几条打得最烂的战列巡洋舰去冲，挡一挡，信号是，向敌人冲锋，撞过去，自己再掉头。驱逐舰一起放鱼雷，三十来条。照规矩，见了鱼雷要转开。杰利科转开了。等转回来，天快黑了。
+--
+他想，早上再打，把回家的路堵住。舍尔夜里从他后面硬穿了过去，黑地里撞上了英国的驱逐舰，好几条船在路上看见了，听见了，没有人告诉司令。伦敦破译了电报，知道他走哪条路，发来的时候漏了一句。
+
+天亮，海上什么也没有，只有油，跟帽子。
+
+德国人放了一天假，皇帝说，特拉法加的魔咒破了。英国海军老老实实报了损失的数字，码头工人朝自己的船吹口哨。过了几天大家算过来，英国第二天就能再开出去二十四条，德国能开的只有十条。纽约有张报纸说，犯人打了看守一下，又回牢房里去了。
+
+以后两年多，德国的大船差不多没有动过，水手在港里生锈，改派潜艇去，把美国惹来了。1918 年 10 月，叫他们再出去打最后一仗，水手们不肯，把炉子里的火熄了，革命就是从那里起的。
+@en
+The Kaiser loved warships. He had seen them as a boy, when he stayed with his grandmother, Queen Victoria, and he wanted some too. For every one that he built, said the British, they would build two. After a dozen years of this both countries had hardly any money left. When there was a war, neither liked to risk them. The Germans stayed in port, and the British sat in Scotland and closed the North Sea. Jellicoe, said Churchill, was the only man on either side who could lose the war in an afternoon.
+
+On 31 May 1916 the German admiral, Scheer, wanted to lure out a few British ships and destroy them. The British could read his signals, and had left harbour before him, all of them. He didn’t know that. There were two hundred and fifty ships at sea, with a hundred thousand men, and none of them could see each other.
+
+At about two in the afternoon a Danish steamer in the middle stopped and blew off steam. Both sides sent something to have a look, and that is how they met.
+
+Beatty, who wore his cap on one side, took six battlecruisers after Hipper’s five. The Germans shot better. Just after four the Indefatigable blew up. There were 1,019 men in her, and two were saved. Some twenty minutes later the Queen Mary broke in half, with more than twelve hundred. “There seems to be something wrong with our bloody ships today,” said Beatty. What was wrong was that they wanted to fire fast. The doors to the magazines had been left open, and the powder was stacked in the passages.
+--
+He turned north, and the German fleet came after him and was enjoying it. A little after six, in the mist, the whole horizon lit up. Jellicoe had just got twenty-four battleships into one line, straight across in front of them. Every one of his could fire. Only the first few Germans could fire back. It is called crossing the T, and an admiral hopes for it all his life.
+
+Scheer had all his ships turn about at the same moment. They had practised it. In three minutes they had gone into the smoke. Half an hour later, and nobody has ever understood why, he turned round again and ran into the same line. This time he sent in his battlecruisers, which had already been shot to pieces, to give him time. “At the enemy,” said the signal. “Ram. Ships will attack without regard to consequences.” He turned away, and the destroyers fired some thirty torpedoes. When there were torpedoes one turned away. Jellicoe turned away. When he turned back it was getting dark.
+--
+He would finish it in the morning, he thought, and went south to block the road home. In the night Scheer broke through behind him. There was wild fighting with the British destroyers. Several ships saw it, or heard it, and nobody told the Admiral. London had read the signal that said which way Scheer was going. When it was passed on they left a piece out.
+
+When it got light there was nothing on the sea but oil, and caps.
+
+The Germans had a holiday. The spell of Trafalgar was broken, said the Kaiser. The Royal Navy honestly gave out its own losses, and dockers booed the ships as they came in. After some days people did the sum. The British could have gone out again the next day with twenty-four battleships, and the Germans with ten. The prisoner had assaulted his jailer, said a New York newspaper, but he was back in his cell.
+
+For more than two years the big German ships hardly stirred, and the sailors sat in port and rusted. They used submarines instead, and that brought in America. In October 1918 the fleet was told to go out for one last battle. The sailors wouldn’t. They put out the fires in the boilers, and that was the beginning of the revolution.
+
+=== india1947
+@meta 1947.62|1947年8月14–15日|14–15 August 1947|e|印度独立与分治|Independence and partition of India|帝国的终结|The end of empire|77.2295,28.6129|IN EN
+@zb 画边界的律师以前没有到过印度。他只有五个星期。
+@eb The lawyer who drew the border had never been to India. He had five weeks.
+@key British Raj|1946
+@who gandhi|甘地/Mahatma Gandhi|独立运动领袖/Leader of the independence movement;nehru|尼赫鲁/Jawaharlal Nehru|印度总理/Prime Minister of India;jinnah|真纳/Muhammad Ali Jinnah|巴基斯坦总督/Governor-General of Pakistan;mountbatten|蒙巴顿/Lord Mountbatten|末代总督/The last Viceroy
+@zh
+普拉西那一仗过去了一百九十年。公司早没有了，1857 年印度兵造反以后，女王自己当了印度的皇帝。四亿人，由一千来个英国文官管着。
+
+甘地就是在斯皮恩山抬过担架的那位律师。他回到印度，脱了西装，自己纺线自己织布，坐三等车。1930 年他走了三百八十公里到海边，从地上捡起一撮盐，盐是政府专卖的，这就算犯了法，跟着捡的人抓了六万。丘吉尔说，看见这个半裸的苦行僧走上总督府的台阶，真叫人恶心。
+
+二战打完，英国没有钱了，说走就走。可是交给谁呢？国大党的尼赫鲁要一个完整的印度。穆斯林联盟的真纳，穿萨维尔街的西装，抽一天五十支烟，乌尔都话说得不好，他说穆斯林在印度教徒底下没有活路，要自己的国家，叫巴基斯坦，意思是纯净的地方。1946 年 8 月加尔各答杀了三天，死了四千多人。甘地七十七岁，光着脚到出事的村子里一个一个走。
+
+最后一位总督蒙巴顿，女王的亲戚，长得像电影明星，来的时候桌上放着一本日历，一天撕一张。本来说 1948 年 6 月走，他一看，说，8 月。为什么是 15 日？他想起来那是日本投降两周年。看星相的说那一天不吉利，就改在半夜零点。
+
+边界叫伦敦来的西里尔·拉德克利夫画，他是律师，没有来过印度，大家觉得这样公平。给他五个星期，几张旧地图，旧的人口册子，天热得纸粘在胳膊上。有的线从一座房子中间过，卧室在印度，客厅在巴基斯坦。画完他烧了笔记，不要工钱，回家了，说会有八千万人恨我，我可不想让他们找到。
+
+14 日夜里，德里，尼赫鲁说，在午夜钟声敲响的时候，世界还在睡觉，印度将醒来，迎接生命和自由。边界在哪里，两天以后才公布，蒙巴顿怕扫大家的兴。有的城里人先挂了一国的旗，又换另一国的。
+
+然后一千多万人搬家。锡克人跟印度教徒往东，穆斯林往西，牛车队七八十公里长。火车进站的时候没有声音，打开门，一个活的也没有，车厢上写着，这是送给你们的礼物。死的人，说法从二十万到两百万。几万个女人给抢走了，好多人家的女人自己跳了井。
+
+甘地没有去庆祝，他在加尔各答，不吃饭，一直到城里静下来。1948 年 1 月 30 日，他在德里去做晚祷，有个人朝他合掌行礼，开了三枪。那个人是印度教徒，嫌他对穆斯林太好。
+
+桌子、椅子、图书馆的书、总督的马车，两国按八比二分。马车是抛硬币的，印度猜中了。
+@en
+It was a hundred and ninety years since Plassey. The Company had gone long ago. After the sepoys rebelled in 1857 the Queen had taken over herself. Four hundred million people were governed by about a thousand British officials.
+
+Gandhi was the lawyer who had got the stretcher-bearers together at Spion Kop. When he was back in India he took off his suit, spun his own cotton, and travelled third class. In 1930 he walked two hundred and forty miles to the sea and picked up a little salt. Salt was a government monopoly, so that was a crime. People did the same all over the country, and sixty thousand were arrested. It was nauseating, said Churchill, to see him striding half-naked up the steps of the Viceroy’s palace.
+
+After the war Britain had no money, and wanted to go. But whom should they hand it to? Nehru, of the Congress Party, wanted one India. Jinnah, of the Muslim League, wore suits from Savile Row, smoked fifty cigarettes a day, and didn’t speak Urdu very well. The Muslims would have no life under the Hindus, he said, and must have a country of their own. It would be called Pakistan, the land of the pure. In August 1946 there was killing in Calcutta for three days, and more than four thousand people died. Gandhi was seventy-seven. He went barefoot from one village to the next, wherever it had happened.
+
+The last Viceroy was Lord Mountbatten, a cousin of the King’s, who looked like a film star. He had a calendar on his desk, and tore off a page a day. They were supposed to leave by June 1948. He looked at things and said August. Why the 15th? It was two years to the day since Japan gave up. The astrologers said that it was an unlucky date, and so it was moved to midnight.
+
+The border was to be drawn by Sir Cyril Radcliffe, a lawyer from London. He had never been to India, and it was thought that this would make him fair. He had five weeks, some old maps and an old census, and it was so hot that the paper stuck to his arms. In places the line went through a house, with the bedroom in India and the sitting room in Pakistan. He burned his notes, refused his fee, and went home. There would be eighty million people with a grievance looking for him, he said, and he didn’t want them to find him.
+
+On the night of the 14th Nehru spoke in Delhi. At the stroke of the midnight hour, he said, when the world sleeps, India will awake to life and freedom. Where the border was they weren’t told until two days later. Mountbatten hadn’t wanted to spoil the party. In some towns they had put up one flag and had to change it for the other.
+
+Then more than ten million people moved. Sikhs and Hindus went east, and Muslims went west. There were columns of ox carts fifty miles long. Trains came into the station without a sound, and when the doors were opened nobody inside was alive. “A present for you” was written on the side. Between two hundred thousand and two million died, depending on whom you read. Tens of thousands of women were carried off. In many families the women jumped into the well.
+
+Gandhi didn’t celebrate. He was in Calcutta, and wouldn’t eat until the city was quiet. On 30 January 1948 he was walking to evening prayers in Delhi. A man bowed to him with folded hands, and then fired three times. He was a Hindu, and thought that Gandhi was too good to the Muslims.
+
+Tables, chairs, library books and railway engines were divided eighty to twenty. For the Viceroy’s carriage they tossed a coin, and India won.
+
+=== suez1956
+@meta 1956.84|1956年10月29日–11月7日|29 October – 7 November 1956|b|苏伊士运河危机|The Suez Crisis|帝国的终结|The end of empire|32.9,30.4|EN FR EG IS
+@zb 英国、法国和以色列在一座别墅里商量好了：你先打，我们再来劝架。
+@eb Britain, France and Israel met in a villa and agreed. Israel would attack, and then the other two would come and separate them.
+@key Republic of Egypt|1956
+@st 以军进入西奈/Israel enters Sinai|10月29日–11月4日/29 Oct – 4 Nov|1956.83|1956年10月29日/29 October 1956
+@st 英法空降塞得港/The landings at Port Said|11月5–7日/5–7 Nov|1956.845|1956年11月5日/5 November 1956
+@col I=#2f6ea5 B=#a8322d F=#2b4f9e E=#3f7350
+w|I|6|0|34.5,30.9 33.8,30.95 33.0,30.95|以军沿海西进/Israelis along the coast|s d=10,-12 k=f:xil
+w|I|7|0|34.6,30.2 33.7,30.1 32.95,30.05|沙龙的伞兵旅/Sharon’s paratroopers|s d=10,14 k=f:xil
+x|0|32.87,30.03|米特拉山口/Mitla Pass
+w|E|6|0|32.4,30.6 32.9,30.75 33.4,30.8|埃及装甲部队/Egyptian armour|e d=-14,-8 k=f:eg
+w|I|5|0|34.8,29.6 34.5,28.8 34.35,27.95|沿亚喀巴湾南下/Down the Gulf of Aqaba|s d=10,8
+w|B|8|1|31.9,32.0 32.1,31.65 32.27,31.3|英军自马耳他与塞浦路斯/British, from Malta and Cyprus|e d=-12,-6 k=f:uk
+w|F|7|1|32.9,32.0 32.6,31.65 32.33,31.27|法国伞兵/French paratroopers|s d=12,-6 k=f:fr
+w|B|6|1|32.3,31.2 32.31,31.0 32.32,30.85|沿运河南下三十七公里/Twenty-three miles down the canal|s d=14,8 k=f:uk
+x|1|32.3,31.25|塞得港/Port Said
+p|开罗/Cairo|*|31.24,30.04|e d=-8,6
+p|苏伊士/Suez|*|32.55,29.97|e d=-10,8
+p|特拉维夫/Tel Aviv|*|34.78,32.08|e d=-8,-6
+g|西奈半岛/Sinai|18|*|33.8,29.5|
+g|苏伊士运河/Suez Canal|13|*|32.2,30.45|r=-80 dk
+c|nasser|E|eg|*|31.0,31.2|纳赛尔/Gamal Abdel Nasser|埃及总统/President of Egypt
+c|dayan|I|xil|0|35.3,30.7|达扬/Moshe Dayan|以军总参谋长/Israeli chief of staff
+c|stockwell|B|uk|1|33.6,31.5|斯托克韦尔/Hugh Stockwell|英法登陆部队/Anglo-French landing force
+@tags 战役/Battle,冷战/Cold War
+@res 英法以军事上得手，政治上失败/Military success, political defeat for Britain, France and Israel
+@A uk 英、法、以/Britain, France and Israel;eden|艾登/Anthony Eden|英国首相/British prime minister;mollet|摩勒/Guy Mollet|法国总理/French prime minister;bengurion|本-古里安/David Ben-Gurion|以色列总理/Israeli prime minister
+@B eg 埃及/Egypt;nasser|纳赛尔/Gamal Abdel Nasser|总统/President
+@u uk_inf|约 80,000 英法军，175,000 以军/80,000 British and French, 175,000 Israelis|阵亡约 200/c. 200 killed|军队/Army|约 300,000，西奈约 50,000/c. 300,000, of whom 50,000 in Sinai|阵亡约 1,600–3,000/1,600–3,000 killed|0
+@zh
+英国兵在运河边上守了七十四年，1956 年 6 月刚刚走完。埃及总统纳赛尔三十八岁，上校出身，嗓子好，全阿拉伯世界都在收音机里听他。他要在阿斯旺修一座大坝，美国本来答应借钱，后来说不借了。
+
+7 月 26 日晚上，他在亚历山大演说，讲着讲着讲到修运河的那位德·雷赛布，念了十四遍这个名字。听众以为他忘了词。其实这是暗号，收音机那头，几队人听见了，走进运河公司的办公室，请大家站起来。最后他说，今天，以人民的名义，运河收归国有，说完自己笑了起来。
+
+英国首相艾登正在请伊拉克国王吃饭，穿着礼服。他从前反对过跟希特勒讲和，心想这又是一个墨索里尼。他身体不好，吃一种药，提神的，晚上睡不着。
+
+10 月，法国人在巴黎郊外的塞夫尔找了一座别墅，英国外交大臣戴着假胡子来的，跟以色列的本-古里安坐在一起。商量好，以色列先往运河打，英国跟法国装作吃了一惊，叫两边都从运河退开十六公里，埃及当然不肯，那我们就只好来维持和平。写了三份。艾登听说还写了下来，气得叫人回去要，要不回来。
+--
+10 月 29 日，以色列伞兵跳到西奈，装甲部队跟着，几天就把半岛拿下来了。30 日，英法按说好的发了通知，叫埃及从运河退开，那时候以色列人离运河还有五十公里。大家都看出来了。
+
+31 日，英国飞机炸埃及的机场。可是大船从马耳他开过来要六天，这六天全世界都在骂。纳赛尔把四十来条装满水泥的船沉在运河里，本来是为了保运河畅通来的，运河从那天堵了五个月。
+
+11 月 5 日伞兵跳下来，6 日坦克上岸，还用了直升机，打得很顺，往南走了三十七公里。
+
+同一个星期，苏联的坦克开进了布达佩斯。苏联给伦敦跟巴黎写信说，要是有个国家拿火箭打你们，你们觉得怎么样？美国总统艾森豪威尔更生气，再过一天就是他选举，老朋友一个字也没有跟他说。他没有派兵，他只是不借钱。英镑一天天往下掉，财政大臣说，再不停，圣诞节就没有外汇买汽油了。
+
+6 日，艾登打电话给法国总理说，撑不住了，停吧。法国总理正跟西德的阿登纳坐在一起，阿登纳说，欧洲现在得自己合起来了。第二年他们签了《罗马条约》。
+
+艾登去牙买加养病，1 月辞了职。帝国不是那一天没有的，可是那一天大家都看见了，不问美国，连十天的仗也打不完。以后几年，非洲的旗子一面一面换。联合国头一次派来一支戴蓝帽子的军队，来不及做新的，是把美国的钢盔衬帽喷了蓝漆。
+@en
+British soldiers had been beside the Canal for seventy-four years, and the last of them had left in June 1956. President Nasser of Egypt was thirty-eight, an ex-colonel with a splendid voice, and all the Arabs listened to him on the radio. He wanted to build a great dam at Aswan. The Americans had promised to lend him the money, and then said that they wouldn’t.
+
+On the evening of 26 July he made a speech in Alexandria. In the course of it he came to Lesseps, who built the Canal, and said the name fourteen times. Some people thought that he had lost his place. It was a password. Several groups of men were listening on the radio, and when they heard it they walked into the offices of the Canal Company. Today, he said at the end, in the name of the people, the Canal was nationalised, and he began to laugh.
+
+The British Prime Minister, Eden, was giving a dinner for the King of Iraq. Before the war he had been against giving in to dictators, and it seemed to him that here was another Mussolini. He wasn’t well. He was taking pills that kept him awake.
+
+In October the French found a villa at Sèvres, outside Paris. The British Foreign Secretary came incognito, in an old raincoat, and sat down with Ben-Gurion of Israel. This was what they arranged. Israel would attack towards the Canal. Britain and France would be surprised, and would tell both sides to keep ten miles away from it. Egypt would refuse, naturally. Then they would have to come and keep the peace. It was written down, in three copies. When Eden heard that there was something in writing he sent to get them back, and couldn’t.
+--
+On 29 October Israeli paratroopers dropped into Sinai, and the tanks came after them. In a few days they had the peninsula. On the 30th Britain and France sent their note, and told the Egyptians to withdraw from the Canal. The Israelis were still thirty miles away from it at the time. Everybody could see what it was.
+
+On the 31st British planes bombed the airfields. But the ships had to come from Malta, which took six days, and for six days the whole world told them what it thought. Nasser had some forty ships filled with cement and sunk in the Canal. They had come to keep it open, and it was shut for five months.
+
+On 5 November the paratroopers landed, and on the 6th the tanks. They even used helicopters. It all went very well, and they got twenty-three miles.
+
+That same week Soviet tanks were in Budapest. The Russians wrote to London and Paris. How would they feel, they asked, if some country were to attack them with rockets? Eisenhower was angrier still. He had an election the next day, and his old friends hadn’t told him a thing. He didn’t send soldiers. He only wouldn’t lend any money. The pound was sinking. If it went on, said the Chancellor of the Exchequer, there wouldn’t be enough dollars for petrol by Christmas.
+
+On the 6th Eden rang up the French Prime Minister. He couldn’t hold out, he said. The Frenchman happened to be sitting with Adenauer of West Germany. Now Europe would have to unite, said Adenauer. The next year they signed the Treaty of Rome.
+
+Eden went to Jamaica for his health, and resigned in January. The empire didn’t end that week. But everybody had seen that without asking America one couldn’t get to the end of a ten-day war. In the next few years one flag after another came down in Africa. The United Nations sent its first soldiers in blue helmets. There wasn’t time to have any made. They were American helmet liners sprayed with paint.

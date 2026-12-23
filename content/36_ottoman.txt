@@ -1,0 +1,836 @@
+=== bursa1326
+@meta 1326.26|1326年4月6日|6 April 1326|e|奥斯曼人攻占布尔萨|The Ottomans take Bursa|奥斯曼崛起|The rise of the Ottomans|29.061,40.183|OT BY
+@zb 围了好多年，没有打，就等着。城里的人出来说，我们归你们吧。
+@eb They surrounded the town for years and waited. In the end the people came out and said that they would rather belong to them.
+@key Ottoman Empire|1326
+@who osman|奥斯曼/Osman I|部落首领/Tribal chief;orhan|奥尔汗/Orhan|其子/His son;edebali|埃德巴利/Sheikh Edebali|教长/Sheikh
+@zh
+东罗马把都城从尼西亚搬回君士坦丁堡以后，亚洲这边的山就没有人管了。蒙古人把塞尔柱苏丹打散了，突厥人赶着羊一拨一拨往西边来，边境上有十几家小首领，每家几百顶帐篷。其中一家的首领叫奥斯曼。
+
+后来的人给他讲过一个梦。他在一位教长家里借宿，梦见月亮从教长胸口升起来，落进自己怀里，从肚脐上长出一棵树，树荫盖住了四条河、好些山、好些城，叶子像剑，风一吹，都指着君士坦丁堡。教长听了，把女儿嫁给了他。这个梦是一百五十年以后写下来的，那时候树已经长好了。
+
+那时候的奥斯曼手下，有突厥人，也有希腊人，有替他带路的基督徒小贵族，也有四处走的苦行僧。他抢到东西分得公道，占了地收的税比皇帝的少，种地的希腊人好些自己就过来了。皇帝的兵要么不发饷，要么是雇来的加泰罗尼亚人，来一趟，抢得比突厥人还凶。
+
+1302 年他在尼科米底亚附近头一回打赢了皇帝的正规军，名字才有人写进书里。布尔萨是山脚下一座大城，出丝绸，城墙结实。他没有攻城的机器，就在城外修了两座碉堡，让人住进去，地自己种，路自己守，城里的人出不来，这么过了好多年。
+
+1326 年 4 月，城里人撑不住了，君士坦丁堡一直没有人来。守将交了城，拿了一笔钱，走了。奥斯曼的儿子奥尔汗问城里管事的希腊人，你们怎么肯投降的？那人说，你们一天比一天大，我们一天比一天小；你们占了乡下，乡下人听你们的，再没想过我们，我们也想过那样的安稳日子。
+
+奥斯曼这时候病得快死了，大概听见了消息。家里没有留下金银，有几匹好马，几群羊，一把勺子，一个盐罐，一件绣花的袍子。他埋在布尔萨一座教堂里，圆顶上包着银，远远看见发亮。
+
+奥尔汗铸了钱，修了学校、澡堂、市场跟给穷人吃饭的厨房。他有份章程，新来的城，教堂留一半，大家还照自己的法律结婚、分家产。他还娶了一位东罗马皇帝的女儿。1354 年，海峡那边的加里波利地震，城墙塌了，居民跑出来，他的兵当天晚上就搬了进去。皇帝说请还给我，我给钱。他们说，这是上帝开的门，不还。
+
+二十来年以后，他们的都城已经在欧洲那边了。
+
+从奥斯曼起，三十六位苏丹，全是他一家的人，坐了六百二十三年。新苏丹上任，不戴王冠，是佩上奥斯曼的剑，底下的人说，愿他像奥斯曼一样好。
+@en
+When the emperors moved back from Nicaea to Constantinople nobody looked after the hills on the Asian side. The Mongols had broken the Seljuk sultans, and Turks were drifting west with their sheep. Along the border there were a dozen small chiefs with a few hundred tents each. One of them was called Osman.
+
+Later on people told a story about a dream. He was staying in the house of a holy man. He dreamed that the moon rose out of the holy man’s breast and set in his own. A tree grew from his navel, and its shade covered four rivers and many mountains and cities. The leaves were like swords, and when the wind blew they all pointed at Constantinople. The sheikh gave him his daughter. This was written down a hundred and fifty years afterwards, when the tree had grown.
+
+The people round Osman were Turks, and also Greeks. There were Christian squires who showed him the way, and wandering dervishes. He was fair in sharing out what they took. In the places that he held the taxes were lower than the Emperor’s, and Greek farmers came over by themselves. The Emperor’s soldiers weren’t paid. Or else they were hired Catalans, who came once, and were worse than the Turks.
+
+In 1302, near Nicomedia, he beat a regular army of the Emperor’s for the first time, and somebody put his name in a book. Bursa was a big town at the foot of a mountain, with silk and good walls. He had no siege engines. He built two forts outside and put people in them, and they farmed the land and watched the roads. The townspeople couldn’t get out. It went on like that for years.
+
+In April 1326 they had had enough. Nobody had ever come from Constantinople. The commander handed over the town, was paid, and left. Osman’s son Orhan asked one of the Greek leaders why they had surrendered. “You grow greater every day,” said the man, “and we grow less. You took the villages, and the villagers obeyed you and never thought of us again. We wanted to live as quietly as they do.”
+
+Osman was dying by then, and probably just heard the news. He left no gold or silver. There were some good horses, a few flocks of sheep, a spoon, a salt cellar and an embroidered coat. They buried him in Bursa in a church with silver on its dome, which could be seen from far away.
+
+Orhan struck coins. He built schools, baths, markets, and a kitchen for the poor. In a new town they kept some of the churches, and everybody was married and inherited by his own law. He himself married an emperor’s daughter. In 1354 there was an earthquake at Gallipoli, across the straits. The walls fell down and the people ran out, and that same night his men moved in. Would they give it back, asked the Emperor. He would pay. God had opened the gate, they said, and they couldn’t.
+
+A couple of decades later their capital was on the European side.
+
+After Osman there were thirty-five more sultans, all of them from his family, and they lasted six hundred and twenty-three years. A new one wasn’t crowned. He put on Osman’s sword, and the people wished that he might be as good as Osman.
+
+=== chaldiran1514
+@meta 1514.64|1514年8月23日|23 August 1514|b|查尔迪兰战役|The battle of Chaldiran|奥斯曼与波斯|Ottomans and Persians|44.32,39.08|OT IR
+@zb 波斯国王从没输过，手下人相信他刀枪不入。他说，用大炮不光彩。
+@eb The Shah had never lost, and his men thought that nothing could hurt him. Guns, he said, weren’t honourable.
+@key Ottoman Empire|1514
+@st 红头军冲锋/The Kizilbash charge|上午/Morning|1514.638|1514年8月23日/23 August 1514
+@st 大炮打开铁链/The guns open up|中午/Midday|1514.64|1514年8月23日/23 August 1514
+@col O=#3f7350 S=#a8322d
+b|O|0|o1|44.29,39.085|34,16|80|塞利姆，耶尼切里在车阵后/Selim and the Janissaries, behind chained wagons|e d=-18,0 k=f:ott
+b|O|0|o2|44.3,39.105|36,10|70|鲁米利亚骑兵/Rumelian cavalry|e cav d=-18,-8
+b|O|0|o3|44.29,39.062|36,10|85|安纳托利亚骑兵/Anatolian cavalry|e cav d=-18,8
+w|S|8|0|44.38,39.1 44.35,39.105 44.32,39.107|伊斯玛仪亲自带队/Ismail himself|s d=12,-10 k=f:saf i=mamluk,58,.3,20,-28,f
+w|S|8|0|44.375,39.055 44.345,39.056 44.31,39.06|另一翼/The other wing|s d=12,12 k=f:saf
+b|S|0|s1|44.37,39.078|34,11|80|波斯步兵/Persian infantry|s d=16,0
+b|O|1|o1|44.295,39.083|34,16|80|耶尼切里开火/The Janissaries fire|e d=-18,0 k=f:ott
+i|gun18|58|1|44.302,39.07|d=0,24 f
+w|O|7|1|44.3,39.09 44.325,39.095 44.35,39.09|奥斯曼军反攻/The Ottomans advance|e d=-16,-22 k=f:ott
+w|S|6|1|44.35,39.08 44.39,39.07 44.43,39.05|伊斯玛仪负伤逃走/Ismail, wounded, escapes|s d=6,20 dash k=f:saf
+x|1|44.325,39.085|
+g|查尔迪兰平原/Plain of Chaldiran|15|*|44.34,39.13|
+c|selim1|O|ott|*|44.245,39.12|塞利姆一世/Selim I|奥斯曼苏丹/Ottoman sultan
+c|ismail1|S|saf|*|44.42,39.125|伊斯玛仪一世/Ismail I|波斯国王/Shah of Persia
+@tags 战役/Battle,奥斯曼/Ottomans
+@res 奥斯曼胜/Ottoman victory
+@A ott 奥斯曼/Ottomans;selim1|塞利姆一世/Selim I|苏丹/Sultan
+@B saf 萨法维波斯/Safavid Persia;ismail1|伊斯玛仪一世/Ismail I|国王/Shah
+@u ot_inf|约 60,000–100,000/60,000–100,000|约 2,000 以下或更多/Under 2,000, or more|军队/Army|约 40,000–55,000/40,000–55,000|约 5,000/c. 5,000|mamluk
+@u ot_gun|约 100–150 门/100–150|0|大炮/Guns|没有/None|0|0
+@zh
+穆罕默德二世拿下君士坦丁堡以后，奥斯曼在欧洲一直往前走，后背对着波斯。1501 年，波斯出了一位十四岁的国王伊斯玛仪，红头发，会写诗，诗里说自己就是天上来的。信他的突厥部落戴一顶红帽子，十二道褶，所以叫红头军，他们打仗不穿铠甲，说不用穿。他叫全波斯改信什叶派，奥斯曼境内也有好多人偷偷信他。
+
+奥斯曼这边，塞利姆把父亲赶下了台，把兄弟跟侄子都勒死了，人称“冷酷者”。当他的宰相命都不长，有一位跟他说，陛下，您哪天要杀我，请早点告诉我一声，我好收拾收拾。塞利姆笑了，说我也一直在想，就是还没有找到人替你。
+
+他先叫人把境内信伊斯玛仪的登了名册，据说四万人，杀的杀，关的关。1514 年带着大军往东走，写信去骂。伊斯玛仪回信说，这些信大概是抽了鸦片的书记写的，送他一盒鸦片，自己接着打猎去了。他把沿路的庄稼烧光了。奥斯曼兵走了两千公里，没有东西吃，耶尼切里朝苏丹的帐篷放枪。塞利姆骑马出来说，想老婆的都回去吧，我一个人走。大家就都跟着走。
+
+8 月 23 日，在查尔迪兰的平原上。波斯有位将军说，趁他们刚到，还没有摆好，打吧。另一位说，咱们又不是拦路抢劫的，得堂堂正正。国王说后面这位对，让他们摆好了，自己喝了一夜酒。
+--
+奥斯曼人把大车用铁链锁成一排，大炮在车缝里，一万二千个火枪手站在后头，前头拿骑兵挡着，从对面看不见。
+
+红头军冲过来，伊斯玛仪在最前面，用一把刀连人带马劈开一位奥斯曼将军，还把一门炮的铁链砍断了。前面的骑兵往两边一闪，大炮开了。马从来没有听过这么响的声音，人穿的是袍子。
+
+伊斯玛仪胳膊上中了一枪，从马上摔下来，给围住，有个长得像他的人喊，我就是国王，把人引开了。他换了马跑掉，营地丢了，两位妃子也给抓走了。
+
+塞利姆进了大不里士，把一千户最好的工匠带回伊斯坦布尔，今天去托普卡帕宫看瓷砖，有的就是他们烧的。他还想往东追，耶尼切里说什么也不走了。
+
+伊斯玛仪从那以后没有再带过兵。大家本来以为他是神，神是不会输的。他穿黑衣服，喝酒，三十七岁死了。
+
+土耳其跟伊朗今天的边界，离那天打仗的地方就几公里，五百年里没怎么动过。一边是逊尼派，一边是什叶派。
+
+塞利姆掉过头，往南去了，那边还有一位苏丹，在开罗。
+@en
+After Constantinople the Ottomans had gone on moving forward in Europe, with Persia at their backs. In 1501 Persia got a Shah of fourteen, Ismail. He had red hair and wrote poetry, and in the poems he had come down from Heaven. The Turkish tribes who believed in him wore a red cap with twelve folds, and were called Red Heads. They fought without armour, because they didn’t need any. He made the whole of Persia Shia, and a good many people on the Ottoman side secretly believed in him as well.
+
+The Ottoman sultan was Selim, who had pushed his father off the throne and had his brothers and nephews strangled. He was called the Grim. His viziers didn’t last. One of them asked for a little notice, when the time came, so that he could put his affairs in order. Selim laughed. He had been thinking of it for some time, he said, but hadn’t found anybody to replace him.
+
+First he had Ismail’s followers in his own country put on a list, forty thousand, it is said, and they were killed or locked up. In 1514 he marched east with a great army and wrote rude letters ahead. Whoever wrote these must have been taking opium, Ismail replied, and he sent a box of it, and went on hunting. He had burned all the crops along the road. The Ottomans walked twelve hundred miles and had nothing to eat, and the Janissaries fired at the Sultan’s tent. Selim rode out. Anybody who missed his wife could go home, he said, and he would go on alone. They all went on.
+
+On 23 August they were on the plain of Chaldiran. One Persian general said that they should attack at once, before the enemy was in position. They weren’t highway robbers, said another. It should be done properly. The second one was right, said the Shah. He let them get ready, and spent the night drinking.
+--
+The Ottomans had chained their wagons together in a row. The guns stood in the gaps, and behind them were twelve thousand men with muskets. Cavalry was drawn up in front of it, so that the other side couldn’t see.
+
+The Red Heads charged with Ismail in front. With one stroke he split an Ottoman commander, and he cut through the chain of one of the guns. Then the cavalry moved aside, and the guns fired. The horses had never heard anything like it, and the men were wearing shirts.
+
+Ismail was shot in the arm and fell from his horse. He was surrounded, and a man who looked like him shouted that he was the Shah, and drew them away. He got another horse and escaped. He lost his camp, and two of his wives.
+
+Selim went to Tabriz and took a thousand families of craftsmen back to Istanbul. Some of the tiles in the Topkapi Palace are theirs. He wanted to go further, and the Janissaries wouldn’t.
+
+Ismail never led an army again. People had thought that he was God, and God doesn’t lose. He wore black, and drank, and died at thirty-six.
+
+The border between Turkey and Iran is still within a few miles of that plain. It has hardly moved in five hundred years, with Sunnis on one side and Shias on the other.
+
+Selim turned round and went south. There was another sultan there, in Cairo.
+
+=== ridaniya1517
+@meta 1517.06|1517年1月22日|22 January 1517|b|雷达尼亚战役|The battle of Ridaniya|奥斯曼崛起|The rise of the Ottomans|31.31,30.12|OT MM EG
+@zb 马穆鲁克这回也弄来了大炮，埋在沙子里，对着大路。奥斯曼人没有走大路。
+@eb This time the Mamluks had guns too, dug into the sand and pointing at the road. The Ottomans didn’t come by the road.
+@key Ottoman Empire|1517
+@st 绕开大炮/Round the guns|1月22日/22 January|1517.058|1517年1月22日/22 January 1517
+@st 开罗巷战/In the streets of Cairo|1月28–30日/28–30 January|1517.08|1517年1月30日/30 January 1517
+@col O=#3f7350 M=#b8860b
+b|M|0|m1|31.33,30.125|60,13|-50|图曼贝伊，埋好的大炮/Tuman Bay, guns dug in|e d=-26,-14 k=f:mam
+i|gun_siege|56|0|31.34,30.138|d=10,-22 n
+w|O|8|0|31.42,30.19 31.385,30.165 31.355,30.145|塞利姆从沙漠来/Selim, out of the desert|s d=6,-14 k=f:ott
+w|O|7|0|31.4,30.16 31.385,30.12 31.355,30.095 31.325,30.11|绕穆卡塔姆山从背后进攻/Round the hills and in from behind|s d=16,14 k=f:ott i=ot_inf,34,.5,30,16,f
+x|0|31.325,30.118|
+w|O|7|1|31.31,30.11 31.285,30.08 31.262,30.05|奥斯曼军进开罗/Into Cairo|s d=14,8 k=f:ott
+w|M|6|1|31.235,30.035 31.25,30.045 31.258,30.052|马穆鲁克夜里杀回来/The Mamluks come back at night|e d=-14,14 k=f:mam i=mamluk,56,.1,-40,14,f
+x|1|31.26,30.05|
+p|开罗/Cairo|*|31.255,30.045|s d=14,16
+g|穆卡塔姆山/Mokattam Hills|14|*|31.31,30.04|
+g|尼罗河/Nile|16|*|31.225,30.12|r=75 dk
+c|selim1|O|ott|*|31.4,30.08|塞利姆一世/Selim I|奥斯曼苏丹/Ottoman sultan
+c|tuman|M|mam|*|31.25,30.16|图曼贝伊/Tuman Bay|末代马穆鲁克苏丹/The last Mamluk sultan
+@tags 战役/Battle,奥斯曼/Ottomans
+@res 奥斯曼胜/Ottoman victory
+@A ott 奥斯曼/Ottomans;selim1|塞利姆一世/Selim I|苏丹/Sultan;sinanh|哈德姆·锡南帕夏/Hadım Sinan Pasha|大维齐尔/Grand Vizier
+@B mam 马穆鲁克/Mamluks;tuman|图曼贝伊/Tuman Bay|苏丹/Sultan
+@u ot_inf|约 20,000/c. 20,000|约 6,000/c. 6,000|军队/Army|约 20,000/c. 20,000|约 7,000/c. 7,000|mamluk
+@zh
+埃及归马穆鲁克管了二百六十多年，挡住过蒙古人，赶走过十字军，麦加跟麦地那的钥匙也在他们手里，开罗还住着一位没有权的哈里发。他们是世上最好的骑兵，看不起火枪，说一个女人也能拿那个东西打死男人，让黑奴去放。
+
+1516 年，塞利姆说是去打波斯，走到一半拐进了叙利亚。在阿勒颇北边，马穆鲁克的老苏丹七十多岁，带兵来拦，打着打着，左翼的总督带着人走到对面去了，是早说好的。老苏丹喊，这是我们拼命的时候啊！没有人听，他中了风，从马上掉下来，尸首都没有找到。大马士革开了城门。
+
+开罗选了图曼贝伊当新苏丹，他不肯当，推了好几次。塞利姆派人来说，你在埃及当总督，钱上印我的名字，就不打了。图曼贝伊愿意，将军们把使者杀了。
+
+这一回他们也找来了大炮，大大小小一百来门，有的是从罗得岛买的，有的从城墙上拆的，埋在城东北的雷达尼亚，对着从沙漠来的大路，上面盖着沙子。1 月 22 日，塞利姆五天走过西奈，下了场雨，沙子硬了，炮车好走。他已经从逃兵嘴里知道炮在哪里，叫人绕山后走。那些炮太重，掉不过头来。
+
+图曼贝伊带着一队人穿着铠甲直冲塞利姆的大帐，杀了帐篷里的大维齐尔，以为那就是苏丹。苏丹不在里头。前后二十来分钟，马穆鲁克散了。塞利姆后来说，我们得了埃及，可是丢了锡南。
+--
+过了几天，图曼贝伊夜里带着人摸回开罗，在巷子里打了三天三夜，每条街挖沟，堆石头，从房顶上往下扔。奥斯曼人放了火。街上死了好多人，写书的说有五万。
+
+图曼贝伊逃到乡下，给一个他从前放过的贝都因人卖了。塞利姆见了他，很喜欢，说这样的人不该死，留了他十几天。左右说，他活着，埃及就不会安静。4 月，他给吊死在开罗的祖韦拉门上，绳子断了两回，他自己跟大家说，替我念一段《古兰经》吧。
+
+麦加的长官派儿子把钥匙送来了。从此苏丹自称两圣城的仆人。后来说，那位没有权的哈里发也把头衔让给了他，这是好多年以后才有人讲的。
+
+三年里，帝国大了一倍多，一年的收入，一大半从埃及来。两千个工匠坐船去了伊斯坦布尔，开罗的史官写，有五十样手艺从此没有了。
+
+塞利姆回家的路上问旁边的大臣，费了这么大力气，最后让从前那边的叛徒去当总督，图的是什么？大臣说了句不满意的话，当场就给砍了头。
+
+1520 年他背上长了个疮，死了。当了八年苏丹。他没有杀儿子，因为只有一个，叫苏莱曼。
+@en
+The Mamluks had ruled Egypt for more than two hundred and sixty years. They had stopped the Mongols and thrown out the crusaders. They had the keys of Mecca and Medina, and kept a caliph in Cairo who had nothing to do. They were the best horsemen in the world and despised guns. With one of those, they said, even a woman could kill a man. They gave them to their black slaves.
+
+In 1516 Selim was supposed to be marching against Persia, and halfway there he turned into Syria. The Mamluk sultan was over seventy, and met him north of Aleppo. In the middle of the battle the governor on the left wing walked over to the other side, as he had arranged. “This is the moment to show courage!” cried the old man. Nobody listened. He had a stroke and fell off his horse, and the body was never found. Damascus opened its gates.
+
+In Cairo they chose Tuman Bay. He refused several times. Selim sent to say that he could be governor of Egypt, with Selim’s name on the coins, and then there needn’t be a war. Tuman Bay was willing. His generals killed the ambassadors.
+
+This time they had found guns, a hundred of all sizes. Some came from the Knights of Rhodes, and some had been taken off the walls. They dug them in at Ridaniya, north-east of the city, pointing at the desert road, and covered them with sand. On 22 January 1517 Selim had come through Sinai in five days. It had rained, and the sand was firm enough for his gun carriages. Deserters had told him where the guns were. He sent people round behind the hills. The guns were too heavy to turn.
+
+Tuman Bay rode straight for Selim’s tent with a few men in armour, and killed the Grand Vizier in it. They thought that it was the Sultan. The Sultan wasn’t there. In twenty minutes or so the Mamluks were scattered. We have gained Egypt, said Selim later, but we have lost Sinan.
+--
+A few days afterwards Tuman Bay slipped back into Cairo at night. They fought in the lanes for three days and nights, with ditches and heaps of stones, and threw things from the roofs. The Ottomans set fire to it. A great many people were killed. The chronicler says fifty thousand.
+
+Tuman Bay got away to the country, and a Bedouin whose life he had once spared sold him. Selim met him and liked him. A man like that oughtn’t to die, he said, and kept him for a fortnight. As long as he was alive, his people told him, Egypt would never be quiet. In April he was hanged at the Zuweila Gate. The rope broke twice. He asked the crowd to say a verse of the Koran for him.
+
+The ruler of Mecca sent his son with the keys. After that the sultans called themselves servants of the two holy places. It was said later that the caliph with nothing to do had made over his title as well, but that was much later.
+
+In three years the empire had more than doubled, and a very large part of its income now came from Egypt. Two thousand craftsmen were shipped to Istanbul. Fifty trades had disappeared from Cairo, a historian there wrote.
+
+On the way home Selim talked to one of his ministers. The minister asked what they had got for all their trouble, except that a Mamluk traitor was now the governor. He was beheaded on the spot.
+
+In 1520 Selim got a boil on his back and died of it. He had been sultan for eight years. He hadn’t killed his sons, because there was only one. His name was Suleiman.
+
+=== preveza1538
+@meta 1538.74|1538年9月28日|28 September 1538|b|普雷韦扎海战|The battle of Preveza|奥斯曼在地中海|The Ottomans in the Mediterranean|20.65,38.85|OT VE SP PO
+@pid actium31
+@zb 教皇、皇帝和威尼斯的联合舰队有三百条船。统帅怕输给盟友，走了。
+@eb The Pope, the Emperor and Venice had three hundred ships. The admiral was more worried about his allies, and left.
+@key Ottoman Empire|1538
+@st 海湾对峙/At the mouth of the gulf|9月25–27日/25–27 Sept|1538.735|1538年9月27日/27 September 1538
+@st 巴巴罗萨出击/Barbarossa comes out|9月28日/28 Sept|1538.74|1538年9月28日/28 September 1538
+@col O=#3f7350 H=#a8322d
+b|O|0|o1|20.79,38.955|40,12|-10|巴巴罗萨，122 条桨帆船/Barbarossa, 122 galleys|s d=10,18 k=f:ott
+w|H|8|0|20.6,39.02 20.65,38.99 20.7,38.965|多里亚的联合舰队/Doria and the Holy League|e d=-6,-14 k=f:ven i=galley,64,.3,0,26,n
+w|O|8|1|20.75,38.955 20.69,38.92 20.66,38.88|奥斯曼舰队出海/The Ottoman fleet comes out|s d=12,-14 k=f:ott i=galley,64,.4,44,6,f
+b|H|1|h1|20.63,38.885|12,60|20|没有风，大帆船动不了/Becalmed sailing ships|m d=0,40 k=f:ven
+i|galleon|62|1|20.605,38.885|d=-6,0 n
+w|H|6|1|20.61,38.91 20.6,38.95 20.585,39.0|多里亚入夜后离开/Doria leaves after dark|s d=12,-10 dash
+x|1|20.65,38.88|
+p|普雷韦扎/Preveza|*|20.75,38.96|e d=-6,-14
+p|亚克兴/Actium|*|20.765,38.94|s d=10,16
+g|爱奥尼亚海/Ionian Sea|15|*|20.6,38.872|dk
+c|hayreddin|O|ott|*|20.84,38.905|巴巴罗萨·海雷丁/Hayreddin Barbarossa|奥斯曼舰队司令/Ottoman admiral
+c|doria|H|gen|*|20.6,38.945|安德烈亚·多里亚/Andrea Doria|联合舰队司令/Commander of the League
+@tags 海战/Naval battle,奥斯曼/Ottomans
+@res 奥斯曼胜/Ottoman victory
+@A ott 奥斯曼海军/Ottoman navy;hayreddin|巴巴罗萨·海雷丁/Hayreddin Barbarossa|司令/Admiral
+@B ven 神圣同盟/The Holy League;doria|安德烈亚·多里亚/Andrea Doria|司令/Admiral;capello|温琴佐·卡佩洛/Vincenzo Capello|威尼斯指挥/Venetian commander
+@u galley|122 艘/122|阵亡约 400/c. 400 killed|战船/Ships|约 302 艘，其中战船 162/c. 302, of which 162 warships|约 13 艘沉没，36 艘被俘/c. 13 lost, 36 captured|galleon
+@unote 双方数字主要出自奥斯曼记载。/The figures come mainly from the Ottoman side.
+@zh
+苏莱曼在维也纳城下回了头，又想到海上。他家的人会骑马，不会坐船。会坐船的有一个，叫海雷丁，莱斯沃斯岛上做陶器人家的儿子，红胡子，西方人叫他巴巴罗萨。他跟哥哥当海盗，占了阿尔及尔，抢了西班牙几十年。西班牙的妈妈吓唬孩子就说，巴巴罗萨来了。
+
+1533 年苏莱曼请他来当海军司令，他快六十了，带着四十条船，两百个姑娘捧着金杯子，走进伊斯坦布尔。一个冬天里，他在金角湾造了六十条新船。然后把爱琴海上威尼斯人的岛，一座一座收了，二十来座。
+
+教宗说，大家一起吧。皇帝查理五世、威尼斯、热那亚、马耳他骑士团，凑了三百条船，统帅是安德烈亚·多里亚，热那亚人，七十二岁，欧洲最好的海军将领，自己有船队，租给国王们用，先租给法国，后来法国不付钱，就租给了皇帝。威尼斯人跟热那亚人打了三百年，坐在一条桌子上谁也不看谁。
+
+1538 年 9 月，巴巴罗萨在普雷韦扎海湾里，湾口很窄。跟他对着的那块岸叫亚克兴，一千五百多年前，安东尼就是从这儿跟着女王跑掉的。多里亚在外面，进不去。巴巴罗萨在里面，出来也得一条一条出。两个老头隔着沙洲看了三天。
+--
+27 日夜里，多里亚往南走，想把他引出来，或者只是想走。28 日早上一看，巴巴罗萨出来了，全体，排成一个 Y 字。
+
+多里亚这时候没有风，大帆船停在水面上，散开了好几公里。威尼斯最大的一条船孤零零在最后，奥斯曼的桨帆船一拨一拨上来打，它从中午打到天黑，桅杆断了，着了两回火，就是不沉。
+
+威尼斯的司令跟教宗的司令都跑来找多里亚，说快去救啊。多里亚带着船队在外面转圈，说他想把敌人引到深水里再打，转了一下午。下午刮起东南风，下了雨，他说撤。据说他把船尾的灯都熄了，巴巴罗萨笑他，关了灯，好让人看不见他逃跑。
+
+他为什么不打？说法很多。有的说船是他自己的，舍不得；有的说巴巴罗萨早给他写过信，皇帝私下想请巴巴罗萨换边，一直在谈价钱。威尼斯人认定他是故意的，热那亚人就想看威尼斯倒霉。
+
+两年以后威尼斯自己讲和，赔了三十万金币。从这一天起，地中海三十三年里归奥斯曼说了算，直到勒班陀，离这里不过一百公里。
+
+巴巴罗萨后来帮法国国王打仗，在土伦过了一冬，把大教堂借来当清真寺。1546 年死在自己海边的宫殿里，好多年里，土耳其的军舰出海，经过他的墓，都要放一炮。9 月 28 日现在是土耳其的海军节。
+@en
+Suleiman had turned back at Vienna, and now he thought of the sea. His people could ride and couldn’t sail. There was one man who could. He was called Hayreddin, a potter’s son from Lesbos, with a red beard, and in the west they called him Barbarossa. He and his brother were pirates. They had taken Algiers, and had robbed the Spaniards for decades. Mothers in Spain told their children that Barbarossa was coming.
+
+In 1533 Suleiman asked him to be his admiral. He was close to sixty. He came into Istanbul with forty ships, and two hundred girls carrying golden cups. In one winter he built sixty new ships in the Golden Horn. Then he collected the Venetian islands in the Aegean one after another, more than twenty of them.
+
+They must all join together, said the Pope. The Emperor Charles V, Venice, Genoa and the Knights of Malta got three hundred ships. The commander was Andrea Doria of Genoa, who was seventy-one, and the best admiral in Europe. He had a fleet of his own and hired it out to kings. At first it had been the King of France. He didn’t pay, and now it was the Emperor. Venice and Genoa had fought each other for three hundred years, and at the council table they looked past one another.
+
+In September 1538 Barbarossa was in the gulf of Preveza, which has a very narrow mouth. The point across from him is called Actium. Antony had left from there, behind the Queen, more than fifteen hundred years before. Doria was outside and couldn’t get in. Barbarossa was inside, and could only have come out one ship at a time. The two old men looked at each other over the sandbar for three days.
+--
+On the night of the 27th Doria moved south. Either he wanted to draw him out, or he just wanted to go. On the morning of the 28th he saw that Barbarossa had come out, all of him, in the shape of a Y.
+
+Doria had no wind. His big sailing ships were lying still over several miles of water. The biggest, a Venetian, was all by herself at the back. The Ottoman galleys came at her in relays from noon until dark. She lost her mast and was twice on fire, and she wouldn’t sink.
+
+The commanders of Venice and of the Pope came to Doria and begged him to go and help. He sailed round in circles further out. He wanted to draw the enemy into deep water, he said, and he did it all afternoon. Then the wind got up from the south-east, with rain, and he gave the order to withdraw. It is said that he had his stern lanterns put out. Barbarossa laughed about it. He had put out the light, he said, so that nobody should see him run.
+
+Why didn’t he fight? Some say that the ships were his own property. Others say that Barbarossa and the Emperor had been writing to each other, because the Emperor hoped that he would change sides, and the price was still being discussed. The Venetians were sure that he had done it on purpose, and that a Genoese liked to see Venice lose.
+
+Two years later Venice made a peace of its own, and paid three hundred thousand ducats. For thirty-three years the Mediterranean did as the Ottomans said. That lasted until Lepanto, which is sixty miles away.
+
+Barbarossa went on to help the King of France in a war, and spent a winter in Toulon, where the cathedral was lent to him as a mosque. He died in 1546 in his palace by the sea. For years every Turkish warship that sailed past his tomb fired a salute. 28 September is Navy Day in Turkey.
+
+=== osman1622
+@meta 1622.38|1622年5月20日|20 May 1622|e|少年苏丹奥斯曼二世被杀|The murder of Osman II|奥斯曼帝国|The Ottoman Empire|28.98,41.008|OT PL
+@pid constantinople
+@zb 十七岁的苏丹想把耶尼切里换掉。耶尼切里先听说了。
+@eb The Sultan was seventeen and wanted to replace the Janissaries. The Janissaries heard of it first.
+@key Ottoman Empire|1622
+@who osman2|奥斯曼二世/Osman II|苏丹/Sultan;mustafa1|穆斯塔法一世/Mustafa I|他的叔叔/His uncle;kosem|柯塞姆/Kösem Sultan|太后/Valide sultan
+@zh
+从前苏丹死了，儿子们谁先赶到都城谁就当苏丹，然后把兄弟全勒死，免得打内战。1595 年一位新苏丹一天里勒死了十九个弟弟，有的还在吃奶，十九口小棺材从宫里抬出来，全城的人都哭。
+
+大家觉得不能再这样了。到 1603 年，新苏丹没有杀弟弟，把他关在后宫的几间房里，叫“笼子”，不准出门，不准生孩子，每次有人开门，他就以为是来勒死他的。弟弟穆斯塔法在里头关了十四年。1617 年轮到他当苏丹，他出来以后，把金币扔到海里喂鱼，去敲死人的墓门，请人家出来替他当苏丹。三个月，又给送回笼子里。
+
+于是换了他侄子奥斯曼，十四岁，长得好看，会骑马，会写诗。他读过书，知道祖上的苏丹都是自己带兵的。1621 年，他带着大军去打波兰，在霍廷打了一个多月，没有打下来，回来说，都是耶尼切里不肯打。
+
+耶尼切里从前是挑来的基督徒孩子，不许结婚，不许做买卖，是全欧洲最好的步兵。现在娶了老婆，开了铺子，把名额传给儿子，花名册上四万人，来领饷的有四万，来打仗的没有那么多。奥斯曼晚上换了衣服，自己去酒馆里抓喝酒的兵，抓到扔进海里。
+
+他想了一个大主意，说要去麦加朝圣，其实是去埃及跟叙利亚另招一支新军，回来把他们换掉。从来没有苏丹去过麦加。宫里的帐篷跟金银开始往海峡对岸运，好些人就明白了。教长还专门写了一道文书，说苏丹不用去朝圣。
+
+1622 年 5 月 18 日，耶尼切里把大锅翻了过来，扣在广场上。他们吃苏丹的饭，锅翻过来就是不吃了，要造反。他们要六位大臣的头。奥斯曼不给，过了一天给了，晚了。他们冲进宫里，在笼子的房顶上开了个洞，放绳子下去，把穆斯塔法拉了上来。他两天没有人送水，头一句话说，给我点水喝。
+
+奥斯曼到他们营房里求情，给剥了衣服，戴着一顶破帽子，骑一匹瘦马拉过街，有人捏他的大腿，笑他。他哭着跟大家说，昨天早上我还是苏丹，现在我光着头，你们也有儿子。
+
+晚上在七塔堡，来了十个人。他很有力气，打了好一阵。
+
+几百年里苏丹都是杀别人的，这是头一回自己的兵把苏丹杀了。穆斯塔法在宫里一间屋子一间屋子地敲门，找他侄子，说，你出来吧，把这个担子接过去。
+
+以后三十年，管事的多半是苏丹们的母亲，最有名的柯塞姆，管过两个儿子跟一个孙子，最后给窗帘绳子勒死的。耶尼切里又翻过好多次锅，再过两百年，才有一位苏丹跟他们算总账。
+@en
+When a sultan died, it used to be whichever of his sons got to the capital first. Then the new sultan had his brothers strangled, so that there wouldn’t be a civil war. In 1595 one of them had nineteen brothers strangled in a day, and some were still at the breast. Nineteen little coffins were carried out of the palace, and the whole city wept.
+
+People felt that it couldn’t go on. In 1603 the next one didn’t kill his brother. He locked him up in a few rooms of the harem that were called the Cage. He couldn’t go out, and he wasn’t to have children. Whenever somebody opened the door he thought that they had come to strangle him. This was Mustafa, and he was there for fourteen years. In 1617 it was his turn to be sultan. He threw gold coins to the fish. He knocked at the tombs of the dead and asked them to come out and do it for him. After three months he was put back in the Cage.
+
+Next was his nephew Osman, who was fourteen, handsome, a good rider and a poet. He had read that in the old days the sultans led their armies themselves. In 1621 he took a great army against Poland and besieged Khotyn for more than a month. They didn’t take it. It was the Janissaries’ fault, he said. They wouldn’t fight.
+
+The Janissaries had once been Christian boys, picked for the purpose. They weren’t allowed to marry or to trade, and they were the best infantry in Europe. Now they had wives and shops, and handed on their places to their sons. There were some forty thousand on the list. All of them came for their pay, and rather fewer came to a war. Osman went round the taverns at night in disguise, and when he caught them drinking he had them thrown in the sea.
+
+He had a great idea. He said that he was going on a pilgrimage to Mecca. In fact he was going to raise a new army in Egypt and Syria and get rid of them. No sultan had ever been to Mecca. Tents and treasure began to go across the straits, and people understood. The chief mufti gave a ruling that a sultan needn’t go.
+
+On 18 May 1622 the Janissaries turned over their soup kettles in the square. They ate the Sultan’s food, and a kettle upside down meant that they weren’t eating it any more. They wanted six ministers’ heads. Osman said no. A day later he said yes, and it was too late. They broke into the palace, made a hole in the roof of the Cage, let down ropes, and pulled up Mustafa. Nobody had brought him anything for two days. The first thing he said was that he would like some water.
+
+Osman went to their barracks to plead with them. They pulled off his robes, put an old cap on him, and took him through the streets on a carthorse. Somebody pinched his thigh, and they laughed. Yesterday morning I was a sultan, he said to them in tears, and now look at me. You have sons too.
+
+That evening ten men came to him in the castle of the Seven Towers. He was strong, and it took them a long time.
+
+For centuries it was the sultans who had people killed. Now a sultan had been killed by his own soldiers. Mustafa went about the palace, knocked on one door after another, and called for his nephew to come out and take the burden from him.
+
+For the next thirty years it was mostly the mothers of sultans who ruled. The best known was Kösem, who did it for two sons and a grandson. She was strangled with a curtain cord. The Janissaries turned over their kettles a good many more times. It was two hundred years before a sultan settled the account.
+
+=== zenta1697
+@meta 1697.69|1697年9月11日|11 September 1697|b|森塔战役|The battle of Zenta|大土耳其战争|The Great Turkish War|20.09,45.93|OT AT HR HU
+@zb 奥斯曼大军正在过河，一半在这边，一半在那边。离天黑还有两个钟头。
+@eb The Ottoman army was crossing a river, with half of it on each side. There were two hours of daylight left.
+@key Habsburg Monarchy|1697
+@st 半渡/Half across|9月11日下午/11 Sept, afternoon|1697.688|1697年9月11日/11 September 1697
+@st 合围桥头/The bridgehead is closed|傍晚/Evening|1697.69|1697年9月11日/11 September 1697
+@col H=#c08a1e O=#3f7350
+b|O|0|o1|20.085,45.932|40,16|70|桥头的耶尼切里/Janissaries at the bridge|e d=-8,-26 k=f:ott
+w|O|7|0|20.085,45.932 20.1,45.932 20.125,45.93|骑兵与大炮已经过河/Cavalry and guns already across|s d=30,-14 k=f:ott
+f|O|*|20.093,45.932 20.1,45.932|way
+w|H|8|0|20.02,45.89 20.04,45.905 20.055,45.918|欧根亲王赶到/Prince Eugene arrives|s d=16,16 k=f:hab i=dragoon,60,.4,0,32,f
+b|H|1|h1|20.068,45.928|76,13|70|皇帝军半月形展开/The Imperials in a half circle|e d=-22,0 k=f:hab
+w|H|7|1|20.075,45.95 20.085,45.945 20.091,45.938|左翼踩着沙洲绕到桥后/Along a sandbank to the bridge|e d=-14,-10
+w|H|6|1|20.075,45.912 20.083,45.918 20.088,45.926||
+w|O|6|1|20.13,45.93 20.16,45.92 20.19,45.905|苏丹在对岸看着，逃走/The Sultan watches from the far bank, and flees|s d=6,-20 dash k=f:ott
+x|1|20.087,45.932|
+p|森塔/Senta|*|20.082,45.923|s d=4,18
+g|蒂萨河/Tisza|15|*|20.1,45.96|r=80 dk
+c|eugene|H|hab|*|20.02,45.955|萨伏依的欧根亲王/Prince Eugene of Savoy|皇帝军统帅/Imperial commander
+c|mustafa2|O|ott|*|20.17,45.96|穆斯塔法二世/Mustafa II|奥斯曼苏丹/Ottoman sultan
+@tags 战役/Battle,大土耳其战争/Great Turkish War
+@res 哈布斯堡胜/Habsburg victory
+@A hab 哈布斯堡/Habsburgs;eugene|萨伏依的欧根亲王/Prince Eugene of Savoy|统帅/Commander
+@B ott 奥斯曼/Ottomans;mustafa2|穆斯塔法二世/Mustafa II|苏丹/Sultan;elmas|埃尔马斯·穆罕默德帕夏/Elmas Mehmed Pasha|大维齐尔/Grand Vizier
+@u dragoon|约 50,000/c. 50,000|约 430 人阵亡/c. 430 killed|军队/Army|约 80,000/c. 80,000|约 20,000–30,000，其中约 10,000 淹死/20,000–30,000, some 10,000 drowned|ot_inf
+@zh
+1683 年维也纳没有打下来，奥斯曼就一直往后退，匈牙利丢了，贝尔格莱德丢了又拿回来。1695 年新上来的穆斯塔法二世说，苏丹老在宫里享福，仗才打不赢，我自己去。头两年还赢了几回。
+
+那边新换的统帅是萨伏依的欧根，三十三岁。他在凡尔赛长大，个子小，塌鼻子，门牙露在外头，路易十四看了看说，你去当神父吧，不给他带兵。二十岁那年他换了身女人衣服逃出法国，去给奥地利皇帝干，后来跟法国打了一辈子。这时候皇帝欠饷欠了好几个月，他的兵没有鞋子，没有面包，他自己掏钱。
+
+1697 年 9 月，苏丹带着八万人在今天的塞尔维亚转来转去，欧根跟在后面。9 月 11 日，匈牙利骑兵抓到一位帕夏，欧根叫人把刀拔出来放在他面前，他就说了，苏丹在森塔，正搭了一座船桥过蒂萨河，要去特兰西瓦尼亚。
+
+据说正在这时候，维也纳来了信，皇帝叫他别冒险打仗，他没有拆，装进口袋里了。这个故事好多人讲，大概不是真的。
+
+他带着兵一口气走了十个钟头，下午四点到了河边。大炮跟骑兵已经过去了，苏丹也过去了，步兵还在这边，挤在桥头的土墙后面。离太阳下山还有两个来钟头，他说，够了。
+--
+全军排成一个半月形，两个角都挨着河，把桥头扣在里头。那年夏天水浅，左边有一道沙洲露了出来，他的人踩着沙洲走到土墙跟桥中间去了，桥给堵住。
+
+里头的耶尼切里本来就窝着火，掉过头来先把大维齐尔杀了。然后就没有仗可打了。往河里跳的，水里站满了，后来的踩着前头的走，过去的不到一千。欧根给皇帝写信说，兵们杀红了眼，谁也不饶，站在死人堆上像站在一座岛上；又说，太阳好像不肯落下去，一定要等到看完。
+
+自己这边死了四百多人。
+
+苏丹在对岸看着，换了衣服跑了，十年没有丢过的东西全丢在那里，九千辆车，六万头骆驼，七只铜鼓，还有大维齐尔脖子上挂着的国印，这颗印以前从来没有让敌人拿到过，现在在维也纳的博物馆里。还有十来位苏丹的女眷。
+
+1699 年在卡尔洛维茨讲和。为了哪家使者先进帐篷，搭了一顶四面都有门的，大家一起走进去。匈牙利跟特兰西瓦尼亚归了奥地利，波兰、威尼斯、俄国也各拿了一块。三百年里奥斯曼头一回签一份把地交出去的和约。
+
+欧根拿赏钱在维也纳盖了一座夏宫，叫美景宫，挂着现在全世界最有名的一张接吻的画，那是后来的人放进去的。
+@en
+Vienna hadn’t fallen in 1683, and since then the Ottomans had gone back and back. Hungary was lost. Belgrade was lost and won again. In 1695 Mustafa II became sultan. They were losing because the sultans sat at home and enjoyed themselves, he said, and he would go himself. For two years he even did quite well.
+
+On the other side there was a new commander, Eugene of Savoy, who was thirty-three. He had grown up at Versailles. He was small, with a turned-up nose, and his front teeth showed. Louis XIV had a look at him and said that he had better be a priest, and wouldn’t give him a regiment. When he was nineteen he slipped out of France, some say in women’s clothes, and went to work for the Emperor. He fought the French for the rest of his life. At present the Emperor was months behind with the pay. The soldiers had no shoes and no bread, and he paid out of his own pocket.
+
+In September 1697 the Sultan was wandering about in what is now Serbia with eighty thousand men, and Eugene went after him. On the 11th some hussars caught a pasha. Eugene had swords drawn in front of him, and he told them. The Sultan was at Senta. He had made a bridge of boats and was crossing the Tisza.
+
+There is a story that a letter came from Vienna at that moment, with orders not to risk a battle, and that Eugene put it in his pocket unopened. A great many people tell it. It probably isn’t true.
+
+He marched for ten hours without a stop, and got to the river at four in the afternoon. The guns were across, and the cavalry, and the Sultan himself. The infantry was still on this side, crowded behind an earth wall at the end of the bridge. There were a little over two hours to sunset. That would do, he said.
+--
+The army formed a half circle with both ends on the river, and the bridge was inside. The water was low that summer, and on the left there was a sandbank. His men walked along it and got in between the wall and the bridge.
+
+The Janissaries had been in a bad temper for some time. They turned round and killed the Grand Vizier. After that it wasn’t a battle. They jumped into the river until the river was full, and the next ones climbed over them. Fewer than a thousand got across. The soldiers were so enraged that they spared nobody, Eugene wrote to the Emperor. They stood on the bodies as if on an island. The sun, he said, seemed unwilling to set until it had seen the end.
+
+He had lost some four hundred men.
+
+The Sultan had watched it from the other bank. He changed his clothes and fled, and left nine thousand wagons, sixty thousand camels and seven bronze drums. The Grand Vizier had worn the great seal of the empire round his neck. No enemy had ever got hold of it before, and it is in a museum in Vienna now. There were also ten ladies of the harem.
+
+They made peace at Karlowitz in 1699. Nobody would let anybody else go in first, and so they had a tent with four doors, and all of them went in together. Hungary and Transylvania went to Austria, and Poland, Venice and Russia had something too. It was the first time that the Ottomans had signed away so much land.
+
+With his reward Eugene built himself a summer palace in Vienna, the Belvedere. The most famous kiss in the world hangs there now. That was put in later.
+
+=== patrona1730
+@meta 1730.74|1730年9月28日|28 September 1730|e|郁金香时代结束|The end of the Tulip Era|奥斯曼帝国|The Ottoman Empire|28.955,41.014|OT IR
+@pid constantinople
+@zb 一颗郁金香球茎卖一千个金币，乌龟背上插着蜡烛在花园里走。然后来了一个卖旧衣服的。
+@eb One tulip bulb cost a thousand gold pieces, and tortoises walked about the gardens with candles on their backs. Then came a second-hand clothes dealer.
+@key Ottoman Empire|1730
+@who ahmed3|艾哈迈德三世/Ahmed III|苏丹/Sultan;nevsehirli|内夫谢希尔的易卜拉欣帕夏/Damat Ibrahim Pasha|大维齐尔、女婿/Grand Vizier and son-in-law;patrona|哈利勒/Patrona Halil|澡堂伙计、前水兵/Bath attendant and ex-sailor;muteferrika|易卜拉欣·穆特费里卡/Ibrahim Müteferrika|印刷家/Printer
+@zh
+打了十六年仗，1718 年讲和了，奥斯曼人觉得，欧洲人是不是有点什么我们不知道的。大维齐尔易卜拉欣帕夏，娶了苏丹的女儿，派了一位使者去巴黎看看。使者带着儿子，看了天文台，看了歌剧，看了凡尔赛的喷泉，回来写了一本书，说，这个世界是信徒的监狱，是异教徒的天堂。
+
+苏丹艾哈迈德三世看了，在金角湾尽头的小河边也修了一座宫，有喷泉，有大理石的水道，两个月就修好了，叫“幸福之家”。大官们跟着修，一百七十座别墅，沿着水排开。
+
+大家都疯了一样种郁金香。这种花本来是从中亚带来的，荷兰人种的还是从他们这儿拿去的。讲究的是花瓣细得像针，尖得像匕首，登记了一千三百多种，有的叫“心里的火”，一颗球茎卖到一千金币，政府只好定价。4 月里月圆的晚上，花园里摆满了花，花中间放镜子跟灯，乌龟背上粘着蜡烛，慢慢走，客人的衣服颜色都要跟花配。
+
+还有一件事，动静小得多。匈牙利来的易卜拉欣·穆特费里卡说，我们也印书吧。欧洲印了快三百年了，犹太人、亚美尼亚人在城里也早就印了，穆斯林的书一直靠手抄，靠抄书吃饭的有好几万人。教长写了文书，说除了宗教书，别的可以印。1729 年印出头一本，字典，一千本。前后十七种，好多没有卖掉。
+
+花钱的地方多，税就多。东边波斯那边又丢了城，苏丹说要亲征，帐篷在海那边搭了两个月，他没有走。物价涨，面包越来越小。
+
+1730 年 9 月 28 日，大臣们在乡下别墅里种花。巴扎里站出来一个阿尔巴尼亚人，叫哈利勒，当过水兵，跟着军舰的名字叫“帕特罗纳”，现在在澡堂给人搓背，也卖旧衣服。他带着十几个朋友，拿着旗子，喊，凡是信教的，关了铺子跟我来。铺子都关了。耶尼切里翻了锅。
+
+他们要三十七个人的名字。苏丹舍不得女婿，拖了两天，叫人把女婿勒死了，尸体装在牛车上送出去。大家一看，说这不是他，换个真的来。苏丹说，那就是了，我这个位子也让出来吧，只要别伤我孩子。侄子从笼子里出来当了苏丹。
+
+一百多座别墅全砸了，花拔了，乌龟没有人写。
+
+哈利勒光着脚走进皇宫，跟新苏丹说话，要什么官都不要，只替一个借过钱给他的希腊肉铺老板讨了一个大公的位子。过了两个月，宫里请他来开会，一进门就杀了。
+
+印刷机没有砸。穆特费里卡接着印，印到他死，然后停了几十年。郁金香今天还在，每年春天，伊斯坦布尔种三千万棵。
+@en
+After sixteen years of war there was peace in 1718. It occurred to the Ottomans that the Europeans might know something. The Grand Vizier, Ibrahim Pasha, was married to the Sultan’s daughter. He sent an ambassador to Paris to have a look. The ambassador took his son and saw the observatory, the opera, and the fountains of Versailles, and wrote a book about it. This world, he said, is the prison of the believer and the paradise of the infidel.
+
+When Sultan Ahmed III had read it he built a palace of his own on a stream at the end of the Golden Horn, with fountains and marble channels. It was ready in two months, and was called the Abode of Happiness. The great officials did the same, and there were a hundred and seventy villas along the water.
+
+Everybody went mad about tulips. The flower had come with them from Central Asia. The Dutch had got theirs from here. The petals had to be as thin as needles and pointed like daggers. More than thirteen hundred kinds were registered, and one bulb could cost a thousand gold pieces, until the government fixed the prices. On moonlit nights in April the gardens were full of them, with mirrors and lamps in between. Tortoises with candles on their backs walked slowly about, and the guests’ clothes had to match the flowers.
+
+Something else happened that made less noise. A Hungarian called Ibrahim Müteferrika said that they should print books. Europe had been doing it for nearly three hundred years, and the Jews and Armenians in the city for a long time too. Muslim books were copied by hand, and thousands of people lived by it. The chief mufti gave a ruling that one could print anything that wasn’t about religion. The first came out in 1729. It was a dictionary, a thousand copies. There were seventeen titles in all, and many of the books didn’t sell.
+
+All this had to be paid for, and there were more taxes. In the east some towns had been lost to Persia. The Sultan was going to lead the army himself. His tents stood on the other side of the water for two months, and he didn’t go. Prices went up, and the loaves got smaller.
+
+On 28 September 1730 the ministers were in the country, seeing to their bulbs. In the bazaar an Albanian called Halil stood up. He had been a sailor in the ship called Patrona, and now he scrubbed backs in a bath house and sold old clothes. He had about a dozen friends and a flag. Whoever believed in God, he shouted, should shut his shop and follow him. The shops shut. The Janissaries turned over their kettles.
+
+They wanted thirty-seven men, by name. The Sultan was fond of his son-in-law, and waited for two days. Then he had him strangled, and the body was sent out on an ox cart. That wasn’t him, said the crowd, and they wanted the real one. In that case, said the Sultan, he would go as well, if they didn’t hurt his children. His nephew came out of the Cage and was sultan.
+
+The villas were smashed to pieces, more than a hundred of them, and the flowers were pulled up. Nobody mentions the tortoises.
+
+Halil walked into the palace with bare feet and talked to the new Sultan. He didn’t want an office for himself. He only asked for a principality for a Greek butcher who had once lent him money. Two months later he was invited to a meeting at the palace, and was killed as he came in.
+
+They hadn’t broken the printing press. Müteferrika went on until he died, and then it stood still for decades. The tulips are still there. Every spring Istanbul plants millions of them.
+
+=== chesma1770
+@meta 1770.51|1770年7月5–7日|5–7 July 1770|b|切什梅海战|The battle of Chesma|俄土战争|The Russo-Turkish Wars|26.27,38.33|OT RU GK
+@zb 俄国舰队从波罗的海绕了大半个欧洲来的。奥斯曼人说，波罗的海跟地中海不通啊。
+@eb The Russian fleet had come all the way round from the Baltic. The Baltic, said the Ottomans, wasn’t connected.
+@key Ottoman Empire|1770
+@st 海峡炮战/In the strait of Chios|7月5日/5 July|1770.508|1770年7月5日/5 July 1770
+@st 火船夜袭/Fire ships in the harbour|7月7日凌晨/7 July, before dawn|1770.514|1770年7月7日/7 July 1770
+@col R=#3f7350 O=#a8322d
+w|R|7|0|26.12,38.44 26.17,38.41 26.22,38.375|奥尔洛夫与斯皮里多夫/Orlov and Spiridov|e d=-10,-10 k=f:ru i=galleon,66,.3,-20,26,f
+b|O|0|o1|26.255,38.355|12,76|30|奥斯曼舰队，两列/Ottoman fleet, two lines|s d=18,-6 k=f:ott
+x|0|26.235,38.365|
+w|O|6|0|26.26,38.345 26.28,38.335 26.297,38.328|退进切什梅港/Back into Chesma harbour|s d=16,14 dash
+b|R|1|r1|26.265,38.34|10,50|20|俄舰封住港口/The Russians close the harbour|e d=-16,-8 k=f:ru
+b|O|1|o1|26.3,38.329|14,40|10|挤在港里的舰队/The fleet, crowded in port|s d=18,-14 k=f:ott
+w|R|6|1|26.268,38.335 26.282,38.332 26.295,38.329|四条火船/Four fire ships|e d=-14,18 k=f:ru
+x|1|26.298,38.329|
+p|切什梅/Chesma|*|26.306,38.324|s d=8,10
+p|希俄斯/Chios|*|26.137,38.37|e d=-8,4
+g|希俄斯海峡/Strait of Chios|14|*|26.2,38.3|dk
+c|orlov|R|ru|*|26.14,38.29|阿列克谢·奥尔洛夫/Alexei Orlov|俄军统帅/Russian commander
+c|hasan|O|ott|*|26.36,38.38|杰扎伊尔利·哈桑/Hasan of Algiers|奥斯曼舰长，后为大维齐尔/Captain, later Grand Vizier
+@tags 海战/Naval battle,俄土战争/Russo-Turkish War
+@res 俄国胜/Russian victory
+@A ru 俄国/Russia;orlov|阿列克谢·奥尔洛夫/Alexei Orlov|统帅/Commander;spiridov|斯皮里多夫/Grigory Spiridov|海军上将/Admiral;elphinston|埃尔芬斯顿/John Elphinston|英国籍军官/British officer
+@B ott 奥斯曼/Ottomans;husameddin|许萨姆丁帕夏/Hüsameddin Pasha|舰队司令/Admiral;hasan|杰扎伊尔利·哈桑/Hasan of Algiers|舰长/Captain
+@u galleon|9 艘战列舰、3 艘巡防舰/9 of the line, 3 frigates|1 艘；阵亡约 650/1 ship; c. 650 killed|军舰/Ships|16 艘战列舰、6 艘巡防舰等/16 of the line, 6 frigates|几乎全部；约 9,000–11,000 人/Nearly all; 9,000–11,000 men|galleon
+@zh
+1768 年，俄国兵追几个波兰人追过了边境，烧了一座奥斯曼的村子。苏丹就宣战了。大家好久没有打大仗，三十年里过得太平，火药有的潮了，会打仗的人死了，凑了一支大军，走到半路，粮食没有了。
+
+俄国女皇叶卡捷琳娜二世想了一个主意。她的情人的弟弟阿列克谢·奥尔洛夫在意大利养病，他说，陛下，希腊人信的跟我们一样，咱们派船去地中海，叫他们造反。俄国的军舰都在波罗的海，一条南边的军港也没有。那就绕过去。1769 年夏天出发，好些水手没见过大海，还没走到英国就病了几百个，船漏，在英国修，女皇写信给英国人说谢谢，请来好几位英国军官一起走。
+
+法国使者跟伊斯坦布尔的大臣说，俄国舰队要到了。大臣说，不可能，波罗的海怎么通到地中海？没有地图能告诉我路。后来他们去找威尼斯抗议，说你们怎么能让他们从亚得里亚海放出来。
+
+1770 年春天，船到了希腊南边，几百个俄国人上岸，希腊人起来了，不多久又给镇压下去，死得很惨。奥尔洛夫说，那就找他们的舰队打。
+
+7 月 5 日，在希俄斯岛跟大陆中间找到了，十六条大船，比自己多一倍。他自己写，我看见的时候吓坏了，可是没有别的办法。俄国人排成一线靠上去打，两边的旗舰撞在一起，着了火，奥斯曼旗舰的桅杆烧着倒在俄国旗舰上，两条都炸了，六百多俄国人只活下来几十个。
+--
+奥斯曼的船退进切什梅的小港里，一条挨一条，以为岸上有炮就安全了。有位舰长哈桑，阿尔及尔来的，养着一头狮子，跟司令说，躲在里头最危险，开出去吧，司令不听。
+
+7 日零点过后，月亮很亮，四条装满火药跟松脂的小船往港里开。头一条搁浅了，第二条给打沉了，第三条自己先烧了。第四条的军官叫伊林，把船贴在一条大船边上，钩住，自己点了火，划小船走，划出去一段，还停下来，站起来回头看。
+
+一条炸了，碎片落在别的船上，一条接一条。到早上八点，港里只剩一条好船。水是红的，九千多人。一百多公里外的士麦那，桌子上的杯子都在响。
+
+哈桑游上了岸，浑身是伤，后来当了大维齐尔，头一件事是办海军学校。
+
+1774 年讲和，俄国拿到了黑海边上的口岸，船可以过海峡，克里米亚从奥斯曼手里“独立”，九年以后就归了俄国。条约里还有一句，说俄国可以替君士坦丁堡一座教堂说话。八十年后，为了这一句话怎么解释，打了一场克里米亚战争。
+@en
+In 1768 some Russian soldiers were chasing Poles, went over the border, and burned an Ottoman village. The Sultan declared war. There hadn’t been a big war for thirty years. Some of the powder was damp, and the men who knew how to fight were dead. They got a great army together, and halfway there it ran out of food.
+
+Catherine II of Russia had an idea, or rather Alexei Orlov had, who was her lover’s brother, and was in Italy for his health. The Greeks were of the same faith, he wrote. They should send ships to the Mediterranean, and the Greeks would rise. All the Russian warships were in the Baltic. Russia didn’t have a single naval port in the south. Then they would have to go round. They left in the summer of 1769. Many of the sailors had never seen an ocean, and hundreds were ill before they got to England. The ships leaked, and were repaired there. The Empress wrote and thanked the British, and hired several British officers.
+
+The French ambassador told the ministers in Istanbul that a Russian fleet was coming. That was impossible, they said. How did one get from the Baltic to the Mediterranean? When it had come they complained to Venice for letting it through the Adriatic.
+
+In spring 1770 a few hundred Russians landed in the south of Greece. The Greeks rose, and before long it was put down, very cruelly. Then they would look for the enemy’s fleet, said Orlov.
+
+They found it on 5 July, between the island of Chios and the mainland. There were sixteen big ships, twice as many as his own. When he saw it he was horrified, he wrote, but there was nothing else to be done. The Russians came up in line. The two flagships ran into each other and caught fire. The Ottoman’s burning mast fell across the Russian, and both blew up. Of more than six hundred Russians a few dozen lived.
+--
+The Ottomans went into the little harbour of Chesma and lay there side by side. With guns on the shore they thought that they were safe. One of the captains was Hasan of Algiers, who kept a lion. It was the most dangerous place that they could be in, he told the admiral, and they must get out. The admiral didn’t listen.
+
+After midnight on the 7th there was a bright moon. Four small ships full of powder and resin sailed into the harbour. The first ran aground, the second was sunk, and the third burned too soon. The officer in the fourth was called Ilyin. He hooked on to a big ship, lit the fuse himself, and rowed away. When he had gone a little way he stopped and stood up in the boat, to see how it was getting on.
+
+One ship blew up, and the pieces fell on the others, and so it went on. By eight in the morning there was one sound ship left. The water was red, and more than nine thousand men were dead. In Smyrna, over forty miles away, the cups rattled on the tables.
+
+Hasan swam ashore with his wounds. Later on he was Grand Vizier. The first thing he did was to found a naval school.
+
+There was peace in 1774. Russia got ports on the Black Sea, and its ships could pass the straits. The Crimea was made “independent” of the Ottomans, and nine years later it was Russian. There was also a sentence in the treaty that let Russia speak on behalf of a church in Constantinople. Eighty years afterwards they disagreed about what it meant, and that was the Crimean War.
+
+=== janissary1826
+@meta 1826.46|1826年6月15日|15 June 1826|e|耶尼切里的覆灭|The end of the Janissaries|奥斯曼帝国|The Ottoman Empire|28.955,41.0125|OT
+@pid constantinople
+@zb 耶尼切里又把大锅翻了过来。这一回，苏丹等这天等了十八年。
+@eb The Janissaries turned over their kettles again. This time the Sultan had been waiting for it for eighteen years.
+@key Ottoman Empire|1826
+@who mahmud2|马哈茂德二世/Mahmud II|苏丹/Sultan;selim3|塞利姆三世/Selim III|他的堂兄、前苏丹/His cousin, an earlier sultan
+@zh
+耶尼切里的花名册上有十三万五千人，能打仗的大概两千。领饷的条子可以买卖，像股票。他们开咖啡馆，收保护费，哪家着火就去救火，先谈好价钱。
+
+前面有位苏丹塞利姆三世，喜欢音乐，看见打一仗输一仗，悄悄练了一支新军，穿欧洲式的军装，打欧洲式的操。1807 年耶尼切里翻了锅，把新军散了，把他废了。第二年有位将军带兵来救他，走到宫门口，新苏丹下令把塞利姆杀了，从门里扔出来，再把剩下的那位堂弟也杀掉，这样世上就只剩他一个姓奥斯曼的，谁也不敢动他。堂弟马哈茂德二十三岁，一个女仆拿一盆热炉灰泼在来人脸上，他从烟囱爬上房顶，活了下来，当了苏丹。
+
+几个月以后耶尼切里又闹了一回，把那位将军也炸死了。马哈茂德什么也没有说。他知道塞利姆错在哪里，急了，也没有先找好朋友。
+
+他等了十八年。先对教士们很恭敬，给他们修清真寺；炮兵悄悄换成自己的人，饷加得足足的；耶尼切里的长官，听话的升官，不听话的调走。大家看他也练军队，说，这不是欧洲的操法，这是我们祖上苏莱曼的操法，教官是埃及人，都是穆斯林。
+
+1826 年 5 月底，他下了一道命令，每个耶尼切里营出一百五十个人，参加新操。长官们都签了字。6 月 12 日在广场上头一回出操，看的人笑。
+
+14 日夜里，锅又翻过来了，扣在肉市广场上。他们砸了大维齐尔的家，喊，我们不要异教徒的操。
+
+马哈茂德在海边的别墅里，接到信坐船就回来了，据说他说，要么今天他们完，要么伊斯坦布尔变成猫走路的废墟。他把先知的圣旗请了出来，这面旗平常打外国人才拿出来，插在蓝色清真寺的讲坛上，传令官满街喊，信教的都到旗子底下来。学生来了，教士来了，做买卖的也来了，他们早让耶尼切里欺负够了。
+
+15 日，耶尼切里退回营房，把大门堵上。炮兵拉着大炮到了门口，叫他们投降。有一位军官拿手枪对着火门打了一枪，把炮点着了。葡萄弹打开了门，又放火烧房子。前后二十来分钟。营房里死了好几千。
+
+以后几天，城里挨家挨户搜，抓到的就在赛马场的大梧桐树底下绞死，树底下堆满了。连坟地里他们墓碑上的石头帽子也给敲掉了。跟他们要好的一派苦行僧，也关了门。
+
+差不多五百年的队伍，两天就没有了。官方管这件事叫“吉祥事件”。
+
+马哈茂德穿上欧洲的裤子，叫当官的都不戴头巾，戴一种红色的圆帽子，叫菲斯帽，后来大家以为土耳其人从来就戴这个。
+
+可是旧的没有了，新的还没有练好。第二年，他的舰队停在希腊的一个海湾里，来了三个国家的军舰。
+@en
+There were a hundred and thirty-five thousand Janissaries on the pay list. Perhaps two thousand of them could have fought. One could buy and sell their pay tickets, like shares. They kept coffee houses and took protection money. When a house was on fire they came to put it out, and discussed the price first.
+
+There had been a sultan, Selim III, who was fond of music. He saw that they lost every war, and quietly trained some new troops, with European uniforms and European drill. In 1807 the Janissaries turned over their kettles, broke up the new army and deposed him. The next year a general came with soldiers to put him back. When he was at the palace gate the new sultan had Selim killed and thrown out to him. The last cousin was to be killed as well, and then there would be nobody else in the world of the house of Osman, and nobody could touch him. The cousin was Mahmud, who was twenty-three. A servant girl threw hot ashes in the men’s faces, and he got up a chimney on to the roof. So he was the sultan.
+
+A few months later there was another rising, and the general was blown up. Mahmud said nothing. He knew what Selim had done wrong. He had been in a hurry, and hadn’t made sure of his friends first.
+
+Mahmud waited for eighteen years. He was very respectful to the clergy, and built them mosques. In the artillery he put in his own people one by one, and paid them well. Janissary officers who did as they were told were promoted, and the others were sent somewhere else. When he brought in drill he said that it wasn’t European at all. It was the drill of their ancestor Suleiman, and the instructors were Egyptians and good Muslims.
+
+At the end of May 1826 every Janissary battalion was told to supply a hundred and fifty men for the new training. The officers had all signed. The first parade was on 12 June, and people laughed.
+
+On the night of the 14th the kettles were upside down again, in the meat market. They wrecked the Grand Vizier’s house, and shouted that they wouldn’t do infidel drill.
+
+Mahmud was at his house on the water. When he heard, he came back by boat. Either this was the end of them today, he is supposed to have said, or cats would walk over the ruins of Istanbul. He had the banner of the Prophet brought out. It was only used against foreigners. It was set up in the Blue Mosque, and criers went through the streets and called the faithful to it. The students came, and the clergy, and the shopkeepers, who had had enough of the Janissaries.
+
+On the 15th they went back to their barracks and blocked the gate. The artillery came up and told them to surrender. An officer fired his pistol into the touch-hole of a gun, and it went off. The grapeshot opened the gate, and then they set fire to the building. It took about twenty minutes. There were thousands of them inside.
+
+For some days the city was searched house by house. The ones who were found were strangled under a big plane tree by the Hippodrome, and they lay in heaps. In the graveyards the stone caps were knocked off their tombstones. An order of dervishes who had been their friends was closed down.
+
+They had existed for nearly five hundred years, and in two days they were gone. The official name for it is the Auspicious Event.
+
+Mahmud put on European trousers. Officials weren’t to wear turbans any more. They got a round red hat called a fez, and later on everybody thought that the Turks had always worn it.
+
+But the old army was gone and the new one wasn’t ready. The next year his fleet was lying in a bay in Greece when the warships of three countries came in.
+
+=== navarino1827
+@meta 1827.8|1827年10月20日|20 October 1827|b|纳瓦里诺海战|The battle of Navarino|希腊独立战争|The Greek War of Independence|21.683,36.935|OT EG GK EN FR RU
+@zb 三国舰队开进海湾，说是来和和气气看着停火的。谁先开的枪，到现在说不清。
+@eb Three fleets sailed into the bay to see, in a friendly way, that there was a truce. Nobody knows who fired first.
+@key Ottoman Empire|1827
+@st 联合舰队入湾/Into the bay|10月20日下午两点/20 Oct, 2 pm|1827.798|1827年10月20日/20 October 1827
+@st 抛锚对射/Firing at anchor|下午两点半–六点/2.30–6 pm|1827.8|1827年10月20日/20 October 1827
+@col A=#a8322d O=#3f7350
+b|O|*|o1|21.7,36.945|10,60|20|奥斯曼与埃及舰队，马蹄形/Ottomans and Egyptians, in a horseshoe|s d=16,-10 k=f:ott
+b|O|*|o2|21.68,36.955|50,10|-10||
+b|O|*|o3|21.668,36.942|10,40|-15||
+w|A|8|0|21.66,36.895 21.675,36.912 21.685,36.928|科德林顿带队驶入/Codrington leads them in|e d=-12,8 k=f:uk i=galleon,66,.2,0,30,f
+b|A|1|a1|21.69,36.938|10,34|20|英国/British|s d=14,16 k=f:uk
+b|A|1|a2|21.697,36.93|10,24|60|法国/French|s d=14,14 k=f:frw
+b|A|1|a3|21.677,36.945|10,24|-60|俄国/Russians|e d=-14,-8 k=f:ru
+x|1|21.688,36.946|
+p|皮洛斯/Pylos|*|21.696,36.914|s d=8,8
+g|斯法克蒂里亚岛/Sphacteria|13|*|21.66,36.935|r=-75
+g|纳瓦里诺湾/Navarino Bay|14|*|21.683,36.922|dk
+c|codrington|A|uk|*|21.64,36.91|科德林顿/Edward Codrington|英国海军中将/British vice-admiral
+c|ibrahimp|O|ott|*|21.73,36.96|易卜拉欣帕夏/Ibrahim Pasha|埃及军统帅/Egyptian commander
+@tags 海战/Naval battle,希腊独立/Greek independence
+@res 英、法、俄胜/Victory for Britain, France and Russia
+@A uk 英、法、俄/Britain, France and Russia;codrington|科德林顿/Edward Codrington|中将/Vice-admiral;rigny|德·里尼/Henri de Rigny|法国海军少将/French rear-admiral;heiden|海登/Login Heiden|俄国海军少将/Russian rear-admiral
+@B ott 奥斯曼与埃及/Ottomans and Egypt;tahir|塔希尔帕夏/Tahir Pasha|舰队司令/Admiral;ibrahimp|易卜拉欣帕夏/Ibrahim Pasha|埃及军统帅，不在场/Egyptian commander, absent
+@u galleon|27 艘/27|没有沉船；阵亡 174/No ships; 174 killed|军舰/Ships|约 78 艘/c. 78|约 60 艘；阵亡约 4,000/c. 60; c. 4,000 killed|galleon
+@zh
+希腊人当奥斯曼的臣民当了三百多年。做生意的希腊人发了财，读了法国书，想起来自己是苏格拉底的后代。1821 年 3 月，南边造了反，把城里的土耳其人杀了好多；苏丹把君士坦丁堡的大主教在复活节那天穿着法衣吊死在自己门口，又在希俄斯岛上杀了几万人，剩下的卖了。
+
+欧洲的读书人都激动起来，从小念的就是希腊书。诗人拜伦卖了家产，带着钱跟三顶定做的头盔来了，发现希腊人分成好几派，互相打得比打土耳其人还起劲。他没有打上仗，发烧，医生给他放血，三十六岁死在迈索隆吉翁。这一死，比打赢三仗还管用。
+
+苏丹自己打不下来，去请埃及的穆罕默德·阿里帮忙，儿子易卜拉欣带着按法国法子练的军队上了岸，一座村子一座村子地烧，眼看希腊人要完了。
+
+英国、法国、俄国互相盯着，谁都怕别人占便宜，就商量好一起去，说只是来看着大家停火。英国的海军司令科德林顿，打过特拉法加，问要是人家不听呢？大使写信说，最后要用炮口来讲。
+
+1827 年 10 月 20 日，奥斯曼跟埃及的七十多条船在纳瓦里诺湾里排成一个马蹄。下午两点，联合舰队二十七条船，开着炮门，奏着乐，慢慢开进马蹄中间，抛了锚，离得最近的只有几十米。岸上派人来说，你们没有得到允许。科德林顿说，我是来下命令的，不是来听命令的。
+--
+有一条火船看着像要点火，英国人划小船去请它挪开，那边放了一排枪，打死了送信的。然后有一声炮，然后全响了。
+
+没有战术，都停着不动，就是对着打，打了三个半钟头。船太挤，奥斯曼的船一条着火，烧到旁边一条，好些水手是锁在炮位上的。天黑以后，每隔几分钟就炸一条，炸到天亮。联军一条船也没有沉。
+
+这是木头帆船最后一次大海战。
+
+消息到了伦敦，国王给科德林顿发了勋章，又把他叫回来问话。国王在信边上写，我送他一根绶带，其实该送他一根绳子。首相威灵顿在议会里说，这是一件“倒霉的意外”，因为他忽然发现，土耳其弱了，谁高兴？俄国高兴。
+
+果然第二年俄国就打了过来。1829 年苏丹认了账，1830 年希腊独立，地方不大，八十万人。三国替它找一位国王，头一位请的看了看账本不来，后来找了巴伐利亚国王的二儿子，奥托，十七岁，带着三千个德意志兵跟一群会酿啤酒的来的。
+@en
+The Greeks had been the Sultan’s subjects for more than three hundred years. Some of them had got rich in trade and read French books, and remembered that they were descended from Socrates. In March 1821 there was a rising in the south, and a great many Turks in the towns were killed. The Sultan had the Patriarch of Constantinople hanged at his own gate on Easter Day in his robes. On the island of Chios tens of thousands were killed, and the rest were sold.
+
+Educated people all over Europe were excited, because they had learned Greek at school. The poet Byron sold what he had and came with money and three helmets that he had designed. He found that the Greeks were in several parties, which fought each other with more energy than they fought the Turks. He never got to a battle. He caught a fever at Missolonghi, and the doctors bled him, and he died at thirty-six. That did more good than three victories.
+
+The Sultan couldn’t manage it alone, and asked Muhammad Ali of Egypt. His son Ibrahim landed with an army trained by Frenchmen and burned one village after another. The Greeks were nearly finished.
+
+Britain, France and Russia all watched each other, and each was afraid that the others would get something out of it. So they agreed to go together. They were only there to see that there was a truce. The British admiral, Codrington, had been at Trafalgar. And if people didn’t listen? In the last resort, his ambassador wrote, it would have to be enforced by cannon shot.
+
+On 20 October 1827 more than seventy Ottoman and Egyptian ships were lying in Navarino Bay in the shape of a horseshoe. At two in the afternoon twenty-seven allied ships sailed slowly into the middle of it, with a band playing, and dropped anchor. Some of them were only a few dozen yards away. A messenger came to say that they hadn’t been given permission. He had come to give orders, said Codrington, and not to take them.
+--
+One of the fire ships looked as if somebody was going to light it. The British sent a boat to ask her to move. She fired at the boat and killed the officer. Then there was one gun, and then all of them.
+
+There were no tactics. Everybody was at anchor and shot at what was opposite, for three and a half hours. The Ottoman ships were so close that when one caught fire the next one did, and many of the sailors were chained to their guns. After dark one of them blew up every few minutes, and it went on until morning. The allies didn’t lose a ship.
+
+It was the last great battle between wooden sailing ships.
+
+When the news reached London the King gave Codrington a medal, and then had him called home to explain himself. He was sending him a ribbon, the King wrote, and it ought to be a halter. Wellington told Parliament that it was an “untoward event”. It had dawned on him that Turkey was weaker now, and who would be pleased about that? Russia.
+
+The next year Russia attacked. In 1829 the Sultan gave in, and in 1830 Greece was independent. It was small, and had eight hundred thousand people. The three powers looked for a king. The first whom they asked saw the accounts and declined. Then they found the second son of the King of Bavaria, Otto, who was seventeen. He arrived with three thousand German soldiers, and some people who knew how to brew beer.
+
+=== plevna1877
+@meta 1877.94|1877年7月–12月10日|July – 10 December 1877|b|普列文围城|The siege of Plevna|俄土战争|The Russo-Turkish Wars|24.617,43.415|OT RU BG
+@zb 俄国人本来打算两个星期到君士坦丁堡。路上有座没有城墙的小城，挡了五个月。
+@eb The Russians had meant to be in Constantinople in a few weeks. A small town without walls was in the way for five months.
+@key Ottoman Empire|1877
+@st 三次强攻/Three assaults|7–9月/July–Sept|1877.7|1877年9月11日/11 September 1877
+@st 围困与突围/Siege and sortie|10月–12月10日/Oct – 10 Dec|1877.94|1877年12月10日/10 December 1877
+@col R=#3f7350 O=#a8322d
+a|O|*|24.57,43.43 24.6,43.447 24.64,43.445 24.665,43.425 24.655,43.4 24.62,43.385 24.585,43.39 24.565,43.41
+w|R|8|0|24.7,43.48 24.67,43.46 24.645,43.443|俄军从北面与东面进攻/Russians from the north and east|s d=10,-10 k=f:ru i=line18,34,.3,30,-6,f
+w|R|7|0|24.74,43.41 24.705,43.413 24.668,43.415||
+w|R|7|0|24.62,43.34 24.615,43.36 24.61,43.383|斯科别列夫攻南面多面堡/Skobelev takes two redoubts|s d=14,14 k=f:ru
+w|R|5|0|24.6,43.5 24.6,43.475 24.605,43.45|罗马尼亚军攻格里维察/Romanians, at Grivitsa|e d=-14,-6 k=f:ro48
+f|R|1|24.52,43.41 24.54,43.455 24.6,43.475 24.66,43.47 24.7,43.435 24.695,43.39 24.65,43.355 24.59,43.355 24.54,43.375 24.52,43.41|wall
+w|O|8|1|24.6,43.42 24.565,43.425 24.53,43.43|奥斯曼帕夏向西突围/Osman Pasha breaks out to the west|m d=0,-22 k=f:ott i=ot_inf,34,.4,-10,28,f
+x|1|24.54,43.428|
+p|普列文/Plevna|*|24.617,43.415|s d=8,10
+g|维特河/Vit|14|*|24.54,43.35|r=70 dk
+g|俄军包围线/Russian lines|12|1|24.7,43.36|
+c|osmanpasha|O|ott|*|24.6,43.32|奥斯曼·努里帕夏/Osman Nuri Pasha|奥斯曼守将/Ottoman commander
+c|totleben|R|ru|*|24.76,43.46|托特列边/Eduard Totleben|俄国工程兵将军/Russian general of engineers
+@tags 围城/Siege,俄土战争/Russo-Turkish War
+@res 俄国与罗马尼亚胜/Russian and Romanian victory
+@A ott 奥斯曼/Ottomans;osmanpasha|奥斯曼·努里帕夏/Osman Nuri Pasha|守将/Commander
+@B ru 俄国与罗马尼亚/Russia and Romania;alexander2|亚历山大二世/Alexander II|俄国皇帝/Emperor of Russia;skobelev|斯科别列夫/Mikhail Skobelev|将军/General;totleben|托特列边/Eduard Totleben|将军/General
+@u ot_inf|约 40,000–48,000/40,000–48,000|约 25,000，其余被俘/c. 25,000, the rest captured|军队/Army|最多约 150,000/Up to 150,000|约 35,000–40,000/35,000–40,000|line18
+@zh
+1876 年保加利亚有人造反，奥斯曼的非正规军去平，在巴塔克一个地方，教堂里堆满了烧死的人，有位美国记者去看了，写出来登在伦敦的报纸上。前首相格莱斯顿写了本小册子，卖了二十万本，说叫土耳其人扛着铺盖滚出欧洲去。
+
+俄国皇帝亚历山大二世说，我来解放斯拉夫兄弟。1877 年夏天，二十多万人过了多瑙河，前锋跑到巴尔干山口上，往下一看，去君士坦丁堡的路开着。
+
+7 月，一位将军奥斯曼·努里帕夏，带着一万五千人从西边赶来，一个星期走了两百公里，占了普列文。这是盆地里一座小城，没有城墙，周围是一圈小山，他叫人挖，山山都挖上多面堡，壕沟连着壕沟。兵们手上拿的是美国造的连发枪，每人脚边放一箱五百发，还有德国的新大炮。
+
+俄国人排着队走上来。7 月 20 日一回，30 日一回，死了一万多。9 月 11 日是皇帝的命名日，要送他一份礼，三十万发炮弹打了几天，然后全线冲，皇帝坐在小山上看，旁边摆着酒。一位穿白军装、骑白马的年轻将军斯科别列夫，攻下两座多面堡，喊人来接，没有人来，第二天回来的时候，剑断了，满身是泥，眼睛通红，说，我做了我能做的。那天又没了将近两万人。
+
+全世界的报纸都在讲普列文，英国的小孩起名叫奥斯曼。
+--
+皇帝把老工程师托特列边请了来，就是二十年前守塞瓦斯托波尔的那位。他看了一圈说，不会有第四次强攻了，围起来，饿他。十五万人挖了一圈沟，七十公里，10 月底合拢。
+
+城里先断了药，再断了烟，12 月初一天只有一把玉米。奥斯曼帕夏跟军官们开会，说，冲出去。12 月 10 日天没亮，雪地上起雾，他们从西边过桥，后面跟着伤兵跟几百家土耳其老百姓。冲过了头一道沟，第二道也冲过了一半，他骑着苏丹送的马，腿上中了一枪，后面的人传说他死了，就垮了。
+
+俄国的大公来见他，把剑还给他说，您守得真好。皇帝也说，把剑还给这样的将军，是我的荣幸。回国以后苏丹封他“常胜者”，有一首进行曲专门唱他，今天土耳其人还会唱，多瑙河水流啊流，不肯流，普列文四周不肯降。
+
+路通了。俄国人冬天翻过雪山，一直走到君士坦丁堡城外十来公里，看得见圣索菲亚。英国军舰开到海峡里，说到此为止。
+
+1878 年欧洲各国在柏林坐下来，德国首相俾斯麦当主人，说自己是诚实的掮客。罗马尼亚、塞尔维亚、黑山独立，保加利亚半独立，英国拿了塞浦路斯，奥地利拿了波斯尼亚。萨拉热窝就这样归了奥地利。
+@en
+In 1876 there was a rising in Bulgaria, and the Ottomans sent irregulars to put it down. At a place called Batak the church was full of burned bodies. An American reporter went there and wrote about it in a London paper. Gladstone, who had been prime minister, brought out a pamphlet that sold two hundred thousand copies. The Turks should clear out of Europe, he said, bag and baggage.
+
+Tsar Alexander II said that he would free his Slav brothers. In the summer of 1877 more than two hundred thousand Russians crossed the Danube. The first of them got to a pass in the Balkan mountains and looked down, and the road to Constantinople was open.
+
+In July a general called Osman Nuri Pasha came from the west with fifteen thousand men. He did over a hundred miles in a week, and took Plevna. It was a small town in a hollow, without walls, and with hills all round. He made them dig. There was a redoubt on every hill, and trenches in between. The men had American repeating rifles, and a box of five hundred rounds beside each of them, and new German guns.
+
+The Russians walked up in rows. They did it on 20 July, and again on the 30th, and lost more than ten thousand men. 11 September was the Tsar’s name day, and he was to have it as a present. The guns fired for days, and then they all attacked. The Tsar watched from a hill, with a table laid. A young general called Skobelev, in a white uniform on a white horse, took two redoubts and called for help, and nobody came. When he returned the next day his sword was broken, he was covered with mud, and his eyes were bloodshot. He had done what he could, he said. That time it was nearly twenty thousand.
+
+Plevna was in the newspapers all over the world. In England babies were christened Osman.
+--
+The Tsar sent for an old engineer, Totleben, who had defended Sebastopol. He rode round and looked at it. There wouldn’t be a fourth assault, he said. They would starve him. A hundred and fifty thousand men dug a ring of forty miles and more, and by the end of October it was closed.
+
+In the town they ran out of medicine, and then of tobacco. At the beginning of December there was a handful of maize a day. Osman Pasha held a council. They would break out, he said. Before dawn on 10 December there was mist over the snow. They crossed the bridge to the west, and behind them came the wounded, and some hundreds of Turkish families. They got through the first line, and half through the second. He was riding a horse that the Sultan had given him, and was hit in the leg. The men behind heard that he was dead, and it was over.
+
+The Tsar’s brother came to see him and gave him back his sword. He had made a splendid defence, he said. When he got home the Sultan gave him the title of the Victorious. There is a march about him, and Turks still know it. The Danube says, I will not flow, it goes, and Osman Pasha says, I will not leave Plevna.
+
+Now the road was open. The Russians crossed the mountains in the snow, and stopped seven miles from Constantinople, where they could see Hagia Sophia. British warships had come into the straits. That was far enough, they said.
+
+In 1878 the powers sat down together in Berlin. The host was Bismarck, who said that he was only an honest broker. Romania, Serbia and Montenegro were independent, and Bulgaria was half independent. Britain took Cyprus. Austria took Bosnia, and that is how it got Sarajevo.
+
+=== youngturk1908
+@meta 1908.56|1908年7月|July 1908|e|青年土耳其党革命|The Young Turk Revolution|奥斯曼帝国|The Ottoman Empire|22.944,40.637|OT GK
+@zb 苏丹怕人造反，报纸上不准印“革命”“自由”和“大鼻子”。军官们从山里发来一封电报。
+@eb The Sultan was so afraid that newspapers couldn’t print “revolution”, “liberty” or “big nose”. Then some officers sent a telegram from the hills.
+@key Ottoman Empire|1908
+@who abdulhamid2|阿卜杜勒-哈米德二世/Abdul Hamid II|苏丹/Sultan;enver|恩维尔/Enver|少校/Major;talaat|塔拉特/Talaat|邮局职员/Post office clerk;niyazi|尼亚孜/Ahmed Niyazi|上尉/Captain
+@zh
+1876 年，俄土战争以前，奥斯曼有过一部宪法，有过议会，开了一年，苏丹阿卜杜勒-哈米德二世说正在打仗，先放假，这个假放了三十年。
+
+他住在山上的耶尔德兹宫，很少下来，屋里到处放着手枪，吃的菜先喂猫，自己是个好木匠，会做柜子，晚上叫人读侦探小说给他听，最喜欢福尔摩斯。密探有好几万，每天早上给他送一堆小报告，谁家的灯亮到几点。报纸上不准登别国国王给人刺杀了，塞尔维亚国王夫妻两个是“同时死于消化不良”。化学书里不能写 H2O，因为他叫哈米德二世，有人会看成哈米德二世等于零。这个可能是笑话，不过当时的人都信。
+
+亚美尼亚人那边，九十年代杀了好几万，他也不许登。
+
+外国人管他的国家叫欧洲病人，铁路是德国人修的，电灯是法国人的，海关归外国债主，因为早就破产了。
+
+年轻的军官跟医学院学生在国外念过书，悄悄结了一个会，叫联合进步委员会。总部在萨洛尼卡，那座城里一半是犹太人，好几国的电报跟火车都通。入会的人蒙上眼睛，带到一间屋子里，手放在《古兰经》跟手枪上发誓。有位会员在邮局上班，叫塔拉特，信都从他手上过。
+
+1908 年 6 月，英国国王跟俄国皇帝在船上见了面，大家说，他们要把马其顿分了。7 月 3 日，尼亚孜上尉带着两百个兵，拿了营里的钱箱，上了山，恩维尔少校也跑了。山上有一头小鹿跟着尼亚孜走，后来印在明信片上，成了吉祥物。苏丹派一位将军去平，将军在电报局门口，大白天给人打死了。派去的兵，跟山上的人站到了一起。
+
+23 日，马其顿好几座城一齐放炮，电报一封一封发到宫里，不恢复宪法，我们就开到伊斯坦布尔来。苏丹问大臣们怎么办，大家都不敢说，最后请他身边一位占星的去说。他说，好，宪法本来就是我定的嘛。
+
+24 日早上，报纸上登了一小条，夹在别的新闻中间，三行，说要选举了。好多人看了两遍才看明白。然后全城都上了街，土耳其人、希腊人、亚美尼亚人、犹太人抱在一起，毛拉跟主教坐一辆车，女人把面纱掀了，密探从桥上给扔进水里。恩维尔在阳台上说，从今天起，没有保加利亚人、希腊人、罗马尼亚人、犹太人、穆斯林，在一片蓝天底下，我们都是奥斯曼人。
+
+高兴了几个月。奥地利趁乱把波斯尼亚正式并了过去，保加利亚宣布独立，克里特归了希腊。第二年旧派的兵闹了一回，萨洛尼卡的军队坐火车来了，把苏丹废了，送到萨洛尼卡去住，他说要带那只猫。
+
+然后丢了利比亚，丢了几乎整个巴尔干，连萨洛尼卡也丢了。1913 年，恩维尔带人冲进内阁，打死了陆军大臣，从此三个人说了算，恩维尔，塔拉特，杰马尔。1914 年他们选了德国那边。1915 年，他们下令把亚美尼亚人从安纳托利亚赶到叙利亚沙漠里去，路上死了的，多数估计在六十万到一百五十万之间。那封下令的电报，是从前邮局的那位塔拉特发的。
+@en
+In 1876, before the war with Russia, the Ottomans had had a constitution and a parliament. After a year Sultan Abdul Hamid II said that there was a war on, and sent it on holiday. The holiday had lasted for thirty years.
+
+He lived on a hill in the Yildiz Palace and hardly ever came down. There were pistols in every room. A cat tasted his food. He was a good carpenter and made cabinets. In the evenings he had detective stories read to him, and liked Sherlock Holmes best. He had tens of thousands of spies, and every morning they sent him reports about whose lamp had been burning until when. The papers couldn’t say that a king had been assassinated. The King and Queen of Serbia had both died of indigestion. Chemistry books couldn’t have H2O in them, because somebody might read it as Hamid II is nothing. That may be a joke, but at the time people believed it.
+
+In the 1890s the Armenians had been massacred, a hundred thousand of them or more. One couldn’t print that either.
+
+Foreigners called his country the sick man of Europe. The Germans built the railways, and the French had the electric light. The customs belonged to the foreign creditors, because the state had gone bankrupt long ago.
+
+Young officers and medical students who had read foreign books formed a secret society, the Committee of Union and Progress. Its centre was Salonica, a town where half the people were Jews and where there were trains and telegraph lines to everywhere. New members were led into a room blindfolded, and swore on the Koran and a revolver. One of them worked in the post office. His name was Talaat, and all the letters went through his hands.
+
+In June 1908 the King of England and the Tsar met on a yacht. They were going to divide Macedonia, people said. On 3 July Captain Niyazi took two hundred men and the regimental cash box, and went into the hills. Major Enver had already gone. A young deer followed Niyazi about, and was on all the postcards later. The Sultan sent a general to deal with it. He was shot in broad daylight in front of the telegraph office. The soldiers who were sent joined the ones in the hills.
+
+On the 23rd the guns were fired in towns all over Macedonia, and one telegram after another came to the palace. If the constitution wasn’t restored, they would come to Istanbul. The Sultan asked his ministers what to do, and none of them dared to tell him. In the end they got the court astrologer to do it. Very well, he said. After all, it was he who had given them the constitution.
+
+On the morning of the 24th there was a small notice in the papers, in among the other news, three lines long. There would be elections. Many people read it twice before they understood. Then the whole city was in the streets. Turks, Greeks, Armenians and Jews hugged each other. Mullahs and bishops rode in one carriage, women lifted their veils, and spies were thrown off the bridge. “There are no longer Bulgars, Greeks, Romanians, Jews, Muslims,” said Enver from a balcony. “Under the same blue sky we are all proud to be Ottomans.”
+
+That lasted for a few months. Austria used the moment to annex Bosnia. Bulgaria declared itself independent, and Crete joined Greece. The next year there was a mutiny of the old sort, and the army came from Salonica by train and deposed the Sultan. He was sent to live in Salonica. He asked if he could take the cat.
+
+Then they lost Libya, and nearly all the Balkans, and Salonica as well. In 1913 Enver burst into the cabinet with some friends, and the Minister of War was shot. After that three men decided everything, Enver, Talaat and Djemal. In 1914 they chose the German side. In 1915 they had the Armenians driven out of Anatolia into the Syrian desert. Most estimates of the number who died are between six hundred thousand and a million and a half. The telegrams with the orders were sent by the man from the post office.
+
+=== smyrna1922
+@meta 1922.69|1922年8月26日–9月9日|26 August – 9 September 1922|b|土耳其大反攻|The Great Offensive|土耳其独立战争|The Turkish War of Independence|29.9,38.85|OT GK
+@zb 总司令下令：全军，你们的第一个目标是地中海，前进！他们十四天走到了。
+@eb “Armies, your first goal is the Mediterranean. Forward!” They were there in fourteen days.
+@key Ottoman Empire|1922
+@st 阿菲永突破/The break at Afyon|8月26–27日/26–27 Aug|1922.65|1922年8月26日/26 August 1922
+@st 杜姆卢珀纳尔合围/The trap at Dumlupınar|8月30日/30 Aug|1922.663|1922年8月30日/30 August 1922
+@st 直抵士麦那/To Smyrna|9月1–9日/1–9 Sept|1922.69|1922年9月9日/9 September 1922
+@col T=#a8322d G=#2f6ea5
+w|T|8|0|30.9,38.3 30.7,38.5 30.5,38.7|凯末尔的主力夜里集结/Kemal’s main force, moved up at night|s d=12,10 k=f:tr i=ot_inf,34,.3,30,-4,f
+w|T|7|0|30.4,38.35 30.25,38.5 30.1,38.65|骑兵钻过山口/Cavalry through the mountains|e d=-12,12
+b|G|0|g1|30.35,38.85|60,13|60|希腊军防线/Greek line|e d=-26,-14 k=f:gr
+w|T|7|1|30.5,38.8 30.2,38.85 30.0,38.87|合围/Closing in|s d=14,-12 k=f:tr
+w|T|6|1|29.95,38.6 29.9,38.72 29.88,38.82||
+b|G|1|g1|29.9,38.88|26,20|0|特里库皮斯被围/Trikoupis, surrounded|e d=-20,-18 k=f:gr
+x|1|29.93,38.86|
+w|T|9|2|29.7,38.75 28.9,38.55 28.1,38.5 27.25,38.43|两个星期走了四百公里/250 miles in two weeks|s d=14,14 k=f:tr
+w|G|6|2|28.3,38.55 27.7,38.6 27.0,38.35 26.4,38.3|希腊军从海上撤走/The Greeks leave by sea|e d=-10,-16 dash k=f:gr
+w|T|6|2|29.9,39.6 29.4,39.9 29.0,40.15|北线推进/The northern front|s d=12,-8 k=f:tr
+p|士麦那/Smyrna|*|27.14,38.42|m d=0,18
+p|阿菲永/Afyon|*|30.54,38.76|s d=10,10
+p|安卡拉/Ankara|*|32.86,39.93|e d=-8,0
+p|伊斯坦布尔/Istanbul|*|28.98,41.01|s d=8,-4
+g|爱琴海/Aegean Sea|17|*|26.1,38.9|dk
+c|kemal|T|tr|*|31.8,38.9|穆斯塔法·凯末尔/Mustafa Kemal|土耳其军总司令/Turkish commander-in-chief
+c|trikoupis|G|gr|*|28.6,39.3|特里库皮斯/Nikolaos Trikoupis|希腊军将军/Greek general
+@tags 战役/Battle,土耳其独立/Turkish independence
+@res 土耳其胜/Turkish victory
+@A tr 土耳其国民军/Turkish nationalists;kemal|穆斯塔法·凯末尔/Mustafa Kemal|总司令/Commander-in-chief;inonu|伊斯梅特帕夏/İsmet Pasha|西线司令/Western Front;fevzi|费夫齐帕夏/Fevzi Pasha|总参谋长/Chief of staff
+@B gr 希腊/Greece;hatzianestis|哈齐亚内斯蒂斯/Georgios Hatzianestis|总司令/Commander-in-chief;trikoupis|特里库皮斯/Nikolaos Trikoupis|将军/General
+@u ot_inf|约 100,000–200,000/100,000–200,000|约 13,000/c. 13,000|军队/Army|约 220,000/c. 220,000|约 50,000，另有大批被俘/c. 50,000, and many prisoners|0
+@zh
+一战打输了，1918 年 10 月停战。奥斯曼剩下的地方，协约国已经在地图上分好了，英国、法国、意大利各一块，亚美尼亚一块，海峡大家一起管。英国首相劳合·乔治喜欢希腊人，1919 年 5 月，希腊军队在士麦那上了岸，这座城一半是希腊人，在码头上拿花接他们。
+
+四天以后，一条旧轮船在黑海边上的萨姆松靠岸，下来一位将军，说是来解散军队的，就是加里波利的那位穆斯塔法·凯末尔。他没有解散，他到处开会，到处发电报。苏丹叫他回来，又判他死刑，他把军装脱了，说，我现在是老百姓了。1920 年 4 月，他在安卡拉开了一个议会，那时候安卡拉是个山坡上的小镇，议员们睡在学校的课桌上。
+
+那年苏丹的代表在巴黎附近签了《色佛尔条约》，把分的那些全认了。安卡拉说，不认。
+
+希腊人往里走，走到离安卡拉八十公里的萨卡里亚河，1921 年 8 月打了二十二天二十二夜，凯末尔骑马摔断了一根肋骨，躺着指挥，他说，没有防线，只有防守的地面，这地面是整个国家。守住了。女人赶着牛车，把炮弹盖在自己孩子的被子底下送上去。
+
+又准备了一年。1922 年 8 月，凯末尔说要在安卡拉请大家喝茶，其实人已经悄悄到了前线；军官们说是去看球赛。26 日天没亮，两百门炮一起响，在阿菲永南边的山上。英国参谋来看过希腊人的工事，说土耳其人得打半年，半天就垮了。
+--
+30 日，在杜姆卢珀纳尔，把希腊军一半围在山谷里。那位希腊将军特里库皮斯当了俘虏，凯末尔请他坐下，喝咖啡，抽烟，跟他说，打仗就是这样，您尽力了。顺便告诉他，雅典刚刚升他当总司令，他自己还不知道。
+--
+9 月 1 日下了那道命令。十四天走了四百公里，希腊军往海边跑，边跑边烧村子。9 日，骑兵进了士麦那。码头上几十万人，希腊人、亚美尼亚人，等着船。13 日城里着了火，烧了好几天，只剩土耳其人跟犹太人的街区，谁放的，两边到今天说法不一样，死了的，从一万到十万都有人说。港里停着二十一条外国军舰，水手们把唱片机开得很响，因为命令说他们是中立的。
+
+第二年两国签了约，交换人口，一百二十多万希腊人从土耳其搬走，将近四十万土耳其人从希腊搬走，看信什么教，不看说什么话。有的希腊人只会说土耳其话。
+
+两千五百年了，从马拉松以前就有希腊人住在那边海岸上，苏格拉底以前的头几位哲学家都是那里的人。从那年以后就没有了。
+@en
+The war was lost, and there was an armistice in October 1918. The Allies had already divided up what was left of the Ottomans on the map. Britain, France and Italy had a piece each, and there was one for Armenia, and the straits would belong to everybody. Lloyd George was fond of the Greeks. In May 1919 a Greek army landed at Smyrna. Half the people there were Greek, and they met it with flowers.
+
+Four days later an old steamer put in at Samsun on the Black Sea, and a general got off. He had been sent to disband the army. It was Mustafa Kemal, from Gallipoli. He didn’t disband it. He held meetings and sent telegrams. The Sultan called him back, and then condemned him to death. He took off his uniform and said that he was a civilian. In April 1920 he opened a parliament in Ankara. Ankara was a small town on a hillside then, and the deputies slept on school benches.
+
+That year the Sultan’s delegates signed the Treaty of Sèvres, near Paris, and agreed to the whole division. Ankara didn’t.
+
+The Greeks went inland until they were fifty miles from Ankara, on the river Sakarya. In August 1921 they fought there for twenty-two days and nights. Kemal had fallen off his horse and broken a rib, and gave his orders lying down. There was no line to defend, he said, but a surface, and the surface was the whole country. They held. Women drove the ox carts, and put their babies’ blankets over the shells.
+
+He took another year to get ready. In August 1922 he sent out invitations to a tea party in Ankara. By then he was secretly at the front. The officers were said to be at a football match. Before dawn on the 26th two hundred guns opened up in the hills south of Afyon. A British officer had inspected the Greek trenches, and thought that it would take the Turks half a year. It took about a day.
+--
+On the 30th half of the Greek army was caught in a valley at Dumlupınar. Its commander, General Trikoupis, was taken prisoner. Kemal asked him to sit down, and gave him coffee and a cigarette. War was a game of chance, he told him, and he had done his best. He was also able to tell him that Athens had just made him commander-in-chief. Trikoupis hadn’t heard.
+--
+The order came on 1 September. They went two hundred and fifty miles in nine days. The Greek army was running for the coast, and burned the villages on the way. On the 9th the cavalry was in Smyrna. There were hundreds of thousands of people on the quay, Greeks and Armenians, waiting for ships. On the 13th the city caught fire. It burned for days, and only the Turkish and Jewish quarters were left. The two sides still don’t agree about who did it. The number of the dead is put at anything from ten thousand to a hundred thousand. There were twenty-one foreign warships in the harbour. The sailors played gramophone records very loudly, because their orders were to be neutral.
+
+The next year the two countries signed an agreement to exchange people. More than 1.2 million Greeks left Turkey, and nearly four hundred thousand Muslims left Greece. It went by religion, and not by language. Some of the Greeks spoke only Turkish.
+
+Greeks had lived on that coast for more than two and a half thousand years, since long before Marathon. The first philosophers of all had come from there. After that year there weren’t any.
+
+=== turkey1923
+@meta 1923.83|1923年10月29日|29 October 1923|e|土耳其共和国成立|The Republic of Turkey|土耳其|Turkey|32.8597,39.9334|OT
+@zb 六百年的帝国没有了。总统请大家摘掉帽子，换一套字母，再挑一个姓。
+@eb An empire of six hundred years was gone. The President asked everybody to take off his hat, learn a new alphabet, and choose a surname.
+@key Republic of Turkey|1924
+@who kemal|凯末尔·阿塔图尔克/Kemal Atatürk|总统/President;mehmed6|穆罕默德六世/Mehmed VI|末代苏丹/The last sultan;inonu|伊斯梅特/İsmet İnönü|总理/Prime minister
+@zh
+仗打赢了，安卡拉说，苏丹这个位子，从现在起没有了。1922 年 11 月 17 日早上，末代苏丹穆罕默德六世从宫里的后门出来，下着雨，带着十岁的儿子跟几只箱子，坐英国人的救护车去码头，上了军舰。半路上车胎爆了，他站在树底下等着换。他是第三十六位。
+
+伊斯梅特将军去洛桑重新谈条约，他耳朵背，英国的寇松勋爵讲了一大篇，讲完了，伊斯梅特说，对不起，没有听见，请再说一遍。谈了八个月，谈成了，差不多今天的边界，外国人在土耳其不守土耳其法律的特权也取消了。
+
+1923 年 10 月 29 日晚上八点半，议会投票，土耳其是共和国，穆斯塔法·凯末尔当总统，四十二岁。首都搬到安卡拉，那地方只有一家像样的饭馆，大使们都不愿意来。
+
+第二年 3 月，哈里发也不要了。从先知去世以后，一千三百年，总有一个人叫这个名字。最后一位在宫里读蒙田，警察天没亮来接他，送上火车。
+
+然后一件接一件。宗教学校关了，法律照着瑞士的抄，男人不能再娶四个。1925 年他去一座最老实的小城，手里拿着一顶巴拿马草帽，跟大家说，这个东西叫帽子。菲斯帽不准戴了，马哈茂德二世九十九年前刚叫大家戴上的。有人不肯，闹事，吊死了几十个。帽子一下子不够，有人戴着太太的帽子上街。
+
+1928 年夏天，在公园里，他拿出一块黑板，教大家拉丁字母。从前用的是阿拉伯字母，写土耳其话很别扭，十个人里九个不识字。专家说要五年，他说，三个月。他坐着火车到处走，黑板架在广场上，叫市长、农民、大臣上来写自己的名字，大臣写错了。12 月起，报纸全用新字，孙子看不懂爷爷的信了。
+
+1934 年女人可以选议员，比法国早十年。同一年，每人得有个姓。从前同一个村里有好多阿里跟穆罕默德，分不清，现在大家抢着起，有叫铁的，有叫石头的，有叫不怕冷的。议会给他一个，阿塔图尔克，土耳其人的父亲，别人不准用。
+
+他一个人说了算，反对的人关了不少，库尔德人说库尔德话也不准。他晚上不睡觉，叫一桌子人陪着喝茴香酒，讲历史讲语言讲到天亮。1938 年 11 月 10 日上午九点零五分，肝坏了，五十七岁。
+
+今天每年这个时候，整个土耳其，开车的把车停在桥上，下来站两分钟，喇叭一起响。
+@en
+The war was won. From now on, said Ankara, there was no such thing as a sultan. On the morning of 17 November 1922 the last one, Mehmed VI, left his palace by the back door in the rain, with his son of ten and some luggage. A British ambulance took him to a warship. On the way it had a puncture, and he stood under a tree while they changed the wheel. He was the thirty-sixth.
+
+General İsmet went to Lausanne to get a new treaty. He was hard of hearing. Lord Curzon would make a long speech, and when he had finished İsmet would be so sorry, he hadn’t caught it, and could he say it again? It took eight months. It gave them more or less the borders of today, and foreigners in Turkey now had to obey Turkish law.
+
+At half past eight in the evening on 29 October 1923 the parliament voted that Turkey was a republic. Mustafa Kemal was President. He was forty-two. Ankara was the capital. It had one tolerable restaurant, and the ambassadors didn’t want to come.
+
+The next March they did away with the caliph too. There had been somebody with that title for thirteen hundred years, since the Prophet died. The last one was in his palace, reading Montaigne, when the police came for him before dawn and put him on a train.
+
+Then came one thing after another. The religious schools were closed. The civil law was copied from Switzerland, and a man couldn’t have four wives. In 1925 he went to a very old-fashioned town with a panama in his hand. This, he told them, was called a hat. The fez was forbidden. It was ninety-nine years since Mahmud II had put it on their heads. There were riots, and some dozens of people were hanged. There weren’t enough hats to go round, and some men went out in their wives’.
+
+In the summer of 1928 he set up a blackboard in a park and taught people the Latin alphabet. They had been using the Arabic one, which doesn’t suit Turkish, and nine in ten couldn’t read. The experts wanted five years for it. Three months, he said. He went all over the country by train with the blackboard, and called up mayors and farmers and ministers to write their names. One of the ministers got his wrong. From December the newspapers used the new letters, and grandchildren couldn’t read their grandfathers’ letters any more.
+
+In 1934 women could stand for parliament, ten years before France. That year everybody had to have a surname. Every village was full of Alis and Mehmeds. People rushed to choose, and there were families called Iron, and Rock, and Fearless. The parliament gave him Atatürk, father of the Turks, and nobody else could have it.
+
+He decided everything himself, and a good many people who disagreed were in prison. The Kurds weren’t allowed to speak Kurdish. He didn’t sleep at night. He kept a table full of people up with him, and drank raki, and talked about history and grammar until it was light. He died on 10 November 1938, at five past nine in the morning, of his liver. He was fifty-seven.
+
+At that minute every year the whole of Turkey stops. Drivers get out on the bridges and stand beside their cars, and all the horns are sounding.

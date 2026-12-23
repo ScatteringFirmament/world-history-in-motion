@@ -101,7 +101,7 @@ Göring once asked Galland, one of his best pilots, what he needed. “I should 
 When it was won Dowding was asked to retire, and Park was sent to a training group. Some people thought that they hadn’t put up enough aircraft at once. The Air Ministry brought out a booklet about the battle, and it sold in millions. It didn’t mention Dowding.
 
 === barbarossa
-@meta 1941.47|1941年6月22日–12月|22 June – December 1941|b|巴巴罗萨行动|Operation Barbarossa|第二次世界大战|Second World War|30.5,54.8|DE RU FI RO IT
+@meta 1941.47|1941年6月22日–12月|22 June – December 1941|b|巴巴罗萨行动|Operation Barbarossa|第二次世界大战|Second World War|30.5,54.8|DE RU FI IT,Kingdom of Romania
 @zb 有八十多份情报告诉斯大林德国人要来。他在其中一份上批了一句脏话。
 @eb More than eighty reports warned Stalin that the Germans were coming. On one of them he wrote something unprintable.
 @key Union of Soviet Socialist Republics|1941
@@ -152,6 +152,7 @@ c|kirponos|R|su|1|40.4,52.4|基尔波诺斯/Mikhail Kirponos|西南方面军/Sou
 @u pz3|约 3,350–3,600 辆/3,350–3,600|约 2,700–2,800 辆/2,700–2,800 lost|坦克/Tanks|西部约 11,000 辆/c. 11,000 in the west|约 20,500 辆/c. 20,500 lost|t34
 @u ju87|约 2,770 架/c. 2,770|约 2,200–2,800 架/2,200–2,800 lost|飞机/Aircraft|西部约 7,000–9,000 架/7,000–9,000 in the west|约 21,000 架/c. 21,000 lost|il2
 @unote 德国俘虏的苏军战俘，1941 年约三百三十五万人，其中大多数没有活到第二年春天。/About 3.35 million Soviet soldiers were taken prisoner in 1941. Most of them were dead by the following spring.
+g|莫扎伊斯克防线/Mozhaisk Line|13|2|36.2,55.7|r=78 dk
 @zh
 希特勒跟将军们说，只要往门上踢一脚，整座破房子就会塌下来。三百多万人，三千多辆坦克，六十多万匹马，悄悄排到了边境上。计划是八到十个星期打完，所以没有带冬天的衣服。
 

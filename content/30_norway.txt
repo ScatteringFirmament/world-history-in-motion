@@ -1,0 +1,470 @@
+=== hafrsfjord872
+@meta 872.6|约872年|About 872|b|哈弗斯峡湾战役|The battle of Hafrsfjord|挪威|Norway|5.64,58.955|NO VK
+@zb 他向一位姑娘求婚，姑娘说，等你当了全挪威的国王再来。他就不剪头发了。
+@eb He proposed to a girl. She told him to come back when he was king of all Norway, and he stopped cutting his hair.
+@key Old Kingdom of Norway|872
+@st 舰队进峡湾/Into the fjord|约872年/About 872|872.598|约872年/About 872
+@st 船连船混战/Ship against ship|同日/The same day|872.6|约872年/About 872
+@col H=#a8322d R=#2b5a9e
+w|H|7|0|5.55,59.03 5.56,58.995 5.6,58.97|哈拉尔的船队/Harald’s ships|e d=-14,-4 i=longship,66,.4,-46,0,f
+w|R|7|0|5.72,58.9 5.7,58.925 5.67,58.945|西海岸各位小王/The kings of the west coast|s d=12,8 i=longship,66,.4,46,0,n
+b|H|1|h1|5.625,58.96|10,60|30|哈拉尔/Harald|e d=-18,-8
+b|R|1|r1|5.65,58.948|10,60|30|“肥唇”谢特维/Kjotve the Rich|s d=18,8
+w|R|5|1|5.645,58.94 5.62,58.92 5.6,58.905|有的跳上小岛逃走/Some escape over an islet|e d=-14,8 dash
+x|1|5.638,58.954|
+p|斯塔万格/Stavanger|*|5.733,58.97|s d=8,-6
+g|哈弗斯峡湾/Hafrsfjord|15|*|5.69,58.965|dk
+g|北海/North Sea|17|*|5.5,58.93|dk
+c|harald1|H|0|*|5.51,58.985|“美发”哈拉尔/Harald Fairhair|国王/King
+@tags 海战/Naval battle,维京时代/Viking Age
+@res 哈拉尔胜/Victory for Harald
+@A 0 哈拉尔/Harald;harald1|“美发”哈拉尔/Harald Fairhair|国王/King
+@B 0 西海岸诸王/The kings of the west;kjotve|“肥唇”谢特维/Kjotve the Rich|国王/King
+@u vik|不明/Unknown|不明/Unknown|军队/Army|不明/Unknown|不明/Unknown|vik
+@unote 年代和经过主要出自三百多年后写的萨迦，诗歌的部分较早。/Date and details come mostly from sagas written three centuries later. The verses are older.
+@zh
+那时候的挪威是一条海岸，一个峡湾里一位国王，有的国王手下只有几座农庄。要到隔壁国王家，坐船比走路快。
+
+有个叫哈拉尔的，十岁接了父亲的一小块地。长大以后听说西边有位姑娘叫居达，长得好，他就派人去提亲。居达说，我可不嫁给只管着几个村子的国王。真奇怪，丹麦有一位国王，瑞典有一位国王，怎么挪威没有人想要整个的？派去的人很生气，说要不要教训她。哈拉尔说，她没有说错什么，她倒是提醒了我。他发了誓，不拿下全挪威，头发不剪也不梳。
+
+过了十年，大家叫他“乱头发”哈拉尔。北边、东边都拿下了，西海岸的几位小王凑到一起，在哈弗斯峡湾等他，船头上立着张着嘴的龙头，船舷上挂着白盾牌。
+
+有首诗说，你听见了没有，在哈弗斯峡湾，大家怎么打的，那位出身高的国王，跟富人谢特维。
+--
+维京人的海战，是把船跟船捆在一起，变成一块木头地，然后在上面砍。最前头站的是狂战士，披着狼皮，嚎叫，咬自己的盾牌边。打了很久，西边的人死得多，谢特维跳上一座小岛，岛上好守，他的人也跟着跑，跑到陆地上，往南散了。诗里说，他们把盾牌背在背上护着屁股，喝着蜜酒跑过了亚伦，回家去了。
+
+这样，挪威就有了一位国王。他洗了澡，请一位伯爵替他把头发剪了，梳了，大家一看，原来很漂亮，就改叫“美发”哈拉尔。居达也来了。他当时已经有好几位太太，后来加起来，有的书上说二十个儿子。
+
+国王要收税。不愿意交的人把家里的柱子拆下来，装上船，带上老婆羊跟奴隶，往西边海里开，听说那里有座岛，有冰，也有草，没有国王。快到的时候，他们把柱子扔下海，柱子漂到哪里就在哪里住。冰岛就是这样住满的。那里到今天也没有过国王，过去几百年，冬天晚上没有事做，就把老家国王们的坏话一段一段写下来，写得非常好。我们知道的哈拉尔，差不多全是从他们那里听来的，所以也不能全信。
+
+他活到八十岁。二十个儿子，挪威又分成了一小块一小块。
+@en
+Norway in those days was a coastline with a king in every fjord. Some of the kings had only a few farms. If you wanted to visit the next one it was quicker by boat.
+
+There was one called Harald, who had come into a small piece of it when he was ten. When he was grown up he heard of a beautiful girl in the west, Gyda, and sent men to ask for her. She wasn’t going to throw herself away on a king with a few villages, said Gyda. Wasn’t it strange? Denmark had one king, and Sweden had one, and nobody in Norway wanted the whole of it. The messengers were offended, and asked Harald if they should fetch her by force. She had said nothing wrong, he told them. She had given him an idea. He swore not to cut or comb his hair until he had all Norway.
+
+Ten years later they called him Harald Tangle-hair. He had the north and the east. The kings of the west coast had got together and were waiting for him in Hafrsfjord. There were gaping dragons on their bows, and white shields along the sides.
+
+There is an old poem about it. Did you hear, it says, in Hafrsfjord, how hard they fought, the high-born king and Kjotve the Rich?
+--
+In a Viking sea battle you tied your ships together, so that there was a sort of wooden field, and fought on that. In front stood the berserks. They wore wolfskins, and howled, and bit the edges of their shields. It lasted a long time, and more of the western men were killed. Kjotve jumped on to an islet that was easy to defend, and his people ran for the shore and scattered to the south. According to the poem they hung their shields on their backs to cover their behinds, and ran home to their mead.
+
+So Norway had a king. He had a bath, and got an earl to cut and comb his hair. When people saw it they found that it was beautiful, and they called him Harald Fairhair instead. Gyda came as well. He had several wives by then, and in the end, some of the books say, twenty sons.
+
+A king wants taxes. People who didn’t want to pay took the pillars out of their houses and loaded them on a ship, with their wives and sheep and slaves, and sailed west. They had heard of an island where there was ice, and also grass, and no king. When they got near they threw the pillars overboard, and wherever the pillars came ashore they lived. That is how Iceland was settled. It has never had a king of its own. In the winter evenings, when there was nothing to do, they wrote down everything bad that they knew about the kings at home, and they did it extremely well. Nearly all that we know about Harald comes from them, and so one can’t believe quite all of it.
+
+He lived to be eighty. He had twenty sons, and Norway was in small pieces again.
+
+=== vinland1000
+@meta 1000.6|约1000年|About 1000|e|莱夫·埃里克松到文兰|Leif Erikson reaches Vinland|维京人西航|The Vikings go west|-55.53,51.596|NO VK
+@zb 他比哥伦布早到了五百年，住了几年，走了，因为那里已经有人。
+@eb He got there five hundred years before Columbus. They stayed a few years and left, because there were people there already.
+@key Old Kingdom of Norway|1000
+@who leif|莱夫·埃里克松/Leif Erikson|船长/Captain;erikred|红发埃里克/Erik the Red|其父、格陵兰的开拓者/His father, settler of Greenland;gudrid|古德丽德/Gudrid|女移民/Settler
+@zh
+挪威有个人叫托尔瓦德，杀了人，搬到冰岛。他的儿子红头发，叫埃里克，在冰岛也杀了人，给赶出去三年。他往西开，找到一块大地方，边上有一条绿的，中间全是冰。回来以后他跟大家说，那地方叫绿地，格陵兰。他说，名字好听，人家才肯去。二十五条船跟他去了，到了十四条。
+
+他有个儿子叫莱夫。格陵兰没有木头，船坏了都没法修。有个做买卖的人跟他们说，有一回我给风吹过了头，看见西边有座海岸，长满了树，我没有上去。大家都笑他，怎么一点好奇心也没有。莱夫把他那条船买了下来，带上三十五个人。
+
+他请父亲一起去，老头骑马往船上走，马一滑，摔下来伤了脚。他说，看来我命里只能找到一块地，不去了。
+
+大约公元 1000 年，莱夫照着那人说的路倒着走。先看见一片石头，光秃秃的，取名石板地。再往南，海边都是树，取名树林地。又走了两天，上了一座草地，露水是甜的，河里的鲑鱼比家里的都大，冬天草也不怎么枯。他们盖了房子过冬。
+
+同去的有个德意志老头叫图尔克，有天晚上没有回来，找到的时候他很高兴，先说了一大串德语，眼睛转来转去，然后说，我找着葡萄了！真的吗？当然，我生在有葡萄的地方。于是取名文兰，葡萄酒的地方。莱夫装了一船葡萄跟木头回家，路上又从礁石上救了十五个人，从此大家叫他“走运的莱夫”。
+
+后来又去了几批人，一位叫卡尔塞夫尼，带着老婆古德丽德，还有牛羊，住了三个冬天，生了个儿子叫斯诺里，是头一个生在美洲的欧洲孩子。
+
+那里有人。他们划着皮船来，拿皮子换红布，红布不够了，就剪窄一点，他们还是给一样多的皮子。换牛奶喝，也很高兴。有一天公牛从林子里冲出来大叫，把他们吓跑了，过了三个星期来了好多条船，打了起来。维京人往后退，莱夫的妹妹弗雷迪丝挺着大肚子，捡起一把剑，拿剑拍着自己光着的胸口朝他们喊，他们也吓跑了。
+
+大家想了想，地方是好，可是人太少，天天得提防。就把房子留下，回去了。
+
+这些写在冰岛的书里，好多人当故事听。1960 年，一对挪威夫妇在纽芬兰岛北边问路，有没有什么旧墙根？渔民说有，我们小时候在上头玩。挖出来八座草房子，一个打铁的炉子，一枚别衣服的铜针。前几年有人查了那里一块木头，是 1021 年用铁斧子砍的。
+
+古德丽德老了以后，走路去了一趟罗马，回来当了修女。她大概是当时世上走得最远的女人。
+@en
+There was a man in Norway who had killed somebody and moved to Iceland. His son had red hair, and was called Erik. He killed somebody in Iceland, and was sent away for three years. He sailed west and found a large country with a strip of green along the edge, and ice in the middle. When he came back he told people that it was called Greenland. They would be more likely to go, he said, if it had a nice name. Twenty-five ships went with him, and fourteen arrived.
+
+He had a son called Leif. In Greenland there was no timber, not even to mend a ship. A trader told them that he had once been blown too far, and had seen a coast in the west covered with trees. He hadn’t gone ashore. They all laughed at him for being so incurious. Leif bought his ship, and took thirty-five men.
+
+He asked his father to come. On the way to the ship the old man’s horse stumbled and he hurt his foot. It seemed that he wasn’t meant to find more than one country, he said, and went home.
+
+About the year 1000 Leif sailed the trader’s route the other way round. First they came to bare rock, and called it Flat-stone Land. Further south there were trees down to the beach, and they called that Forest Land. Two days after that they landed on a meadow. The dew tasted sweet, the salmon were bigger than any at home, and in winter the grass hardly withered. They built houses and stayed.
+
+There was an old German with them called Tyrkir. One evening he didn’t come back. When they found him he was in high spirits. He talked German for some time and rolled his eyes. Then he said that he had found grapes. Was he sure? Of course he was sure, he said. He had been born where they grow. So they called it Vinland. Leif loaded grapes and timber and went home, and on the way he took fifteen people off a reef. After that he was Leif the Lucky.
+
+Others followed. A man called Karlsefni took his wife Gudrid, and cattle, and stayed three winters. They had a son, Snorri, who was the first European child born in America.
+
+People were living there. They came in skin boats and gave furs for red cloth. When the cloth ran short it was cut in narrower strips, and they gave just as much for it. They also liked the milk. One day the bull came out of the wood and bellowed, and they fled. Three weeks later they came back in a great many boats, and there was a fight. The Norsemen were giving way. Leif’s sister Freydis was expecting a child, and couldn’t run. She picked up a sword, slapped it against her bare breast, and yelled. The other side ran.
+
+They thought it over. It was a good country. But there were very few of them, and they would never have been able to sleep. They left the houses and went home.
+
+It is all in the Icelandic books, and most people took it for a story. In 1960 a Norwegian couple were in the north of Newfoundland, asking if there were any old walls. There were, said the fishermen. They had played on them as children. There were eight houses made of turf, a place for working iron, and a bronze pin for a cloak. A few years ago somebody examined a piece of wood from there. It had been cut with an iron axe in 1021.
+
+When Gudrid was old she walked to Rome, and came back and became a nun. She had probably been further than any other woman in the world.
+
+=== svolder1000
+@meta 1000.7|1000年9月|September 1000|b|斯沃尔德海战|The battle of Svolder|挪威|Norway|13.2,54.5|NO DK SE
+@zb 弓在手里断了，很响。国王问什么断了，射手说，是挪威，国王，从您手里断的。
+@eb The bow broke with a loud crack. What was that, asked the King. Norway, said the archer, out of your hands.
+@key Old Kingdom of Norway|999
+@st 归途遇伏/Ambushed on the way home|1000年9月/September 1000|1000.698|1000年9月/September 1000
+@st “长蛇”号/The Long Serpent|同日/The same day|1000.7|1000年9月/September 1000
+@col N=#a8322d D=#2b5a9e
+w|N|6|0|15.2,54.4 14.4,54.55 13.6,54.6 13.0,54.7|特吕格瓦松从文德回国/Olaf, sailing home from Wendland|s d=10,14 i=longship,64,.4,0,-26,n
+b|D|0|d1|12.75,54.75|10,60|10|丹麦、瑞典与埃里克伯爵的舰队/Danes, Swedes and Earl Erik|e d=-18,0 k=f:dk
+w|D|7|1|12.3,54.9 12.6,54.82 12.85,54.74|丹麦国王斯文/Svein of Denmark|e d=-10,-10 k=f:dk i=longship,64,.4,-46,8,f
+w|D|6|1|12.7,55.15 12.85,54.95 12.95,54.8|瑞典国王/The King of Sweden|s d=14,-8 k=f:se
+w|D|6|1|13.4,54.95 13.2,54.85 13.05,54.75|埃里克伯爵/Earl Erik|s d=14,-6
+b|N|1|n1|13.0,54.7|10,46|80|“长蛇”号与十条船/The Long Serpent and ten ships|m d=0,26
+x|1|12.98,54.72|
+p|吕根岛/Rügen|*|13.4,54.42|s d=10,8
+p|哥本哈根/Copenhagen|*|12.57,55.68|e d=-10,0
+g|波罗的海/Baltic Sea|17|*|14.6,55.0|dk
+c|olaf1|N|0|*|14.6,54.15|奥拉夫·特吕格瓦松/Olaf Tryggvason|挪威国王/King of Norway
+c|svein|D|dk|*|11.2,55.0|“八字胡”斯文/Svein Forkbeard|丹麦国王/King of Denmark
+@tags 海战/Naval battle,维京时代/Viking Age
+@res 丹麦与瑞典胜/Danish and Swedish victory
+@A 0 挪威/Norway;olaf1|奥拉夫·特吕格瓦松/Olaf Tryggvason|国王/King
+@B dk 丹麦、瑞典与埃里克/Denmark, Sweden and Earl Erik;svein|“八字胡”斯文/Svein Forkbeard|丹麦国王/King of Denmark;olofse|奥洛夫·舍特科农/Olof Skötkonung|瑞典国王/King of Sweden;erikjarl|埃里克伯爵/Earl Erik|挪威流亡贵族/Exiled Norwegian earl
+@u longship|11 艘/11|全部/All|战船/Ships|约 70 艘/c. 70|不明/Unknown|longship
+@note 海战的地点没有定论，一说在厄勒海峡，一说在吕根岛附近。/The site is unknown. Some put it in the Sound, others near Rügen.
+@zh
+“美发”哈拉尔的曾孙叫奥拉夫·特吕格瓦松。父亲给人杀了，母亲带着他坐船去罗斯，路上碰见海盗，他给卖了，换了一只公羊；又卖了一回，换了一件很好的斗篷。九岁那年他在诺夫哥罗德的市场上认出了杀养父的人，拿斧子砍在他头上。
+
+长大以后他当了海盗，在英格兰一带抢，英格兰国王给了他一万多磅银子请他走，又请他受了洗。995 年他回到挪威，大家正恨那时候管事的伯爵，就选他当了国王。
+
+他能一只手扔两支矛，能在船外面踩着正划的桨走一圈，手里耍三把刀。他信了基督，就要全挪威都信，不肯信的，砍手，弄瞎，有一位给他用一根铁管子往嘴里塞进一条蛇。他向瑞典的太后“骄傲的”西格丽德求婚，叫她改信，她说祖宗怎么信我就怎么信，他拿手套抽了她的脸，说，我为什么要娶你这条老异教母狗？她说，这一下，将来会要你的命。
+
+后来她嫁给了丹麦国王斯文。
+--
+1000 年夏天，奥拉夫带着船队去波罗的海南岸，替新太太讨嫁妆。回来的时候大船队走散了，他身边只有十一条。最大的一条叫“长蛇”号，三十四对桨，是北边人造过的最漂亮的船。
+
+岛后面藏着七十条船，丹麦国王斯文，瑞典国王，还有一位挪威的埃里克伯爵，父亲就是给奥拉夫赶下来的。三个人站在岸上看船一条条过去，看见一条大的就说，这是“长蛇”吧？埃里克说，还不是。等真的来了，谁都不用问了。
+
+手下人劝奥拉夫快走，他说，降帆，我从来没有逃过。他看了看旗子说，丹麦人不过是树林里的山羊，瑞典人还是回家舔他们的祭碗去吧，可是那边那条是埃里克的船，那是跟我们一样的挪威人，这个难办。
+
+船都绑在一起。丹麦人跟瑞典人果然退了。埃里克从外头一条一条清过来，清到“长蛇”。奥拉夫船上有个弓箭手叫埃纳尔，十八岁，站在桅杆底下，射中了埃里克头边上的舵柄，又一箭，射穿了他坐的凳子。埃里克叫旁边人射他，那一箭正中弓的中间，弓断了。国王问，什么东西断得这样响？埃纳尔说，是挪威，国王，从您手里断的。国王把自己的弓扔给他，他一拉就拉过了头，说，太软了，太软了，国王的弓。
+
+最后还站着的几个人退到船尾，埃里克的人从两边上来。奥拉夫把盾牌举在头上，从船边跳进了海里。大家等着他浮上来，没有等到。
+
+以后好多年都有人说看见过他，在罗马，在耶路撒冷，在埃及的一座修道院里。挪威给三家分了。
+@en
+Harald Fairhair had a great-grandson called Olaf Tryggvason. His father was murdered, and his mother took him by sea to Russia. On the way they met pirates, and he was sold for a goat. Then he was sold again, and fetched a good cloak. When he was nine he saw the man who had killed his foster-father, in the market at Novgorod, and put an axe in his head.
+
+When he grew up he was a pirate himself. He robbed the English until their king paid him many thousands of pounds of silver to stop, and had him confirmed. In 995 he came back to Norway. People were tired of the earl who ruled there, and they made Olaf king.
+
+He could throw two spears at once. He could walk round the outside of a ship on the oars while they were rowing, and juggle with three knives. He had become a Christian, and Norway was going to be Christian too. If people wouldn’t, they lost a hand, or their eyes. In one case a snake was made to crawl down a man’s throat through a tube. He proposed to the Queen Mother of Sweden, Sigrid the Proud, and told her that she must be baptised. She would believe what her family had always believed, she said. He struck her in the face with his glove, and asked her why he should want to marry an old heathen bitch. “That,” said Sigrid, “may well be your death.”
+
+Afterwards she married King Svein of Denmark.
+--
+In the summer of 1000 Olaf went to the south shore of the Baltic, to collect some property that belonged to his new wife. On the way home his fleet got separated, and he had eleven ships. The biggest was the Long Serpent, with thirty-four pairs of oars. It was the finest ship that had ever been built in the north.
+
+Seventy ships were hidden behind an island. They belonged to Svein, and the King of Sweden, and a Norwegian, Earl Erik, whose father was the one whom Olaf had replaced. The three of them stood on shore and watched the ships go by. Whenever there was a big one they asked if that was the Serpent. Not yet, said Erik. When it did come nobody asked.
+
+Olaf’s men told him to get away. “Down with the sails,” he said. He had never run from a battle. He looked at the banners. The Danes were goats, he said. The Swedes had better go home and lick their sacrificial bowls. But that one over there was Earl Erik, and those were Norwegians like themselves.
+
+They tied the ships together. The Danes did fall back, and so did the Swedes. Erik started at the outside and cleared them one by one until he came to the Serpent. There was an archer on it called Einar, who was eighteen. He stood by the mast and hit the tiller beside Erik’s head, and the next arrow went through the stool behind him. Erik told a man to shoot at him. The arrow struck Einar’s bow in the middle, just as he was drawing it. “What was it that broke so loudly?” said the King. “Norway,” said Einar, “out of your hands.” The King threw him his own bow. He drew it right past the arrowhead. “Too weak,” he said, “too weak is the King’s bow.”
+
+In the end the few who were left were standing in the stern, and Erik’s men were coming at them from both sides. Olaf held his shield above his head and jumped into the sea. They waited for him to come up, and he didn’t.
+
+For years people said that they had seen him, in Rome, or in Jerusalem, or in a monastery in Egypt. Norway was divided in three.
+
+=== stiklestad1030
+@meta 1030.57|1030年7月29日|29 July 1030|b|斯蒂克勒斯塔战役|The battle of Stiklestad|挪威|Norway|11.565,63.797|NO DK
+@zb 农民们把国王杀了。过了一年，他的头发和指甲还在长，大家说，这是圣人。
+@eb The farmers killed their king. A year later his hair and nails were still growing, and they agreed that he was a saint.
+@key Old Kingdom of Norway|1030
+@st 两军相遇/The armies meet|7月29日中午/29 July, noon|1030.568|1030年7月29日/29 July 1030
+@st 国王倒下/The King falls|7月29日下午/29 July, afternoon|1030.57|1030年7月29日/29 July 1030
+@col O=#a8322d F=#5b6b2f
+w|O|7|0|11.7,63.845 11.65,63.825 11.6,63.808|奥拉夫从瑞典翻山回来/Olaf, over the mountains from Sweden|s d=12,-10 i=vik,34,.4,36,0,f
+b|O|0|o1|11.585,63.803|56,12|30|奥拉夫军/Olaf’s men|s d=26,8
+b|F|0|f1|11.55,63.79|84,13|30|农民与贵族/Farmers and chieftains|e d=-36,14
+w|O|7|1|11.585,63.805 11.572,63.799 11.562,63.794|国王先冲下坡/The King charges downhill|s d=14,-10
+b|F|1|f1|11.55,63.789|84,13|30|农民军/The farmers|e d=-36,14
+w|O|5|1|11.6,63.8 11.59,63.79 11.582,63.784|达格的援兵来晚了/Dag comes late|s d=14,6 dash
+x|1|11.562,63.796|
+p|斯蒂克勒斯塔/Stiklestad|*|11.562,63.7965|e d=-26,-16
+g|特隆赫姆峡湾/Trondheim Fjord|15|*|11.42,63.775|dk
+c|olaf2|O|0|*|11.66,63.795|奥拉夫二世/Olaf Haraldsson|挪威国王/King of Norway
+c|torehund|F|0|*|11.47,63.82|“猎狗”托雷/Tore Hund|贵族/Chieftain
+@tags 战役/Battle,维京时代/Viking Age
+@res 农民军胜/Victory for the farmers
+@A 0 奥拉夫/Olaf;olaf2|奥拉夫二世/Olaf Haraldsson|国王/King;harald3|哈拉尔·西居尔松/Harald Sigurdsson|弟弟，十五岁/Half-brother, aged fifteen
+@B 0 农民与贵族/Farmers and chieftains;torehund|“猎狗”托雷/Tore Hund|贵族/Chieftain;kalvarne|卡尔夫·阿尔内松/Kalv Arnesson|贵族/Chieftain
+@u vik|约 3,600/c. 3,600|不明/Unknown|军队/Army|约 7,000–14,400/7,000–14,400|不明/Unknown|vik
+@unote 人数出自萨迦，今人多认为写多了。/The figures come from the sagas and are thought to be too high.
+@zh
+斯沃尔德以后过了十五年，又来了一位奥拉夫，也是从小当海盗的，也在外面受的洗，据说在伦敦拿绳子套住桥桩，把伦敦桥拉倒过。他趁丹麦人在忙英格兰的事，回来当了国王。
+
+他接着传教，办法也差不多，烧房子，割舌头。他还叫贵族跟农民守一样的法律，贵族的儿子抢了东西也要杀，这一条最得罪人。丹麦国王克努特这时候已经有了英格兰，派船送来一袋一袋的银子，挪威的贵族们说，那边那位国王离得远，好。1028 年，奥拉夫坐船走了，走到罗斯。
+
+两年以后他带着几千人从瑞典翻山回来。路上收人，有两个强盗来投奔，他问信不信基督，他们说，我们信自己的力气，他就叫他们先受洗再说。大家在盾牌上画白十字，喊的口号是，冲，冲，基督的人，十字的人，国王的人。
+
+对面来的人比他多得多，都是种地的，还有几位跟他有仇的贵族。
+--
+7 月 29 日，天气很好。国王在坡上等人到齐，等得睡着了，头枕在一个手下的腿上，做了一个梦，梦见梯子通到天上。叫醒他的那个人后来难过了一辈子，说要是让他睡完就好了。
+
+他带头冲下坡，农民们喊着也冲。打着打着，国王左膝上头挨了一斧，靠在一块石头上，扔了剑，求上帝帮忙，“猎狗”托雷拿长矛从他铠甲底下扎进去，卡尔夫在他脖子上砍了一剑。同一天忽然天黑了，书上这样写，今天算过，那年的日食在八月底，大概是写的人把两件大事放到了一起。
+
+国王的弟弟哈拉尔，十五岁，受了伤，躲在树林里一户农家养好了，后来去了君士坦丁堡，当了瓦兰吉卫队的长官，发了大财，还要回来的。
+
+赢了的农民很快就后悔了。克努特派儿子来管，每条出海的船要给国王留地方，每家圣诞节要交肉跟黄油，一个丹麦人作证抵得过十个挪威人。这时候有人说，托雷手上的伤，沾了死去国王的血就好了；一个瞎子揉了揉眼睛，看见了。一年零五天以后，把棺材挖开，国王脸色红红的，头发跟指甲都长了。克努特那边的王后说，埋在沙子里本来就烂得慢。主教把剪下来的头发放在火上，没有烧着。大家就说他是圣人。
+
+打死他的人把他的儿子从罗斯接回来当国王。他的墓上盖起了特隆赫姆大教堂，北边的人走几百里来拜。他叫他们信教，他们没有信；把他杀了以后，全信了。
+
+今天挪威国徽上那只狮子，手里拿的斧子，就是砍他的那种。
+@en
+Fifteen years after Svolder there was another Olaf. He too had gone to sea as a pirate when he was a boy, and had been baptised abroad. It is said that in London he put ropes round the posts of the bridge and pulled it down. The Danes were busy with England, and he came home and made himself king.
+
+He went on converting people, in much the same way as before, by burning their houses and cutting out their tongues. He also said that chieftains must keep the same laws as farmers, and that if a chieftain’s son went robbing he would hang like anybody else. That offended people most. King Cnut of Denmark had England by now, and sent bags of silver to Norway. The chieftains thought that a king who was so far away would suit them very well. In 1028 Olaf took ship and went to Russia.
+
+Two years later he came back over the mountains from Sweden with some thousands of men. He collected them as he went. Two robbers wanted to join, and he asked them if they believed in Christ. They believed in their own strength, they said. He told them to be baptised first. They painted white crosses on their shields. The war cry was, “Forward, forward, Christ’s men, cross men, king’s men!”
+
+There were a great many more on the other side. Most of them were farmers. There were also a few chieftains who had something against him.
+--
+29 July was a fine day. The King was waiting on the slope for the others to come up, and went to sleep with his head in one of his men’s laps. He dreamed that he was climbing a ladder into heaven. The man who woke him was sorry about it for the rest of his life.
+
+He led the charge down the hill, and the farmers ran up it shouting. In the fighting he was hit above the left knee with an axe. He leaned against a stone, threw away his sword, and asked God to help him. Tore Hund put a spear in under his mail, and Kalv Arnesson struck him in the neck. The sun went dark, the sagas say. It has been worked out that the eclipse that year was at the end of August. The writer seems to have put two great events together.
+
+The King’s half-brother, Harald, was fifteen. He was wounded, and got well in a farmhouse in the forest. He went to Constantinople and became an officer in the Varangian Guard, and made a great deal of money. He will be back.
+
+The farmers had won, and it didn’t take them long to be sorry. Cnut sent his son to rule. Every ship that left had to keep room for the King’s goods. Every house had to give meat and butter at Christmas. In court one Dane counted as much as ten Norwegians. Then people began to say things. Tore’s hand had been wounded, and the dead King’s blood had healed it. A blind man had rubbed his eyes and could see. After a year and five days they opened the coffin. The King’s cheeks were red, and his hair and nails had grown. Things don’t rot so fast in sand, said Cnut’s queen. The Bishop put a lock of the hair in the fire, and it didn’t burn. So he was a saint.
+
+The men who had killed him fetched his son from Russia and made him king. They built Trondheim cathedral over his grave, and pilgrims walked hundreds of miles to it. He had told them to be Christians, and they wouldn’t. After they had killed him they all were.
+
+There is a lion on the arms of Norway, and it is holding an axe. It is the kind that he was killed with.
+
+=== stamford1066
+@meta 1066.735|1066年9月25日|25 September 1066|b|斯坦福桥战役|The battle of Stamford Bridge|1066年|1066|-0.913,53.99|NO EN AS
+@zb 挪威国王要整个英格兰。英格兰国王说，可以给他七尺地，他个子高，多给一点也行。
+@eb The King of Norway wanted England. He could have seven feet of it, he was told, or a little more, as he was so tall.
+@key Kingdom of England|1066
+@st 桥上一人/One man on the bridge|9月25日上午/25 Sept, morning|1066.734|1066年9月25日/25 September 1066
+@st 盾墙破裂/The shield wall breaks|9月25日下午/25 Sept, afternoon|1066.735|1066年9月25日/25 September 1066
+@col N=#2b5a9e E=#a8322d
+w|E|8|0|-1.08,53.96 -1.0,53.975 -0.93,53.988|哈罗德，四天走了三百公里/Harold, 185 miles in four days|e d=-10,-12 i=huscarl,34,.4,0,-30,n
+b|N|0|n1|-0.9,53.985|46,13|30|挪威军，没有穿铠甲/Norwegians, without their mail|s d=26,8
+x|0|-0.913,53.991|
+b|E|1|e1|-0.905,53.989|50,13|30|英格兰军过了桥/The English across the bridge|e d=-26,-14
+b|N|1|n1|-0.888,53.979|44,13|30|“毁地者”军旗下/Under the banner Land-Waster|s d=26,10
+w|N|5|1|-0.85,53.92 -0.865,53.945 -0.88,53.967|奥里从船上跑来增援/Orri comes running from the ships|s d=14,8 dash i=vik,34,.4,34,0,f
+x|1|-0.893,53.983|
+p|斯坦福桥/Stamford Bridge|*|-0.9135,53.9915|m d=0,-26
+p|约克/York|*|-1.08,53.958|m d=0,18
+g|德文特河/Derwent|14|*|-0.92,54.01|r=60 dk
+c|harald3|N|0|*|-0.84,53.99|“无情者”哈拉尔/Harald Hardrada|挪威国王/King of Norway
+c|harold2|E|0|*|-1.05,54.0|哈罗德·葛温森/Harold Godwinson|英格兰国王/King of England
+@tags 战役/Battle,维京时代/Viking Age
+@res 英格兰胜/English victory
+@A 0 英格兰/England;harold2|哈罗德·葛温森/Harold Godwinson|国王/King
+@B 0 挪威/Norway;harald3|“无情者”哈拉尔/Harald Hardrada|国王/King;tostig|托斯蒂格/Tostig|哈罗德的弟弟/Harold’s brother
+@u huscarl|约 10,500–15,000/10,500–15,000|约 5,000/c. 5,000|军队/Army|约 9,000，在场约 6,000/c. 9,000, of whom 6,000 present|约 6,000–8,000/6,000–8,000|vik
+@zh
+斯蒂克勒斯塔那个十五岁的弟弟，后来在君士坦丁堡给皇帝当了十来年卫队长，打过西西里，打过保加利亚，去过耶路撒冷，据说还蹲过皇后的监狱，回家的时候带的金子十二个小伙子才抬得动一块。他就是“无情者”哈拉尔，当了挪威国王，二十年里年年跟丹麦打。
+
+1066 年 1 月，英格兰国王没有儿子，死了。贵族们选了哈罗德·葛温森。诺曼底的威廉说应该是我。挪威的哈拉尔也说应该是我，道理有点绕，说从前两位国王讲好过，谁先死，国家归另一个。
+
+劝他来的是哈罗德的亲弟弟托斯蒂格，跟哥哥翻了脸。9 月，三百条船从约克附近上了岸，打败了北边的守军，约克投降了。哈拉尔说，好，25 日，在城外斯坦福桥，你们把人质送来。
+
+那天太阳很大，挪威人把铠甲留在船上，三分之一的人也留在船上，带着盾牌跟头盔，晒着太阳等人质。远远地起了灰，灰里头亮闪闪的，像碎冰。哈罗德本来带着兵在南边等威廉，听到消息，四天走了三百公里。
+
+过来了二十个骑马的人，有一个问，托斯蒂格伯爵在吗？他哥哥说，你回来，给你三分之一个国家。托斯蒂格问，那我请来的挪威国王呢，给他什么？那人说，七尺英格兰的地，他个子高，多给一点也行。骑马的人走了，哈拉尔问，这个人话说得很好，是谁？托斯蒂格说，那就是我哥哥。哈拉尔说，你怎么不早讲？又说，个子不高，在马镫上站得倒是挺直。
+
+德文特河上只有一座窄木桥。英格兰人要过来，桥上站着一个挪威大汉，拿着斧子，一个人，说是砍倒了四十个。后来有人坐在一只洗猪食的木桶里，漂到桥底下，拿长矛从板缝里往上捅。
+--
+挪威人排成一圈，把“毁地者”那面乌鸦旗插在中间，这面旗到哪里哪里赢。英格兰人冲，退，他们就追出来，圈子散了。哈拉尔两手拿着大剑，走到最前面，没有盾牌也没有铠甲，一箭射中喉咙。五十一岁。人家说他是最后一位维京人。
+
+哈罗德叫弟弟投降，弟弟不肯，也死了。这时候船上的人穿着铠甲，跑了二十多公里赶到，热得有的当场累死，剩下的又打到天黑。
+
+来的时候三百条船，回去的二十四条够坐了。哈罗德让哈拉尔的儿子发誓以后做朋友，放他走了。两百多年里，维京人年年来英格兰，从这一天以后，没有再来过。
+
+过了三天，哈罗德在约克摆酒庆祝，南边跑来一个人说，威廉上岸了。他又带着人往南走三百多公里。再过十九天，在黑斯廷斯，轮到他眼睛上中了一箭。
+@en
+The boy of fifteen who got away from Stiklestad had served the Emperor in Constantinople for ten years. He had fought in Sicily and Bulgaria, been to Jerusalem, and, he said, been in the Empress’s prison. When he came home he had a lump of gold with him that twelve strong young men could hardly lift. This was Harald Hardrada. He was King of Norway, and for twenty years he had fought the Danes every summer.
+
+In January 1066 the King of England died, and had no son. The nobles chose Harold Godwinson. William of Normandy said that it should have been him. So did Harald of Norway. His reasons were rather roundabout. Two earlier kings had once agreed that if one of them died the other would get his country.
+
+The person who talked him into it was Tostig, who was Harold’s own brother and had quarrelled with him. In September three hundred ships landed near York. They beat the northern army, and York surrendered. Very well, said Harald. The hostages could be brought to him on the 25th, at Stamford Bridge.
+
+It was a hot day. The Norwegians had left their mail in the ships, and a third of the men as well. They had shields and helmets, and lay in the sun and waited for the hostages. Then there was dust on the road, and in the dust something glittering like broken ice. Harold had been in the south, waiting for William. When he heard, he had come a hundred and eighty-five miles in four days.
+
+Twenty horsemen rode up. Was Earl Tostig there, one of them asked. If he would come back, his brother would give him a third of the kingdom. And what would he give the King of Norway, asked Tostig. “Seven feet of English ground,” said the rider, “or a little more, as he is taller than other men.” They rode away. That man spoke well, said Harald. Who was he? “That was my brother,” said Tostig. He might have mentioned it sooner, said Harald. And he added that he was a small man, but that he stood well in his stirrups.
+
+There was one narrow wooden bridge over the Derwent. When the English came to cross it, a very large Norwegian was standing on it with an axe, all alone. They say that he killed forty. In the end somebody floated down under the bridge in a tub, and put a spear up between the planks.
+--
+The Norwegians formed a ring. In the middle they set up the raven banner, which was called Land-Waster and always won. The English charged and fell back, and the Norwegians ran after them, and the ring opened. Harald went out in front with his great sword in both hands. He had no shield and no mail. An arrow hit him in the throat. He was fifty-one. People call him the last of the Vikings.
+
+Harold offered his brother peace. Tostig wouldn’t have it, and was killed too. Then the men from the ships arrived. They had put on their mail and run fifteen miles in it, and some of them fell down dead from the heat. The others fought on until dark.
+
+Three hundred ships had come. Twenty-four were enough to take them home. Harold made Harald’s son swear to be a friend, and let him go. Vikings had been coming to England for more than two hundred years. After that day they didn’t come any more.
+
+A few days later Harold was at a feast in York when a man came in from the south. William had landed. He took his men back down the same road. Nineteen days after Stamford Bridge he was at Hastings, and it was his turn to be hit by an arrow.
+
+=== kalmar1397
+@meta 1397.5|1397年6月17日|17 June 1397|e|卡尔马同盟|The Kalmar Union|北欧|Scandinavia|16.355,56.658|NO DK SE
+@zb 十岁出嫁的丹麦公主，最后把丹麦、挪威、瑞典三顶王冠都管了起来。
+@eb A Danish princess had been married off at ten. She ended up with three kingdoms.
+@key Kalmar Union|1402
+@who margaret1d|玛格丽特一世/Margaret I|北欧三国的女主人/Ruler of the three kingdoms;eric7|波美拉尼亚的埃里克/Erik of Pomerania|国王/King;albertmeck|阿尔布雷希特/Albert of Mecklenburg|瑞典国王/King of Sweden
+@zh
+“无情者”以后，挪威慢慢没有力气了。1349 年，一条英国船漂到卑尔根，船上的人都死了，货卸了下来，黑死病跟着上了岸。挪威六成的人没有了，好些峡谷空了几百年。识字的教士差不多死光了，写公文只好请丹麦人。
+
+这时候的挪威国王叫哈康，娶了丹麦国王“又是一天”的女儿玛格丽特。她出嫁的时候十岁，住在奥斯陆的城堡里，由一位瑞典老太太带大，常挨打。她给丈夫写过一封信，说家里的仆人没有吃的，她自己也赊不到账了。
+
+1375 年父亲死了，没有儿子。她五岁的儿子奥拉夫选上了丹麦国王，过了五年丈夫也死了，儿子又是挪威国王，都由她来管。1387 年，儿子十七岁，忽然死了。照规矩女人不能当国王。丹麦人开会，选她当“全国的当家夫人、主人和监护人”，这个头衔以前没有过。挪威人也照办了。
+
+瑞典人正讨厌自己的国王，他是德意志来的阿尔布雷希特，把官都给了德意志人。阿尔布雷希特笑话她，叫她“没有裤子的国王”，送给她一块磨刀石，说女人家还是磨磨针跟剪刀吧，还发誓不拿下她的国家就不戴帽子。1389 年，他的骑士在沼泽里陷住了，他给抓了来，据说她替他做了一顶帽子，连尾巴有二十来米长，给他戴上，关了六年。
+
+她没有儿子了，领了姐姐的外孙来养，本来叫博吉斯拉夫，不好听，改名埃里克。1397 年 6 月 17 日，在瑞典的卡尔马，十四岁的埃里克戴上了三国的王冠，丹麦、挪威、瑞典，还带着冰岛、格陵兰、芬兰，是欧洲最大的国家。大家写了一份约，说以后永远一位国王，打起仗来互相帮忙，各国用各国的法律。写在纸上，没有写在羊皮上，照规矩应该盖十七个章，只有十个，还盖在字上。是不是算数，历史学家到今天还在争。
+
+她给埃里克写过一份提醒，去挪威的时候该注意什么：要是人家请你把大印盖在什么东西上，就说等我母亲来了再说。
+
+1412 年她在自己的船上死了，那时候多半又是鼠疫。她管事的时候没有打过几场仗，这一点跟她前后的人都不一样。
+
+瑞典人后来觉得，国王总是丹麦人，税总是往丹麦去，1520 年斯德哥尔摩广场上砍了八十来个人的头以后，1523 年他们走了。挪威没有走成，先是一家人里的小弟弟，后来像是一个省。它跟丹麦在一起，一直到 1814 年。
+@en
+After Hardrada Norway gradually ran out of strength. In 1349 an English ship drifted into Bergen with everybody on board dead. The cargo was brought ashore, and the Black Death came with it. Six in ten died, and some of the valleys were empty for centuries. There were hardly any priests left who could write, and Danes had to be asked to do the paperwork.
+
+King Haakon of Norway was married to Margaret, a daughter of the Danish king who used to say that tomorrow was another day. She was ten at the wedding. She lived in the castle at Oslo in the care of an old Swedish lady, who beat her. There is a letter from her to her husband. The servants had nothing to eat, it says, and nobody would give her any more credit.
+
+In 1375 her father died without a son. Her own son, Olaf, was elected King of Denmark at five. Five years later her husband died, and he was King of Norway too, and she looked after both. In 1387 he was seventeen, and suddenly he died. A woman couldn’t be king. The Danes held a meeting and chose her as “sovereign lady, master and guardian of the realm”. Nobody had ever had a title like that. The Norwegians did the same.
+
+The Swedes couldn’t stand their king, Albert, who came from Germany and gave all the posts to Germans. Albert made jokes about her. He called her King Breechless. He sent her a whetstone, so that she could sharpen her needles, and swore not to wear a hat until he had her kingdoms. In 1389 his knights got stuck in a bog and he was caught. The story is that she had a hat made for him, with a tail twenty yards long. She kept him for six years.
+
+As she had no son, she took her sister’s grandson. His name was Bogislav. Nobody liked the sound of it, and he was changed to Erik. On 17 June 1397, at Kalmar in Sweden, he was fourteen, and was crowned king of all three. Denmark, Norway and Sweden, with Iceland, Greenland and Finland, were the largest country in Europe. A paper was drawn up. There would always be one king, and they would help each other in war, and each would keep its own laws. It was on paper and not on parchment. There should have been seventeen seals on it and there were ten, and they had been stuck on over the writing. Historians still argue about whether it counted.
+
+She wrote Erik some advice for a visit to Norway. If anybody there asked him to put the great seal on something, he was to say that it must wait until his mother came.
+
+She died in 1412 on board her ship, probably of the plague. She had fought very few wars, which made her different from everybody before her and after.
+
+In the course of time the Swedes noticed that the king was always a Dane and that the taxes always went to Denmark. In 1520 some eighty people were beheaded in the square in Stockholm, and in 1523 the Swedes left. Norway didn’t manage it. At first it was the younger brother in the family, and later it was more like a province. It stayed with Denmark until 1814.
+
+=== eidsvoll1814
+@meta 1814.38|1814年5月17日|17 May 1814|e|挪威制定宪法|The Norwegian constitution|挪威|Norway|11.17,60.3|NO DK SE
+@zb 丹麦打输了，把挪威赔给瑞典。挪威人说，没有人问过我们，就自己写了一部宪法。
+@eb Denmark had lost the war and paid with Norway. Nobody had asked the Norwegians, and so they wrote a constitution.
+@key Kingdom of Norway|1814
+@who christianf|克里斯蒂安·弗雷德里克/Christian Frederick|丹麦王子、挪威国王/Danish prince, King of Norway;bernadotte|贝尔纳多特/Bernadotte|瑞典王储，前拿破仑元帅/Crown Prince of Sweden, once Napoleon’s marshal;falsen|法尔森/Christian Magnus Falsen|宪法起草人/Drafter of the constitution
+@zh
+挪威跟丹麦合在一起四百多年，国王住在哥本哈根，大学在哥本哈根，写字也照丹麦文写。大家倒没有特别不高兴。
+
+拿破仑打仗的时候，英国怕他拿到丹麦的军舰，1807 年先来把哥本哈根轰了三天，把船都开走了。丹麦一气，站到拿破仑那边。英国就封海，挪威的粮食是坐船从丹麦来的，断了，1809 年前后大家把树皮磨成粉掺在面包里，有位牧师说，这年村里埋的人是生的人的两倍。后来易卜生写过一个人，半夜划船去丹麦偷运三桶大麦。
+
+瑞典押的是另一边。它的老国王没有孩子，请了拿破仑手下一位元帅来当王储，叫贝尔纳多特，胸口上据说有他年轻闹革命的时候刺的字，打倒国王。他一到瑞典就跟老上司打，条件是，打赢了把挪威给我。1814 年 1 月，丹麦在基尔签了字，把挪威赔了过去，匆忙当中忘了写冰岛、格陵兰跟法罗群岛，这三个本来是跟着挪威的，就留在了丹麦。
+
+挪威人听说以后，觉得自己像一群牛，连圈一起换了主人。正在那里当总督的丹麦王子，克里斯蒂安·弗雷德里克，二十七岁，说，我不走，我们自己干。
+
+4 月，一百一十二个人到了奥斯陆北边的埃兹伏尔，住在一位铁厂老板家里，农民三十七个，剩下的多半是当官的跟军官，有的从北边来，路太远，赶到的时候会已经开完了。大家坐在没有靠背的长凳子上，学着美国的，学着法国的，学着西班牙的，六个星期写好了，一百一十条。国王不能自己加税，不能自己关掉议会，法官不听国王的，不再封新的贵族。有地的农民可以投票，差不多一半的男人有票，在当时的欧洲最多。也有一条，犹太人不准进来，过了三十七年才改掉。
+
+5 月 17 日签的字，大家手拉着手站成一圈，喊，团结，忠诚，直到多夫勒山倒下来。又选了那位王子当国王。
+
+7 月，贝尔纳多特带着打过莱比锡的老兵来了。打了十四天，挪威的炮连弹药都不够。两边都不想打下去，坐下来谈，王子回丹麦去，瑞典国王也当挪威国王，可是埃兹伏尔那部宪法留着，挪威有自己的议会，自己的钱，自己的军队。贝尔纳多特急着回去争法国的王位，没有细看，后来悔了三十年。
+
+这部宪法到今天还在用，比它老的，只有美国那一部。每年 5 月 17 日，挪威的小孩穿着新衣服，吹着小号，从王宫门前走过去。别的国家这一天走的是坦克。
+@en
+Norway had been together with Denmark for more than four hundred years. The King lived in Copenhagen, and the university was in Copenhagen, and people wrote Danish. They didn’t mind it very much.
+
+During Napoleon’s wars the British were afraid that he would get hold of the Danish navy. In 1807 they bombarded Copenhagen for three days and took the ships away. After that Denmark was on Napoleon’s side. The British closed the sea. Norway’s grain came from Denmark by sea, and people ground up bark and put it in the bread. In some parishes there were two funerals to every christening. Ibsen wrote a poem later on about a man who rows to Denmark for three barrels of barley.
+
+Sweden had backed the other side. The old king there had no children, and one of Napoleon’s marshals, Bernadotte, was invited to be Crown Prince. It is said that he had “Death to Kings” tattooed on him from his days in the Revolution. He joined in against his old chief, and his price was Norway. In January 1814 the Danes signed it away at Kiel. It was done in a hurry. Iceland, Greenland and the Faroes had belonged to Norway, and nobody remembered to put them in, and so Denmark still had those.
+
+When the Norwegians heard of it they felt like a herd of cattle that has been sold with the field. The governor was a Danish prince, Christian Frederick, who was twenty-seven. He wasn’t leaving, he said. They would do it themselves.
+
+In April a hundred and twelve men came together at Eidsvoll, north of Oslo, in the house of a man who owned an ironworks. Thirty-seven of them were farmers, and most of the others were officials and officers. The ones from the far north had such a long way to go that it was over before they could get there. They sat on benches without backs. They looked at the American constitution, and the French ones, and the Spanish, and in six weeks they had a hundred and ten paragraphs. The King couldn’t raise taxes by himself, or send the parliament home. Judges were independent, and there would be no new nobles. Farmers who had land could vote, and that made nearly half of all men, more than anywhere else in Europe. One paragraph said that Jews weren’t allowed in. That took thirty-seven years to change.
+
+They signed it on 17 May. They stood in a ring, took each other by the hand, and shouted, “United and faithful until the mountains of Dovre fall!” They also elected the Prince as king.
+
+In July Bernadotte arrived with soldiers who had fought at Leipzig. It lasted fourteen days, and the Norwegian guns had hardly any powder. Neither side really wanted to go on. They agreed that the Prince would go back to Denmark, and that the King of Sweden would be King of Norway too. But the constitution of Eidsvoll would stay, and Norway would have its own parliament, its own money and its own army. Bernadotte was in a hurry, because he hoped to be made king of France, and he didn’t read it very closely. He regretted that for thirty years.
+
+It is still in force. The only one in use that is older is the American. Every year on 17 May the children of Norway put on their best clothes, blow trumpets, and march past the palace. In other countries it would be tanks.
+
+=== norway1905
+@meta 1905.43|1905年6月7日|7 June 1905|e|挪威与瑞典分家|Norway leaves Sweden|挪威|Norway|10.7387,59.9133|NO SE DK
+@zb 他们用一句话把国王免了职，这句话还是个从句。
+@eb They dismissed the King in one sentence, and put it in a subordinate clause.
+@key Kingdom of Norway|1906
+@who michelsen|米凯尔森/Christian Michelsen|挪威首相/Prime Minister of Norway;oscar2|奥斯卡二世/Oscar II|瑞典兼挪威国王/King of Sweden and Norway;haakon7|哈康七世/Haakon VII|新国王/The new king;nansen|南森/Fridtjof Nansen|探险家、外交官/Explorer and diplomat
+@zh
+挪威跟瑞典共用一位国王，共用了九十一年。国王大部分时间住在斯德哥尔摩，讲挪威话带着口音。
+
+挪威人有自己的议会，办什么事，瑞典那边不同意，国王就不签字。吵得最久的是领事馆。挪威的商船队已经是世界第三，船开到全世界，水手在南美洲喝醉了，丢了护照，去找领事，领事是瑞典人，由瑞典的外交部管。挪威人说，我们要有自己的领事。瑞典人想，今天要领事，明天就要外交部，后天就要分家了。他们想得很对。
+
+早先为了一面旗子也吵过。两国的旗角上都要画一小块合起来的记号，颜色挤在一起，大家叫它“鲱鱼沙拉”。
+
+1905 年春天，挪威议会全票通过，设自己的领事。国王奥斯卡二世七十六岁，很有学问，会写诗，他说我不批准。挪威的大臣们就集体辞职。国王说，现在组不成新的内阁，所以我不能接受你们辞职。
+
+首相米凯尔森是卑尔根开轮船公司的，他等的就是这句话。国王自己说组不成内阁了，照宪法，没有内阁，国王就没法当国王。6 月 7 日，议会开会，他念了一句很长的话，大意是，鉴于内阁全体辞职，鉴于国王说他没有办法给国家一个新政府，因此宪法上的王权已经停止运转，议会请内阁暂时管事，等等，然后在最后带了一句，由于国王不再行使挪威国王的职务，在一位国王之下跟瑞典的联合也就解除了。
+
+全体通过，花了不到半个钟头。
+
+瑞典人气坏了，说这是革命，有人要打仗，两边都在边境上调兵。瑞典说，你们先问问老百姓。8 月里投票，要不要分开，三十六万八千二百零八票赞成，反对的一百八十四票。女人还没有选举权，她们自己跑去签名，收了二十四万多个。
+
+9 月在卡尔斯塔德坐下来谈，边境上的碉堡拆掉，从此谁也不打谁。斯德哥尔摩有报纸说，算了，让他们去吧，隔着墙当邻居，好过一张床上打架。
+
+挪威要不要当共和国？大家又投了一次票，还是要国王，因为周围都是国王。请的是丹麦王子卡尔，太太是英国国王的女儿。他说，得让老百姓投票我才来。来的那天下雪，抱着两岁的儿子上岸，首相在雪里等着，他给自己改了个挪威名字，叫哈康七世，上一位哈康是五百多年前的。
+
+三十五年以后，德国人来了，要他任命一个叫吉斯林的人当首相。他跟大臣们说，我不能任命，你们要是觉得应该答应，那我就退位。大家没有答应。那时候他在往北跑，一边走一边躲轰炸。
+@en
+Norway and Sweden had shared a king for ninety-one years. He lived mostly in Stockholm, and spoke Norwegian with an accent.
+
+The Norwegians had their own parliament. If the Swedes didn’t like what it did, the King didn’t sign. The longest quarrel was about consuls. Norway had the third largest merchant fleet in the world. When a sailor got drunk in South America and lost his papers he went to the consul, and the consul was a Swede and reported to the Foreign Ministry in Stockholm. The Norwegians wanted consuls of their own. Today it is consuls, thought the Swedes. Tomorrow it will be a foreign ministry, and the day after that they will want to go. They were quite right.
+
+They had once quarrelled about a flag as well. Both countries had to have a little badge of union in the corner, with all the colours squeezed in together. People called it the herring salad.
+
+In spring 1905 the Norwegian parliament voted unanimously to have its own consuls. King Oscar II was seventy-six, a scholar and a poet. He wouldn’t sign. His Norwegian ministers all resigned. The King said that he couldn’t accept that, because no other government could be formed at present.
+
+The Prime Minister, Christian Michelsen, was a shipowner from Bergen, and this was just what he had been waiting for. The King had said himself that he couldn’t form a government. Under the constitution a king without a government wasn’t able to be king. On 7 June Michelsen read a very long sentence to the parliament. Whereas all the ministers had resigned, it said, and whereas the King had declared himself unable to provide the country with a new government, and whereas the constitutional power had thereby ceased to function, the ministers were asked to carry on for the time being. Towards the end it mentioned that the union with Sweden under one king was dissolved, as a consequence of the King having ceased to act as King of Norway.
+
+It was passed unanimously. The whole thing took less than half an hour.
+
+The Swedes were furious. This was revolution, they said, and some of them wanted war, and there were soldiers on both sides of the border. Let them at least ask the people, said Sweden. In August there was a vote. There were 368,208 for leaving and 184 against. Women couldn’t vote yet. They collected signatures instead, and got more than two hundred and forty thousand.
+
+In September they sat down together at Karlstad. The forts on the border would be pulled down, and they would never fight each other. Better to be good neighbours with a wall between, somebody wrote, than to quarrel in one bed.
+
+Should Norway be a republic? There was another vote, and they wanted a king, because everybody round them had one. They asked a Danish prince, Carl, who was married to a daughter of the King of England. He would come, he said, if the people voted for him. It was snowing on the day he landed, with his son of two in his arms, and Michelsen was standing in the snow. He took a Norwegian name and became Haakon VII. The one before him had been more than five hundred years earlier.
+
+Thirty-five years later the Germans came, and wanted him to appoint a man called Quisling. He couldn’t do it, he told his ministers. If they thought that they must agree, he would abdicate. They didn’t agree. He was going north at the time, with bombers overhead.
+
+=== southpole1911
+@meta 1911.95|1911年12月14日|14 December 1911|e|阿蒙森到达南极点|Amundsen reaches the South Pole|探险|Exploration|-171,-84|NO EN
+@zb 他跟大家说去北极，船开出去才说，其实是反方向。
+@eb He told everybody that he was going to the North Pole. When they were at sea he said that it was the other one.
+@key Kingdom of Norway|1911
+@who amundsen|罗阿尔·阿蒙森/Roald Amundsen|挪威探险家/Norwegian explorer;scott_rf|罗伯特·斯科特/Robert Falcon Scott|英国海军军官/British naval officer;oates|劳伦斯·奥茨/Lawrence Oates|英国陆军上尉/British cavalry captain
+@zh
+挪威独立六年，人口两百多万，最拿手的事是在雪上走。
+
+罗阿尔·阿蒙森从小想去极地，冬天开着窗户睡觉。母亲要他学医，他学了，母亲一死，他就把书卖了。他在北极的冰里跟因纽特人住过两年，学会了穿他们的皮衣服，赶他们的狗。
+
+他筹了钱，借了南森的“前进”号，说要去北极点。1909 年 9 月，报上说两个美国人都到过北极点了。第二名没有意思。他谁也没有告诉，只跟哥哥说了，1910 年 8 月船开到马德拉岛，他把大家叫到甲板上，墙上挂的是南极的地图，说，我们去那边，有不愿意的吗？没有。他给正在路上的英国人斯科特发了一封电报，一共一句，请允许我告诉您，“前进”号正前往南极。
+
+两边都在海边过冬，隔着六百多公里。阿蒙森带了一百多条狗，还有滑雪冠军。斯科特带了机动雪橇，矮种马，几条狗，最后准备靠人拉。英国人觉得，用狗，走到后来还要把狗杀了吃，不大体面，人自己走上去，才叫高尚。阿蒙森算好了哪一天杀几条狗，在哪里杀，喂给剩下的狗吃，也自己吃。
+
+1911 年 10 月 20 日，五个人，四辆雪橇，五十二条狗。每天走二三十公里，到点就停，天气再好也不多走，下午剩下的时间睡觉。翻过一座没有人见过的山，在上面杀了二十四条狗，那地方他们取名叫“屠夫铺”，说那天晚上谁也不想说话。
+
+12 月 14 日下午三点，几个赶狗的人一起喊，停！五个人一起握着一根旗杆，把挪威旗插了下去。怕量得不准，又往各个方向滑了十来公里，绕着走了一圈，总有一脚踩到。他搭了个小帐篷，留了一封给挪威国王的信，请后来的人带回去，免得自己路上死了没有人知道。1 月 25 日回到海边，胖了，狗还剩十一条。
+
+那封信，斯科特 1 月 17 日看到了。五个英国人自己拉着雪橇走了七十八天，远远看见雪上有个黑点，是一面旗子。他在日记里写，上帝啊，这是个可怕的地方。
+
+他们往回走。埃文斯先倒下了。奥茨脚冻坏了，走不动，知道自己拖累大家，3 月里一天早上，外面刮着大风雪，他说，我出去一下，可能要一会儿。没有穿鞋，走出去了，再没有回来。剩下三个人在帐篷里，外面的风停不下来，离下一个放粮食的地方还有十八公里。斯科特最后写道，看在上帝的分上，照顾好我们的家人。
+
+英国人后来记得斯科特，比记得阿蒙森多。阿蒙森说，胜利等着准备好了的人，别人管这叫运气。1928 年，有个跟他吵过架的意大利人在北极坠了飞艇，他听说以后坐飞机去救，没有回来。人家后来自己得救了。
+@en
+Norway had been independent for six years. It had a little over two million people, and what they did best was walking on snow.
+
+Roald Amundsen had wanted to go to the poles since he was a boy, and slept with his window open in winter. His mother wanted him to be a doctor. He studied it, and when she died he sold the books. He had spent two years in the Arctic among the Inuit, and had learned to wear their clothes and drive their dogs.
+
+He raised money, borrowed Nansen’s ship, the Fram, and announced that he was going to the North Pole. In September 1909 the newspapers said that two Americans had already been there. There was no point in being second. He told nobody but his brother. In August 1910 the ship was at Madeira. He called everybody on deck, where a map of the Antarctic was hanging, and said that they were going there. Did anybody object? Nobody did. There was an Englishman called Scott on his way to the same place, and Amundsen sent him a telegram. “Beg leave to inform you,” it said, “Fram proceeding Antarctic.”
+
+Both of them spent the winter on the coast, four hundred miles apart. Amundsen had over a hundred dogs and a champion skier. Scott had motor sledges, ponies and a few dogs, and for the last part the men would pull. If one used dogs, one had to kill them on the way and eat them, and the British thought that it wasn’t quite the thing. It was finer to do it on one’s own feet. Amundsen had worked out on which day and at which place how many dogs would be killed. The other dogs ate them, and so did he.
+
+On 20 October 1911 he set off with four other men, four sledges and fifty-two dogs. They did fifteen or twenty miles a day and then stopped. However good the weather was they didn’t go further, and slept for the rest of the afternoon. They climbed a mountain range that nobody had ever seen. At the top they shot twenty-four of the dogs. They called the place the Butcher’s Shop, and nobody talked much that evening.
+
+On 14 December at three in the afternoon the drivers all shouted “Halt!” together. The five of them took hold of one flagpole and planted it. In case they hadn’t measured it exactly they skied out for miles in several directions and round in a circle, so that somebody must have trodden on it. They put up a small tent. Inside was a letter to the King of Norway, with a request to whoever came next to deliver it, in case they themselves died on the way back. On 25 January they were at the coast again. They had put on weight. There were eleven dogs.
+
+Scott read the letter on 17 January. The five Englishmen had been walking for seventy-eight days, and pulling the sledge themselves, when they saw a black speck on the snow. It was a flag. “Great God!” he wrote in his diary. “This is an awful place.”
+
+They started back. Evans died first. Oates had frostbitten feet. He could hardly walk, and he knew that he was holding up the others. One morning in March there was a blizzard. “I am just going outside,” he said, “and may be some time.” He went out without his boots, and they didn’t see him again. The last three were in their tent. The wind didn’t stop, and the next depot was eleven miles away. “For God’s sake,” Scott wrote at the end, “look after our people.”
+
+In Britain they remember Scott much better than Amundsen. Victory awaits him who has everything in order, said Amundsen, and people call it luck. In 1928 an Italian with whom he had quarrelled crashed an airship in the Arctic. Amundsen went to look for him in a plane and never came back. The Italian was rescued by somebody else.

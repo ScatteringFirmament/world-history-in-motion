@@ -140,6 +140,7 @@ c|salm|A|hab|12|16.3,48.23|萨尔姆/Niklas Salm|守军统帅/Defending commande
 @B hab 哈布斯堡守军/Habsburg garrison;salm|萨尔姆/Niklas Salm|统帅/Commander;ferdinand1|费迪南/Ferdinand I|大公/Archduke
 @u ot_inf|约 12 万人/c. 120,000|损失约 1.5 万人/c. 15,000 lost|军队/Army|约 1.7–2.1 万人/17,000–21,000|损失约 1,500 人/c. 1,500 lost|pike
 @u ot_gun|约 300 门，多为轻炮/c. 300, mostly light|0|火炮/Guns|约 70 门/c. 70|0|gun_siege
+g|维也纳旧城墙/Old city wall|12|12|16.3715,48.2148|dk
 @zh
 三年前，苏莱曼在莫哈奇把匈牙利国王连人带军队一起打没了。空出来的王位有两个人抢，一个是匈牙利贵族扎波尧，一个是维也纳的哈布斯堡大公费迪南。扎波尧打不过，跑去找苏丹。苏莱曼正好想出门。
 

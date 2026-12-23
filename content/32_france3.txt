@@ -1,0 +1,558 @@
+=== pyramids1798
+@meta 1798.55|1798年7月21日|21 July 1798|b|金字塔战役|The battle of the Pyramids|拿破仑时代|The age of Napoleon|31.19,30.085|FR OT EG
+@zb 他带了三万多士兵和一百六十七位学者。每次骑兵冲过来，就喊：驴子和学者到中间去！
+@eb He had brought thirty-odd thousand soldiers and 167 scholars. When cavalry charged, the order was: “Donkeys and scholars in the middle!”
+@key French First Republic|1798
+@st 方阵前进/Squares advance|7月21日下午/21 July, afternoon|1798.548|1798年7月21日/21 July 1798
+@st 攻下因巴拜/Embabeh falls|7月21日傍晚/21 July, evening|1798.55|1798年7月21日/21 July 1798
+@col F=#2b4f9e M=#3f7350
+b|F|0|f1|31.135,30.085|24,18|45|德塞/Desaix|e d=-18,-6
+b|F|0|f2|31.15,30.1|24,18|45|雷尼耶/Reynier|e d=-18,-8
+b|F|0|f3|31.165,30.115|24,18|45|波拿巴，五个大方阵/Bonaparte, five great squares|s d=18,-14 k=f:fr
+w|M|8|0|31.17,30.06 31.155,30.07 31.145,30.085|穆拉德的马穆鲁克骑兵/Murad’s Mamluk cavalry|s d=14,10 k=f:mam i=mamluk,58,.4,40,8,f
+b|M|0|m1|31.195,30.082|40,12|-70|因巴拜的步兵与大炮/Infantry and guns at Embabeh|s d=16,-8
+w|F|7|1|31.165,30.108 31.178,30.098 31.19,30.088|强攻因巴拜/Embabeh is stormed|e d=-14,-10 k=f:fr i=line_nap,34,.3,-34,4,n
+w|M|6|1|31.198,30.083 31.212,30.08 31.225,30.075|许多人淹死在尼罗河/Many drown in the Nile|s d=14,4 dash
+w|M|6|1|31.15,30.07 31.14,30.04 31.13,30.0|穆拉德退向上埃及/Murad to Upper Egypt|e d=-14,8 dash
+x|1|31.194,30.084|
+p|开罗/Cairo|*|31.25,30.045|s d=8,6
+p|金字塔/The Pyramids|*|31.134,29.979|s d=10,6
+g|尼罗河/Nile|16|*|31.225,30.12|r=70 dk
+c|bonaparte|F|fr|*|31.1,30.13|波拿巴/Bonaparte|法军统帅/French commander
+c|murad|M|mam|*|31.09,30.045|穆拉德贝伊/Murad Bey|马穆鲁克首领/Mamluk leader
+@tags 战役/Battle,拿破仑/Napoleon
+@res 法国胜/French victory
+@A fr 法军/French;napoleon|波拿巴/Napoleon Bonaparte|统帅/Commander;desaix|德塞/Desaix|将军/General
+@B mam 马穆鲁克/Mamluks;murad|穆拉德贝伊/Murad Bey|首领/Leader;ibrahim|易卜拉欣贝伊/Ibrahim Bey|首领/Leader
+@u line_nap|约 20,000–25,000/20,000–25,000|约 300/c. 300|军队/Army|约 6,000 骑兵，约 15,000 步兵/6,000 horse, 15,000 foot|约 6,000/c. 6,000|mamluk
+@zh
+路易十六死后，欧洲差不多所有的国王都来打法国，法国自己也在砍自己人的头，头一年砍，第二年砍砍头的人。等静下来，有个二十六岁的科西嘉人带着一支没有鞋穿的军队打下了意大利北部，叫拿破仑·波拿巴。政府看他有点害怕。他说，去埃及吧，从那儿可以把英国人去印度的路掐断。政府说，好，去得越远越好。
+
+1798 年 5 月，三百多条船出海，去哪里连陆军部长都不知道。船上有数学家、化学家、画家、音乐家、造气球的，还有一套阿拉伯文的铅字，是从教宗那里拿来的。
+
+7 月 1 日在亚历山大上岸，穿着呢子军装走过沙漠，没有水，有的兵开枪自杀了，大家说，政府答应给每人六亩地，原来就是这儿。
+
+埃及名义上归奥斯曼，管事的是马穆鲁克，从高加索买来的奴隶兵，几百年来一代一代换着当主人，每人骑最好的马，带一把短枪，好几支手枪，一把能把人从肩膀劈到腰的弯刀，全部家当都缝在衣服里。他们没有见过这个世纪的军队。首领穆拉德说，法国人像西瓜，一刀一个。
+--
+7 月 21 日，看得见开罗，也看得见十几公里外的金字塔。波拿巴后来说，他对大家讲，士兵们，四千年的历史在上头看着你们。当时多半只有旁边几个人听见。
+
+他把每个师排成一个空心大方块，六排厚，四个角上放炮，行李跟学者在里头。骑兵冲过来，等到五十步才放枪。好些马穆鲁克一直冲到刺刀跟前，倒在那里，衣服给枪口的火点着了，法国人闻见烧焦的味道，然后就去翻金币，把刺刀弯成钩子到河里钓尸体，钓了好几天。前后两个钟头。法国人只死了几十个。
+
+他进了开罗，穿过一回阿拉伯人的长袍跟头巾，大家笑得厉害，就再没有穿。学者们办了一个学院，量金字塔，查鳄鱼，查眼病，波拿巴出的题目是，怎么把啤酒酿好，怎么把尼罗河水弄干净。
+
+过了十天，8 月 1 日，英国的纳尔逊在海湾里找到法国舰队，一个晚上全打没了，军队回不去了。波拿巴说，那我们就只好在这里做一番大事了。他去打叙利亚，没有打下阿克，闹了鼠疫，走了回来。1799 年 8 月，他坐一条小船自己回法国了，把军队留给克莱贝尔将军，信是留在桌上的。克莱贝尔看完，骂了一句很难听的。
+
+那年 7 月，有个军官在罗塞塔修炮台，挖出一块黑石头，上面同一段话刻了三种文字，有一种是希腊文。二十三年以后，商博良照着它，把两千年没有人认得的埃及字念了出来。
+@en
+After Louis XVI was dead nearly every king in Europe was at war with France. The French were also cutting off each other’s heads, and the next year they cut off the heads of the people who had been doing it. When it was quieter, a Corsican of twenty-six conquered the north of Italy with an army that had no shoes. His name was Napoleon Bonaparte, and he made the government nervous. They should take Egypt, he said, and cut the British off from India. The government thought that it was an excellent idea. The further the better.
+
+In May 1798 more than three hundred ships sailed, and not even the Minister of War had been told where to. There were mathematicians on board, and chemists, painters, a composer, and a man for balloons. There was also a set of Arabic type, which came from the Pope’s printing press.
+
+They landed at Alexandria on 1 July and crossed the desert in woollen uniforms, without water. Some of the men shot themselves. The government had promised every soldier six acres of land, they said, and this must be it.
+
+Egypt belonged to the Sultan in theory. In fact it was run by the Mamluks. They had been bought as slaves in the Caucasus, and trained as soldiers, and one generation after another had been the masters there for centuries. Each had a superb horse, a carbine, several pistols, and a curved sword that could split a man from the shoulder to the waist, and all his money sewn into his clothes. They had never met an army of this century. The French were like melons, said their leader, Murad. One cut would do.
+--
+On 21 July they could see Cairo, and the Pyramids ten miles off. Bonaparte always said that he had told the soldiers that forty centuries were looking down on them. Probably only the people next to him heard.
+
+He had drawn up each division in a big hollow square, six deep, with guns at the corners, and the baggage and the scholars inside. When the horsemen charged they held their fire until fifty paces. Many of the Mamluks got right up to the bayonets, and fell there with their clothes smouldering from the powder. After that the French looked for the gold. They bent their bayonets into hooks and fished in the Nile, and went on fishing for days. It had taken two hours, and the French had lost a few dozen dead.
+
+In Cairo he once put on a turban and a robe, and people laughed so much that he didn’t do it again. The scholars founded an institute. They measured the Pyramids and studied crocodiles and eye diseases. Bonaparte set them questions, such as how to make beer without hops, and how to clear the water of the Nile.
+
+Ten days after the battle Nelson found the French fleet in a bay, and in one night there wasn’t a fleet. The army couldn’t get home. “Well,” said Bonaparte, “then we shall have to do great things here.” He went to Syria, failed to take Acre, and walked back with the plague in his army. In August 1799 he got into a small ship and went to France. He left the army to General Kléber, and told him so in a letter. When Kléber had read it he said something very rude.
+
+That July an officer was repairing a fort at Rosetta, and dug up a black stone. The same words were on it in three scripts, and one of them was Greek. Twenty-three years later Champollion used it to read Egyptian writing, which nobody had been able to do for fourteen hundred years.
+
+=== coronation1804
+@meta 1804.92|1804年12月2日|2 December 1804|e|拿破仑加冕|The coronation of Napoleon|拿破仑时代|The age of Napoleon|2.3499,48.853|FR PO
+@pid brumaire
+@zb 教宗从罗马赶来给他加冕。他把王冠拿过来，自己戴上了。
+@eb The Pope had come from Rome to crown him. He picked up the crown and did it himself.
+@key First French Empire|1804
+@who napoleon|拿破仑/Napoleon|法国皇帝/Emperor of the French;josephine|约瑟芬/Joséphine|皇后/Empress;pius7|庇护七世/Pius VII|教宗/Pope;davidp|雅克-路易·大卫/Jacques-Louis David|画家/Painter
+@zh
+雾月政变以后，波拿巴当第一执政，把法国收拾得很好，修路，开学校，办银行，写了一部法典，跟教宗也和好了。1804 年春天，查出有人要刺杀他，他半夜派兵过莱茵河，把一位姓波旁的公爵从德意志抓来，天没亮就在战壕里枪毙了。大家说，那总得有个继承人，好让刺客死了心。元老院问老百姓，要不要一位世袭的皇帝，三百五十多万票说要，两千五百多票说不要。
+
+为什么是皇帝，不是国王呢？国王才杀了没有几年。
+
+他要教宗亲自来，查理曼是去罗马加冕的，他比查理曼还多一步。教宗庇护七世想，去了也许能替教会要回点什么，就在路上走了二十多天。拿破仑假装打猎，在枫丹白露的树林里碰见他，穿着猎装，带着五十条狗，教宗的白鞋子踩在泥里。
+
+前一天晚上，约瑟芬去找教宗说，圣父，我们只是在市政厅登过记，没有在教堂里结过婚。教宗说，那我没法给你们加冕。拿破仑气坏了，当天夜里在宫里补了一个婚礼，没有请证人。约瑟芬四十一岁，生不出孩子，她怕给休掉，这样就不那么好休了。
+
+12 月 2 日，零下，巴黎圣母院拿纸板跟布搭成了希腊庙的样子，座位要提前好几个钟头去坐，有人在柱子后面卖香肠面包。他的姐妹们不肯替约瑟芬提裙子，闹了好几天，最后把词改成“扶着披风”，才答应，走到台阶上，她们手一松，差点把她拽倒。他母亲没有来，跟儿子生气，画上倒是坐在正中间，是大卫后来画上去的。
+
+皇帝的袍子有八十磅重。他走上祭坛，教宗刚要拿王冠，他自己拿了起来，转过身，朝着大家戴在头上，又拿另一顶，给跪着的约瑟芬戴上。这是早就跟教宗说好的，不是临时起意，看的人还是吸了一口气。照查理曼的例子，谁给你戴的，谁就好像比你大一点。
+
+他回头跟大哥说，约瑟夫，要是父亲能看见就好了。
+
+然后他手放在《圣经》上发誓，要维护共和国的领土，平等，自由，要替法国人民的利益、幸福跟光荣来治理。教宗到旁边屋子里去了，没有听这一段。
+
+贝多芬本来写了一部交响曲，封面上题着波拿巴的名字。学生跑来告诉他，他当皇帝了。贝多芬说，那他也不过是个平常人，把封面撕了。
+
+整一年以后，也是 12 月 2 日，他在奥斯特利茨打赢了两位皇帝。
+@en
+After Brumaire Bonaparte was First Consul, and got France into very good order. He built roads, opened schools, started a bank, had a code of laws written, and made it up with the Pope. In spring 1804 a plot to murder him was discovered. He sent soldiers across the Rhine by night to fetch a duke whose name was Bourbon, and had him shot in a ditch before it was light. There ought to be an heir, people said, and then nobody would think it worth while to kill him. The Senate asked the nation if it would like a hereditary emperor. More than three and a half million said yes, and about two and a half thousand said no.
+
+Why an emperor and not a king? It was only a few years since they had killed a king.
+
+He wanted the Pope to come. Charlemagne had gone to Rome to be crowned, and so this would be one better. Pius VII thought that he might get something for the Church by it, and spent more than three weeks on the road. Napoleon happened to be out hunting in the forest of Fontainebleau, and met him by chance. He was in riding clothes, with fifty hounds, and the Pope had to step down into the mud in white slippers.
+
+The night before, Joséphine had gone to the Pope. She and her husband had only been to the registry office, she told him, and had never been married in church. Then he couldn’t crown them, said the Pope. Napoleon was furious. They were married in the palace that same night, without witnesses. She was forty-one, and there were no children, and she was afraid of being divorced. Now it wouldn’t be so easy.
+
+On 2 December it was freezing. Notre-Dame had been turned into a Greek temple with cardboard and cloth. One had to be in one’s seat for hours beforehand, and a man was selling sausage rolls behind the pillars. His sisters had refused to carry Joséphine’s train. It went on for days, until the word was changed to “support the mantle”. On the steps they let go of it, and she nearly fell over backwards. His mother hadn’t come, because she was cross with him. In David’s painting she sits in the middle. He put her in afterwards.
+
+The robe weighed eighty pounds. At the altar the Pope was about to take the crown when Napoleon picked it up, turned round to face the people, and put it on. Then he took another and put it on Joséphine, who was kneeling. It had all been settled with the Pope beforehand, but one could still hear the breath go in. Since Charlemagne it had looked as if whoever put it on you was a little above you.
+
+He turned to his eldest brother. “Joseph,” he said, “if only our father could see us.”
+
+Then he laid his hand on the Bible and swore to defend the territory of the Republic, and equality, and liberty, and to rule for the good, the happiness and the glory of the French people. The Pope had gone into another room and didn’t have to hear that part.
+
+Beethoven had written a symphony, and the title page had Bonaparte’s name on it. A pupil came in and told him about the Emperor. So he was nothing but an ordinary man, said Beethoven, and tore up the page.
+
+A year later to the day, on 2 December, Napoleon beat two emperors at Austerlitz.
+
+=== leipzig1813
+@meta 1813.79|1813年10月16–19日|16–19 October 1813|b|莱比锡民族会战|The battle of Leipzig|拿破仑战争|The Napoleonic Wars|12.385,51.33|FR PR RU AT SE SX
+@zb 五十多万人在一座城外打了四天。撤退的时候，有个下士把桥炸早了。
+@eb More than half a million men fought round one city for four days. In the retreat a corporal blew up the bridge too soon.
+@key First French Empire|1813
+@st 南北两处激战/South and north|10月16日/16 October|1813.788|1813年10月16日/16 October 1813
+@st 四面合围/Closing in from all sides|10月18日/18 October|1813.794|1813年10月18日/18 October 1813
+@st 炸桥/The bridge|10月19日/19 October|1813.797|1813年10月19日/19 October 1813
+@col F=#2b4f9e A=#c08a1e P=#3a3f45 R=#3f7350 S=#2f6ea5
+b|F|0|f1|12.42,51.29|84,14|-6|拿破仑，瓦豪高地/Napoleon, at Wachau|s d=46,-16 k=f:fr
+w|A|8|0|12.42,51.22 12.42,51.245 12.42,51.27|施瓦岑贝格的主力/Schwarzenberg, main army|s d=16,8 k=f:hab
+w|F|7|0|12.44,51.292 12.445,51.28 12.45,51.265|缪拉八千骑兵冲锋/Murat, eight thousand horse|s d=14,0 i=cuirass,60,.4,40,-8,f
+w|P|7|0|12.28,51.41 12.31,51.395 12.335,51.375|布吕歇尔攻默肯/Blücher takes Möckern|e d=-14,-10 k=f:pru i=grenadier,34,.3,-30,20,n
+b|F|0|f2|12.345,51.37|36,12|30|马尔蒙/Marmont|s d=20,-8
+b|F|1|f1|12.4,51.315|70,14|-30|法军后退到城边/The French, back near the city|e d=-40,14 k=f:fr
+w|A|7|1|12.43,51.25 12.42,51.275 12.41,51.3|奥军/Austrians|s d=14,10 k=f:hab
+w|R|7|1|12.52,51.3 12.48,51.315 12.44,51.325|本尼格森的俄军/Bennigsen’s Russians|s d=10,12 k=f:ru
+w|S|7|1|12.52,51.39 12.47,51.375 12.43,51.355|贝尔纳多特，北方军团/Bernadotte, Army of the North|s d=10,-10 k=f:se
+w|P|7|1|12.33,51.41 12.35,51.385 12.365,51.36|布吕歇尔/Blücher|e d=-14,-6 k=f:pru
+x|1|12.43,51.325|普罗布斯海达/Probstheida
+w|F|8|2|12.385,51.34 12.355,51.342 12.31,51.338 12.24,51.345|法军沿一座桥西撤/The French leave by one bridge|m d=-10,24 k=f:fr dash
+w|P|7|2|12.42,51.37 12.4,51.358 12.385,51.347|联军攻进城/The Allies enter|s d=14,-10
+x|2|12.354,51.343|
+p|莱比锡/Leipzig|*|12.374,51.34|m d=0,-10
+g|埃尔斯特河/Elster|14|*|12.335,51.31|r=80 dk
+c|napoleon|F|fr|*|12.3,51.29|拿破仑/Napoleon|法国皇帝/Emperor of the French
+c|schwarzenberg|A|hab|01|12.5,51.25|施瓦岑贝格/Schwarzenberg|联军统帅/Allied commander
+c|blucher|P|pru|*|12.27,51.38|布吕歇尔/Blücher|普军统帅/Prussian commander
+@tags 战役/Battle,拿破仑战争/Napoleonic Wars
+@res 联军胜/Allied victory
+@A hab 俄、普、奥、瑞联军/Russia, Prussia, Austria, Sweden;schwarzenberg|施瓦岑贝格/Schwarzenberg|统帅/Commander;blucher|布吕歇尔/Blücher|普军/Prussians;alexanderi|亚历山大一世/Alexander I|俄国皇帝/Emperor of Russia
+@B fr 法军与盟友/French and allies;napoleon|拿破仑/Napoleon|皇帝/Emperor;poniatowski|波尼亚托夫斯基/Poniatowski|元帅/Marshal
+@u grenadier|约 365,000/c. 365,000|约 54,000/c. 54,000|军队/Army|约 195,000/c. 195,000|约 73,000，其中被俘约 30,000/c. 73,000, incl. 30,000 captured|line_nap
+@u gun18|约 1,500 门/c. 1,500|0|大炮/Guns|约 700 门/c. 700|约 325 门被缴/c. 325 captured|gun18
+@zh
+从俄国回来的时候，他带去的六十万人剩了几万。他坐着雪橇先走一步，到巴黎说，天太冷了。三个月以后又凑了二十万，好多是十八九岁的孩子，用皇后的名字叫“玛丽·路易丝兵”，有的连枪怎么装也不会。
+
+普鲁士反了，奥地利也反了，皇帝还是他老丈人。瑞典那边领兵的是他从前的元帅贝尔纳多特，来的时候还带着一份给老上司挑毛病的单子，叫联军碰见皇帝本人就退，专打他的元帅。用了几个月，把他逼到莱比锡。
+
+10 月 16 日，南边从早上打到晚上，下午缪拉带八千骑兵冲开了联军的中间，离三位皇帝国王站的小山只有几百步，没有后续，又退了回来。北边，七十岁的布吕歇尔在默肯村一条街一条街地打，拿了下来。这一天谁也没赢，可是联军还有十几万人在路上，拿破仑只有一万多。
+--
+17 日下雨，歇着。他在帐篷里跟一个俘虏来的奥地利将军谈和，没有人回信。
+
+18 日，三十多万人从四面压上来，五十多万人挤在一起，是一战以前欧洲最大的一仗，说着二十种话。普罗布斯海达村守住了一天，死人堆得走不过去。下午，萨克森人跟符腾堡人打着打着走到对面去了，把炮掉过头来，几千人，法国人的阵上空了一块。那天放了九万多发炮弹，晚上管弹药的人说，还剩两个钟头的。
+
+拿破仑坐在一把椅子上，说着说着睡着了，大家围着站了一刻钟，不敢叫他。醒了，说，撤吧。
+--
+出城往西只有一条路，过好几条河，一座桥。没有人告诉他应该多搭几座，参谋长说，我在等命令。十万人走了一夜一上午。
+
+桥底下放好了火药，管火药的上校走开去问什么时候炸，把火绳交给一个下士。下午一点，河对面有几个俄国兵在朝这边放枪，下士想，敌人来了，就点了。
+
+桥上还有人。城里还有三万人，二百多门炮，三十位将军。有的跳进河里，元帅波尼亚托夫斯基是波兰人，两天前刚升的元帅，带着四处伤骑马下水，没有上来。
+
+三位君主在市场上碰头，乐队奏着乐，街上还在往外抬人。莱比锡城三万来人，忽然多了几万个伤兵，躺在教堂里，学校里，谷仓里，好几天没有人给水喝，后来闹起伤寒，一城人死了十分之一。
+
+打完俄国，人家说是冬天打的他。这回是秋天。第二年春天，他们进了巴黎，他去了一座小岛。
+@en
+He had taken six hundred thousand men to Russia, and a few tens of thousands came back. He himself had gone ahead in a sledge, and told Paris that it had been cold. Three months later he had two hundred thousand more. Many of them were eighteen or nineteen, and some didn’t know how to load a gun. They were called Marie-Louises, after the Empress.
+
+Prussia turned against him, and then Austria, whose Emperor was his father-in-law. The Swedes were led by Bernadotte, who had been one of his own marshals. He had brought some advice about his old chief. Whenever the Emperor was there in person they should go back, and wherever there was only a marshal they should attack. It took a few months, and then they had him at Leipzig.
+
+On 16 October they fought all day in the south. In the afternoon Murat broke the Allied centre with eight thousand horsemen, and came within a few hundred paces of the hill where the sovereigns were standing. There was nobody behind him, and he had to go back. In the north Blücher, who was seventy, took the village of Möckern street by street. Nobody had won. But the Allies had more than a hundred thousand men still on the road, and Napoleon had about fifteen thousand.
+--
+On the 17th it rained, and they rested. He talked about peace to an Austrian general whom he had taken prisoner, and sent him back with an offer. There was no answer.
+
+On the 18th over three hundred thousand men came at him from all sides. There were more than half a million there altogether, speaking twenty languages, and there wasn’t a bigger battle in Europe until 1914. The village of Probstheida held out all day, and one couldn’t walk in it for the dead. In the afternoon several thousand Saxons and Württembergers marched over to the other side and turned their guns round, and there was a hole in the French line. Over ninety thousand cannon balls had been fired that day. In the evening he was told that there was enough left for two hours.
+
+Napoleon was sitting on a chair, and fell asleep in the middle of a sentence. The generals stood round him for a quarter of an hour, and nobody liked to wake him. When he woke up he said that they would go.
+--
+There was one road to the west. It crossed several streams, and there was one bridge. More of them ought to have been built, and nobody had told him. The chief of staff said that he had been waiting for orders. A hundred thousand men walked all night and all morning.
+
+There was powder under the bridge. The colonel in charge had gone to ask when it should be blown, and had given the match to a corporal. At about one o’clock a few Russians appeared across the river and began to shoot. This is it, thought the corporal.
+
+There were people on the bridge. There were thirty thousand men, two hundred guns and thirty generals still in the city. Some jumped into the river. Marshal Poniatowski was a Pole, and had been a marshal for three days. He had four wounds, rode into the water, and didn’t come out.
+
+The sovereigns met in the market place and the bands played, while people were still being carried out of the houses. Leipzig had thirty-odd thousand inhabitants. Now it had tens of thousands of wounded as well. They lay in churches and schools and barns, and for days nobody brought them any water. Then there was typhus, and one in ten of the townspeople died.
+
+After Russia it was said that he had been beaten by the winter. This was October. In spring they were in Paris, and he went to an island.
+
+=== congress1815
+@meta 1815.44|1814年9月–1815年6月9日|September 1814 – 9 June 1815|e|维也纳会议|The Congress of Vienna|拿破仑战争|The Napoleonic Wars|16.3653,48.2076|AT FR PR RU EN
+@pid vienna1529
+@zb 有人问会议走到哪儿了。一位老亲王说，会议不走，会议在跳舞。
+@eb How far has the Congress got? The Congress doesn’t get on, said an old prince. It dances.
+@key Austrian Empire|1815
+@who metternich|梅特涅/Metternich|奥地利外交大臣/Austrian foreign minister;talleyrand|塔列朗/Talleyrand|法国代表/For France;castlereagh|卡斯尔雷/Castlereagh|英国代表/For Britain;alexanderi|亚历山大一世/Alexander I|俄国皇帝/Emperor of Russia
+@zh
+拿破仑去了厄尔巴岛，欧洲的地图二十年里改了多少回，谁也说不清了。大家说，到维也纳坐下来，重新画一遍。
+
+1814 年 9 月，来了两位皇帝，四位国王，十几位亲王，两百多家的代表，连从前那些小教堂小领地的都来了，加上太太、情人、厨子、裁缝跟小偷，维也纳二十五万人，一下子多了十万。奥地利皇帝天天管饭，每天晚上四十张大桌子，一个月下来，宫里的马用了一千四百匹。有人说，巴伐利亚国王是替大家喝的，符腾堡国王是替大家吃的，俄国皇帝是替大家谈恋爱的，普鲁士国王是替大家想事情的，丹麦国王是替大家说话的，奥地利皇帝是替大家付钱的。
+
+梅特涅的警察到处都是，扫壁炉的，端茶的，把废纸篓里撕碎的信拼起来，每天早上送给皇帝看。
+
+真正管事的是四家，俄国、普鲁士、奥地利、英国，关着门谈。法国打输了，本来没有座位。法国的代表是塔列朗，瘸一条腿，当过主教，替革命做过事，替拿破仑做过事，现在替国王做事。他带来了全欧洲最好的厨子。他一坐下就问，你们说的“盟国”是什么意思？盟国对着谁？仗不是打完了吗？四家给问得没有话说。
+
+最难办的是波兰跟萨克森。俄国皇帝亚历山大要整个波兰，说我那里有二十万兵，谁来跟我要？普鲁士要整个萨克森。奥地利跟英国不答应。亚历山大约梅特涅决斗，没有决成。到了 1815 年 1 月 3 日，英国、奥地利跟法国签了一份秘密条约，说万一打起来，我们三家一起。塔列朗给国王写信说，陛下，联盟散了，法国不再孤单了。打输的人，不到一年，又坐到了桌子边上。
+
+后来各让一步，波兰给俄国一大块，克拉科夫单独当自由城，普鲁士拿了萨克森两成五，又给了莱茵河边一块它不想要的地，说是帮忙挡着法国，那块地底下全是煤。荷兰跟比利时合成一个国家，德意志三百多个小国并成三十来个，瑞士说好了永远中立。
+
+3 月 7 日早上六点，梅特涅三点才睡，仆人送进来一封急信，他看见是热那亚领事馆来的，没有拆，翻身再睡，睡不着，七点半拆开，上面写着，拿破仑从厄尔巴岛不见了。八点一刻他在皇帝那里，十点钟四家的大臣都坐齐了，不到一个钟头就决定了打仗。
+
+6 月 9 日，最后文件签了字，一百二十一条，二十六个抄写员抄的。九天以后是滑铁卢。
+
+没有人问过波兰人、比利时人、意大利人想跟谁在一起，这几处后来都出了事。可是大国之间，往后四十年没有打过仗，整个欧洲一起打，又过了九十九年。
+@en
+Napoleon was on Elba. The map of Europe had been changed so often in twenty years that nobody was sure how it went. They would all meet in Vienna and draw it again.
+
+In September 1814 there came two emperors, four kings, a dozen princes, and people from more than two hundred states and cities and abbeys, some of which no longer existed. With their wives and mistresses, their cooks, tailors and pickpockets it made a hundred thousand more in a town of a quarter of a million. The Emperor of Austria fed the royal ones. Every evening there were forty big tables, and fourteen hundred horses in the stables. The King of Bavaria drinks for everybody, people said, and the King of Württemberg eats for everybody. The Tsar makes love for everybody, the King of Prussia thinks, the King of Denmark talks, and the Emperor of Austria pays.
+
+Metternich’s police were everywhere. They swept the grates and brought in the coffee, and stuck together the letters that they found in the waste-paper baskets. The Emperor had them every morning.
+
+The people who mattered were four, Russia, Prussia, Austria and Britain, and they met behind closed doors. France had lost and didn’t have a seat. It had sent Talleyrand, who was lame. He had been a bishop, and had worked for the Revolution, and then for Napoleon, and now he was working for the King. He brought the best cook in Europe. As soon as he sat down he asked what they meant by “the Allies”. Allies against whom? Wasn’t the war over? They didn’t know what to say.
+
+The worst trouble was Poland and Saxony. Tsar Alexander wanted all of Poland. He had two hundred thousand men there, he said, and who was going to put him out? Prussia wanted all of Saxony. Austria and Britain wouldn’t have it. Alexander challenged Metternich to a duel, which didn’t come off. On 3 January 1815 Britain, Austria and France signed a secret treaty. If there was a war, the three of them would be together. The coalition was dissolved, Talleyrand wrote to his king, and France was no longer alone. In less than a year the loser was back at the table.
+
+In the end everybody gave up something. Russia had the larger part of Poland, and Cracow was a free city. Prussia got two fifths of Saxony. It also got a piece on the Rhine, which it didn’t want, so that there should be somebody to stop the French. There was coal under it. Holland and Belgium were put together. Three hundred German states had become some thirty-eight. Switzerland was to be neutral for ever.
+
+On 7 March Metternich had got to bed at three in the morning. At six his servant brought in an urgent dispatch from the consul in Genoa. He put it on the table and turned over. He couldn’t sleep, and at half past seven he opened it. Napoleon had disappeared from Elba. At eight he was with the Emperor. At ten the ministers of the four were sitting together, and within the hour they had decided on war.
+
+The final act was signed on 9 June. It had a hundred and twenty-one articles, and twenty-six clerks had been copying it. Nine days later came Waterloo.
+
+Nobody had asked the Poles, the Belgians or the Italians whom they wanted to be with, and there was trouble in all of those places. But the great powers didn’t fight each other for nearly forty years, and it was ninety-nine before all of them did it at once.
+
+=== july1830
+@meta 1830.57|1830年7月27–29日|27–29 July 1830|e|七月革命|The July Revolution|法兰西|France|2.355,48.857|FR
+@pid brumaire
+@zb 国王下令报纸不准乱印。印刷工人没活干了，就上街搭街垒。
+@eb The King stopped the newspapers. That put the printers out of work, and they went out and built barricades.
+@key Kingdom of France|1830
+@who charles10|查理十世/Charles X|法国国王/King of France;lafayette|拉法耶特/Lafayette|国民自卫军司令/Commander of the National Guard;louisphilippe|路易-菲利普/Louis-Philippe|奥尔良公爵/Duke of Orléans;delacroix|德拉克洛瓦/Delacroix|画家/Painter
+@zh
+滑铁卢以后，波旁家坐着外国人的马车回来了。塔列朗说过他们，什么也没有学会，什么也没有忘记。路易十八胖得走不了路，还算聪明，留了一部宪章，有议会，有报纸。1824 年他死了，弟弟查理十世接位，六十六岁，瘦，骑马很好看。他说，我宁可去锯木头，也不要像英国国王那样当国王。
+
+他到兰斯照中世纪的规矩加冕，趴在地上让人抹油，还伸手去摸病人治病。他给革命时丢了地的贵族发了十亿法郎。选举，反对他的人赢了；他把议会解散，再选，反对的人更多了。
+
+正好 1830 年 7 月初，军队打下了阿尔及尔，他觉得面子有了，7 月 25 日在圣克卢宫签了四道命令，报纸要先批准才能印，刚选出来的议会解散，有钱的地主才有票。签完他去打猎了，一整天。有人问巴黎的警察局长会不会出事，局长说，陛下放心，巴黎人不会动的。
+
+第二天报纸照样印了，警察来拆印刷机，叫锁匠开门，锁匠不肯，后来找了一个专门给犯人上脚镣的来拆。印刷工人没有工作了，几千个人站在街上。27 日下午放了第一枪。
+
+28 日，巴黎搭起了几千座街垒，砍了路边的树，推倒马车，用铺路的石头，一条街一条街，军队走过去，后面又堵上了。天气三十多度，窗户里往下扔家具、花盆，有一家还扔下来一架钢琴。兵们没有水，没有面包，有的把枪交了，跟大家喝酒去了。塔列朗在家里听着钟声说，我们赢了。人问，我们是谁？他说，嘘，明天告诉你。
+
+29 日中午，卢浮宫丢了，三色旗挂上了巴黎圣母院。三天，死了八百来个市民，一百五十来个兵。国王在圣克卢还在打牌。
+
+大家没有想好要什么。学生们要共和国。有钱的人怕又砍头。有人想起来还有一位奥尔良公爵，路易-菲利普，就是投票砍国王头的那位“平等菲利普”的儿子，在瑞士教过数学，出门自己打伞。31 日，他走到市政厅，七十二岁的拉法耶特，就是在美国打过约克镇的那位，把一面三色旗塞在他手里，两个人走到阳台上抱了一下，底下就喊起来了。一个吻，造了一位国王。他不叫法国国王，叫法国人的国王。
+
+查理十世从从容容走到海边，坐船去了英国，一路上还讲究椅子的规矩，桌子没有四方的，叫人把圆的锯成方的。
+
+秋天，画家德拉克洛瓦画了一幅大画，一个光着脚、露着胸的女人，举着三色旗，踩着街垒走过来，旁边一个小孩挥着两把手枪。他自己没有上街垒，他说，我没有替国家打过仗，至少可以替它画一张。新国王买了下来，觉得有点太激动人，放进了仓库。
+
+一个月以后，布鲁塞尔的歌剧院也出了事。
+@en
+After Waterloo the Bourbons came back in the baggage of the foreigners. They had learned nothing, somebody said, and forgotten nothing. Louis XVIII was so fat that he couldn’t walk, but he was no fool. He left people a charter, a parliament and newspapers. He died in 1824, and his brother became Charles X. He was sixty-six and slim, and looked very well on a horse. He would rather saw wood, he said, than be a king like the King of England.
+
+He had himself crowned at Reims in the medieval way. He lay on the floor to be anointed, and touched sick people to cure them. He gave a billion francs to nobles who had lost their land in the Revolution. There was an election, and his opponents won. He dissolved the parliament and had another, and they won by more.
+
+At the beginning of July 1830 the army took Algiers, and he felt encouraged. On 25 July he signed four ordinances. Newspapers would need permission to print. The new parliament was dissolved before it had met. Only the richest landowners could vote. Then he went hunting, for the whole day. Would there be trouble, somebody asked the head of the police. Paris wouldn’t stir, he said.
+
+The next day some of the papers came out all the same. The police came to break up the presses and sent for a locksmith. He wouldn’t do it, nor would the next. In the end they got the man who put the irons on convicts. The printers had no work, and there were thousands of them standing about. The first shot was fired on the afternoon of the 27th.
+
+By the 28th there were thousands of barricades, made of trees and carts and paving stones. The soldiers cleared a street, and it was closed again behind them. It was over ninety degrees. Furniture and flowerpots came down out of the windows, and in one place a piano. The troops had no water and no bread, and some of them handed over their muskets and went for a drink. Talleyrand sat at home and listened to the bells. “We are winning,” he said. Who was “we”, he was asked. “Hush,” he said. “I shall tell you tomorrow.”
+
+At midday on the 29th the Louvre fell, and the tricolour went up on Notre-Dame. In three days some eight hundred citizens and a hundred and fifty soldiers had been killed. Out at Saint-Cloud the King was playing whist.
+
+They hadn’t thought about what they wanted. The students wanted a republic. The people with money were afraid that heads would come off again. Then somebody remembered the Duke of Orléans, Louis-Philippe. He was the son of that Philippe Equality who had voted for the King’s death. He had taught mathematics in Switzerland, and carried his own umbrella. On the 31st he walked to the Hôtel de Ville. Lafayette was there, who had been at Yorktown and was seventy-two. He gave him a tricolour, and they went out on the balcony and embraced, and the crowd cheered. One kiss had made a king. He wasn’t King of France. He was King of the French.
+
+Charles X went to the coast without hurrying, and took ship for England. On the way he was strict about the etiquette of his table. It ought to be square, and at one stop there was only a round one, and they had to saw it.
+
+That autumn Delacroix painted a big picture of a woman with bare feet and a bare breast, coming over a barricade with the tricolour in her hand, and beside her a boy with two pistols. He hadn’t been on a barricade himself. He hadn’t fought for his country, he wrote, but at least he would paint for it. The new King bought it, found it rather exciting, and put it in store.
+
+A month later something happened at the opera in Brussels.
+
+=== solferino1859
+@meta 1859.48|1859年6月24日|24 June 1859|b|索尔费里诺战役|The battle of Solferino|意大利统一|The unification of Italy|10.566,45.37|FR AT IT
+@zb 一个做面粉生意的瑞士人来找皇帝批地。他看见的是四万个没人管的伤兵。
+@eb A Swiss businessman had come to see the Emperor about some land. What he saw was forty thousand wounded men.
+@key Second French Empire|1859
+@st 三处遭遇/Three battles at once|6月24日清晨/24 June, dawn|1859.478|1859年6月24日/24 June 1859
+@st 夺取钟楼高地/The heights are taken|6月24日下午/24 June, afternoon|1859.48|1859年6月24日/24 June 1859
+@col F=#2b4f9e I=#3f7350 A=#c08a1e
+b|A|0|a1|10.575,45.372|64,14|80|弗朗茨·约瑟夫，索尔费里诺/Franz Joseph, at Solferino|s d=18,-6 k=f:hab
+b|A|0|a2|10.62,45.43|44,12|70|贝内德克，圣马蒂诺/Benedek, at San Martino|s d=16,-8
+b|A|0|a3|10.56,45.32|44,12|80|平原上的奥军/Austrians on the plain|s d=16,8
+w|F|8|0|10.47,45.38 10.51,45.378 10.55,45.374|法军中路/French centre|e d=-12,-12 k=f:fr i=line18,34,.3,-20,26,n
+w|F|6|0|10.47,45.32 10.5,45.322 10.535,45.322|尼埃尔攻梅多莱/Niel, at Medole|e d=-12,14 k=f:fr
+w|I|6|0|10.52,45.46 10.56,45.45 10.6,45.435|撒丁军，四次上山/Sardinians, four times up the hill|e d=-12,-10 k=f:sav
+w|F|8|1|10.55,45.372 10.56,45.371 10.57,45.37|近卫军攻下墓地和钟楼/The Guard takes the cemetery and the tower|e d=-14,-16 k=f:fr i=kepi,34,.3,-40,20,n
+w|I|6|1|10.6,45.436 10.61,45.432 10.62,45.428|撒丁军拿下圣马蒂诺/San Martino falls|e d=-14,-12 k=f:sav
+w|A|7|1|10.59,45.37 10.65,45.365 10.72,45.36|暴雨中撤过明乔河/Over the Mincio in a thunderstorm|s d=12,-10 k=f:hab dash
+x|1|10.567,45.371|
+p|索尔费里诺/Solferino|*|10.566,45.3715|m d=0,20
+p|卡斯蒂廖内/Castiglione|*|10.49,45.39|e d=-10,-4
+g|加尔达湖/Lake Garda|16|*|10.62,45.48|dk
+g|明乔河/Mincio|14|*|10.73,45.4|r=80 dk
+c|napoleon3|F|fr|*|10.44,45.42|拿破仑三世/Napoleon III|法国皇帝/Emperor of the French
+c|franzjoseph|A|hab|*|10.7,45.32|弗朗茨·约瑟夫/Franz Joseph|奥地利皇帝/Emperor of Austria
+c|victor2|I|sav|*|10.5,45.49|维托里奥·埃马努埃莱二世/Victor Emmanuel II|撒丁国王/King of Sardinia
+@tags 战役/Battle,意大利统一/Unification of Italy
+@res 法国与撒丁胜/French and Sardinian victory
+@A fr 法国与撒丁/France and Sardinia;napoleon3|拿破仑三世/Napoleon III|皇帝/Emperor;victor2|维托里奥·埃马努埃莱二世/Victor Emmanuel II|国王/King
+@B hab 奥地利/Austria;franzjoseph|弗朗茨·约瑟夫/Franz Joseph|皇帝/Emperor;benedek|贝内德克/Benedek|将军/General
+@u kepi|约 130,000/c. 130,000|约 17,000/c. 17,000|军队/Army|约 130,000/c. 130,000|约 22,000/c. 22,000|line18
+@zh
+法国又换了一回国王，又闹了一回革命，1848 年选了一位总统，姓波拿巴，是拿破仑的侄子，三年后自己当了皇帝，叫拿破仑三世。伯父打仗出名，他总得也打一打。
+
+意大利那时候还是七八个国家，北边米兰跟威尼斯归奥地利。撒丁王国想把大家合起来，首相加富尔跑来跟拿破仑三世坐着马车，在树林里转了四个钟头，说好了，你帮我打奥地利，我把尼斯跟萨伏依给你，再把我们国王十五岁的女儿嫁给你堂弟，堂弟三十六了，又胖。加富尔回去逗着奥地利先动手，奥地利就动了手。
+
+法国军队坐火车来的，这是头一回大军坐火车去打仗，人先到了，毯子、锅跟大炮没有到。
+
+1859 年 6 月 24 日，天没亮，两边都以为对方在十几公里外，都想趁凉快先走一段，在索尔费里诺一带的小山上迎面撞上，十五公里长，二十六万人，三位君主都在，谁也没有计划。
+--
+法国人爬山，爬那座叫“意大利的探子”的钟楼，下面有一片柏树，一座墓地，一段一段地争，近卫军的军号手吹着吹着就倒了。撒丁人在北边攻一座山，上去四次，下来四次，国王跟他们说，孩子们，拿不下圣马蒂诺，奥地利人就要叫咱们搬家了。
+
+下午拿下来了。然后天黑得像夜里，刮大风，下雹子，打雷，奥地利人趁着雨撤过了河。弗朗茨·约瑟夫二十八岁，据说骑在马上哭，说，宁可丢一个省，也不要再看见这种事。拿破仑三世也吐了。伤亡四万，两边的医生加起来，不如兽医多。三个星期以后，他没有跟盟友商量，自己跟奥地利讲和了，加富尔气得砸了一把椅子，辞了职。
+
+那天晚上，有个三十一岁的日内瓦人，叫亨利·杜南，穿着一身白，在附近的小镇卡斯蒂廖内。他在阿尔及利亚有座磨坊，批不下来用水的条子，想来找皇帝当面讲。他看见的是九千个伤兵，躺在教堂里，街上，草堆上，两三天没有人给水，伤口里长了虫。
+
+他把生意忘了，叫村里的女人来帮忙，打水，换绷带，写信，也管奥地利人。女人们跟着他说，都是兄弟。他自己掏钱去买柠檬、衬衣跟烟草。
+
+回家以后他写了一本小书，说为什么不能在平时就准备好一些人，不管是哪边的伤兵都管呢？1863 年，五个人在日内瓦开会，第二年十二个国家签了约，记号是瑞士国旗颜色反过来，白底红十字。
+
+杜南自己的磨坊破产了，欠了一百万，日内瓦没有人理他，有时候睡在火车站，拿墨水把磨白的衣服涂黑。二十多年以后，有个记者在一座养老院里找到一位白胡子老头。1901 年第一届诺贝尔和平奖给了他，他把钱都留着没有花。
+@en
+France had had another king and another revolution. In 1848 it elected a president called Bonaparte, who was Napoleon’s nephew. Three years later he had made himself emperor, as Napoleon III. The uncle had been famous for his battles, and it was felt that the nephew ought to have some.
+
+Italy was still seven or eight countries, and Milan and Venice belonged to Austria. The Kingdom of Sardinia wanted to put them all together. Its prime minister, Cavour, came to see Napoleon III, and they drove round a forest for four hours in a carriage. France would help against Austria. For that it would get Nice and Savoy, and the King’s daughter, who was fifteen, would marry the Emperor’s cousin, who was thirty-six and stout. Cavour went home and teased the Austrians until they attacked.
+
+The French came by train. No great army had ever gone to war like that before. The men got there first. The blankets, the cooking pots and the guns came later.
+
+On 24 June 1859, before dawn, both sides believed that the other was ten miles away, and both had started early because of the heat. They ran into each other on the hills round Solferino. The line was nine miles long, there were a quarter of a million men on it, and three monarchs, and nobody had a plan.
+--
+The French went up towards a tower called the Spy of Italy, through a wood of cypresses and a cemetery, and fought for every wall. Further north the Sardinians went up a hill four times and came down four times. If they didn’t take San Martino, the King told them, the Austrians would make them all move house.
+
+They had it in the afternoon. Then it went as dark as night, with wind and hail and thunder, and the Austrians got away over the river in the rain. Franz Joseph was twenty-eight. It is said that he wept on his horse, and that he would rather lose a province than see such a thing again. Napoleon III was sick. There were forty thousand killed, wounded and missing. The two armies had more vets than doctors. Three weeks later he made peace with Austria without asking his ally. Cavour broke a chair and resigned.
+
+That evening a man of thirty-one from Geneva was in Castiglione, a small town nearby. His name was Henri Dunant, and he was dressed in white. He had a mill in Algeria and couldn’t get a permit for the water, and wanted to speak to the Emperor about it. There were nine thousand wounded men in the town. They lay in the churches, and in the streets on straw. For two or three days nobody had given them water, and there were worms in the wounds.
+
+He forgot about the mill. He got the women of the place to fetch water, change bandages and write letters, and they did it for the Austrians too. “All are brothers,” they said after him. He bought lemons and shirts and tobacco with his own money.
+
+When he was home he wrote a small book about it. Couldn’t there be people in every country, he asked, who were got ready in peacetime, and who would look after the wounded, whichever side they were on? In 1863 five men met in Geneva. The next year twelve countries signed. The sign was the Swiss flag with the colours the other way round, a red cross on white.
+
+Dunant’s own mill went bankrupt with debts of a million francs, and nobody in Geneva would speak to him. Sometimes he slept in railway stations. He blacked his coat with ink where it had worn. More than twenty years later a journalist came across an old man with a white beard in a home in the mountains. In 1901 he was given the first Nobel Peace Prize. He never spent the money.
+
+=== suez1869
+@meta 1869.88|1869年11月17日|17 November 1869|e|苏伊士运河通航|The Suez Canal opens|帝国时代|The age of empire|32.35,30.6|FR EG OT EN
+@zb 沙漠里挖一条沟，挖了十年。一百六十多公里长，中间没有一道闸。
+@eb It was a ditch through the desert, a hundred miles long, and it took ten years. There isn’t a single lock in it.
+@key Second French Empire|1869
+@who lesseps|德·雷赛布/Ferdinand de Lesseps|运河公司主席/Head of the Canal Company;ismail|伊斯梅尔/Ismail|埃及总督/Khedive of Egypt;eugenie|欧仁妮/Eugénie|法国皇后/Empress of the French;disraeli|迪斯雷利/Disraeli|英国首相/British prime minister
+@zh
+红海跟地中海中间只隔着一百多公里沙子，船从伦敦到孟买却要绕过整个非洲。波拿巴到埃及的时候叫人量过，他的工程师算出来说，红海比地中海高十米，挖开就要发大水，就没有挖。后来又量了一次，一样高。
+
+三十年代，法国派到埃及的一位年轻副领事，叫德·雷赛布，跟总督的小儿子赛义德要好。这孩子很胖，父亲逼着他每天爬桅杆减肥，不准他吃东西，他就跑到领事馆来，德·雷赛布给他吃通心粉。二十多年以后，赛义德当了总督。德·雷赛布已经退休种地了，马上写信去祝贺。1854 年 11 月一个早上，在沙漠的帐篷外面，天上有一道彩虹，他骑马跳过一道石墙，把随从们都看服了，然后把计划讲了一遍，赛义德说，好，我答应了。
+
+他不是工程师，也不是银行家。英国人不赞成，首相帕默斯顿说这是骗钱的，挖不成；其实怕的是挖成了，去印度的路就在法国人手里了。股票卖给法国的老百姓，开饭馆的，教书的，当兵的，有两万多人买。剩下的一大半，赛义德自己认了。
+
+1859 年动工。前几年是抽来的埃及农民，每次两万人，用篮子跟两只手，喝的水靠骆驼驮，死了很多人，到底多少没有人好好记过。后来英国说这是强迫劳动，苏丹就不准了，公司换上了烧煤的挖泥船，一台顶几千人，反倒快了。
+
+1869 年 11 月，新总督伊斯梅尔把全欧洲的国王都请来，路费食宿全包，请了六千位客人，五百位厨子，在沙漠里搭了一座城。头一天晚上，有条船横着搁浅在运河里，伊斯梅尔跑去看，说要是挪不开就把它炸了。早上五点挪开了。17 日，法国皇后欧仁妮坐着“鹰”号走在最前面，后面跟着奥地利皇帝。据说英国一条军舰夜里没有点灯，偷偷挤到了所有船的前头，舰长回去挨了一顿骂，又受了一顿夸。
+
+本来还请威尔第写一部歌剧，没有赶上，过了两年才写好，是《阿依达》。
+
+从伦敦到孟买近了七千公里。英国人原来最反对，后来过河的船四条里有三条是英国的。伊斯梅尔修路，修宫殿，把钱花光了，1875 年要卖手里的股票，英国首相迪斯雷利听说了，派秘书去找银行家罗斯柴尔德，说首相明天要四百万英镑。罗斯柴尔德嘴里吃着葡萄，吐了皮，问，拿什么担保？英国政府。那就给吧。
+
+七年以后，英国军队来了，说是来帮忙管一管秩序，待了七十四年。
+
+德·雷赛布后来又去挖巴拿马，没有挖成。
+@en
+There were a hundred miles of sand between the Red Sea and the Mediterranean, and ships from London to Bombay had to go all the way round Africa. When Bonaparte was in Egypt he had it surveyed. His engineer worked out that the Red Sea was thirty feet higher, and that if you dug through there would be a flood. So it wasn’t done. Later it was measured again, and they were level.
+
+In the 1830s there was a young French vice-consul in Egypt called Ferdinand de Lesseps. He was friendly with Said, a younger son of the ruler. The boy was very fat. His father made him climb masts and wouldn’t let him eat, and he used to come to the consulate, where Lesseps gave him macaroni. Twenty years later Said was the ruler. Lesseps had retired and was farming, and he wrote at once to congratulate him. One morning in November 1854 they were in camp in the desert. There was a rainbow. Lesseps jumped his horse over a stone wall, and the generals were most impressed. Then he explained his plan. “I accept it,” said Said.
+
+He wasn’t an engineer, and he wasn’t a banker. The British were against it. Lord Palmerston said that it was a swindle, and couldn’t be done. What really worried him was that it could, and that the French would be sitting on the road to India. The shares were bought by ordinary French people, innkeepers and teachers and soldiers, more than twenty thousand of them. Said took most of what was left.
+
+Work began in 1859. For the first years it was done by Egyptian peasants, twenty thousand at a time, who had been ordered to come. They had baskets and their hands, and the water came by camel. A great many died, and nobody kept a proper count. Then the British pointed out that it was forced labour, and the Sultan stopped it. The company bought steam dredgers. Each of them did the work of thousands, and it went much faster.
+
+In November 1869 the new ruler, Ismail, invited all the crowned heads of Europe and paid for everything. There were six thousand guests and five hundred cooks, and a town of tents in the desert. The evening before, a ship ran aground right across the canal. Ismail rushed there, and said that if it couldn’t be moved they must blow it up. It was moved at five in the morning. On the 17th the Empress Eugénie led the way in the Aigle, and the Emperor of Austria came behind her. The story is that a British warship had crept to the front in the night with no lights on. Her captain was officially reprimanded, and unofficially thanked.
+
+Verdi had been asked for an opera. It wasn’t ready in time. It came two years later, and was Aida.
+
+From London to Bombay it was over four thousand miles less. The British had been the most against it. Soon three ships out of four were theirs. Ismail had spent all his money on roads and palaces, and in 1875 he had to sell his shares. Disraeli heard of it, and sent his secretary to the banker Rothschild. The Prime Minister wanted four million pounds tomorrow, he said. Rothschild was eating grapes, and spat out a skin. What was the security? The British Government. “You shall have it,” said Rothschild.
+
+Seven years after that a British army came, to help keep order. It stayed for seventy-four years.
+
+Lesseps went on to dig at Panama. That one didn’t work.
+
+=== dreyfus1894
+@meta 1895.01|1894年12月–1906年7月|December 1894 – July 1906|e|德雷福斯案|The Dreyfus affair|法兰西|France|2.305,48.855|FR DE
+@pid brumaire
+@zb 一张从废纸篓里捡来的纸，把法国吵成了两半，吵了十二年。
+@eb A piece of paper from a waste-paper basket split France in two for twelve years.
+@key French Third Republic|1894
+@who dreyfus|阿尔弗雷德·德雷福斯/Alfred Dreyfus|炮兵上尉/Artillery captain;zola|埃米尔·左拉/Émile Zola|作家/Novelist;picquart|皮卡尔/Georges Picquart|中校，情报处长/Colonel, head of intelligence;clemenceau|克列孟梭/Clemenceau|报纸主编/Newspaper editor
+@zh
+色当以后，法国丢了阿尔萨斯跟洛林，谁都信不过，最信不过的是德国人。巴黎的德国使馆里有个打扫的老太太，每天把武官的废纸篓倒进一个口袋，送给法国的情报处。1894 年 9 月，口袋里有一张撕成几片的单子，没有签名，说要把几样大炮的资料卖给德国人。
+
+军方想，是个炮兵，在参谋部待过。查了一圈，查到阿尔弗雷德·德雷福斯上尉，三十五岁，有钱，不合群，是个犹太人。大家就觉得对上了。叫他来听写一封信，他手有点冷，写得抖了一下，少校说，你为什么抖？抓起来。请来一位看指纹出名的专家看笔迹，说字不太像，那是因为他故意装得不像。
+
+开庭的时候，军方偷偷把一包文件送给法官看，没有告诉律师。判终身流放。1895 年 1 月 5 日，在军事学校的院子里，几千个兵站着，一个大个子军士把他的肩章、扣子、裤子上的红条一样样撕下来，把他的剑在膝盖上折断。他喊，士兵们，他们在侮辱一个没有罪的人，法兰西万岁！墙外头的人喊，杀死犹太人。人群里有一位维也纳报馆的记者，叫赫茨尔，第二年他写了一本小册子，说犹太人得有自己的国家。
+
+他给送到南美洲边上的魔鬼岛，一座石头屋子，看守不准跟他说话，后来晚上还把他铐在床上。
+
+过了一年，情报处换了处长，皮卡尔中校，口袋里又来了一张纸，是德国人写给一位埃斯特哈齐少校的。皮卡尔拿少校的信一比，跟那张单子的字一模一样。他自己也不喜欢犹太人，可是他去报告了。将军说，那个犹太人待在魔鬼岛，关你什么事？你不说，谁也不会知道。皮卡尔说，将军，您说的话真叫人恶心，我不会把这个秘密带进坟墓。他就给调到突尼斯去了。
+
+他的副手怕查下去，自己动手造了一封信，证明德雷福斯有罪。埃斯特哈齐上了军事法庭，三分钟，无罪。
+
+1898 年 1 月 13 日，《曙光报》头版登了一封给总统的公开信，作家左拉写的，题目是主编克列孟梭加的，三个字，我控诉。把将军们一个一个点了名，卖了三十万份。左拉给判了一年，跑到英国去了，一句英文不会说。
+
+全国分成两边，一家人吃饭都要先说好，今天谁也别提这件事。有张漫画，上一格坐得整整齐齐，下一格桌子翻了，底下写着，他们还是提了。
+
+那年夏天，有个上尉在灯底下看那封假信，发现纸上的格子，上半张跟下半张颜色不一样，是两张纸粘起来的。那个副手给关起来，第二天拿刮胡刀抹了脖子。埃斯特哈齐刮掉小胡子，逃到英国，后来卖罐头。1899 年重审，军方还是判有罪，“情节可以原谅”，大家都不明白这是什么意思。总统把他赦免了。
+
+直到 1906 年 7 月，才宣布他从来没有罪。在当年撕他肩章的那个院子里，给他挂上了勋章，有人喊，德雷福斯万岁！他说，不，先生们，请喊，法兰西万岁。1914 年他五十四岁，又回军队，去了凡尔登。
+@en
+Since Sedan France had been without Alsace and Lorraine, and trusted nobody, least of all the Germans. There was an old cleaning woman at the German embassy in Paris. Every day she emptied the military attaché’s waste-paper basket into a bag, and the bag went to French intelligence. In September 1894 there was a list in it, torn into pieces. There was no signature. Somebody was offering to sell the Germans information about guns.
+
+It must be an artillery officer, they thought, who had been on the General Staff. They went through the names, and came to Captain Alfred Dreyfus. He was thirty-five, well off, kept to himself, and was a Jew. Everybody felt that this fitted. He was called in and told to write a letter from dictation. His fingers were cold, and his hand shook. “Why are you trembling?” said a major, and arrested him. They asked an expert who was famous for his work on criminals. It wasn’t quite Dreyfus’s handwriting, he said, and that was because he had been careful to disguise it.
+
+At the trial the army slipped the judges a secret file, and didn’t tell the defence. He got deportation for life. On 5 January 1895, in the courtyard of the military academy, a very tall sergeant tore off his badges, his buttons and the stripes on his trousers, and broke his sword over his knee. “Soldiers,” he cried, “they are degrading an innocent man! Long live France!” Outside the railings people were shouting for the death of the Jews. There was a reporter there from Vienna called Herzl. The next year he published a pamphlet that said that the Jews must have a country of their own.
+
+They sent him to Devil’s Island, off South America. He had a stone hut, and guards who weren’t allowed to speak to him. Later on they chained him to the bed at night.
+
+A year afterwards the intelligence office had a new chief, Colonel Picquart. There was another piece of paper in the bag, addressed to a Major Esterhazy. Picquart got hold of one of the Major’s letters and laid it beside the list. It was the same hand. He didn’t like Jews himself, but he reported it. What did it matter to him, asked the General, if that Jew stayed on Devil’s Island? If he said nothing, nobody would know. “What you say is abominable, General,” said Picquart. “I will not carry this secret to my grave.” He was posted to Tunisia.
+
+His deputy was afraid of what might come out, and forged a letter to prove that Dreyfus was guilty. Esterhazy was court-martialled, and in three minutes he was acquitted.
+
+On 13 January 1898 the front page of L’Aurore was an open letter to the President by the novelist Zola. The editor, Clemenceau, had given it a headline: “J’accuse”. It named the generals one by one, and sold three hundred thousand copies. Zola was sentenced to a year in prison. He went to England, and didn’t speak a word of English.
+
+The whole country was on one side or the other. Families had to agree before dinner that nobody would mention it. There is a cartoon in two parts. In the first they are all sitting nicely round the table. In the second the table is upside down, and underneath it says, “They mentioned it.”
+
+That summer a captain was looking at the forged letter by lamplight. The faint lines on the paper weren’t the same colour in the top half and the bottom half. It was two sheets stuck together. The deputy was locked up, and the next day he cut his throat with a razor. Esterhazy shaved off his moustache and went to England. In 1899 there was a new trial. The army found Dreyfus guilty again, “with extenuating circumstances”, and nobody could say what that meant. The President pardoned him.
+
+It was July 1906 before it was declared that he had never been guilty at all. In the same courtyard they pinned a medal on him, and people called out “Long live Dreyfus!” “No, gentlemen,” he said. “Long live France.” In 1914 he was fifty-four, and he went back into the army, and was at Verdun.
+
+=== marne1914
+@meta 1914.69|1914年9月5–12日|5–12 September 1914|b|马恩河战役|The first battle of the Marne|第一次世界大战|The First World War|3.4,48.95|FR DE EN
+@zb 德国人离巴黎四十公里。巴黎的出租车司机打着表，把士兵送上前线。
+@eb The Germans were twenty-five miles from Paris. The taxis took soldiers to the front, with the meters running.
+@key French Third Republic|1914
+@st 退到马恩河/Back to the Marne|8月底–9月5日/Late Aug – 5 Sept|1914.678|1914年9月5日/5 September 1914
+@st 两个军团间的缺口/A gap between two armies|9月6–9日/6–9 Sept|1914.687|1914年9月8日/8 September 1914
+@st 德军退到埃纳河/Back to the Aisne|9月9–13日/9–13 Sept|1914.697|1914年9月12日/12 September 1914
+@col D=#3a3f45 F=#23408a E=#a8322d
+w|D|8|0|3.6,50.0 3.1,49.55 2.95,49.05|克卢克第1集团军/Kluck, First Army|e d=-12,-6 k=f:gem i=pickel,34,.4,-34,0,n
+w|D|7|0|4.3,49.95 3.9,49.4 3.75,48.95|比洛第2集团军/Bülow, Second Army|s d=14,-6 k=f:gem
+w|D|6|0|5.1,49.7 4.6,49.2 4.4,48.85|第3、第4集团军/Third and Fourth Armies|s d=14,-6
+w|F|7|1|2.45,48.9 2.65,49.0 2.85,49.08|莫努里第6集团军，出租车运兵/Maunoury’s Sixth Army, some of it by taxi|e d=-10,18 k=f:fr i=kepi,34,.3,0,-30,n
+w|E|7|1|3.0,48.65 3.15,48.8 3.3,48.93|英军走进缺口/The British walk into the gap|e d=-12,16 k=f:uk1 i=uk_inf,34,.3,-34,0,n
+w|F|6|1|3.5,48.6 3.55,48.75 3.6,48.88|德斯佩雷第5集团军/Franchet d’Espèrey, Fifth Army|s d=14,12 k=f:fr
+w|F|6|1|4.0,48.6 4.0,48.7 3.98,48.8|福煦第9集团军/Foch, Ninth Army|s d=14,12
+w|D|7|1|3.1,49.0 2.95,49.08 2.9,49.1|克卢克掉头向西/Kluck turns west|s d=14,-12 k=f:gem
+x|1|3.2,48.96|
+w|D|7|2|3.0,49.1 3.2,49.25 3.4,49.4|德军后撤/German withdrawal|e d=-14,-10 k=f:gem dash
+w|D|7|2|3.8,49.0 3.95,49.2 4.05,49.35||dash
+w|F|6|2|2.8,49.0 2.95,49.2 3.1,49.32|法英军追击/French and British pursuit|e d=-14,8 k=f:fr
+p|巴黎/Paris|*|2.35,48.86|e d=-8,0
+p|兰斯/Reims|*|4.03,49.26|s d=8,-4
+g|马恩河/Marne|15|*|3.75,49.07|dk
+g|埃纳河/Aisne|14|*|3.6,49.41|dk
+c|joffre|F|fr|*|2.6,48.45|霞飞/Joffre|法军总司令/French commander-in-chief
+c|moltke2|D|gem|*|4.9,49.4|小毛奇/Moltke the Younger|德军总参谋长/Chief of the German General Staff
+@tags 战役/Battle,一战/First World War
+@res 协约国胜/Allied victory
+@A fr 法国与英国/France and Britain;joffre|霞飞/Joffre|总司令/Commander-in-chief;gallieni|加利埃尼/Gallieni|巴黎城防司令/Governor of Paris;french_j|弗伦奇/Sir John French|英军统帅/British commander
+@B gem 德国/Germany;moltke2|小毛奇/Moltke the Younger|总参谋长/Chief of the General Staff;kluck|克卢克/Kluck|第1集团军/First Army
+@u kepi|约 1,080,000/c. 1,080,000|约 260,000/c. 260,000|军队/Army|约 900,000/c. 900,000|约 250,000/c. 250,000|pickel
+@unote 双方损失都是估计，出入较大。/Losses on both sides are estimates and vary widely.
+@zh
+萨拉热窝那两枪过了一个多月，全欧洲都打起来了。德国两边有敌人，照十年前定好的计划，先花六个星期打败法国，再坐火车去打俄国。大军从比利时绕过来，像一扇门，最右边那支要走在最外头，袖子擦着海峡。
+
+法国人穿着蓝上衣、红裤子，往阿尔萨斯冲，一天死了两万七千人，8 月 22 日，是法国历史上死人最多的一天。到月底全在往后退，一天走三四十公里，边走边睡，拉着前面人的背包。政府搬到了波尔多。总司令霞飞胖胖的，话少，不管多坏的消息，中午照样吃两只排骨，晚上十点睡觉，谁也不准叫醒他。大家看他睡得着，心里就稳一点。他撤了五十几位将军的职。
+
+德国的右翼走得太快，人困得边走边倒，粮食跟不上，走了五百公里。最外边的克卢克没有照计划从巴黎西边绕，想抄近路，在巴黎东边就拐了弯。巴黎城防司令加利埃尼看见飞行员画的地图说，他们把肋骨露给我们了。
+--
+9 月 5 日，巴黎的军队从侧面打过去。霞飞去找英国的司令弗伦奇，他正想撤到海边去修整，霞飞拍着桌子说，元帅先生，英国的荣誉在您手里。弗伦奇脸红了，想说法国话，说不出来，流了眼泪，跟翻译说，告诉他，人能做到的，我们都做。
+
+7 日夜里，加利埃尼手上缺车，警察把巴黎街上的出租车都拦下来，六百来辆红色的雷诺，每车坐五个兵，一晚上跑两趟，表照打，后来政府照表付了钱，七万多法郎。运去的只有几千人，不算多，可是大家都记得。
+
+克卢克掉过头来对付巴黎这边，这样一来，他跟左边的比洛中间拉开了五十公里的缝。英国人从那道缝里慢慢地走了进去，一路很奇怪怎么没有人。最高统帅部在两百多公里外的卢森堡，小毛奇身体不好，坐在一所小学里，电报断断续续，派了一位中校坐汽车去看看，走以前给了他一句话，要是得撤，就让他们撤到一条线上。
+--
+这位中校叫亨奇，9 日到了，看了看地图，说撤吧。将军们跟他争，他说我有全权。第二天全线往后走，走了六十多公里，走到埃纳河边一道高坡上，停下来，挖了沟，架上机枪。有的书上说，小毛奇跟皇帝报告，陛下，我们输掉了这场战争。他几天以后给换掉了。
+
+法国人追到坡底下，累得躺下了。然后两边都想从边上绕过去，绕着绕着绕到了海边。从瑞士到北海，七百公里的沟，往后三年半，挪不了十几公里。
+
+本来说好叶子落以前回家的。
+@en
+A month after the shots in Sarajevo all Europe was at war. Germany had an enemy on each side. There had been a plan for ten years. They would beat France in six weeks, and then get on the trains and beat Russia. The great mass came round through Belgium like a door swinging. The last man on the right was supposed to brush the Channel with his sleeve.
+
+The French wore blue coats and red trousers and charged into Alsace. On 22 August twenty-seven thousand of them were killed, and that is still the worst day in the history of France. By the end of the month everybody was going back, twenty or twenty-five miles a day, asleep on their feet and holding on to the pack in front. The government moved to Bordeaux. Joffre, the commander-in-chief, was fat and said little. However bad the news was he had his two chops at lunch, and at ten he went to bed, and nobody was to wake him. If he could sleep, people thought, it couldn’t be so bad. He dismissed more than fifty generals.
+
+The German right wing had gone too fast. The men dropped as they marched, and the food was somewhere behind. They had done three hundred miles. Kluck, on the outside, ought to have gone round Paris by the west. He took a short cut, and turned in front of it. The Governor of Paris, Gallieni, saw it on an airman’s map. “They offer us their flank,” he said.
+--
+On 5 September the army from Paris hit them from the side. Joffre went to see the British commander, Sir John French, who was thinking of going to the coast for a rest. He struck the table. “Monsieur le Maréchal,” he said, “the honour of England is at stake.” French went red. He tried to answer in French, and couldn’t, and there were tears on his face. “Tell him,” he said to the interpreter, “that all that men can do our fellows will do.”
+
+On the night of the 7th Gallieni was short of transport. The police stopped the taxis of Paris in the street, some six hundred red Renaults. Five soldiers got into each, and they made the trip twice. The meters were running, and later the government paid what was on them, over seventy thousand francs. It was only a few thousand men, but everybody remembers it.
+
+Kluck turned round to deal with Paris, and that opened a gap of thirty miles between him and Bülow on his left. The British walked slowly into it, and wondered where everybody was. The German high command was a hundred and fifty miles away in Luxembourg. Moltke, the nephew of the famous one, was a sick man. He was sitting in a schoolhouse, and the wireless kept breaking off. He sent a lieutenant-colonel in a car to have a look. If they had to go back, he told him, they should go back to one line.
+--
+This was Colonel Hentsch. He came on the 9th, looked at the maps, and said that they would have to go. The generals argued, and he told them that he had full powers. They went back forty miles and came to a ridge above the Aisne. There they stopped, dug trenches, and put in machine guns. It is said that Moltke reported to the Kaiser that they had lost the war. A few days later he was replaced.
+
+The French got to the foot of the ridge, and lay down where they were. Then each side tried to get round the end of the other, and they went on doing it until they came to the sea. There were four hundred miles of trench, from Switzerland to the North Sea, and in the next three and a half years they hardly moved ten miles.
+
+Everybody had been told that they would be home before the leaves fell.
+
+=== fifth1958
+@meta 1958.74|1958年5月–9月28日|May – 28 September 1958|e|第五共和国|The Fifth Republic|法兰西|France|2.3165,48.8705|FR
+@pid brumaire
+@zb 十二年换了二十来届政府。军队在阿尔及尔造反，说只听一个退休老头的。
+@eb France had had some twenty governments in twelve years. The army rebelled in Algiers, and would only listen to an old man who had retired.
+@key French Fourth Republic|1958
+@who degaulle|戴高乐/Charles de Gaulle|总理，后为总统/Premier, then President;coty|科蒂/René Coty|总统/President;massu|马絮/Jacques Massu|伞兵将军/General of paratroops
+@zh
+1940 年法国停战的时候，有位准将坐飞机去了伦敦，在广播里说，法国输了一场战役，没有输掉战争。当时差不多没有人听见。四年以后他走在香榭丽舍大街中间，比谁都高出一头。1946 年他嫌各党派吵架，说我不干了，回到乡下科隆贝的家里写书，散步，等人来请。等了十二年。
+
+他走了以后，法国叫第四共和国，议会说了算，党太多，谁也凑不够数，内阁平均半年倒一次，有时候好几个星期没有总理。在印度支那打输了，在奠边府。那年冬天，阿尔及利亚又打起来了。
+
+阿尔及利亚跟别的殖民地不一样，算是法国的一个省，住着一百万欧洲人，种葡萄，开咖啡馆，已经住了四代。另外有九百万穆斯林，没有什么票。派去的兵有四十多万，抓人，用电刑。巴黎的政府一听见有人说谈判就倒台。
+
+1958 年 5 月 13 日，阿尔及尔的欧洲人冲进总督府，伞兵没有拦着，马絮将军站到阳台上，成立了一个“公共安全委员会”。5 月 24 日，伞兵飞到科西嘉，没有放枪就拿了下来。听说下一步是巴黎，内政部长叫警察在机场跑道上摆满卡车，家家户户买糖跟意大利面。
+
+大家嘴里都是一个名字。戴高乐六十七岁了，开了一回记者会，人问他会不会当独裁者，他说，您以为我六十七岁了，要开始当独裁者的生涯吗？总统科蒂跟议会说，你们要是不请他，我就辞职。6 月 1 日，他当了总理，条件是给他半年全权，写一部新宪法。
+
+6 月 4 日他飞到阿尔及尔，走上总督府的阳台，举起两只长胳膊，底下几十万人安静下来，他说，我懂你们了。大家欢呼了好几分钟，有的哭。过了好些日子才有人问，他懂的是什么？
+
+新宪法把总统变得很大，议会变小，总理由总统挑。9 月 28 日投票，八成的人赞成。非洲的殖民地也一起投，说不要的马上可以独立，几内亚一家说不要，第二天法国人就走了，走的时候把电话线都拔了，有的地方连灯泡也拧走。
+
+年底他当选总统。请他回来的人以为他会把阿尔及利亚留住。他用了四年，把它放掉了，为这件事，将军们又造了一次反，还有人朝他的汽车打了一百多枪，他掸掸身上的碎玻璃，说枪法真差。
+
+1960 年，非洲十四个国家一年里都独立了。法国从 987 年起，换过国王，皇帝，四个共和国，两个帝国。这一个到今天还在。
+@en
+When France signed an armistice in 1940 a brigadier flew to London and spoke on the radio. France had lost a battle, he said, but not the war. Hardly anybody heard it. Four years later he walked down the middle of the Champs-Élysées, a head taller than everybody else. In 1946 he got tired of the parties and said that he was going. He went home to a village called Colombey, wrote his memoirs, went for walks, and waited to be asked. It took twelve years.
+
+France was the Fourth Republic then. The parliament decided everything, and had so many parties in it that nobody ever had enough votes. A government lasted for six months or so. Sometimes there wasn’t a prime minister for weeks. They lost the war in Indochina, at Dien Bien Phu, and that same winter it began in Algeria.
+
+Algeria wasn’t like the other colonies. It counted as part of France. A million Europeans lived there and grew vines and kept cafés, and some families had been there for four generations. There were also nine million Muslims, who didn’t have much of a vote. More than four hundred thousand soldiers were sent. They arrested people, and used electricity on them. In Paris a government fell whenever somebody mentioned talks.
+
+On 13 May 1958 the Europeans of Algiers stormed the Governor’s building. The paratroops didn’t stop them. General Massu went out on the balcony and announced a Committee of Public Safety. On the 24th paratroops flew to Corsica, and took it without a shot. The next would be Paris, people heard. The Minister of the Interior had lorries parked all over the runways, and every household bought sugar and spaghetti.
+
+There was one name in everybody’s mouth. De Gaulle was sixty-seven. He gave a press conference, and was asked if he meant to be a dictator. “Do you think,” he said, “that at sixty-seven I am going to begin a career as a dictator?” President Coty told the parliament that if it didn’t have him he would resign. On 1 June he was prime minister. He had asked for full powers for six months, and a new constitution.
+
+On 4 June he flew to Algiers. He stepped out on that balcony and lifted his long arms, and hundreds of thousands of people went quiet. “I have understood you,” he said. They cheered for minutes, and some of them wept. It was quite some time before anybody asked what it was that he had understood.
+
+In the new constitution the President was large and the parliament was small. On 28 September four out of five voted for it. The African colonies voted as well. Any of them that said no could have independence at once. Guinea said no. The French left the next day, and took the telephones with them, and in some places the light bulbs.
+
+At the end of the year he was elected President. The people who had fetched him back thought that he would keep Algeria. In four years he let it go. Because of that some generals rebelled again, and somebody fired more than a hundred shots at his car. He brushed the glass off his coat. They were very bad shots, he said.
+
+In 1960 fourteen French colonies in Africa became independent in one year. Since 987 France has had a good many kings, two emperors and five republics. This is the one that it still has.

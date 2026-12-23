@@ -1,0 +1,438 @@
+=== dejima1641
+@meta 1641.4|1641年|1641|e|出岛|Dejima|东西方相遇|East meets West|129.8731,32.7434|JP NL PT
+@zb 两百多年里，日本朝欧洲开的窗户，是一座一百二十步长的小岛。
+@eb For more than two hundred years Japan had one window on Europe. It was an island a hundred and twenty paces long.
+@key Tokugawa Shogunate|1641
+@who iemitsu|德川家光/Tokugawa Iemitsu|将军/Shogun;amakusa|天草四郎/Amakusa Shirō|十六岁的起义首领/Rebel leader, aged 16;kaempfer|肯普弗/Engelbert Kaempfer|商馆医生/Company doctor
+@zh
+1543 年一条中国船给台风吹到种子岛，上面有几个葡萄牙人，带着火绳枪，岛主花大价钱买了两支，几十年以后日本的枪比整个欧洲还多。跟着来的是神父，教得很快，到 1600 年有三十来万人信了，有几位大名也信了。
+
+将军们起先高兴，后来想，这些人到底听谁的？听罗马的？听说西班牙人在别处都是先来神父，后来兵。1614 年下令全国不许信，神父赶出去，不走的绞死、烧死。怎么查呢，拿一块铜板，上面刻着耶稣或者圣母，叫每个人踩一脚，每年正月踩一回，像拜年一样，踩了两百多年。
+
+1637 年岛原的农民造反，税太重，又都是信教的，领头的是一位十六岁的少年天草四郎，据说能叫鸟落在手上生蛋。三万多人守着一座旧城，将军派了十二万人，围了四个月，还请荷兰人从船上帮忙开炮，荷兰人开了，对着跟自己信一位上帝的人。城破了，一个不留。
+
+这一下将军家光下了决心。葡萄牙人不许来了，1640 年他们从澳门派人来求情，来的七十四个，砍了六十一个，剩下的放回去报信。日本人不许出海，出去了的不许回来，回来杀头。
+
+那几个荷兰人倒是让他们留着，他们说我们只做买卖，不讲上帝。1641 年，叫他们搬到长崎港里一座扇子形的小岛上，本来是给葡萄牙人造的，长一百二十步，一座石头桥，门口有卫兵。平常住十几个人，不许出来，不许有礼拜，不许埋死人，后来许了；女人只许一种进去。一年来一两条船，船来的时候《圣经》锁进桶里交出去。
+
+每年有一回，商馆长得走几百公里到江户拜见将军，像螃蟹一样爬过去，爬过来。有位德国大夫肯普弗说，拜完了将军叫我们站起来，走路给他看，跳舞，唱歌，装醉，脱帽子，互相亲一个，太太们坐在帘子后面看，纸条都捅破了。
+
+可是书也从那座小岛进来。1771 年，几位日本医生拿着一本荷兰的解剖书去看解剖一个犯人，一比，跟中国书上画的全不一样，跟荷兰书上画的一模一样，他们回家就开始翻译，谁也不认识荷兰字，一天翻不出一行，翻了四年。
+
+这样过了两百一十来年，日本人知道蒸汽机，知道拿破仑，知道鸦片战争，每年荷兰人写一份世界新闻交上去。1852 年那份上写着，美国人明年要派军舰来。
+@en
+In 1543 a typhoon blew a Chinese ship on to the island of Tanegashima. There were some Portuguese on board with matchlock guns. The lord of the island paid a great deal for two of them, and a few decades later there were more guns in Japan than in Europe. After the merchants came the priests, and it went fast. By 1600 there were some three hundred thousand Christians, and a few great lords among them.
+
+At first the rulers were pleased. Then they wondered whom these people actually obeyed. Was it Rome? They had heard that with the Spaniards the priests came first and the soldiers afterwards. In 1614 it was forbidden in the whole country. The priests had to leave, and those who stayed were killed. To find out who believed, there were pictures of Christ and the Virgin in brass, and everybody had to tread on one. In Nagasaki they did it every New Year, for more than two hundred years.
+
+In 1637 the peasants of Shimabara rose. The taxes were too high, and most of them were Christians. Their leader was a boy of sixteen, Amakusa Shirō. It was said that a bird would settle on his hand and lay an egg. More than thirty thousand people held an old castle. The Shogun sent over a hundred and twenty thousand men, and it took them months. The Dutch were asked to help from the sea, and they did, and fired on people who prayed to the same God. When it fell nobody was spared.
+
+After that Shogun Iemitsu had made up his mind. The Portuguese couldn’t come any more. In 1640 they sent an embassy from Macao to plead with him. There were seventy-four of them. Sixty-one were beheaded, and the others were sent back to tell it. Japanese couldn’t go to sea, and those who had gone couldn’t come home, on pain of death.
+
+The Dutch were allowed to stay. They only traded, they said, and didn’t talk about God. In 1641 they had to move to a small island in Nagasaki harbour, shaped like a fan. It had been made for the Portuguese. It was a hundred and twenty paces long, with one stone bridge and a guard. About a dozen of them lived there and couldn’t come out. There were no church services. Only one sort of woman was let in. One or two ships came each year, and then the Bibles were locked in a barrel.
+
+Once a year the head of the post travelled to Edo to pay his respects to the Shogun. He crawled in on his hands and knees like a crab, and crawled out again. A German doctor, Kaempfer, described what came next. They had to stand up and walk about, dance, sing, act drunk, take off their hats, and kiss each other, and the ladies watched from behind a screen in which they had poked holes.
+
+But books came in by that island as well. In 1771 some Japanese doctors watched the dissection of a criminal and held a Dutch book of anatomy beside it. It was nothing like the Chinese books, and exactly like the Dutch one. They began to translate it the next day. None of them could read Dutch. Some days they didn’t manage a line, and it took them more than three years.
+
+It went on like that for over two hundred years. They knew about steam engines, and Napoleon, and the Opium War. The Dutch had to hand in a report on the news of the world every year. The Americans were going to send warships, it said in 1852.
+
+=== yalu1894
+@meta 1894.71|1894年7月25日–1895年3月|25 July 1894 – March 1895|b|甲午战争|The First Sino-Japanese War|帝国主义时代|The age of empire|123.2,39.0|JP QN KO
+@zb 两边都买了欧洲的军舰。中国的船大，日本的船快。
+@eb Both had bought their warships in Europe. The Chinese ones were bigger, and the Japanese ones were faster.
+@key Empire of Japan|1894
+@st 朝鲜与平壤/Korea and Pyongyang|7–9月/July–Sept|1894.7|1894年9月15日/15 September 1894
+@st 黄海海战/The Battle of the Yalu|9月17日/17 Sept|1894.713|1894年9月17日/17 September 1894
+@st 旅顺与威海卫/Port Arthur and Weihaiwei|10月–1895年2月/Oct 1894 – Feb 1895|1895.12|1895年2月12日/12 February 1895
+@col J=#a8322d Q=#c9952a
+w|J|8|0|126.6,37.4 126.5,38.1 125.85,38.95|日本第1军/Japanese 1st Army|s d=12,8 k=f:jp i=jp_inf,34,.3,30,0,f
+b|Q|0|q1|125.75,39.05|34,11|0|左宝贵守平壤/Zuo Baogui holds Pyongyang|e d=-16,-14 k=f:qing
+x|0|126.4,37.2|丰岛/Pungdo
+w|Q|6|0|125.5,39.2 124.9,39.8 124.4,40.15|退过鸭绿江/Back across the Yalu|e d=-12,-6 dash k=f:qing
+b|Q|1|q2|123.45,39.25|60,12|40|北洋水师，丁汝昌/The Beiyang Fleet, Ding Ruchang|e d=-30,-22 k=f:qing
+w|J|8|1|122.9,38.7 123.1,38.95 123.55,39.1 123.75,39.3|日本联合舰队绕着打/The Japanese steam round them|s d=20,14 k=f:jp i=jp_ca,70,.2,10,30,n
+x|1|123.55,39.18|
+w|J|8|2|123.4,39.6 122.6,39.4 121.4,38.9|第2军攻旅顺/2nd Army takes Port Arthur|e d=-8,-16 k=f:jp
+w|J|8|2|123.0,37.5 122.6,37.35 122.25,37.45|从背后攻威海卫/Weihaiwei from behind|s d=10,12 k=f:jp
+x|2|121.25,38.8|旅顺/Port Arthur
+x|2|122.18,37.5|威海卫/Weihaiwei
+p|平壤/Pyongyang|*|125.75,39.03|s d=10,-4
+p|汉城/Seoul|*|126.98,37.57|s d=8,8
+p|天津/Tientsin|*|117.7,39.0|s d=8,-6
+g|黄海/Yellow Sea|17|*|124.0,36.6|dk
+g|渤海/Bohai Sea|15|*|119.8,38.6|dk
+c|ito_s|J|jp|*|124.9,36.6|伊东祐亨/Itō Sukeyuki|日本舰队司令/Japanese admiral
+c|dingrc|Q|qing|*|120.0,40.2|丁汝昌/Ding Ruchang|北洋水师提督/Admiral of the Beiyang Fleet
+@tags 战争/War,海战/Naval battle
+@res 日本胜，订《马关条约》/Japanese victory. Treaty of Shimonoseki
+@A jp 日本/Japan;ito_s|伊东祐亨/Itō Sukeyuki|联合舰队/Combined Fleet;yamagata|山县有朋/Yamagata Aritomo|第1军/1st Army;itoh|伊藤博文/Itō Hirobumi|首相/Prime minister
+@B qing 清朝/Qing China;dingrc|丁汝昌/Ding Ruchang|北洋水师/Beiyang Fleet;lihz|李鸿章/Li Hongzhang|直隶总督/Viceroy of Zhili;dengsc|邓世昌/Deng Shichang|“致远”舰长，阵亡/Captain of the Zhiyuan, killed
+@u jp_inf|约 240,000/c. 240,000|约 13,500，多数病死/c. 13,500, mostly of disease|陆军/Army|约 350,000–600,000，投入一部分/350,000–600,000, partly engaged|约 35,000/c. 35,000|0
+@u jp_ca|黄海 12 艘/12 at the Yalu|0 艘，5 艘受损/None lost, 5 damaged|军舰/Ships|黄海 14 艘/14 at the Yalu|5 艘；后来全军覆没/5, and later all the rest|0
+@zh
+明治以后的日本跟洋务以后的中国，都去德国、英国买军舰。北洋水师有两条七千吨的铁甲舰“定远”“镇远”，亚洲最大，1886 年开到长崎去，日本小孩后来玩打定远的游戏。日本天皇每天少吃一顿饭，官员捐一成薪水，造快船。中国这边，太后要过六十大寿，修颐和园，海军的钱挪过去一块，最后几年一条新船也没有买。
+
+1894 年朝鲜农民起义，朝鲜国王请中国派兵，日本也派了兵，进了汉城，把王宫占了。7 月 25 日在丰岛外海，日本军舰拦住一条运兵船“高升”号，英国船，一千一百个中国兵不肯投降，把船打沉了，下令的舰长叫东乡平八郎。
+
+9 月 15 日打平壤，清军有一万五千人，左宝贵穿着黄马褂站在城门楼上自己点炮，打死了，统帅叶志超下半夜挂白旗跑，一口气跑过鸭绿江。
+--
+17 日中午，黄海。丁汝昌的舰队护送完陆军，正要开午饭，看见西南边冒烟。他排成一个楔形，大船在中间；日本是一条线，速度快一倍，绕着他们转圈，快炮一分钟五六发，中国的大炮几分钟一发，有的炮弹里装的是沙子跟煤灰，也有打中了不炸的。“定远”头一炮放出去，把自己的舰桥震塌了，丁汝昌摔断了腿，坐在甲板上不肯下去。
+
+“致远”号着了火，舰长邓世昌对准日本最快的“吉野”冲过去，想撞，半路炸了。他掉在水里，不接救生圈，养的狗叼着他的胳膊，他抱着狗一起沉下去。打了五个钟头，中国沉了五条，日本一条没有沉。两条大铁甲舰挨了几百下，没有打穿，自己开回去了。
+--
+11 月，旅顺一天就丢了，在那里日本兵杀了四天，多少人，有的说几千，有的说两万，西方记者在报上写了。1895 年 2 月，剩下的军舰困在威海卫港里，炮台给人从背后占了，拿自己的大炮打自己。丁汝昌不肯降，也没有援军，夜里吞了鸦片。
+
+李鸿章七十二岁，去马关谈判，给一个日本人在脸上打了一枪，子弹没有取，绑着绷带接着谈，因为这一枪赔款少了一亿。最后两亿两，台湾跟澎湖割走，朝鲜说是独立了，十五年以后归了日本。那笔钱日本拿来办了钢厂，又造了一批军舰，十年以后去打俄国。
+
+北京有一千多位进京考试的举人，联名写信说不能签，那是读书人头一回这么干。
+@en
+Japan after the Meiji reforms and China after its own both went to Germany and Britain for warships. The Beiyang Fleet had two ironclads of seven thousand tons, the Dingyuan and the Zhenyuan, which were the biggest in Asia. In 1886 they called at Nagasaki, and afterwards Japanese children played at sinking the Dingyuan. The Emperor of Japan cut his household expenses, and officials gave up a tenth of their pay, and they built fast ships. In China the Empress Dowager would soon be sixty, and wanted the Summer Palace done up. Some of the navy’s money went into it, and for the last few years they bought no ships at all.
+
+In 1894 there was a peasant rising in Korea. The King asked China for troops. The Japanese sent some too, and occupied his palace. On 25 July they stopped a British steamer with eleven hundred Chinese soldiers on board, who refused to surrender, and sank it. The captain who gave the order was called Tōgō.
+
+On 15 September they fought for Pyongyang. General Zuo Baogui stood on the gate in his yellow jacket and lit the guns himself until he was killed. In the night the commander-in-chief put up a white flag and ran, and didn’t stop until he was over the Yalu.
+--
+At noon on the 17th Ding Ruchang’s ships had just escorted some troops, and the crews were sitting down to dinner, when they saw smoke in the south-west. He formed a wedge with the two big ships in the middle. The Japanese came in one line, went nearly twice as fast, and circled round them. Their quick-firing guns got off five or six rounds a minute. The Chinese needed several minutes for one, and in some of the shells there was sand and coal dust. When the Dingyuan fired her first salvo her own bridge collapsed, and Ding broke his leg. He sat on the deck and wouldn’t go below.
+
+The Zhiyuan was on fire. Her captain, Deng Shichang, steered straight for the fastest Japanese ship to ram her, and blew up on the way. He was in the water and wouldn’t take a lifebelt. His dog held on to his sleeve. He put his arms round it, and they went down together. It lasted for five hours. The Chinese lost five ships and the Japanese none. The two ironclads had been hit hundreds of times, and nothing had gone through, and they steamed home.
+--
+In November Port Arthur fell in a day. Japanese soldiers killed people there for four days. Some say that it was a few thousand and some say twenty thousand, and Western reporters wrote about it. In February 1895 what was left of the fleet was shut up in Weihaiwei. The Japanese had taken the forts from behind, and fired on it with its own guns. Ding wouldn’t surrender, and nobody came to help. He took opium in the night.
+
+Li Hongzhang was seventy-two, and went to Shimonoseki to negotiate. A Japanese shot him in the face. The bullet stayed in, and he went on with a bandage round his head. The shot took a hundred million off the bill. In the end it was two hundred million taels, and Taiwan. Korea was called independent, and fifteen years later it was Japanese. With the money Japan built a steelworks, and more ships, and ten years after this it fought Russia.
+
+More than a thousand candidates were in Peking for the examinations. They wrote a petition against signing it. Scholars had never done such a thing before.
+
+=== mukden1931
+@meta 1931.72|1931年9月18日|18 September 1931|e|九一八事变|The Mukden Incident|走向二战|The road to war|123.4656,41.8358|JP RC RU
+@zb 铁轨炸掉了不到一米，火车照样开了过去。几个月以后，整个满洲都丢了。
+@eb Less than a yard of rail was blown up, and the next train went over it. A few months later the whole of Manchuria was gone.
+@key Empire of Japan|1931
+@who ishiwara|石原莞尔/Ishiwara Kanji|关东军参谋/Staff officer, Kwantung Army;zhangxl|张学良/Zhang Xueliang|东北军统帅/Commander in Manchuria;puyi|溥仪/Puyi|末代皇帝/The last Emperor of China;lytton|李顿/Lord Lytton|国联调查团团长/Head of the League’s commission
+@zh
+打赢俄国以后，日本拿到了南满铁路，铁路两边的地也归它管，驻着一支军队，叫关东军。铁路公司有煤矿、医院、大学、旅馆，跑亚洲最快的火车。周围住着三千万中国人，归军阀张作霖管，1928 年关东军的一位大佐嫌他不听话，把他坐的火车炸了，东京查了查，说是警卫没有尽责，停了职。
+
+世界上闹经济危机，日本的丝卖不出去，农民卖女儿。军队里有人觉得，满洲是条活路，又大又有煤有铁。关东军参谋石原莞尔，信一派佛教，算出来将来世界要打最后一仗，一边是美国，一边是日本，得先把满洲拿下来。
+
+东京听到风声，派一位将军带信去叫他们别乱动。将军到了沈阳，先给人请去喝酒，那天晚上没有来得及说。
+
+1931 年 9 月 18 日晚上十点二十分，沈阳北边的柳条湖，几个日本兵在自己的铁路上埋了一小包炸药，炸了一下，铁轨断了八十来厘米。几分钟以后，从长春来的快车开过来，歪了歪，开过去了，准时到站。日本人说是中国兵炸的，几百米外就是中国军队的北大营，已经架好的大炮开了火，这两门炮是夜里悄悄运来的，装在一间说是要修游泳池的棚子里。
+
+北大营里七千人，接到的命令是不要抵抗，枪锁起来。张学良那时候在北平看梅兰芳的戏。天亮沈阳就丢了。东京的内阁说不要扩大，关东军接着往前走，内阁追认，报纸喊万岁。五个月，比日本本土大三倍的地方。
+
+国联开会，十三比一叫日本退兵，日本投了反对票。派李顿勋爵带人去看，坐船坐了几个月才到。这时候日本把清朝的末代皇帝溥仪从天津接来，装在汽车后备厢里，说请您回去当皇帝，先当执政，后来当皇帝，国家叫满洲国，溥仪发现什么也不归自己管，天天算卦。
+
+李顿的报告写得很客气，说不是自卫。1933 年 2 月国联投票，四十二比一。日本代表松冈站起来，带着人走了出去。
+
+别的国家看着，心里都记住了，走出去也就走出去了。
+
+中国的学生从东北往关里走，唱一支歌，我的家在东北松花江上。中国人算抗战，后来从那天算起，一共十四年。沈阳每年 9 月 18 日晚上拉警报。
+@en
+When Japan beat Russia it got the South Manchurian Railway and a strip of land on both sides. It kept an army there, which was called the Kwantung Army. The railway company had coal mines, hospitals, a university and hotels, and later the fastest train in Asia. All round it lived thirty million Chinese, under a warlord called Zhang Zuolin. In 1928 a colonel of the Kwantung Army thought that he was getting difficult, and blew up his train. Tokyo looked into it, and suspended the colonel for not guarding the line properly.
+
+Then came the Depression. Japan couldn’t sell its silk, and farmers sold their daughters. Some in the army thought that Manchuria was the way out, because it was big and had coal and iron. On the staff was Ishiwara Kanji, who belonged to a Buddhist sect. He had worked out that there would be one last war of the world, between America and Japan, and that they would need Manchuria first.
+
+Tokyo had got wind of something, and sent a general with a letter to tell them not to. When he arrived in Mukden he was taken out to dinner, and that evening he didn’t get round to mentioning it.
+
+At twenty past ten on 18 September 1931, just north of Mukden, some Japanese soldiers put a small charge on their own railway. It broke off about thirty inches of rail. A few minutes later the express from Changchun came along, gave a lurch, went over it, and was on time. It had been the Chinese, said the Japanese. A few hundred yards away was a Chinese barracks, and two big guns opened fire on it. They had been brought there secretly and hidden in a shed that was supposed to be for a swimming bath.
+
+There were seven thousand men in the barracks. They had orders not to resist, and their rifles were locked up. Their commander, Zhang Xueliang, was at the opera in Peking. By morning Mukden had fallen. The cabinet in Tokyo said that it mustn’t go any further. The Kwantung Army went further, the cabinet agreed to it afterwards, and the papers cheered. In five months they had a country three times the size of Japan.
+
+The League of Nations voted, thirteen to one, that Japan should withdraw. The one was Japan. It sent Lord Lytton to have a look, and it was months before he got there. By then the Japanese had fetched Puyi, the last Emperor of China, from Tientsin, part of the way in the boot of a car. He could be Emperor again, they told him. The country was called Manchukuo. He found that he had nothing whatever to say in it, and spent his days telling fortunes.
+
+Lytton’s report was very polite. It hadn’t been self-defence, it said. In February 1933 the League accepted it, by forty-two to one. The Japanese delegate, Matsuoka, stood up and walked out with his people.
+
+The other countries had been watching. One could walk out, and then one had walked out, and that was all.
+
+Students fled south from Manchuria, and sang a song about their home on the Sungari river. The Chinese count their war with Japan from that evening, and it lasted fourteen years. In Shenyang, as Mukden is called, the sirens go on 18 September every year.
+
+=== nanjing1937
+@meta 1937.95|1937年12月13日|13 December 1937|e|南京大屠杀|The Nanjing Massacre|第二次世界大战|The Second World War|118.7969,32.0603|JP RC DE US
+@zb 首都丢了。以后六个星期里的事，是留在城里的几个外国人和活下来的人记下来的。
+@eb The capital had fallen. What happened in the next six weeks was written down by a few foreigners who had stayed, and by those who lived.
+@key Republic of China|1937
+@who rabe|约翰·拉贝/John Rabe|西门子代表，安全区主席/Siemens agent, chairman of the Safety Zone;vautrin|魏特琳/Minnie Vautrin|金陵女子学院教师/Teacher at Ginling College;tangsz|唐生智/Tang Shengzhi|南京守将/Chinese commander;matsui|松井石根/Matsui Iwane|日本华中方面军司令/Japanese commander
+@zh
+1937 年 7 月 7 日夜里，北平城外的卢沟桥，日本军队演习，少了一个兵，要进城去搜，那个兵后来自己回来了，仗已经打起来。8 月打到上海，日本人说三个月灭亡中国，光一个上海就打了三个月，中国死伤了二十多万，把最好的几个师填进去了。
+
+国民政府搬去重庆，大学、工厂、博物馆的箱子都往西搬。南京是首都，守不住，可是丢了又说不过去，唐生智将军说他愿意守，跟城一起活一起死，把过江的船都收走了。
+
+12 月 12 日晚上，他接到命令撤退，自己先过了江，好些部队没有接到通知。几万人挤到江边，没有船，抱着门板跳下去。
+
+13 日早上日本军队进了城。留下来没走的几十个外国人，传教士、教授、商人，在城里划了一块安全区，四平方公里，挤进二十五万人。主席是西门子公司的约翰·拉贝，德国人，纳粹党员，他想日本人是德国的朋友，会听他的。他在院子里铺了一面很大的纳粹旗，好叫飞机不要炸，底下躲着六百多人。日本兵翻墙进来，他拿不出别的，就把胳膊上的袖章指给他们看。
+
+放下枪的中国兵，还有看着像当过兵的，手上有茧子的，帽子压过印子的，一批一批用绳子捆着，带到江边。女人，老的小的都有，一夜里就有上千起。金陵女子学院的魏特琳女士，站在校门口拦，收了一万个女人跟孩子，她天天写日记，1940 年写不下去了，回了美国，第二年自己开了煤气。
+
+前后六个星期。有几个日本军官比赛谁先杀到一百个人，东京的报纸登了照片。一位美国牧师马吉偷偷拍了电影，缝在大衣里带出去。红十字跟慈善堂埋了十几万具。
+
+死了多少人，战后东京的法庭判的是二十万以上，南京的法庭判的是三十万以上，中国用后一个数。日本的历史学家有说十几万的，有说几万的。有人说没有这件事。
+
+统帅松井石根那年骑马进的城，1948 年给绞死。拉贝回了德国，把看见的写信给希特勒，给盖世太保抓去问了一回，叫他别讲了。战后没有工作，吃不饱，南京市长托人每个月给他寄吃的。他的日记藏了六十年，1996 年才拿出来。
+
+现在每年 12 月 13 日，南京的汽车、火车、轮船都停下来鸣笛。
+@en
+On the night of 7 July 1937 Japanese troops were on exercise at the Marco Polo Bridge, outside Peking. A soldier was missing, and they wanted to search a town for him. He turned up again, but by then there was fighting. In August it had spread to Shanghai. Japan had thought that it could finish China in three months. Shanghai alone took three months. China lost more than two hundred thousand men there, and among them its best divisions.
+
+The government moved to Chungking. The universities, the factories and the crates from the museums went west. Nanjing was the capital. It couldn’t be held, but it could hardly just be given up. General Tang Shengzhi said that he would hold it, and live or die with it. He had the boats taken away.
+
+On the evening of 12 December he was ordered to retreat. He crossed the river himself, and many of his units were never told. Tens of thousands crowded to the bank. There were no boats, and they jumped in holding on to doors.
+
+On the morning of the 13th the Japanese army came in. Some two dozen foreigners had stayed, missionaries, professors and businessmen. They had marked off a safety zone of a square mile and a half, and two hundred and fifty thousand people were in it. The chairman was John Rabe of Siemens, a German and a member of the Nazi party. The Japanese were Germany’s friends, he thought, and would listen to him. In his garden he had spread out an enormous swastika flag against the bombers, and more than six hundred people lived round it and under it. When soldiers climbed over the wall he had nothing to show them but his armband.
+
+Chinese soldiers who had put down their arms were tied together and taken to the river in batches. So were men who looked as if they had been soldiers, because they had hard hands, or a mark on the forehead from a cap. Women were raped, old ones and children too, a thousand cases or more in a single night. Miss Vautrin stood at the gate of Ginling College and tried to stop them, and had ten thousand women and children inside. She kept a diary. In 1940 she couldn’t go on, and went home to America, and the next year she took her own life.
+
+It went on for about six weeks. Two Japanese officers had a contest over who would be the first to kill a hundred people, and there was a photograph of them in a Tokyo newspaper. An American clergyman, John Magee, filmed secretly, and the film was smuggled out sewn into a coat. The Red Swastika Society and other charities buried well over a hundred thousand bodies.
+
+How many were killed? The tribunal in Tokyo after the war said more than two hundred thousand. The one in Nanjing said more than three hundred thousand, and China uses that figure. Some Japanese historians say between one and two hundred thousand, and others some tens of thousands. There are people who say that it didn’t happen.
+
+General Matsui had ridden into the city on a horse. He was hanged in 1948. Rabe went back to Germany and wrote to Hitler about what he had seen. The Gestapo fetched him and told him not to talk about it. After the war he had no work and not enough to eat, and the mayor of Nanjing had food sent to him every month. His diary came out in 1996.
+
+On 13 December every year the cars, trains and ships in Nanjing stop, and sound their horns.
+
+=== nomonhan1939
+@meta 1939.65|1939年5月11日–9月16日|11 May – 16 September 1939|b|诺门罕战役|Khalkhin Gol|第二次世界大战|The Second World War|118.65,47.72|JP RU MO
+@zb 草原上争一条河。苏军来了一位没有人听说过的将军，叫朱可夫。
+@eb They fought over a river in the steppe. The Russians sent a general whom nobody had heard of. He was called Zhukov.
+@key Empire of Japan|1939
+@st 日军渡河/The Japanese cross|7月2–5日/2–5 July|1939.505|1939年7月3日/3 July 1939
+@st 朱可夫合围/Zhukov’s pincers|8月20–31日/20–31 Aug|1939.65|1939年8月31日/31 August 1939
+@col S=#3f7350 J=#a8322d
+w|J|8|0|118.75,48.0 118.62,47.93 118.52,47.86 118.5,47.78|小林支队夜渡哈拉哈河/Kobayashi crosses by night|e d=-6,-16 k=f:jp i=jp_inf,34,.2,-34,0,n
+w|J|7|0|118.95,47.78 118.82,47.76 118.7,47.74|安冈的坦克/Yasuoka’s tanks|s d=12,-8 k=f:jp
+w|S|7|0|118.2,47.75 118.35,47.8 118.48,47.83|朱可夫把坦克直接投入/Zhukov’s tanks go straight in|e d=-12,-6 k=f:su i=bt7,60,.3,0,28,f
+x|0|118.5,47.84|巴音查岗/Bain-Tsagan
+w|S|8|1|118.4,47.88 118.6,47.9 118.85,47.82|北路/North|e d=-12,-8 k=f:su
+w|S|8|1|118.5,47.55 118.7,47.54 118.88,47.7|南路，装甲主力/South, the main armoured force|e d=-12,12 k=f:su i=bt7,60,.4,0,28,f
+w|S|6|1|118.5,47.7 118.57,47.71 118.63,47.72|中路/Centre|e d=-12,0
+b|J|1|j1|118.75,47.73|56,22|0|小松原第23师团被围/Komatsubara’s 23rd Division, surrounded|m d=0,30 k=f:jp
+x|1|118.87,47.76|
+p|诺门罕/Nomonhan|*|118.9,47.9|s d=8,-6
+g|哈拉哈河/Khalkhin Gol|14|*|118.52,47.66|r=60 dk
+c|zhukov|S|su|*|118.25,47.6|朱可夫/Georgy Zhukov|苏军第1集团军群/Soviet 1st Army Group
+c|komatsubara|J|jp|*|119.05,47.65|小松原道太郎/Komatsubara Michitarō|日军第23师团/Japanese 23rd Division
+@tags 战役/Battle,二战前夕/Eve of the Second World War,合围/Encirclement
+@res 苏联与蒙古胜/Soviet and Mongolian victory
+@A su 苏联与蒙古/Soviet Union and Mongolia;zhukov|朱可夫/Georgy Zhukov|第1集团军群/1st Army Group
+@B jp 日本与满洲国/Japan and Manchukuo;komatsubara|小松原道太郎/Komatsubara Michitarō|第23师团/23rd Division;tsuji|辻政信/Tsuji Masanobu|关东军参谋/Kwantung Army staff
+@u sov_inf|约 57,000–74,000/57,000–74,000|约 25,000/c. 25,000|军队/Army|约 30,000–38,000/30,000–38,000|约 17,000–20,000/17,000–20,000|jp_inf
+@u bt7|约 500/c. 500|约 250/c. 250|坦克/Tanks|约 73–135/73–135|约 30–40/30–40|chiha
+@zh
+满洲国跟蒙古之间有条哈拉哈河。日本人的地图说河是边界，苏联人的地图说边界在河东边二十公里。那地方只有草、蚊子跟几个放羊的。1939 年 5 月，几十个蒙古骑兵过河放马，满洲国的兵把他们赶回去，一来一去，两边都叫了人。
+
+关东军有位参谋叫辻政信，三十六岁，睡硬板床，不喝酒，喜欢自己写规矩，刚写了一份，边界不清楚的地方，前线军官自己定，来了就揍。东京说不要扩大，他把电报压了。
+
+斯大林派来一位骑兵出身的将军朱可夫，四十二岁，毛皮匠的儿子，走的时候把行李箱都收拾好了，那几年将军给叫到莫斯科，多半是去坐牢的。他到了一看，司令部离前线一百二十公里，把司令骂了一顿，莫斯科说那你来当。
+
+7 月 2 日夜里，八千日本兵从浮桥过了河，绕到苏军背后，早上站在巴音查岗山上。朱可夫手里只有坦克，步兵还在路上，照规矩坦克不能单独上，他说，上。四百来辆坦克跟装甲车从草原上直接冲进去，日本兵拿汽水瓶装了汽油扔，烧着了一百多辆，到第二天还是给赶回河那边。
+--
+朱可夫不急了。铁路离这里六百五十公里，他派来四千多辆卡车，来回五天，日夜不停，运来五万五千吨东西。前线天天广播打木桩的声音，散发《冬季防御手册》，用明码发电报要过冬的大衣，日本人听了，想他们要守了。
+
+8 月 20 日是星期天，日本军官好些去休假了。五点四十五分，两百架轰炸机，然后大炮打了将近三个钟头，两边的坦克一起往后面合。24 日合上了，第二十三师团关在里头，坦克浇着火，他们拿刺刀，没有水，到月底差不多打光。小松原带着几百人冲出来，第二年病死了。有几个联队长烧了军旗，自己了断。
+
+同一个星期，8 月 23 日，苏联外长跟德国外长在莫斯科碰了杯，日本政府吓得下台了，说欧洲局势复杂离奇。9 月 15 日两边在这里停了火，17 日苏联军队开进了波兰。
+
+欧洲那边没有什么人注意到这场仗，都在看波兰。可是日本人记住了，以后往北还是往南，海军说往南，陆军这回不大开口了。1941 年德国人打到莫斯科城下，日本没有动，苏联从远东调来的师赶到雪地里。
+
+指挥反攻的，还是朱可夫。那位参谋辻政信，两年以后又去策划马来亚了。
+@en
+Between Manchukuo and Mongolia there was a river called the Khalkhin Gol. On the Japanese map it was the border. On the Russian map the border was a dozen miles to the east of it. There was nothing there but grass, mosquitoes and a few shepherds. In May 1939 some dozens of Mongolian horsemen crossed over to graze their horses, and were chased back, and then both sides called for help.
+
+On the staff of the Kwantung Army was a Major Tsuji, who was thirty-six, slept on a board, didn’t drink, and liked drafting regulations. He had just drafted one. Where the border wasn’t clear, it said, the commander on the spot was to decide where it was, and hit whoever crossed it. Tokyo said that it mustn’t spread, and he held back the telegram.
+
+Stalin sent a cavalry general called Zhukov. He was forty-two, a cobbler’s son who had been apprenticed to a furrier. In those years generals who were called to Moscow were mostly on their way to prison, and he had packed a bag. When he arrived the headquarters was seventy-five miles from the front. He was rude to the commander about it, and Moscow told him to take over.
+
+On the night of 2 July some eight thousand Japanese crossed the river by a pontoon bridge and got round behind the Russians. In the morning they were on the hill of Bain-Tsagan. Zhukov had only tanks at hand, and his infantry was still on the way. According to the rules one couldn’t send in tanks alone. He sent them. Over four hundred tanks and armoured cars drove straight at them across the steppe. The Japanese threw lemonade bottles filled with petrol, and more than a hundred of them burned. By the next day the Japanese were back on the other side.
+--
+After that he took his time. The railway was four hundred miles away. More than four thousand lorries drove day and night, five days there and back, and brought fifty-five thousand tons. At the front loudspeakers played the sound of stakes being hammered in. He handed out a booklet on winter defence, and wired for overcoats in a code that the Japanese could read. The Russians were digging in, they thought.
+
+20 August was a Sunday, and many of the Japanese officers were on leave. At a quarter to six came two hundred bombers, and then nearly three hours of guns, and the tanks went round both sides. On the 24th they met. The 23rd Division was inside. It had bayonets against flame-throwing tanks, and no water, and by the end of the month there was hardly anything left of it. Komatsubara broke out with a few hundred men, and died the next year. Some of the colonels burned their regiments’ colours and killed themselves.
+
+In that same week, on 23 August, the Soviet and German foreign ministers drank to each other in Moscow. The Japanese government was so shaken that it resigned. The situation in Europe was complicated and strange, it said. On 15 September they made a truce here, and on the 17th the Red Army marched into Poland.
+
+In Europe hardly anybody noticed. The Japanese remembered it. When it came to going north or south, the navy wanted the south, and the army didn’t argue so much this time. In 1941 the Germans were outside Moscow, and Japan didn’t move, and divisions from the Far East arrived in the snow.
+
+The man who led them was Zhukov again. Major Tsuji went on to plan the campaign in Malaya.
+
+=== guadalcanal1942
+@meta 1942.85|1942年8月7日–1943年2月9日|7 August 1942 – 9 February 1943|b|瓜达尔卡纳尔战役|Guadalcanal|太平洋战争|The Pacific War|159.95,-9.35|US JP CW
+@zb 为了一条泥巴跑道，打了六个月。日本兵管这座岛叫饥饿之岛。
+@eb They fought for six months over one dirt airstrip. The Japanese soldiers called it Starvation Island.
+@key United States of America|1942
+@st 登陆夺机场/The airfield|8月7–21日/7–21 Aug|1942.62|1942年8月21日/21 August 1942
+@st 血岭与“东京快车”/Bloody Ridge and the Tokyo Express|9–10月/Sept–Oct|1942.8|1942年10月24日/24 October 1942
+@st 海战与撤退/Sea battles and withdrawal|11月–1943年2月/Nov 1942 – Feb 1943|1943.1|1943年2月9日/9 February 1943
+@col U=#2f5f9e J=#a8322d
+w|U|8|0|160.5,-9.2 160.3,-9.3 160.09,-9.4|海军陆战队第1师登陆/1st Marine Division lands|s d=10,-14 k=f:us48 i=lcvp,56,.3,0,-30,f
+b|U|*|u1|160.05,-9.43|44,14|0|亨德森机场/Henderson Field|s d=24,-14 k=f:us48
+w|J|6|0|160.3,-9.45 160.2,-9.42 160.1,-9.42|一木支队/Ichiki’s detachment|s d=12,14 k=f:ij
+w|J|8|1|159.2,-8.6 159.4,-9.0 159.65,-9.25|“东京快车”，夜里运兵/The Tokyo Express, by night|e d=-12,-6 k=f:ij i=jp_dd,70,.4,-46,8,f
+w|J|7|1|160.1,-9.55 160.07,-9.51 160.05,-9.47|川口，血岭/Kawaguchi, Bloody Ridge|s d=12,10 k=f:ij
+w|J|7|1|159.75,-9.4 159.88,-9.47 159.99,-9.46|丸山师团穿过丛林/Maruyama, through the jungle|e d=-10,16 k=f:ij
+x|2|159.85,-9.2|铁底湾/Ironbottom Sound
+w|U|8|2|160.0,-9.44 159.85,-9.4 159.7,-9.33|美军向西推进/The Americans push west|s d=0,24 k=f:us48
+w|J|6|2|159.65,-9.25 159.5,-9.1 159.3,-8.8|夜里撤走一万人/10,000 taken off by night|e d=-12,8 dash k=f:ij
+p|图拉吉/Tulagi|*|160.15,-9.1|s d=8,-6
+p|萨沃岛/Savo Island|*|159.81,-9.13|e d=-8,-8
+g|瓜达尔卡纳尔岛/Guadalcanal|17|*|160.15,-9.68|
+g|所罗门海/Solomon Sea|15|*|159.5,-9.65|dk
+c|vandegrift|U|us48|*|160.55,-9.5|范德格里夫特/Alexander Vandegrift|美国陆战队第1师/US 1st Marine Division
+c|hyakutake|J|ij|*|159.35,-9.45|百武晴吉/Hyakutake Harukichi|日军第17军/Japanese 17th Army
+@tags 战役/Battle,太平洋战争/Pacific War
+@res 盟军胜/Allied victory
+@A us48 美国与盟军/United States and Allies;vandegrift|范德格里夫特/Alexander Vandegrift|陆战队第1师/1st Marine Division;halsey|哈尔西/William Halsey|南太平洋司令/South Pacific Command
+@B ij 日本/Japan;hyakutake|百武晴吉/Hyakutake Harukichi|第17军/17th Army;tanaka_r|田中赖三/Tanaka Raizō|驱逐舰队/Destroyers
+@u us_inf|约 60,000/c. 60,000|约 7,100 阵亡，含海军/c. 7,100 killed, incl. navy|军队/Army|约 36,000/c. 36,000|约 19,000–25,000 死亡，半数以上是饿死病死/19,000–25,000 dead, more than half of hunger and disease|jp_inf
+@u us_ca|29 艘沉没/29 sunk|615 架飞机/615 aircraft|军舰/Ships|38 艘沉没/38 sunk|683–880 架飞机/683–880 aircraft|jp_ca
+@zh
+珍珠港以后半年，日本拿下了香港、马来亚、新加坡、菲律宾、荷属东印度、缅甸，中途岛丢了四条航空母舰。然后美国侦察机看见，在所罗门群岛一座谁也没有听过的岛上，日本人在修一条跑道。修好了，去澳大利亚的航路就断了。
+
+8 月 7 日，海军陆战队第一师上岸，多半是刚当兵的，地图是照着传教士的老照片跟种植园主的回忆画的。岛上只有些工人跑了，留下几百袋米、罐头螃蟹、一座造冰厂跟快修完的跑道。第二天夜里，日本巡洋舰摸到萨沃岛旁边，三十来分钟打沉四条盟军的重巡洋舰，美国海军就带着没有卸完的货走了，把陆战队留在那里，一天两顿，一半是日本人的米。那片海底下后来沉了太多船，叫铁底湾，罗盘走过去会歪。
+
+跑道修好了，叫亨德森机场，拿一位中途岛死的飞行员起的名。白天天上是美国人的，晚上海上是日本人的。日本驱逐舰一夜一夜跑来放下兵跟几桶米，天亮前跑掉，叫东京快车。
+
+头一回来了一木支队九百人，以为对面两千，其实一万一，没有等后面的人，半夜端着刺刀冲沙洲，早上剩下几十个。
+--
+9 月，川口带六千人从背后的丛林里钻出来，打机场南边一条光光的山梁，守的是埃德森的突击队，八百人，退到最后一个小坡，埃德森站着喊，他们有的你们都有，就差胆子。早上梁上都是人，从此叫血岭。
+
+10 月日本来了战列舰，一夜往机场上打了九百多发三十六厘米的大炮弹。丸山师团拿砍刀在雨林里开了一条路，一个人背一发炮弹，走不到，大炮都扔在半道。24 日夜里下着大雨，机枪手巴西隆把两挺枪打得发红，抱着换地方，手上烫掉了皮。
+--
+11 月，三天三夜在黑地里打海战，船跟船隔着几百米，探照灯一开，谁开灯谁先沉，美国两位少将都死在舰桥上，朱诺号上有沙利文家的五个兄弟，全没了，从此一家人不放在一条船上。日本的运输船冲到沙滩上搁浅，一万人上来两千，米只剩一点。
+
+以后就是饿。日本兵传一句话，能站起来的还有三十天，坐得起来的二十天，躺着小便的三天，不说话的两天，不眨眼的，明天。疟疾两边都得，一样。
+
+2 月，东京快车倒过来开，三个夜里接走了一万多人，美国人天亮才发现营地空了。
+
+以前日本人一直往前走，从这里开始往后退。回来的将军写报告说，那座岛是帝国陆军的坟场。
+@en
+In the six months after Pearl Harbor Japan had taken Hong Kong, Malaya, Singapore, the Philippines, the Dutch East Indies and Burma. At Midway it lost four aircraft carriers. Then an American plane saw that the Japanese were building an airstrip in the Solomons, on an island that nobody had heard of. If they finished it, the route to Australia would be cut.
+
+On 7 August 1942 the 1st Marine Division landed. Most of them were new to it. The maps had been drawn from missionaries’ old photographs and what the planters could remember. There were only some labourers on the island, who ran away. They left hundreds of bags of rice, tinned crab, an ice factory, and an airstrip that was nearly done. The next night Japanese cruisers slipped in by Savo Island and in half an hour sank four Allied heavy cruisers. The American navy left with half of the stores still on board, and the Marines had two meals a day, partly of Japanese rice. In the end so many ships lay at the bottom there that it was called Ironbottom Sound.
+
+They finished the airstrip and called it Henderson Field, after a pilot who had been killed at Midway. By day the Americans had the air, and by night the Japanese had the sea. Night after night destroyers dropped off soldiers and drums of rice and were gone before dawn. They were called the Tokyo Express.
+
+The first to come were Colonel Ichiki’s nine hundred men. He thought that there were two thousand Americans, and there were eleven thousand. He didn’t wait for the rest, and charged over a sandbar at night with bayonets. In the morning a few dozen were left.
+--
+In September Kawaguchi came out of the jungle with six thousand men, against a bare ridge south of the airfield. Edson’s Raiders held it, eight hundred of them, and were pushed back to the last knoll. The only thing the Japs had that they hadn’t got was guts, Edson told them. In the morning the ridge was covered with bodies, and it was called Bloody Ridge after that.
+
+In October Japanese battleships fired more than nine hundred fourteen-inch shells at the airfield in one night. Maruyama’s division cut a road through the rain forest with machetes, and every man carried a shell. They didn’t get there with the guns. On the night of the 24th it was pouring. A sergeant called Basilone fired two machine guns until they glowed, and carried one of them in his arms and burned himself.
+--
+In November there was a battle at sea that lasted for three nights. The ships were a few hundred yards apart in the dark. Whoever switched on a searchlight was hit first. Two American admirals were killed. In the Juneau there were five brothers called Sullivan, and all five were lost. The Japanese transports ran themselves on to the beach, and of some ten thousand men two thousand got ashore, with hardly any rice.
+
+After that it was hunger. The Japanese had a saying about it. He who can stand has thirty days, he who can sit up has twenty, he who no longer speaks has two, and he who doesn’t blink will be dead at dawn. Both sides had malaria.
+
+In February the Tokyo Express ran the other way. In three nights it took off more than ten thousand men. The Americans found the camps empty in the morning.
+
+Until then the Japanese had always gone forward, and from here they went back. The island, wrote one of their generals, was the graveyard of the Japanese army.
+
+=== iwojima1945
+@meta 1945.14|1945年2月19日–3月26日|19 February – 26 March 1945|b|硫磺岛战役|Iwo Jima|太平洋战争|The Pacific War|141.32,24.78|US JP
+@zb 一座二十平方公里的岛，两万一千日本兵都在地底下。山顶插旗的那天，仗才打到第五天。
+@eb It was eight square miles, and twenty-one thousand Japanese were underneath it. When the flag went up on the mountain it was only the fifth day.
+@key United States of America|1945
+@st 登陆/The landing|2月19日/19 Feb|1945.135|1945年2月19日/19 February 1945
+@st 插旗折钵山/The flag on Suribachi|2月20–23日/20–23 Feb|1945.145|1945年2月23日/23 February 1945
+@st 北部坑道/The tunnels in the north|2月24日–3月26日/24 Feb – 26 March|1945.2|1945年3月16日/16 March 1945
+@col U=#2f5f9e J=#a8322d
+w|U|8|0|141.345,24.755 141.33,24.762 141.312,24.769|第4、第5师，黑沙滩/4th and 5th Divisions, black sand|s d=14,10 k=f:us48 i=lcvp,56,.2,0,30,f
+w|U|7|0|141.31,24.768 141.303,24.77 141.297,24.772|横切全岛/Across the neck|m d=-20,-24
+x|1|141.289,24.751|折钵山/Mount Suribachi
+w|U|7|1|141.305,24.762 141.297,24.757 141.291,24.753|第28团/28th Marines|s d=14,14 k=f:us48
+w|U|8|2|141.305,24.775 141.31,24.785 141.312,24.797|第5师/5th Division|e d=-14,0 k=f:us48
+w|U|8|2|141.313,24.775 141.32,24.785 141.328,24.795|第3师/3rd Division|m d=0,-26
+w|U|8|2|141.32,24.77 141.332,24.778 141.342,24.785|第4师/4th Division|s d=12,12 k=f:us48
+b|J|0|j1|141.325,24.79|76,30|40|栗林忠道，坑道守军/Kuribayashi, dug in underground|e d=-32,-24 k=f:ij
+x|2|141.3125,24.8075|最后的坑道/The last tunnels
+g|一号机场/Airfield No. 1|12|*|141.306,24.766|
+g|二号机场/Airfield No. 2|12|*|141.323,24.781|
+g|太平洋/Pacific Ocean|16|*|141.35,24.745|dk
+c|smithhm|U|us48|*|141.362,24.77|霍兰·史密斯/Holland Smith|海军陆战队中将/Marine lieutenant-general
+c|kuribayashi|J|ij|*|141.273,24.79|栗林忠道/Kuribayashi Tadamichi|日军守将/Japanese commander
+@tags 战役/Battle,太平洋战争/Pacific War
+@res 美国胜/American victory
+@A us48 美国/United States;smithhm|霍兰·史密斯/Holland Smith|陆战队/Marines;schmidt|哈里·施密特/Harry Schmidt|第5两栖军/V Amphibious Corps
+@B ij 日本/Japan;kuribayashi|栗林忠道/Kuribayashi Tadamichi|中将/Lieutenant-general;nishi|西竹一/Nishi Takeichi|坦克联队长，奥运骑手/Tank commander and Olympic rider
+@u us_inf|约 70,000 陆战队员/c. 70,000 Marines|约 6,800 阵亡，19,200 负伤/c. 6,800 killed, 19,200 wounded|军队/Army|约 21,000/c. 21,000|约 18,000–20,000 阵亡，216 人被俘/18,000–20,000 killed, 216 captured|jp_inf
+@zh
+从塞班岛飞去炸东京的 B-29，来回四千八百公里，中间有一座小岛，臭鸡蛋味，没有淡水，日本人在上面有雷达跟战斗机。美国人想要它的跑道。
+
+守将栗林忠道年轻时在美国住过两年，开着车走了一圈，写信跟太太说，美国是日本最不该打的国家。他不照老规矩在沙滩上拼，叫人往地底下挖，火山灰底下六十度，挖一班只能待几分钟，挖了十八公里的坑道，一千多个洞，有医院。他给每个人发了一份规定，每人杀十个敌人再死，不许喊着万岁乱冲。给儿女写信画小画，说回不去了，厨房地板的缝没有给你们补好，心里过不去。
+
+2 月 19 日早上，打了三天的大炮，陆战队上了岸，黑沙软得像麦粒，一脚陷到脚踝。没有人开枪。大家想，炮把他们都炸死了。一个钟头以后沙滩上挤满了人跟车，栗林才下令，满岛都响。头一天死伤两千四百。
+--
+23 日，第五天，一队人爬上岛南头的折钵山，插了一面小旗，船都拉汽笛。有位军官想要那面旗，叫人换一面大的，六个人把一根旧水管竖起来，美联社的罗森塔尔正在搬石头垫脚，随手按了一下，自己也不知道拍到了没有。十七个半钟头以后全美国的报纸都登了，后来铸成一座大铜像。六个人里，三个没有活着离开那座岛。有一位皮马族印第安人艾拉·海斯，回国以后到处给请去卖国债，天天喝酒，说我的朋友都死在那里，我算什么英雄，三十二岁倒在野地里。
+
+太太们以为插了旗就是打完了。还有三十一天。
+--
+往北一天几十米，地底下打地面上，洞封上了，晚上又从另外一个洞里出来。用喷火坦克，用炸药包，一个山头叫绞肉机。有位西男爵，1932 年洛杉矶奥运会骑马跳障碍的金牌，美国人都认得他，听说有人拿喇叭喊，西男爵，出来吧，我们不想失去您。没有人出来。
+
+3 月 26 日天没亮，剩下的两三百人摸出来，不喊，专找睡着的帐篷，打了三个钟头。栗林大概就在里头，把领章摘了，尸首没有认出来。最后两个日本兵是 1949 年出来的，吃了四年美国人的罐头。
+
+两万一千个，抓到两百来个。美国人死伤两万六千，比日本人还多，太平洋上头一回。尼米兹说，在这里，不寻常的勇敢是寻常的事。
+
+后来有两千多架坏了的轰炸机在岛上落过地。值不值得，军官们当时就在吵。
+
+1985 年两边的老兵一起回去，沙滩上，走着走着，认出来，抱着哭了。
+@en
+The B-29s that bombed Tokyo from Saipan flew three thousand miles there and back. On the way was a small island that smelt of bad eggs and had no water. The Japanese had radar and fighters on it, and the Americans wanted its runways.
+
+General Kuribayashi had lived in America for two years when he was young, and had driven all round it. It was the last country in the world that Japan should fight, he wrote to his wife. He didn’t mean to fight on the beach, as had always been done. He made his men dig. Under the volcanic ash it was up to a hundred and forty degrees, and a shift lasted a few minutes. There were eleven miles of tunnels, with more than a thousand rooms, and a hospital. Everybody was to kill ten of the enemy before he died, and there were to be no charges with shouts of banzai. He wrote letters to his children with little drawings. He was sorry, he told his wife, that he hadn’t got round to the draught in the kitchen floor.
+
+On the morning of 19 February, after three days of naval guns, the Marines came ashore. The sand was black and coarse, and they sank in up to the ankles. Nobody fired. The guns must have killed them all, people thought. An hour later the beach was crammed with men and vehicles. Then Kuribayashi gave the order, and the whole island opened fire. On the first day it was 2,400 dead and wounded.
+--
+On the 23rd, the fifth day, some men climbed Mount Suribachi at the southern end and put up a small flag. All the ships sounded their horns. An officer wanted that flag for the battalion, and sent for a bigger one. Six men pushed up a length of old water pipe with it. Rosenthal of the Associated Press was piling up stones to stand on, and swung round and pressed the button. He didn’t know whether he had got it. Seventeen and a half hours later it was in the papers all over America, and afterwards it was cast in bronze. Three of the six didn’t leave the island alive. One of the others was Ira Hayes, a Pima Indian, who was sent round the country to sell war bonds. How could he feel like a hero, he said, when most of his friends were dead? He drank, and was found dead in a field at thirty-two.
+
+People at home thought that with the flag it was over. There were thirty-one days to go.
+--
+Northwards it was a few dozen yards a day. One side was under the ground and the other on top of it. A cave was blown shut, and at night they came out of another one. They used tanks with flame-throwers, and satchels of explosive. One hill was called the Meat Grinder. There was a Baron Nishi, who had won the gold medal for show jumping at the Los Angeles Olympics, and whom everybody in America knew. It is told that somebody called through a loudspeaker for Baron Nishi to come out, because the world would regret to lose him. Nobody came out.
+
+Before dawn on 26 March the last two or three hundred crept out. They didn’t shout. They went for the tents where people were asleep, and it lasted for three hours. Kuribayashi was probably with them, and had taken off his badges. His body wasn’t identified. The last two Japanese came out in 1949. They had been living on American tins.
+
+Of twenty-one thousand, some two hundred had been captured. The Americans had twenty-six thousand casualties, which was more than the Japanese, for the first time in the Pacific. Here uncommon valour was a common virtue, said Admiral Nimitz.
+
+More than two thousand damaged bombers landed there later. Whether it had been worth it was already being argued about at the time.
+
+In 1985 old soldiers from both sides went back together. They walked up to each other on the beach, and embraced, and wept.
+
+=== sanfrancisco1951
+@meta 1951.69|1951年9月8日|8 September 1951|e|旧金山和约|The Treaty of San Francisco|冷战|The Cold War|-122.4208,37.7786|JP US EN RU
+@pid goldrush1848
+@zb 日本宪法是几个美国人用一个星期写的。六年以后，日本人自己签字恢复了独立。
+@eb Some Americans wrote Japan’s constitution in a week. Six years after the war the Japanese signed for their independence.
+@key Empire of Japan|1945
+@who macarthur|麦克阿瑟/Douglas MacArthur|盟军最高司令/Supreme Commander;yoshida|吉田茂/Yoshida Shigeru|日本首相/Japanese prime minister;hirohito|裕仁/Hirohito|日本天皇/Emperor of Japan;beate|贝雅特·西罗塔/Beate Sirota|二十二岁的翻译/Interpreter, aged 22
+@zh
+1945 年 8 月 30 日，麦克阿瑟将军坐飞机落在东京旁边，下梯子的时候嘴里叼着玉米芯烟斗，没有带枪，路两边站着三万日本兵，背朝着他，那是保护天皇的站法。
+
+东京烧得只剩烟囱跟保险柜，人住在防空洞里，吃橡子，吃锯末掺的面。麦克阿瑟住在皇宫对面的保险公司大楼，管了五年半，大家说他是另一位天皇。9 月天皇来看他，穿着礼服站着，麦克阿瑟两只手插在腰上，没有打领带，两个人照了一张相，报上登出来，日本人看了一眼就明白谁打赢了。天皇说，战争的责任我来负。麦克阿瑟没有动他，说动了他，得再派一百万兵来。1946 年元旦，天皇在报上说，自己是神这回事，是不对的。
+
+宪法叫日本人自己改，改了几个月，跟原来差不多。麦克阿瑟叫手下二十来个人，锁在一间舞厅里，一个星期写一份新的。里头有一位贝雅特·西罗塔，二十二岁，父亲在东京教过钢琴，小时候看见邻居家的太太们怎么过日子的，她开着吉普车跑了几座图书馆，借来十本别国的宪法，写了男女平等，结婚得两个人都愿意，很多年她不许讲这件事。第九条说，日本永远不打仗，不要军队。农民分到了地，财阀拆了，女人投了票。
+
+东京审判了两年半，绞死七个。
+
+后来美国人主意变了，隔壁中国换了旗，1950 年朝鲜打起来，日本的工厂忙着修坦克做卡车，丰田本来快倒闭了，首相吉田茂说，这是老天爷帮忙。他矮矮胖胖，抽雪茄，学丘吉尔，美国人要他赶快建军，他说宪法是你们写的呀，只办了一支警察预备队，把力气都拿去挣钱。
+
+1951 年 9 月，五十二个国家在旧金山歌剧院开会，苏联来了，说不签。中国没有请，英国承认北京，美国承认台北，说不到一块儿，就两边都不请，朝鲜跟韩国也没有请，可是在日本手里最苦的就是他们。
+
+8 日上午，吉田本来写的是英文稿，有人说像话吗，连夜改成日文，抄在一卷三十米长的纸上，人家说像一卷卫生纸。四十八个国家签了，好些国家不要赔款。锡兰的代表念了一句佛经，恨不能止恨，只有爱才能。
+
+下午他一个人又去了陆军的俱乐部，签了另一份，美国兵留下来，他说这份名声不好，我一个人签就行了。
+
+第二年 4 月 28 日，日本又是一个国家了。冲绳是二十年以后才还的，那里的基地到今天还在吵。跟苏联到现在也没有和约，为了北边四座小岛。
+@en
+On 30 August 1945 General MacArthur landed near Tokyo. He came down the steps with a corncob pipe in his mouth and no gun. Thirty thousand Japanese soldiers lined the road with their backs to him. It was how they stood for the Emperor.
+
+There was nothing left of Tokyo but chimneys and safes. People lived in shelters and ate acorns. MacArthur had his office in an insurance building opposite the palace, and ruled for five and a half years, and people said that he was the other emperor. In September the Emperor came to see him, in morning dress. MacArthur had his hands on his hips and no tie. They were photographed, and when it was in the papers everybody in Japan could see who had won. The responsibility for the war was his, the Emperor is supposed to have said. MacArthur left him where he was. If they touched him, he told Washington, he would need a million soldiers more. On New Year’s Day 1946 the Emperor said in the newspapers that it was a mistake to think that he was a god.
+
+The Japanese were to change the constitution themselves. After some months it was much the same as before. So MacArthur locked some two dozen of his staff into a ballroom to write a new one, and it took them a week. One of them was Beate Sirota, who was twenty-two. Her father had taught the piano in Tokyo, and she had seen as a child how the neighbours’ wives lived. She drove round the libraries in a jeep and borrowed ten constitutions. She wrote that men and women were equal, and that both had to agree to a marriage. For many years she wasn’t allowed to speak of it. Article Nine said that Japan would never make war and would have no army. The peasants were given land, the big combines were broken up, and women voted.
+
+There was a trial in Tokyo for two and a half years, and seven men were hanged.
+
+Then the Americans changed their minds. There was a new flag in China, and in 1950 there was war in Korea. Japanese factories repaired tanks and built lorries. Toyota had been nearly bankrupt. It was a gift of the gods, said the Prime Minister, Yoshida, who was short and stout, smoked cigars, and rather admired Churchill. He should hurry up and have an army, said the Americans. But it was they who had written the constitution, he said. He set up a police reserve, and otherwise the country earned money.
+
+In September 1951 fifty-two countries met in the opera house in San Francisco. The Russians came and said that they wouldn’t sign. China wasn’t invited. Britain recognised Peking, and America recognised Taipei, and since they couldn’t agree they asked neither. The Koreans weren’t asked either. These were the people who had suffered most from Japan.
+
+Yoshida had meant to speak English. Somebody told him that it wouldn’t do. It was put into Japanese overnight and copied on to a roll of paper thirty yards long, and the reporters said that it looked like something else. On 8 September forty-eight countries signed. Many of them wanted no compensation. The delegate of Ceylon quoted the Buddha. Hatred ceases not by hatred, he said, but by love.
+
+In the afternoon Yoshida went to an army club by himself and signed something more. American troops would stay. This one wouldn’t be popular, he said, and it was better if only he put his name to it.
+
+On 28 April 1952 Japan was a country again. Okinawa was given back twenty years later, and they are still quarrelling about the bases. There is still no peace treaty with Russia, because of four small islands in the north.

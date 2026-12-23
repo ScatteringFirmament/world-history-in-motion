@@ -30,9 +30,9 @@ for f in glob.glob(A+'ter/*.bin'):
 for n,v in G.items(): pk(f'ter/{n}.bin',v)
 P=re.search(r'window.PATCH=(\{.*?\});\n',open(A+'data/patches.js').read(),re.S).group(1)
 for f in glob.glob(A+'ter/p/*_l.webp'):
-    k=os.path.basename(f)[:-7]; it=[('l',open(f,'rb').read())]
+    k=os.path.basename(f)[:-7]; it=[('l',open(A+f'ter/a/{k}_l.avif','rb').read())]
     s=f.replace('_l.webp','_s.webp')
-    if os.path.exists(s): it.append(('s',open(s,'rb').read()))
+    if os.path.exists(s): it.append(('s',open(A+f'ter/a/{k}_s.avif','rb').read()))
     c=A+f'data/con/{k}.json'
     if os.path.exists(c): it.append(('c',enc(open(c,'rb').read())))
     pk(f'ter/p_{k}.bin',it)

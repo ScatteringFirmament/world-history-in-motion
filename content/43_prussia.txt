@@ -1,0 +1,585 @@
+=== albert1525
+@meta 1525.28|1525年4月10日|10 April 1525|e|普鲁士公国成立|The Duchy of Prussia|普鲁士|Prussia|20.5072,54.7065|PR PL,Teutonic Order
+@zb 条顿骑士团的大团长去请教路德。路德说，把白袍子脱了，结婚吧。
+@eb The Grand Master of the Teutonic Knights asked Luther for advice. Take off the white cloak, said Luther, and get married.
+@key Duchy of Prussia|1526
+@who albrecht|勃兰登堡的阿尔布雷希特/Albert of Brandenburg|大团长，后为普鲁士公爵/Grand Master, later Duke of Prussia;zygmunt1|西吉斯蒙德一世/Sigismund I|波兰国王，他的舅舅/King of Poland, his uncle;luther|马丁·路德/Martin Luther|宗教改革家/Reformer
+@zh
+普鲁士本来是一群人的名字，说波罗的话，在海边打鱼，信树神。1230 年条顿骑士团来替他们施洗，施了五十年，施完了，会说普鲁士话的没剩下多少。后来名字留了下来，给了住在那里的德意志人。
+
+格伦瓦尔德以后骑士团一年不如一年，西边一半给了波兰，大团长每回换人都得跟波兰国王下跪。1511 年他们挑了霍亨索伦家的阿尔布雷希特，二十岁，心想他舅舅就是波兰国王，总好说话。他不跪，跟舅舅打了一年半，打输了，停战四年。
+
+这四年里他在德意志到处借钱借兵，谁也不借。在纽伦堡听了一位新派牧师讲道，听进去了，1523 年秋天去维滕贝格见路德。路德说，你们那套规矩又蠢又没有道理，不如脱了袍子，娶个太太，把骑士团的地变成一个普通的公国，留给孩子。他听了笑笑，没有说话。
+
+然后他跟舅舅讲好了。1525 年 4 月 10 日，在克拉科夫的广场上搭了台子，西吉斯蒙德一世穿着金袍坐着，他跪下来，手按着旗子发誓，旗上还是那只黑鹰，胸口加了一个 S，是波兰国王名字的头一个字母。站起来，骑士团没有了，他是普鲁士公爵，波兰的臣子。欧洲头一个信路德教的国家，是由一个天主教的骑士团变的。
+
+皇帝查理五世说这不算数，教宗说这不算数。骑士们多数跟着脱了袍子，娶了媳妇，分了地，后来就叫容克，再后来好些将军都是他们的子孙。
+
+第二年他娶了丹麦公主，又办了柯尼斯堡大学，两百多年以后有位康德一辈子在那里教书，每天下午散步，街坊拿他对表。
+
+阿尔布雷希特晚年糊涂，信了一个炼金子的。他儿子疯了，没有儿子。1618 年，公国归了女婿那一家，勃兰登堡的选帝侯，也姓霍亨索伦，住在柏林。中间隔着好几百公里波兰的地。
+
+波兰当时可以不答应的，收了一笔钱，答应了。三百年以后波兰的画家马特伊科画了一张很大的画，就是跪着的那一天，每个人都很高兴，只有一个穿红衣服的宫廷小丑坐在台阶上，低着头想事情。
+@en
+Prussians was once the name of a people who spoke something like Lithuanian, fished along the coast, and worshipped trees. In 1230 the Teutonic Knights came to baptise them. It took fifty years, and when they had finished there weren’t many left who spoke Prussian. The name stayed, and in time the Germans who lived there had it.
+
+After Grunwald it went downhill with the Knights. The western half went to Poland, and every new Grand Master had to kneel to the King. In 1511 they chose Albert, a Hohenzollern of twenty. The King of Poland was his uncle, and they thought that it would be easier to talk to him. Albert wouldn’t kneel. He fought his uncle for a year and a half, and lost, and there was a truce for four years.
+
+He spent it going round Germany to borrow money and soldiers, and nobody would lend him any. In Nuremberg he heard one of the new preachers, and it made him think. In 1523 he went to see Luther in Wittenberg. The rules of his order were foolish and perverse, said Luther. He should throw them away, take a wife, and turn the land into an ordinary duchy which he could leave to his children. Albert smiled and said nothing.
+
+Then he settled it with his uncle. On 10 April 1525 there was a platform in the market square at Cracow, and Sigismund I sat on it in cloth of gold. Albert knelt, laid his hand on the banner, and swore. There was still the black eagle on it, but on its breast was now an S, for the King’s name. When he stood up there were no more Knights in Prussia. He was a duke, and a vassal of Poland. The first Lutheran country in Europe had been made out of an order of Catholic knights.
+
+It didn’t count, said the Emperor Charles V. The Pope said so too. Most of the knights took off their cloaks as well, and married, and were given land. Later on they were called Junkers, and a good many generals came from those families.
+
+The next year he married a Danish princess. He also founded the university of Königsberg. Two hundred years later Immanuel Kant taught there all his life, and people set their clocks by his afternoon walk.
+
+In old age Albert fell into the hands of a man who said that he could do magic. His son was mad and had no sons. In 1618 the duchy went to the son-in-law’s family, the Electors of Brandenburg, who were Hohenzollerns too and lived in Berlin. There were hundreds of miles of Poland in between.
+
+Poland could have said no at the time. It took some money and said yes. Three and a half centuries after the kneeling the Polish painter Matejko made an enormous picture of it. Everybody is in splendid spirits. Only the court jester, in red, sits on the steps and is thinking.
+
+=== fehrbellin1675
+@meta 1675.46|1675年6月28日|28 June 1675|b|费尔贝林战役|Fehrbellin|普鲁士|Prussia|12.78,52.79|PR SE
+@zb 选帝侯带着六千骑兵跑回家赶瑞典人，步兵坐在大车上跟着。欧洲头一次听说有这么一支军队。
+@eb The Elector rode home with six thousand horse to throw out the Swedes. It was the first that Europe had heard of his army.
+@key Brandenburg-Prussia|1675
+@st 占领沙丘/The sandhill|清晨/Early morning|1675.459|1675年6月28日/28 June 1675
+@st 争夺大炮/The fight for the guns|上午/Morning|1675.46|1675年6月28日/28 June 1675
+@col B=#45494e S=#2f5f9e
+b|S|0|s1|12.8,52.755|60,12|0|沃尔马·弗兰格尔，瑞典军/Waldemar Wrangel, the Swedes|m d=0,22 k=f:se
+i|gun18|56|0|12.768,52.765|d=-26,-6 n
+w|B|8|0|12.87,52.71 12.85,52.735 12.825,52.75|黑森-洪堡率前锋咬住/Hesse-Homburg’s vanguard|s d=12,10 k=f:pru i=cuirass,60,.4,34,0,f
+w|B|7|0|12.78,52.71 12.765,52.73 12.755,52.752|德尔夫林格占住沙丘/Derfflinger takes the sandhill|e d=-14,8 k=f:pru
+w|S|8|1|12.79,52.755 12.775,52.76 12.76,52.757|瑞典右翼来抢炮/The Swedish right goes for the guns|s d=16,-20 k=f:se
+w|B|8|1|12.735,52.745 12.745,52.752 12.757,52.757|选帝侯亲自冲锋/The Elector charges himself|e d=-14,8 k=f:pru
+x|1|12.762,52.758|
+w|S|6|1|12.79,52.765 12.775,52.785 12.765,52.805|经费尔贝林的桥撤走/Away over the bridge at Fehrbellin|s d=14,-8 dash k=f:se
+p|费尔贝林/Fehrbellin|*|12.763,52.81|s d=10,-4
+p|哈肯贝格/Hakenberg|*|12.79,52.772|s d=12,2
+g|沼泽/Marsh|13|*|12.83,52.8|
+c|fwilhelm|B|pru|*|12.7,52.725|腓特烈·威廉/Frederick William|勃兰登堡选帝侯/Elector of Brandenburg
+c|wrangelw|S|se|*|12.85,52.785|沃尔马·弗兰格尔/Waldemar Wrangel|瑞典将军/Swedish general
+@tags 战役/Battle,普鲁士/Prussia
+@res 勃兰登堡胜/Brandenburg victory
+@A pru 勃兰登堡/Brandenburg;fwilhelm|腓特烈·威廉/Frederick William|选帝侯/Elector;derfflinger|德尔夫林格/Georg von Derfflinger|元帅，七十岁上下/Field marshal, about 70
+@B se 瑞典/Sweden;wrangelw|沃尔马·弗兰格尔/Waldemar Wrangel|将军/General
+@u cuirass|约 6,000–7,000/6,000–7,000|约 500/c. 500|军队/Army|约 7,000–11,000/7,000–11,000|约 600–2,400/600–2,400|musk17
+@u gun18|13 门/13|0|大炮/Guns|约 28–38 门/28–38|约 8 门/c. 8|gun18
+@zh
+三十年战争里勃兰登堡是大家借路的地方，瑞典人过来一回，皇帝的兵过来一回，每回都住下来吃饭。柏林剩下六千人，有的地方十个人里剩五个。1640 年腓特烈·威廉当选帝侯，二十岁，不敢住柏林，在荷兰念过几年书。他说，结盟是好的，自己有兵更好。
+
+他跟贵族们讲好，你们给我钱养常备军，每年都给，农民归你们随便管。军队从几千人养到三万。波兰跟瑞典打仗的时候他两边都帮过一次，帮完了，普鲁士不用再给谁下跪了。
+
+1674 年他跟着皇帝在莱茵河边打路易十四，路易给瑞典钱，叫他们从背后进勃兰登堡。瑞典兵来了，拉牲口，烧村子，农民拿着镰刀，旗上写着，我们是没有多少本事的农民，拿着自己的血替选帝侯干活。
+
+他在美因河边听到信，风湿疼得骑不了马。他们走了两百多公里，三个星期，谁也没有告诉。元帅德尔夫林格快七十了，裁缝出身，也有人说这是对头编的，他说谁笑话裁缝，我这儿有一把尺子，指着剑。夜里到了拉特诺，元帅装成瑞典军官骗开城门。
+
+步兵留在后面，六千骑兵接着追，中间全是沼泽，路就那几条，堵住就跑不了。
+--
+28 日早上，前锋的黑森-洪堡亲王，一条腿是银子做的，命令叫他咬住，别打，他打起来了。瑞典人在哈肯贝格停下来排好队，没有看见右边有一座沙丘空着。元帅在雾里把十三门炮拉了上去。
+
+瑞典人发现了，一拨一拨往上冲，勃兰登堡的骑兵退了一回，选帝侯自己骑到前头喊，跟着我，我要么赢，要么跟你们一块死！旁边牵马的弗罗本给炮弹打死了，后来说是他看见主人的白马太显眼，刚跟主人换了马，这是故事。
+
+瑞典人过了费尔贝林的桥走了。死伤不算多，两边也就各几千人。可是瑞典军队五十年来没有在平地上输给过德意志人，从古斯塔夫的时候起，谁也没有见过。从那天起，大家管他叫大选帝侯。
+
+他后来把波美拉尼亚全打了下来，路易十四说还回去，就又还回去了。
+
+1685 年路易赶走新教徒，他三个星期以后就贴了告示，请到我这儿来，免税，给地，给木头。来了两万人，会做帽子、玻璃、绸子，柏林五个人里一个说法语。
+
+他儿子觉得选帝侯不够响亮。
+@en
+In the Thirty Years’ War everybody had marched through Brandenburg, the Swedes and the Emperor’s men in turn, and each time they stayed to dinner. Berlin had six thousand people left, and in some places half had gone. Frederick William became Elector in 1640, at twenty. He didn’t dare to live in Berlin. He had been to school in Holland. Alliances were good, he said, but forces of one’s own were better.
+
+He made a bargain with the nobles. They would give him money every year for a standing army, and they could do as they liked with their peasants. It grew from a few thousand men to thirty thousand. In the war between Poland and Sweden he helped each side once. When he had finished he no longer had to kneel to anybody for Prussia.
+
+In 1674 he was on the Rhine with the Emperor, fighting Louis XIV. Louis paid the Swedes to go into Brandenburg behind his back. They drove off the cattle and burned villages. The peasants had scythes, and a banner. We are peasants of small means, it said, and serve our gracious Elector with our blood.
+
+The news reached him by the Main, where he had such gout that he could hardly ride. They marched for over two hundred miles and told nobody. His field marshal, Derfflinger, was nearly seventy. He was supposed to have been a tailor. If anybody laughed he put his hand on his sword and said that here was the yardstick. They got to Rathenow at night, and Derfflinger pretended to be a Swedish officer and had the bridge let down.
+
+The infantry was left behind, and six thousand horsemen went on. It was marsh everywhere, with only a few causeways. If those were blocked the Swedes couldn’t get out.
+--
+On the morning of the 28th the vanguard was under the Prince of Hesse-Homburg, who had a silver leg. He had orders to hang on to them and not to fight. He fought. The Swedes stopped at Hakenberg and formed up, and didn’t notice that there was a sandhill on their right with nobody on it. Derfflinger brought his thirteen guns up there in the mist.
+
+When the Swedes saw it they came on again and again. The Brandenburg horse began to give way. The Elector rode to the front. They should follow him, he cried, and he would conquer or die with them. His equerry, Froben, was killed beside him by a cannonball. They say that he had just changed horses with his master, because the Elector’s white one was too easy to see. That is a story.
+
+The Swedes got away over the bridge at Fehrbellin. There weren’t so very many dead, or so very many men. But no German army had beaten the Swedes in the open for as long as people could remember, since Gustavus Adolphus. From that day he was the Great Elector.
+
+He went on and conquered the whole of Pomerania. Louis XIV told him to give it back, and he gave it back.
+
+In 1685 Louis drove out the Protestants. Within three weeks the Elector had put up a notice that they could come to him. They would have land and timber, and pay no taxes. Twenty thousand came, who knew how to make hats, glass and silk. In Berlin one person in five spoke French.
+
+His son thought that Elector didn’t sound like very much.
+
+=== koenig1701
+@meta 1701.05|1701年1月18日|18 January 1701|e|普鲁士王国成立|The Kingdom of Prussia|普鲁士|Prussia|20.5104,54.7103|PR AT
+@pid albert1525
+@zb 皇帝要八千个兵，他要一顶王冠。王冠是自己给自己戴上的。
+@eb The Emperor needed eight thousand men, and he wanted a crown. He put it on himself.
+@key Kingdom of Prussia|1701
+@who frederick1|腓特烈一世/Frederick I|普鲁士国王/King in Prussia;sophiec|索菲·夏洛特/Sophia Charlotte|王后/Queen;leibniz|莱布尼茨/Leibniz|哲学家/Philosopher;fw1|腓特烈·威廉一世/Frederick William I|其子，“士兵国王”/His son, the Soldier King
+@zh
+大选帝侯的儿子腓特烈，小时候给奶妈摔过一下，背有点驼，戴很高的假发，穿高跟鞋。跟威廉三世见面，威廉坐有扶手的椅子，他坐没有扶手的，气了好几年。邻居萨克森的选帝侯当上了波兰国王，汉诺威的快要当英国国王了，他还是选帝侯。
+
+可是帝国里头，除了波希米亚，谁也不许叫国王。他想起来，普鲁士公国在帝国外头。正好西班牙的卡洛斯二世快死了，皇帝要跟路易十四打仗，缺人。据说密码信写错了一个号码，本来该去找一位大臣，送到了皇帝的忏悔神父手里，那位神父很高兴，就给办成了。普鲁士出八千个兵，皇帝承认他是国王。欧根亲王说，给皇帝出这主意的大臣该绞死。
+
+1700 年 12 月，天气最冷的时候，他带着两百人、一千八百辆车、三万匹沿路换的马，从柏林走十二天到柯尼斯堡，他自己每天只赶早上那一段，中午停下来吃饭开宴会。
+
+1701 年 1 月 18 日，衣服上的钻石扣子一颗值三千。他坐在自己宫里，自己拿起王冠戴上，再走到王后跟前，给她也戴上，然后才去教堂，让两位临时升成主教的牧师抹油。王后索菲·夏洛特是全德意志最聪明的女人，跟莱布尼茨通信，仪式太长，她拿出鼻烟盒来闻了闻，国王瞪了她一眼。
+
+名称还有点讲究，叫“在普鲁士的国王”，不叫“普鲁士的国王”，因为西边那半个普鲁士还是波兰的。七十年以后瓜分了波兰，才改了一个字。
+
+花了六百万塔勒，国家一年的收入是四百万。
+
+王后跟莱布尼茨在柏林办了科学院。她死得早，三十六岁，据说讲，别可怜我，我马上可以去弄明白莱布尼茨从来没有给我讲清楚的那些事了，还给国王办一场大丧事，他最喜欢这个。
+
+儿子腓特烈·威廉一世 1713 年接了班，坐在父亲床边看着办完了一场很排场的丧礼，第二天把侍从辞了三分之二，银器化了还债，花园改成操场，自己穿军装，吃豌豆猪蹄。他军队养到八万，喜欢高个子兵，到处去买去偷，两米以上的，排成一队。他很少拿他们去打仗，舍不得。
+
+他自己的儿子喜欢法国诗跟笛子。
+@en
+Frederick was the Great Elector’s son. A nurse had dropped him when he was a baby, and his back was crooked. He wore a very tall wig and high heels. When he met William III, William sat in a chair with arms, and he had one without, and it annoyed him for years. His neighbour in Saxony had been made King of Poland. The one in Hanover was about to be King of England. He was still an elector.
+
+But inside the Empire nobody could be a king, except in Bohemia. Then it occurred to him that the Duchy of Prussia was outside. As it happened Carlos II of Spain was dying, and the Emperor was going to fight Louis XIV and was short of men. It is said that a number in a coded letter was misread. The matter should have gone to one of the ministers, and it was sent to the Emperor’s confessor, who was flattered and arranged it. Prussia would supply eight thousand men, and the Emperor would recognise a king. The ministers who had advised it ought to be hanged, said Prince Eugene.
+
+In December 1700, in the worst of the winter, he went from Berlin to Königsberg with a couple of hundred courtiers, eighteen hundred carriages, and thirty thousand horses along the way. It took twelve days, because he only travelled in the mornings. At noon there was a banquet.
+
+On 18 January 1701 every diamond button on his coat was worth three thousand ducats. He sat in his own palace, took the crown, and put it on his head. Then he went over to the Queen and crowned her. Only after that did they go to church, where two ministers who had been made bishops for the occasion anointed him. The Queen, Sophia Charlotte, was the cleverest woman in Germany and wrote letters to Leibniz. It was a long ceremony. She got out her snuffbox, and he glared at her.
+
+There was a fine point about the title. He was King in Prussia, and not King of Prussia, since the western half of it belonged to Poland. They changed that one word seventy years later, when Poland was being divided.
+
+It cost six million thalers. The country brought in four million a year.
+
+The Queen and Leibniz founded an academy in Berlin. She died young, at thirty-six. They shouldn’t pity her, she is supposed to have said. She was going to find out about the things that Leibniz had never been able to explain. And the King would have a splendid funeral to arrange, and there was nothing that he liked better.
+
+Their son, Frederick William I, came after him in 1713. He saw his father buried with all the pomp, and the next day dismissed two thirds of the court. The silver was melted down to pay the debts, and the pleasure garden became a parade ground. He wore uniform and liked pork and peas. He had an army of eighty thousand. He was very fond of tall soldiers. He had them bought or stolen all over Europe, and there was a whole regiment of them. He hardly ever took them into a war, because it would have been a pity.
+
+His own son liked French poetry and the flute.
+
+=== katte1730
+@meta 1730.85|1730年11月6日|6 November 1730|e|王子逃跑，好友被斩|The Crown Prince runs away|普鲁士|Prussia|14.647,52.588|PR
+@zb 国王叫儿子站在窗口，看着他最好的朋友给砍头。
+@eb The King had his son held at the window to see his best friend beheaded.
+@key Kingdom of Prussia|1730
+@who frederick2|腓特烈王子/Crown Prince Frederick|十八岁/Aged 18;fw1|腓特烈·威廉一世/Frederick William I|父亲、国王/His father, the King;katte|汉斯·赫尔曼·冯·卡特/Hans Hermann von Katte|少尉，好友/Lieutenant, his friend
+@zh
+士兵国王给儿子定过一张时间表，六点起床，不许翻身，跪下来大声祷告，七分钟吃早饭。儿子偷偷学拉丁文，偷偷吹笛子，偷偷买了三千本法文书，藏在外头租的房子里。父亲抓到一回骂一回，说他走路像个跳舞的，当着将军们的面打他，说，要是我父亲这样待我，我早就开枪打死自己了，你是没有脸的，什么都受得了。
+
+父亲自己也不好过，有一种遗传病，浑身疼，疼起来看谁都不顺眼。他拿手杖在街上打人，问你跑什么，说怕您，他追着打，说你们不许怕我，要爱我！
+
+1730 年夏天，国王带着儿子去德意志南边走亲戚。腓特烈十八岁，跟朋友卡特少尉说好，从那里跑到法国，再去英国。8 月 5 日天没亮他穿着一件红大衣站在谷仓门口等马，他的侍从已经去报告了。国王一路上没有说话，坐船到了自己的地方才抓起来。
+
+他说这不是逃学，是当兵的开小差，当兵的开小差要杀头。要不是一位将军挡在中间，他的剑就戳过去了。军事法庭审卡特，判了终身监禁，国王在纸上批，与其让公道从世上没有了，不如让他死。关于王子，军官们说我们没有资格审。
+
+11 月 6 日早上，屈斯特林的城堡。看守叫腓特烈走到窗户前面，国王的命令，得让他看着。底下院子里，卡特走过来，二十六岁。腓特烈把手伸出窗外，用法语喊，亲爱的卡特，请您原谅我。卡特鞠了一躬，说，殿下，没有什么可原谅的，我愿意为您死。他自己解开领子。腓特烈昏过去了。
+
+父亲真的想过连他一起杀，欧洲的国王们都写信来求情，皇帝也写了。一位老将军解开衣服说，陛下要血，就拿我的。
+
+后来放他出来在当地的衙门里抄账本，学怎么收税、养牛、种甜菜，学得很认真。他写信认错，写得很好，父亲看了哭。又叫他娶一位他不喜欢的公主，他写信给姐姐说，枪总还是有的。结婚以后有自己的小宫，吹笛子，跟伏尔泰通信，过了四年最好的日子，还写了一本书，说当国王的不该打仗去抢别人的地。
+
+1740 年父亲死了，他二十八岁。六个月以后他进了西里西亚。
+
+他当了四十六年国王，几乎没有跟人提过卡特这个名字。
+@en
+The Soldier King had drawn up a timetable for his son. He was to get up at six without turning over, kneel and say his prayers aloud, and have breakfast in seven minutes. The son learned Latin in secret, and the flute, and had bought more than three thousand French books and hidden them in a rented house. Whenever his father found something there was a scene. He walked like a dancer, he was told, and he was beaten in front of the generals. “If my father had treated me like this I would have shot myself,” said the King. “But you have no honour. You put up with everything.”
+
+The King wasn’t happy either. He had an inherited disease with dreadful pains, and then he couldn’t bear the sight of anybody. He hit people in the street with his stick. One man ran away, and said that he had been frightened. “You are not to fear me,” shouted the King, and went on hitting him, “you are to love me!”
+
+In the summer of 1730 he took his son to visit relations in the south of Germany. Frederick was eighteen. He had arranged with his friend, Lieutenant Katte, that he would slip off from there to France, and then to England. Before dawn on 5 August he was standing outside a barn in a red coat, waiting for the horses. His page had already told. The King said nothing for days, until they had come down the Rhine and were on his own ground. Then he had him arrested.
+
+This wasn’t a boy running away from school, he said. It was an officer deserting, and for that one lost one’s head. If a general hadn’t stepped in between he would have run him through. The court martial gave Katte imprisonment for life. The King wrote underneath that it would be better for him to die than for justice to go out of the world. About the Prince, the officers said that they weren’t competent to judge.
+
+On the morning of 6 November, in the fortress of Küstrin, they brought Frederick to the window. It was the King’s order that he must see it. Katte came across the yard below. He was twenty-six. Frederick put his hand out through the bars. “My dear Katte,” he called in French, “I beg you to forgive me!” Katte bowed. There was nothing to forgive, he said, and he died for him with joy. He undid his own collar. Frederick had fainted.
+
+The King really had thought of killing him too. Kings wrote from all over Europe to plead for him, and so did the Emperor. If His Majesty wanted blood, said one old general, and opened his coat, he should take his.
+
+They let him out in time to work in the local office. He copied accounts, and learned about taxes and cattle, and was very diligent. He wrote and said that he was sorry. He wrote it so well that his father wept. He was to marry a princess whom he didn’t like. There was always a pistol, he wrote to his sister. When he was married he had a small palace of his own, played the flute, and exchanged letters with Voltaire. Those were his four best years. He wrote a book too, which said that a king shouldn’t make war to take other people’s land.
+
+In 1740 his father died, and he was twenty-eight. Six months later he was in Silesia.
+
+He was king for forty-six years, and hardly ever mentioned Katte’s name to anybody.
+
+=== jena1806
+@meta 1806.79|1806年10月14日|14 October 1806|b|耶拿-奥尔施泰特战役|Jena-Auerstedt|拿破仑战争|The Napoleonic Wars|11.6,51.0|PR FR
+@zb 腓特烈大帝的军队在一天里没有了。拿破仑以为自己打的是主力，主力在二十公里外输给了达武。
+@eb Frederick the Great’s army disappeared in a day. Napoleon thought that he was fighting the main part of it. That was losing to Davout, fifteen miles away.
+@key Kingdom of Prussia|1806
+@st 雾中上山/Up the hill in the fog|10月14日清晨/14 Oct, early|1806.786|1806年10月14日/14 October 1806
+@st 两处溃败/Two defeats|10月14日中午/14 Oct, midday|1806.79|1806年10月14日/14 October 1806
+@col F=#2b4f9e P=#45494e
+w|F|8|0|11.62,50.88 11.6,50.91 11.575,50.935|拿破仑登上兰德格拉芬山/Napoleon climbs the Landgrafenberg|s d=12,10 k=f:fr
+b|P|0|p1|11.54,50.955|44,11|40|霍恩洛厄/Hohenlohe|e d=-22,-8 k=f:pru
+w|F|7|0|11.75,51.14 11.71,51.125 11.67,51.11|达武过科森桥/Davout, over the bridge at Kösen|s d=12,-8 k=f:fr
+w|P|7|0|11.53,51.08 11.57,51.09 11.62,51.1|不伦瑞克公爵与国王/Brunswick and the King|e d=-12,-8 k=f:pru
+w|F|8|1|11.58,50.935 11.54,50.96 11.48,50.98|缪拉的骑兵追向魏玛/Murat’s cavalry, towards Weimar|e d=-6,34 k=f:fr i=cuirass,60,.5,0,30,f
+w|F|7|1|11.67,51.105 11.63,51.095 11.58,51.08|达武一个军打赢主力/Davout, with one corps|s d=14,12 k=f:fr
+w|P|6|1|11.58,51.09 11.5,51.06 11.4,51.04|两股败兵撞在一起/The two routs run into each other|e d=-10,-12 dash k=f:pru
+x|1|11.56,50.95|
+x|1|11.62,51.093|
+p|耶拿/Jena|*|11.587,50.927|s d=16,10
+p|魏玛/Weimar|*|11.33,50.98|e d=-8,8
+p|奥尔施泰特/Auerstedt|*|11.59,51.095|e d=-14,-14
+g|萨勒河/Saale|14|*|11.68,51.02|r=70 dk
+c|napoleon|F|fr|*|11.7,50.89|拿破仑/Napoleon|法国皇帝/Emperor of the French
+c|davout|F|fr|*|11.76,51.08|达武/Louis-Nicolas Davout|法国元帅/French marshal
+c|brunswick|P|pru|*|11.42,51.11|不伦瑞克公爵/Duke of Brunswick|普军统帅，重伤而死/Prussian commander, mortally wounded
+@tags 战役/Battle,拿破仑战争/Napoleonic Wars
+@res 法国胜/French victory
+@A fr 法国/France;napoleon|拿破仑/Napoleon|皇帝/Emperor;davout|达武/Louis-Nicolas Davout|元帅/Marshal
+@B pru 普鲁士与萨克森/Prussia and Saxony;brunswick|不伦瑞克公爵/Duke of Brunswick|统帅/Commander;hohenlohe|霍恩洛厄/Prince Hohenlohe|军长/Corps commander
+@u line_nap|约 122,000/c. 122,000|约 12,500–15,000/12,500–15,000|军队/Army|约 120,000/c. 120,000|约 40,000，其中被俘约 25,000/c. 40,000, some 25,000 of them captured|grenadier
+@zh
+腓特烈大帝死了二十年，普鲁士的军队还是照他的样子操练，一分钟走七十五步。将军们平均六十几岁，元帅默伦多夫八十二。有人跟拿破仑说起他们，他说，我去的时候要是他在，我还来不了这儿呢，那是 1806 年 10 月底他站在腓特烈的棺材前面说的，让大家摘下帽子。
+
+普鲁士这十年一直中立，看别人打。拿破仑把莱茵那边的德意志小国合起来归自己管，神圣罗马帝国 8 月里没有了，又听说他答应把汉诺威还给英国，那是刚送给普鲁士的。王后路易丝又年轻又好看，穿着骑兵团的军装阅兵，军官们跑到法国大使馆的台阶上磨刀。9 月底送了一封信去，限他 10 月 8 日以前退兵。拿破仑 7 日看到信，说，有人约我 8 日见面，咱们不会让人家等。
+
+13 日夜里他到了耶拿，山上有条小路，大炮拉不动，他自己拿着灯笼站在那里看兵们凿石头。早上雾大，十步以外看不见人。
+--
+雾散了，霍恩洛厄把队伍排得整整齐齐站在一个村子前面，等援军，站了两个钟头，法国人躲在花园墙后面瞄着打，他们一动不动，一排一排地倒。中午就全完了，缪拉的骑兵拿着马鞭赶他们走。
+
+拿破仑很满意，写报告说打败了普鲁士国王跟主力。晚上达武的副官来了，说我们元帅今天碰上了六万三千人。拿破仑说，你们元帅大概看花了眼，因为达武戴眼镜，近视。
+
+主力真的在那边。达武只有两万六千人，在奥尔施泰特，一个对两个多，守了一上午，然后往前走。不伦瑞克公爵七十一岁，一颗子弹把两只眼睛都打瞎了，国王没有主意，也没有另派人当头。贝尔纳多特元帅带着一个军走在中间，两边的炮都听见了，哪边也没有去。
+
+败兵从两处往魏玛跑，在黑地里撞到一起。歌德在自己家里，进来两个法国兵要睡他的床，跟他同居了十八年的克里斯蒂娜把他们拦住了，五天以后他跟她去教堂结了婚。
+
+一位叫黑格尔的在耶拿大学刚写完《精神现象学》，看见拿破仑骑马出城，写信说，我看见皇帝，这个世界精神。
+
+以后一个月，要塞一座一座开门，有一座五千人的向八百个骑兵投降。27 日拿破仑进柏林，把勃兰登堡门上那辆四匹马的车拆下来运到巴黎。国王逃到最东边，王后路易丝去求拿破仑，没有求到，国家切掉一半，赔款，军队只许留四万二。
+
+留下来的几个人想，得从头来。农民不再是谁家的了，城市自己管自己，兵不许再打，打仗的本事靠考。那几个人叫施泰因、沙恩霍斯特、格奈森瑙。还有一个那天当了俘虏的年轻军官，叫克劳塞维茨。
+@en
+Frederick the Great had been dead for twenty years. The Prussian army still drilled as he had taught it, at seventy-five paces to the minute. The generals were over sixty on average, and Field Marshal Möllendorff was eighty-two. For ten years Prussia had been neutral and had watched the others. Napoleon joined up the small states along the Rhine under himself, and in August 1806 there was no Holy Roman Empire any more. Then they heard that he had offered Hanover to the English, and he had only just given it to Prussia. Queen Louise, who was young and beautiful, reviewed the troops in a cavalry uniform. The officers sharpened their swords on the steps of the French embassy. At the end of September they sent him a letter. He was to withdraw his army by 8 October. He read it on the 7th. They had been given an appointment for the 8th, he said, and he had never been late for one.
+
+On the night of the 13th he was at Jena. The path up the hill was too narrow for the guns. He stood there himself with a lantern while they hacked at the rock. In the morning there was a fog, and one couldn’t see ten paces.
+--
+When it lifted Hohenlohe drew up his men in perfect order in front of a village, and waited for help. They stood there for two hours. The French were behind the garden walls and took aim, and the Prussians didn’t move, and fell in rows. By early afternoon it was over. Murat’s cavalry chased them, and he had a riding whip in his hand.
+
+Napoleon was very pleased. He had beaten the King of Prussia and the main army, he wrote. In the evening an officer came from Davout. The Marshal had met more than sixty thousand men. “Your Marshal must be seeing double,” said Napoleon. Davout was short-sighted and wore spectacles.
+
+That had been the main army. Davout had twenty-six thousand men at Auerstedt, less than half as many. He held out all morning, and then he went forward. The Duke of Brunswick, who was seventy-one, was shot through both eyes. The King didn’t know what to do, and appointed nobody else. Marshal Bernadotte was in between with a whole corps. He could hear the guns on both sides, and went to neither.
+
+The two beaten armies were both making for Weimar, and in the dark they ran into each other. Two French soldiers came into Goethe’s house and wanted his bed. Christiane, who had lived with him for eighteen years, stood in their way. Five days later he took her to church and married her.
+
+At the university of Jena a man called Hegel was just finishing a book on the Phenomenology of Spirit. He had seen Napoleon ride out through the town. I saw the Emperor, he wrote, this world-soul.
+
+In the next month one fortress after another opened its gates. One of them, with five thousand men in it, surrendered to eight hundred hussars. Napoleon stood at the tomb of Frederick the Great. “Hats off, gentlemen,” he said. “If he were alive we wouldn’t be here.” On the 27th he was in Berlin. He had the chariot with the four horses taken down from the Brandenburg Gate and sent to Paris. Queen Louise went to him to plead, and it was no use. The country was cut in half and had to pay, and could keep forty-two thousand soldiers.
+
+There were some people who thought that one would have to begin again from the beginning. The peasants were free. The towns governed themselves. Soldiers mustn’t be flogged, and officers had to pass examinations. Their names were Stein, Scharnhorst and Gneisenau. There was also a young officer who had been taken prisoner after the battle, called Clausewitz.
+
+=== dybbol1864
+@meta 1864.3|1864年4月18日|18 April 1864|b|杜伯尔战役|Dybbøl|德意志统一|German unification|9.755,54.907|PR DK AT
+@zb 有个问题全欧洲只有三个人弄懂过：一个死了，一个疯了，第三个忘了。普鲁士用大炮解决了它。
+@eb Only three men in Europe had ever understood the question. One was dead, one had gone mad, and the third had forgotten. Prussia settled it with guns.
+@key Kingdom of Prussia|1864
+@st 炮击十座碉堡/The guns|4月2–17日/2–17 April|1864.29|1864年4月17日/17 April 1864
+@st 总攻/The assault|4月18日/18 April|1864.3|1864年4月18日/18 April 1864
+@col P=#45494e D=#a8322d
+f|D|*|9.745,54.925 9.742,54.915 9.745,54.905 9.752,54.897|wall
+b|D|*|d1|9.755,54.912|50,11|80|丹麦守军，十座碉堡/The Danes, ten redoubts|s d=16,-14 k=f:dk
+b|P|*|p1|9.715,54.91|60,12|80|弗里德里希·卡尔亲王/Prince Friedrich Karl|e d=-18,0 k=f:pru
+i|gun70|58|0|9.71,54.893|d=-16,16 n
+w|P|7|0|9.72,54.915 9.732,54.914 9.741,54.914|每天往前挖/Digging closer every day|m d=0,-26
+w|P|8|1|9.728,54.918 9.74,54.916 9.752,54.915|两个钟头突破/Through in two hours|e d=-6,-24 k=f:pru i=line18,34,.4,0,-24,n
+w|P|8|1|9.728,54.903 9.74,54.903 9.754,54.904||
+w|D|6|1|9.755,54.908 9.77,54.909 9.785,54.909|过桥退到阿尔斯岛/Over the bridges to Als|s d=6,22 dash k=f:dk
+x|1|9.748,54.91|
+p|森讷堡/Sønderborg|*|9.792,54.91|s d=8,-10
+p|杜伯尔磨坊/Dybbøl Mill|*|9.758,54.9065|s d=10,12
+g|弗伦斯堡峡湾/Flensburg Fjord|14|*|9.76,54.885|dk
+c|fkarl|P|pru|*|9.69,54.925|弗里德里希·卡尔/Prince Friedrich Karl|普军统帅/Prussian commander
+c|gerlach|D|dk|*|9.8,54.925|格拉赫/Georg Gerlach|丹麦统帅/Danish commander
+@tags 战役/Battle,德意志统一/German unification
+@res 普鲁士胜/Prussian victory
+@A pru 普鲁士/Prussia;fkarl|弗里德里希·卡尔/Prince Friedrich Karl|统帅/Commander;bismarck|俾斯麦/Otto von Bismarck|首相/Minister-president
+@B dk 丹麦/Denmark;gerlach|格拉赫/Georg Gerlach|统帅/Commander
+@u line18|约 37,000，突击约 10,000/c. 37,000, c. 10,000 in the assault|约 1,200/c. 1,200|军队/Army|约 11,000/c. 11,000|约 4,800，其中被俘约 3,600/c. 4,800, c. 3,600 of them captured|line18
+@u gun70|约 126 门/c. 126|0|大炮/Guns|约 66 门/c. 66|大部分/Most|gun18
+@zh
+石勒苏益格跟荷尔斯泰因这两个公国，夹在丹麦跟德意志中间，归丹麦国王管，可是不算丹麦。一个是德意志的，一个不是，一个里头说德语的多，一个两样都有，1460 年有份文书说，两个永远不许分开。英国首相帕默斯顿说，这件事只有三个人真正懂，一位是亲王，死了，一位是德国教授，疯了，第三位是我，我全忘了。
+
+1862 年普鲁士国王威廉要扩军，议会不给钱，他想退位，找来一位乡下贵族俾斯麦当首相，一米九，嗓子却尖，能吃能喝，写得一手好信。他第一个星期就跟议员们说，当今的大问题，不是靠演说跟多数票，是靠铁跟血来解决。钱没有批，他照样花了。
+
+1863 年丹麦新国王签了一部宪法，把石勒苏益格并了进去，俾斯麦说，这不合条约，拉着奥地利一起出兵。丹麦人想，1850 年赢过一回，英国也会来帮。英国没有来。
+
+2 月，大雪天，丹麦人从古老的土墙防线上半夜撤下来，退到杜伯尔，海边的十座土碉堡，后面有两条浮桥通到岛上。老百姓骂将军是卖国贼。普鲁士带来了克虏伯的新大炮，钢做的，有膛线，隔着海湾两公里多打过来，丹麦的旧炮够不着它们。一天打几千发，打了两个多星期，坑里全是水，人趴着，等。
+--
+4 月 18 日早上，六个钟头里打了八千发，十点正忽然停了。安静了几秒钟，一万普鲁士兵从最近的沟里跳出来，军乐队四支，三百个人，在壕沟里吹新写的《杜伯尔进行曲》。跑两百米，十三分钟占了头几座碉堡。
+
+丹麦后备的第八旅从磨坊那边反冲上来，把他们顶回去一段，好让别人过桥，三千人里没了一半。有位工兵克林克，据说抱着炸药把木栅炸开，喊，我叫克林克，我来开门。
+
+那天在场的还有国际红十字的观察员，头一回有人戴着白底红十字的袖章站在战场上，是一位荷兰上尉跟一位瑞士大夫。
+
+丹麦丢了五分之二的地，成了欧洲的一个小国。从那以后他们说，外面丢掉的，里头挣回来，把荒地都种上了树。杜伯尔那座磨坊给打坏了两回，盖起来两回，丹麦人把它印在面包上。
+
+奥地利跟普鲁士各管一个公国，两年以后就为了怎么管打了起来，七个星期，奥地利输了。这是俾斯麦的第二仗。还有第三仗。
+@en
+The duchies of Schleswig and Holstein lay between Denmark and Germany. The King of Denmark ruled them, but they weren’t Denmark. One of them belonged to the German Confederation, and the other didn’t. In one they spoke German, and in the other both. And there was a document of 1460 which said that they must never be separated. Only three men had ever really understood it, said Lord Palmerston. One was the Prince Consort, who was dead. The second was a German professor, who had gone mad. He himself was the third, and he had forgotten all about it.
+
+In 1862 King William of Prussia wanted a bigger army. The parliament wouldn’t pay, and he was thinking of abdicating. Then he sent for a country nobleman called Bismarck, a very big man with a high voice, who ate and drank enormously and wrote excellent letters. In his first week as minister-president he told the deputies that the great questions of the day weren’t settled by speeches and majorities, but by iron and blood. They voted against the money, and he spent it.
+
+In 1863 the new King of Denmark signed a constitution that took in Schleswig. This was against the treaties, said Bismarck, and he got the Austrians to come too. The Danes had won the last time, in 1850, and they thought that the English would help. The English didn’t.
+
+In February, in the snow, they gave up the ancient earthwork across Jutland in the middle of the night, and went back to Dybbøl. There were ten earth redoubts there beside the sea, and two pontoon bridges behind them to an island. At home people shouted that the general was a traitor. The Prussians brought up Krupp’s new guns, of steel, and rifled. They fired across the bay from more than a mile away, and the old Danish guns couldn’t reach them. It was thousands of shells a day, for two weeks. The men lay in holes full of water and waited.
+--
+On the morning of 18 April they fired eight thousand shells in six hours. At ten exactly it stopped. It was quiet for a few seconds. Then ten thousand Prussians jumped out of the nearest trench, and four bands with three hundred musicians, down in the trenches, played a new Düppel march. It was two hundred yards. In thirteen minutes they had the first redoubts.
+
+The Danish 8th Brigade was in reserve, and charged them from beside the mill. It pushed them back for a while, so that the others could get over the bridges, and lost half of its three thousand men. There was a sapper called Klinke who is said to have blown a hole in the palisade with a bag of powder, and himself with it.
+
+Two men from the new Red Cross were there that spring, a Dutch captain and a Swiss doctor. It was the first time that anybody had stood on a battlefield with a white armband and a red cross on it.
+
+Denmark had lost two fifths of its land, and was a very small country now. What is lost without must be won within, they said, and they planted trees on the heath. The mill at Dybbøl was shot to pieces twice and built up again twice, and it is on the packets of Danish bread.
+
+Austria and Prussia each looked after one of the duchies. Two years later they went to war about how that should be done, and in seven weeks Austria had lost. That was Bismarck’s second war. There was a third to come.
+
+=== empire1871
+@meta 1871.05|1871年1月18日|18 January 1871|e|德意志帝国成立|The German Empire|德意志统一|German unification|2.1204,48.8049|PR DE FR,Kingdom of Bavaria
+@pid versailles
+@zb 德意志帝国是在法国国王的镜厅里宣布的。新皇帝气得没有跟俾斯麦握手。
+@eb The German Empire was proclaimed in the King of France’s Hall of Mirrors. The new Emperor was so cross that he wouldn’t shake hands with Bismarck.
+@key German Empire|1871
+@who wilhelm1|威廉一世/William I|德意志皇帝/German Emperor;bismarck|俾斯麦/Otto von Bismarck|宰相/Chancellor;ludwig2|路德维希二世/Ludwig II|巴伐利亚国王/King of Bavaria;moltke|毛奇/Helmuth von Moltke|总参谋长/Chief of staff
+@zh
+色当以后法国皇帝当了俘虏，巴黎宣布是共和国，不肯停。普鲁士大军把巴黎围了四个月，大本营住在凡尔赛，路易十四的宫，一半当了医院，伤兵躺在画着胜利的天花板底下。巴黎城里吃马，吃猫，动物园的两头大象卡斯托跟波吕克斯也做成了菜，信坐着热气球飞出去。
+
+南边几个德意志国家也跟着一块儿打，俾斯麦想趁热把大家合起来。巴伐利亚的国王路德维希二世最难办，他二十五岁，迷瓦格纳的歌剧，喜欢修城堡，那时候牙疼，躺在床上谁也不见。俾斯麦替他起草了一封信，请普鲁士国王当皇帝，每年从一笔秘密的钱里给他三十万马克，他抄了一遍，签了字，后来修成了新天鹅堡。
+
+普鲁士国王威廉一世七十三岁，不高兴。他是个老实的军人，说普鲁士国王我当得好好的，要这个假少校的头衔做什么？又为了叫什么吵，他要叫“德国皇帝”，那些国王们不肯，听着像他们的地都归他了，只能叫“德意志皇帝”。前一天吵得老头哭了，说明天是我一生最不快活的一天。
+
+1871 年 1 月 18 日，一百七十年前普鲁士第一位国王给自己戴王冠的那天。镜厅里挤了几百个军官，靴子上全是泥，摆了一座从军营搬来的祭坛，牧师讲道讲得太长，把路易十四骂了一顿。俾斯麦穿着蓝军装，拿着纸，用很尖很平的声音念。巴登大公想了个办法，举手喊，威廉皇帝万岁！什么皇帝，没有说。大家喊了六声，窗玻璃都响，城外的大炮正在打巴黎。
+
+皇帝从台上走下来，跟将军们一个个握手，走过俾斯麦跟前，没有看他。
+
+有位画家安东·冯·维尔纳接到电报叫他快来，说有值得画的，他画了三张，头一张大家站得远远的，后来一张把俾斯麦画在中间，穿了白军装，那天他穿的是蓝的。俾斯麦的勋章也是后来才得的。
+
+十天以后巴黎投降。法国割掉阿尔萨斯跟洛林，赔五十亿法郎，中学地图上那一块涂成紫色，叫孩子们记着。
+
+德国一下子成了欧洲最大的国家，煤跟钢都是它的，大学是最好的。俾斯麦说，我们吃饱了。他接下来二十年的事，就是不让法国找到朋友。
+
+四十八年以后，在同一间屋子，摆了一张小桌子，请两个德国人来签字。
+@en
+After Sedan the Emperor of the French was a prisoner. Paris declared a republic and wouldn’t stop. The Prussians had surrounded the city for four months, and their headquarters were at Versailles. Half of Louis XIV’s palace was a hospital, and the wounded lay under ceilings painted with his victories. In Paris they ate horses and cats, and the two elephants from the zoo, Castor and Pollux. The post went out by balloon.
+
+The south German states were in the war as well, and Bismarck wanted to join them all together while it was still going on. The most difficult was King Ludwig II of Bavaria. He was twenty-five, worshipped Wagner, liked building castles, and at the moment had toothache and was in bed and wouldn’t see anybody. Bismarck drafted a letter for him, in which he asked the King of Prussia to be Emperor. He would have three hundred thousand marks a year out of a secret fund. Ludwig copied it out and signed. It went into Neuschwanstein.
+
+King William I was seventy-three and didn’t like it. He was a plain soldier. He was perfectly happy as King of Prussia, and compared it with being made an honorary major. Then they quarrelled over the name. He wanted to be Emperor of Germany. The other kings wouldn’t have that, since it sounded as if their land belonged to him. It could only be German Emperor. On the day before the old man was in tears. Tomorrow would be the unhappiest day of his life, he said.
+
+It was 18 January 1871, a hundred and seventy years to the day after the first King in Prussia had crowned himself. Hundreds of officers in muddy boots stood in the Hall of Mirrors. There was a field altar. The chaplain preached for too long, and was rude about Louis XIV. Bismarck, in blue, read the proclamation in a high flat voice. The Grand Duke of Baden had thought of a way out. “Long live Emperor William!” he shouted, and didn’t say of what. They cheered six times, and the windows rattled. One could hear the guns that were firing on Paris.
+
+The Emperor came down from the platform and shook hands with the generals one after another. He walked past Bismarck and didn’t look at him.
+
+A painter called Werner had been sent a telegram that there would be something worth his brush. He painted it three times. In the first one everybody is a long way off. In a later one Bismarck stands in the middle, in white, and with a medal that he was given afterwards.
+
+Ten days later Paris surrendered. France lost Alsace and Lorraine, and had to pay five billion francs. In French schools that piece of the map was coloured violet, so that the children should remember.
+
+Suddenly Germany was the strongest country on the continent. It had the coal and the steel, and the best universities. They had had enough, said Bismarck. For the next twenty years he spent his time making sure that France had no friends.
+
+Forty-eight years later there was a small table in the same room, and two Germans were asked to come in and sign.
+
+=== bismarck1890
+@meta 1890.21|1890年3月18日|18 March 1890|e|俾斯麦下台|Dropping the pilot|德意志帝国|The German Empire|13.3777,52.5163|DE
+@zb 二十九岁的皇帝嫌七十五岁的宰相管得太多，叫他走。二十四年以后大家才知道他管的是什么。
+@eb The Emperor was twenty-nine, and thought that the Chancellor, who was nearly seventy-five, decided too much. It was twenty-four years before people saw what it was that he had been deciding.
+@key German Empire|1890
+@who wilhelm2|威廉二世/Wilhelm II|德意志皇帝/German Emperor;bismarck|俾斯麦/Otto von Bismarck|宰相/Chancellor;caprivi|卡普里维/Leo von Caprivi|继任宰相/The next Chancellor
+@zh
+俾斯麦统一德国以后，一仗也没有再打。他说欧洲有五个大国，最好总是跟三个里头的两个站在一起。他跟奥地利有约，跟意大利有约，跟俄国还有一份秘密的，谁打你我都不帮。有人给他看非洲地图，说这里有多少地，他说，我的非洲地图在欧洲，这边是俄国，那边是法国，我们在中间，这就是我的非洲地图。
+
+在国内他斗过教会，没有斗赢；斗过社会党，也没有斗赢，斗不赢就先给工人发了医疗保险、工伤保险、养老金，全世界头一份，七十岁起领。那时候活到七十岁的不多。
+
+老皇帝活到九十岁，说在俾斯麦手底下当皇帝不容易。1888 年他死了，儿子喉癌，说不出话，当了九十九天也死了。孙子威廉二世二十九岁，左胳膊生下来就是坏的，藏在口袋里，说话又快又多，一天换六回军装，喜欢参加别人的每一件事，有人说他每次婚礼都想当新娘，每次葬礼都想当死人。他小时候最崇拜俾斯麦，现在说，我让这老头喘六个月气，然后我自己来。
+
+1890 年 3 月，为了工人的事、为了谁能见皇帝，两个人吵翻了。15 日一大早皇帝去敲他的门，俾斯麦从床上起来，七十五岁差半个月，扔了一个文件夹，露出一封信，又赶快藏起来，皇帝说给我看，信里是俄国沙皇说的话，说这小子没有教养，不老实。皇帝脸白了，拿起帽子走了。
+
+18 日俾斯麦交了辞职信，写了六页，都是说错在皇帝的。皇帝批准了，对外说是因为身体不好，送了一张自己的画像跟一个公爵的头衔，俾斯麦说，这个名字我旅行的时候可以拿来当假名。
+
+英国《笨拙》杂志登了一张画，一位戴王冠的年轻人靠在船栏杆上，看着老领航员走下舷梯，题目叫《领航员下船》。
+
+走之前他办的最后一件公事，是跟俄国续那份秘密的约。接他的卡普里维是个老实将军，说这么多约我记不住，像同时抛五个球，俾斯麦会，我不会，就没有续。四年以后，俄国跟法国签了约，军乐队在彼得堡给法国军舰奏了《马赛曲》，沙皇站着听完了。
+
+老头子在乡下写回忆录，头几个月卖掉三十万册，谁来看他他就骂皇帝。他说过，早晚有一天欧洲要打大仗，起因会是巴尔干哪一件该死的蠢事。1898 年他死了。他还说过，腓特烈大帝死后二十年就是耶拿，照这个样子，我走后二十年也差不多。
+
+他走了是二十四年。
+@en
+Once he had united Germany Bismarck didn’t fight another war. There were five great powers in Europe, he said, and one should always be one of three. He had a treaty with Austria and one with Italy, and a secret one with Russia. Somebody showed him a map of Africa with a lot of land on it. His map of Africa was in Europe, he said. Here was Russia, and there was France, and they were in the middle.
+
+At home he had fought the Church and hadn’t won. He had fought the Socialists and hadn’t won that either. In the meantime he gave the workers sickness insurance, accident insurance and an old-age pension, the first in the world. One got it from seventy, and not many people lived to be seventy.
+
+The old Emperor lived to be ninety. It wasn’t easy to be Emperor under Bismarck, he used to say. He died in 1888. His son had cancer of the throat and couldn’t speak, and was Emperor for ninety-nine days. Then it was the grandson, Wilhelm II, who was twenty-nine. His left arm had been damaged when he was born, and he hid it. He talked fast and a great deal, changed his uniform several times a day, and wanted to be in everything. At every wedding he would have liked to be the bride, people said, and at every funeral the corpse. As a boy he had worshipped Bismarck. Now he would let the old man have six months to get his breath, he said, and then he would rule himself.
+
+In March 1890 they fell out over the workers, and over who was allowed to talk to the Emperor. Early on the 15th Wilhelm had him got out of bed. Bismarck was two weeks short of seventy-five. He threw down a folder, and a letter showed, and he made a point of hiding it. Wilhelm wanted to see it. It said what the Tsar thought of him, a badly brought up boy, and dishonest. He went pale, took his helmet, and left.
+
+On the 18th Bismarck sent in his resignation. It was six pages long, and all of it was the Emperor’s fault. The Emperor announced that it was for reasons of health. He gave him his portrait and made him a duke. He could use the name when he wanted to travel incognito, said Bismarck.
+
+In England there was a drawing in Punch. A young man with a crown leans over the side of a ship, and an old pilot goes down the steps. It was called Dropping the Pilot.
+
+The last thing on his desk had been the secret treaty with Russia, which was due to be renewed. His successor, Caprivi, was an honest general. Bismarck could keep five balls in the air at once, he said, and he himself could only manage two. So it wasn’t renewed. Four years later Russia had a treaty with France. A French fleet had visited St Petersburg, and the Tsar had stood up for the Marseillaise.
+
+The old man sat in the country and wrote his memoirs, and three hundred thousand copies were sold in a few days. When visitors came he abused the Emperor. One day there would be a great war in Europe, he had said, and it would come out of some damned foolish thing in the Balkans. He died in 1898. Jena had come twenty years after Frederick the Great, he had also said, and at this rate it would come twenty years after him.
+
+It was twenty-four years after he had left.
+
+=== tannenberg1914
+@meta 1914.66|1914年8月23–30日|23–30 August 1914|b|坦能堡战役|Tannenberg|第一次世界大战|The First World War|20.4,53.55|PR DE RU
+@zb 俄国两位将军分头进来，中间隔着湖。他们用明码发电报，德国人每天早上抄下来当早饭看。
+@eb Two Russian generals came in on either side of the lakes. They sent their orders uncoded, and the Germans read them with their breakfast.
+@key German Empire|1914
+@st 两路入境/Two armies come in|8月17–23日/17–23 Aug|1914.645|1914年8月22日/22 August 1914
+@st 转身南下/The Germans turn south|8月24–27日/24–27 Aug|1914.655|1914年8月26日/26 August 1914
+@st 合围/The trap closes|8月28–30日/28–30 Aug|1914.662|1914年8月30日/30 August 1914
+@col G=#45494e R=#3f7350
+w|R|8|0|22.9,54.6 22.3,54.6 21.7,54.6|伦嫩坎普夫，第1集团军/Rennenkampf, 1st Army|s d=6,-16 k=f:ru
+w|R|8|0|20.9,52.8 20.7,53.1 20.55,53.4|萨姆索诺夫，第2集团军/Samsonov, 2nd Army|s d=12,8 k=f:ru
+b|G|0|g1|21.3,54.6|14,70|10|德国第8集团军/German 8th Army|e d=-16,-10 k=f:gem
+w|G|7|1|21.4,54.5 21.0,54.2 20.85,53.85|马肯森步行南下/Mackensen marches south|e d=-14,0 k=f:gem
+w|G|7|1|20.6,54.6 19.6,54.2 19.75,53.6|弗朗索瓦坐火车绕到西边/François, by train to the west|e d=-12,-14 k=f:gem dash
+b|G|1|g2|20.25,53.55|60,12|-20|肖尔茨顶住中路/Scholtz holds the centre|m d=0,-20
+w|G|8|2|19.8,53.35 20.2,53.33 20.65,53.35|弗朗索瓦封住退路/François cuts them off|e d=-10,16 k=f:gem
+w|G|7|2|20.95,53.75 21.05,53.6 20.95,53.42|马肯森/Mackensen|s d=12,-8 k=f:gem
+b|R|2|r1|20.5,53.52|60,26|0|被围的俄军/The Russians, surrounded|m d=0,4 k=f:ru
+x|2|20.35,53.42|
+p|柯尼斯堡/Königsberg|*|20.51,54.71|s d=8,-6
+p|坦能堡/Tannenberg|*|20.14,53.5|e d=-8,-4
+p|华沙/Warsaw|*|21.01,52.23|s d=8,4
+g|马祖里湖区/Masurian Lakes|14|*|21.7,53.95|dk
+c|hindenburg|G|gem|*|19.2,53.9|兴登堡/Paul von Hindenburg|德国第8集团军/German 8th Army
+c|samsonov|R|ru|*|21.4,53.05|萨姆索诺夫/Alexander Samsonov|俄国第2集团军/Russian 2nd Army
+c|rennenkampf|R|ru|*|22.7,54.2|伦嫩坎普夫/Paul von Rennenkampf|俄国第1集团军/Russian 1st Army
+@tags 战役/Battle,一战/First World War,合围/Encirclement
+@res 德国胜/German victory
+@A gem 德国/Germany;hindenburg|兴登堡/Paul von Hindenburg|统帅/Commander;ludendorff|鲁登道夫/Erich Ludendorff|参谋长/Chief of staff;hoffmannm|霍夫曼/Max Hoffmann|作战参谋/Operations officer
+@B ru 俄国/Russia;samsonov|萨姆索诺夫/Alexander Samsonov|第2集团军/2nd Army;rennenkampf|伦嫩坎普夫/Paul von Rennenkampf|第1集团军/1st Army
+@u ger_inf|约 150,000–166,000/150,000–166,000|约 12,000–14,000/12,000–14,000|军队/Army|第2集团军约 190,000–230,000/2nd Army, 190,000–230,000|约 78,000 伤亡，92,000 被俘/c. 78,000 casualties, 92,000 prisoners|0
+@zh
+德国人的计划是先六个星期打垮法国，再掉头打俄国，俄国那么大，动员总得六个星期。俄国答应了法国，两个星期就来了，衣服跟面包都没有备齐。东普鲁士只留了一个集团军。
+
+俄国来两支，伦嫩坎普夫从东边，萨姆索诺夫从南边，中间是一串湖，隔着走路五六天。这两位将军，据说日俄战争的时候在奉天火车站上打过架，互相扇耳光，这个故事是德国参谋霍夫曼讲的，不一定真。
+
+8 月 20 日东边头一仗德国人没有打好，司令吓坏了，打电话说要退到维斯瓦河去，柏林把他换了。火车上带来两个人，鲁登道夫，刚在比利时拿了列日，跟兴登堡，六十六岁，退了休，坐在汉诺威的咖啡馆里等人叫他，接到电报回了四个字，准备好了，军装都没有合身的，在车站跟鲁登道夫头一回见面。
+
+其实霍夫曼已经把命令写好了，留一个骑兵师在东边装样子，剩下的全部坐火车、走路，往南去。
+--
+俄国人的电报员不够，密码本有的军有，有的军没有，干脆用明码喊。德国人听见伦嫩坎普夫说明天走到哪里，走得很慢；听见萨姆索诺夫说，敌人在退，我去追。
+
+萨姆索诺夫的兵走了九天沙地，没有吃上热饭，有的连干粮也断了。上头一天一封电报催他快走，说你胆小。
+--
+27 日，弗朗索瓦将军在西南角上，命令叫他打这边，他没有听，直直往东走，把背后的路掐断了；马肯森从东北角过来。中间的树林里关了五个军，谁也找不到谁。
+
+28 日萨姆索诺夫自己骑着马上前线，跟总部断了线，想着，沙皇信任过我，叫我怎么再去见他。30 日夜里在树林里跟几个军官手拉手走，指南针的火柴用完了，他落在后头，一声枪响。
+
+伦嫩坎普夫一直没有来，后来说他不知道。
+
+抓了九万二千人，用了六十列火车往后送。逃出来的一万。小仓库里烧了一堆纸，两个军长也在俘虏里。
+
+离那里不远，1410 年波兰人打败过条顿骑士团，德国人叫坦能堡，霍夫曼提议就叫这个名字，算是报了五百年的仇。
+
+兴登堡一下成了神，柏林给他立了十二米高的木头像，捐一块钱可以往上钉一颗钉子。霍夫曼后来带人去看战场，指着说，这是兴登堡打仗以前睡觉的地方，这是他打仗以后睡觉的地方，这是他打仗的时候睡觉的地方。
+
+法国那边，有两个军本来在西线，给调来帮忙，走到半路这边已经打完了。那时候巴黎前头正少那两个军。
+@en
+The German plan was to beat France in six weeks and then turn round. Russia was so big that it would need six weeks to get ready. But the Russians had promised the French, and they came after two, without enough bread or boots. One German army had been left in East Prussia.
+
+Two Russian armies came, Rennenkampf from the east and Samsonov from the south, and between them was a chain of lakes. They were five or six days’ march apart. It was said that the two generals had once hit each other on the platform at Mukden, in the war with Japan. The story comes from a German staff officer called Hoffmann, and needn’t be true.
+
+On 20 August the Germans had the worst of the first battle, in the east. Their commander lost his nerve and telephoned that he was going back behind the Vistula. Berlin dismissed him. Two men were put on a train. One was Ludendorff, who had just taken Liège. The other was Hindenburg, who was sixty-six and retired. He had been sitting in Hanover waiting to be asked. He wired back that he was ready. His uniform was out of date, and he met Ludendorff for the first time on the platform.
+
+In fact Hoffmann had already written the orders. One cavalry division would stay in the east and look like an army. All the rest would go south, on foot or by train.
+--
+The Russians hadn’t enough telegraphists. Some corps had the code book and some hadn’t, and so they sent it in plain language. The Germans heard where Rennenkampf would be tomorrow, and it wasn’t far. They heard Samsonov say that the enemy was retreating and that he would go after them.
+
+Samsonov’s men had been walking through sand for nine days without a hot meal. Every day his superiors telegraphed to him to hurry, and one of them called him a coward.
+--
+On the 27th General François, in the south-west, had orders to turn one way. He didn’t obey. He went straight on east and cut the roads behind them. Mackensen was coming down from the north-east. Several Russian corps were shut up in the woods, and nobody could find anybody.
+
+On the 28th Samsonov had ridden to the front himself, and was out of touch with everybody. The Tsar had trusted him, he said, and how could he face him again. On the night of the 29th he was walking through the forest with a few officers. They held each other’s hands, and had used up the matches for the compass. He dropped behind, and there was a shot.
+
+Rennenkampf had never come. He hadn’t known, he said.
+
+There were ninety-two thousand prisoners, and it took sixty trains to move them. About ten thousand men got away.
+
+Not far off the Poles had beaten the Teutonic Knights in 1410. The Germans call that battle Tannenberg. Hoffmann suggested that they should use the name again, and then it would be avenged after five hundred years.
+
+Hindenburg became a sort of god. In Berlin there was a wooden statue of him forty feet high, and for a mark one could knock a nail into it. In later years Hoffmann used to take visitors round. This was where the Field Marshal slept before the battle, he said, and this was where he slept after the battle, and this was where he slept during the battle.
+
+Two German corps had been taken from the west to help. They were still on the train when it was over. At that moment they were badly missed outside Paris.
+
+=== kaiser1918
+@meta 1918.86|1918年11月9日|9 November 1918|e|德皇退位|The Kaiser goes|第一次世界大战|The First World War|13.3761,52.5186|DE NL
+@pid bismarck1890
+@zb 皇帝还没有答应退位，报纸上已经说他退了。两个钟头里，柏林宣布了两个共和国。
+@eb The Kaiser hadn’t yet agreed to abdicate when it was in the papers that he had. In two hours two republics were proclaimed in Berlin.
+@key German Empire|1918
+@who wilhelm2|威廉二世/Wilhelm II|德意志皇帝/German Emperor;baden|马克斯·冯·巴登/Max von Baden|宰相/Chancellor;ebert|艾伯特/Friedrich Ebert|社会民主党/Social Democrat;scheidemann|谢德曼/Philipp Scheidemann|社会民主党/Social Democrat;liebknecht|李卜克内西/Karl Liebknecht|斯巴达克联盟/Spartacist
+@zh
+1918 年春天德国人又往巴黎冲了一回，差一点，冲不动了。8 月以后天天往后退，美国人一个月来三十万。国内四年没有吃饱，面包里掺锯末，冬天吃芜菁，流感来了没有力气扛。9 月底鲁登道夫跟皇帝说，得马上停战，而且得让那帮文官去谈，让他们喝自己煮的汤。
+
+10 月底，海军司令部想出海跟英国人打最后一仗，水兵们说我们不干，把炉火熄了。11 月 4 日基尔的军舰升了红旗，一个星期里，火车把水兵带到哪里，哪里就换红旗，巴伐利亚的国王在公园散步，有人跟他说，陛下回家吧，闹革命了，他带着一盒雪茄走了。
+
+皇帝在比利时的温泉小城斯帕，跟将军们在一起。他说要带兵打回柏林去。接替鲁登道夫的格勒纳将军说，军队会在自己的将军带领下有秩序地回家，可是不会在陛下带领下。皇帝说，他们跟我发过军旗的誓！格勒纳说，今天，军旗的誓就是几个字罢了。
+
+11 月 9 日柏林，工人放下活往市中心走，举着牌子，兄弟，别开枪。宰相巴登亲王是皇帝的表亲，一个钟头打一回电话问退了没有，斯帕说正在写。中午他等不了了，自己发了消息，说皇帝已经决定退位。然后把宰相交给了社会民主党的头头艾伯特，一位做马鞍子的，艾伯特其实想留个君主，说我恨革命像恨罪孽一样。
+
+下午两点，艾伯特的同事谢德曼在国会食堂喝土豆汤，有人跑进来说，李卜克内西要在皇宫宣布苏维埃共和国了。谢德曼放下勺子，走到窗口，跟底下的人讲了几句，讲到最后说，德意志共和国万岁！回来接着喝汤，汤凉了，艾伯特脸气得发青，拍着桌子说，你没有权利宣布这个。四点钟，李卜克内西站在皇宫阳台上，也宣布了一个。
+
+皇帝在斯帕看到自己退了位的电报，说，叛变，不要脸的叛变！第二天天没亮，他的金白色的火车改坐汽车，到了荷兰边境，因为是星期天早上，等了六个钟头才有人来管。住进一位伯爵家，头一句话说，现在给我一杯真正的英国好茶。
+
+11 日停战。皇帝家五百年，连国王带选帝侯，完了。德意志还有二十二位国王跟公爵，一个星期里都没了，差不多没有人开枪。
+
+他在荷兰的多伦又活了二十三年，每天锯木头，锯了几万棵树。有时候算一算，说他们会请我回去的。1940 年德国兵又到了巴黎，他给希特勒发了一封贺电。
+@en
+In spring 1918 the Germans had made one more rush for Paris and nearly got there. After August they went back every day, and three hundred thousand Americans were arriving every month. At home they hadn’t eaten properly for four years. There was sawdust in the bread, and in one winter there had only been turnips, and then came the influenza. At the end of September Ludendorff told the Kaiser that there must be an armistice at once. And the politicians should see to it, he said. They could eat the soup that they had cooked for us.
+
+At the end of October the naval command wanted to go out for one last battle with the English. The sailors put out the fires. On 4 November the ships at Kiel had red flags. In a week it went wherever a train took a sailor. The King of Bavaria was walking in the park, and a passer-by told him that he had better go home, because there was a revolution. He left with a box of cigars.
+
+The Kaiser was with the generals at Spa, in Belgium. He would lead the army back to Berlin and put things in order, he said. General Groener had taken over from Ludendorff. The army would march home in good order under its own commanders, he said, but not under the command of Your Majesty. They had sworn an oath to the colours, said the Kaiser. Today, said Groener, that was only a form of words.
+
+On 9 November the workers in Berlin put down their tools and walked into the centre. Brothers, don’t shoot, it said on their placards. The Chancellor was Prince Max of Baden, a cousin. He kept telephoning to Spa to ask whether the Kaiser had abdicated. It was being drafted, they said. At noon he couldn’t wait any longer, and announced that the Kaiser had decided to. Then he handed over to Ebert, the leader of the Social Democrats, who had been a saddler. Ebert would really have liked to keep a monarch. He hated revolution like sin, he had said.
+
+At two Ebert’s colleague Scheidemann was having potato soup in the canteen of the Reichstag. Somebody ran in and said that Liebknecht was about to proclaim a Soviet republic at the palace. Scheidemann put down his spoon, went to a window, and made a short speech. “Long live the German Republic!” he said at the end. When he got back the soup was cold. Ebert was purple, and banged on the table. He had no right to proclaim it. At four Liebknecht stood on the balcony of the palace and proclaimed another.
+
+The Kaiser read in Spa that he had abdicated. It was barefaced treason, he said. Before dawn the next day he drove to the Dutch border. It was a Sunday morning, and he had to wait for six hours until somebody came. A count took him in. “Now I must have a cup of real good English tea,” he said.
+
+On the 11th there was the armistice. The Hohenzollerns had been there for five hundred years, as electors and as kings, and it was over. The other kings and dukes, some two dozen of them, had all gone within a few weeks, and hardly anybody had fired a shot.
+
+He lived at Doorn in Holland for twenty-three years, and sawed wood every day, tens of thousands of trees. Now and then he worked out when they would ask him to come back. In 1940, when German soldiers were in Paris again, he sent Hitler a telegram to congratulate him.
+
+=== reichstag1933
+@meta 1933.16|1933年2月27日|27 February 1933|e|国会纵火案|The Reichstag fire|走向二战|The road to war|13.3761,52.5186|DE
+@pid bismarck1890
+@zb 希特勒当总理四个星期，国会着了火。第二天早上，宪法里的那些自由都没有了。
+@eb Hitler had been Chancellor for four weeks when the parliament caught fire. By the next evening there were no more liberties in the constitution.
+@key Weimar Republic|1932
+@who hitler|希特勒/Adolf Hitler|总理/Chancellor;hindenburg|兴登堡/Paul von Hindenburg|总统，八十五岁/President, aged 85;papen|巴本/Franz von Papen|副总理/Vice-chancellor;lubbe|范德卢贝/Marinus van der Lubbe|荷兰泥瓦工/Dutch bricklayer;wels|韦尔斯/Otto Wels|社会民主党主席/Leader of the Social Democrats
+@zh
+1923 年一个面包卖两千亿马克，后来好了几年。1929 年美国的银行把借的钱要回去，到 1932 年，六百万人没有活干，排着队领汤。最老实的人也想，换谁都行，只要不一样。纳粹党 1928 年得了百分之二点六的票，1932 年夏天得了百分之三十七，成了最大的一家。
+
+总统是坦能堡那位兴登堡，八十五岁，嫌希特勒，叫他波希米亚下士，说顶多让他当个邮政部长，好在后面舔我的邮票。可是议会一直凑不出多数，总理换了三个。前总理巴本想出个主意，让希特勒当总理，部长里只给他两个，剩下的都是我们的人，他说，我们把他雇下来了，两个月就把他挤到角落里吱吱叫。
+
+1933 年 1 月 30 日中午，希特勒宣了誓。晚上冲锋队举着火把从勃兰登堡门走过去，走了几个钟头，画家利伯曼住在旁边，看着窗外说，我吃不了那么多，想吐都不够吐的。
+
+2 月 27 日晚上九点多，国会大厦着火了，会场的圆顶烧得透亮。警察在里头抓到一个人，光着上身，一身汗，荷兰泥瓦工范德卢贝，二十四岁，眼睛差不多瞎了，从前当过共产党。他说是我一个人干的，想叫工人起来。希特勒跟戈林赶到了，还没有问清楚，就说这是共产党造反的信号，再也没有慈悲了，谁挡路谁就给砍倒。是不是真的只有他一个人，历史学家吵了几十年，现在多数人觉得大概是。
+
+当天夜里照着早就写好的名单抓了几千人。第二天，总统签了一道命令，说话的自由，开会的自由，信不许拆，房子不许随便搜，没有判决不许关人，这几条，暂时停一停。停了十二年。
+
+3 月在达豪一座旧火药厂里，开了头一座集中营，报上登了消息。
+
+23 日国会借一座歌剧院开会，走廊里站满冲锋队，要表决一条法律，四年里总理可以自己定法律，不用问国会。共产党的八十一位不是关了就是跑了。社会民主党的韦尔斯站起来，口袋里据说放着毒药，他说，你们可以拿走我们的自由跟性命，拿不走我们的荣誉。四百四十四比九十四。
+
+夏天，别的党都没有了。第二年 6 月底，他一个周末里杀掉了自己这边不听话的一百来人，也杀了前任总理。8 月兴登堡死了，两个位子合成一个，叫元首。军队每个人对着他的名字发誓。
+
+巴本后来活到 1969 年。
+@en
+In 1923 a loaf had cost two hundred billion marks. Then there were a few better years. In 1929 the American banks wanted their loans back. By 1932 six million people had no work, and queued for soup. Even the quietest among them thought that anybody would do, as long as it was something different. In 1928 the Nazis had 2.6 per cent of the votes. In the summer of 1932 it was thirty-seven, and they were the largest party.
+
+The President was Hindenburg, from Tannenberg. He was eighty-five and couldn’t bear Hitler, whom he called the Bohemian corporal. He might make him Postmaster-General, he said, and then he could lick stamps with his head on them. But there was never a majority, and they had had three chancellors in a year. One of those, Papen, thought of a way. Hitler would be Chancellor, with only two of his own people in the cabinet. All the others would be theirs. They had hired him, said Papen. In two months they would have pushed him into a corner until he squeaked.
+
+At noon on 30 January 1933 Hitler was sworn in. In the evening the storm troopers marched through the Brandenburg Gate with torches for hours. The painter Liebermann lived next door and looked out of the window. He couldn’t eat as much as he would like to throw up, he said.
+
+After nine on the evening of 27 February the Reichstag was on fire, and the glass dome glowed. In the building the police found a man with nothing on above the waist, running with sweat. He was Van der Lubbe, a Dutch bricklayer of twenty-four, who was nearly blind and had once been a Communist. He had done it alone, he said, to make the workers rise. Hitler and Göring arrived. Nobody had looked into anything yet. This was the signal for a Communist rising, they said, and there would be no mercy now. Whoever stood in their way would be cut down. Historians have argued for decades about whether he really was alone. Most of them now think that he probably was.
+
+Thousands of people were arrested that night and in the next days, and the lists had been ready. On the 28th the President signed a decree. Freedom of speech, freedom to meet, the privacy of letters, no searches without a warrant, no prison without a judgement, all this was suspended until further notice. It was suspended for twelve years.
+
+In March the first concentration camp was opened in an old powder factory at Dachau. It was in the newspapers.
+
+On the 23rd the parliament met in an opera house. The corridors were full of storm troopers. It was to pass a law by which the Chancellor could make laws for four years without asking it. The eighty-one Communists were in prison or had fled. Otto Wels of the Social Democrats stood up, and is said to have had poison in his pocket. They could take their freedom and their lives, he said, but not their honour. It was 444 to 94.
+
+By the summer there were no other parties. At the end of June in the next year he had his own unruly people killed in a weekend, a hundred or so, and a former chancellor with them. In August Hindenburg died. The two offices were made into one, and he was called the Leader. Every soldier swore an oath to him by name.
+
+Papen lived until 1969.

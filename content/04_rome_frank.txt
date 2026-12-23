@@ -73,7 +73,7 @@ c|augustus|R|emp|3|7.75,52.55|奥古斯都/Augustus|罗马皇帝/Roman emperor
 @tags 战役/Battle,罗马边境/Roman frontier
 @res 日耳曼军胜/German victory
 @A emp 罗马军/Romans;varus|瓦卢斯/Varus|总督/Governor;augustus|奥古斯都/Augustus|皇帝/Emperor
-@B b:日:#5b6b2f:#f3e6c4 日耳曼各部/German tribes;arminius|阿米尼乌斯/Arminius|切鲁西首领/Cheruscan chief
+@B 0 日耳曼各部/German tribes;arminius|阿米尼乌斯/Arminius|切鲁西首领/Cheruscan chief
 @u leg|3 个军团，约 1.5–2 万人/3 legions, 15,000–20,000|几乎全军覆没/Almost all lost|军队/Army|约 1–2 万人/c. 10,000–20,000|损失不明/Unknown|ger
 @zh
 瓦卢斯是个老练的官，在叙利亚当过总督，据说穷着进去、富着出来。奥古斯都派他管莱茵河以东新占的地方。他觉得日耳曼人已经是罗马人了，就开起法庭来，教他们打官司、交税。日耳曼人很配合，专门编了些案子请他断，断完了还谢谢他。
@@ -157,7 +157,7 @@ c|caratacus|B|0|1|-0.75,51.95|卡拉塔库斯/Caratacus|卡图维劳尼首领/Ca
 @tags 登陆/Invasion,罗马扩张/Roman expansion
 @res 罗马军胜/Roman victory
 @A emp 罗马军/Romans;claudius|克劳狄/Claudius|皇帝/Emperor;vespasian|韦斯巴芗/Vespasian|第二军团/Second Legion
-@B b:卡:#3f6b4c:#f3e6c4 不列颠诸部/British tribes;caratacus|卡拉塔库斯/Caratacus|首领/Prince
+@B 0 不列颠诸部/British tribes;caratacus|卡拉塔库斯/Caratacus|首领/Prince
 @u leg|约 4 万人/c. 40,000|损失不大/Light losses|军队/Army|数万人/Tens of thousands|损失不明/Unknown|gaul
 @u eleph|若干/Some|0|战象/Elephants|没有/None|0|0
 @zh
@@ -602,6 +602,7 @@ c|siegfried|V|rav|01|2.3,48.8745|西格弗雷德/Siegfried|维京首领/Viking l
 @u frk_inf|约 200 名士兵及市民/c. 200 soldiers and the townsmen|损失不明/Unknown|军队/Army|号称 3 万余人/Said to be over 30,000|损失不明/Unknown|vik
 @u 0|没有/None|0|战船/Ships|号称 700 艘/Said to be 700|0|longship
 @unote 数字出自亲历围城的修士阿博的长诗，今人认为大有夸张。/From the poem of the monk Abbo, who was there. The figures are thought to be much too high.
+g|罗马旧城墙/Old Roman walls|12|*|2.3475,48.8515|dk
 @zh
 那时候的巴黎就是塞纳河里的一个小岛，南北各有一座桥，桥头各有一座塔楼，北边那座还没盖完。桥修得矮，船过不去，这正是修它的用意。
 

@@ -420,7 +420,7 @@ It was God’s judgment on Lisbon for its sins, said the preachers. In that case
 There was a saying in Europe at the time that this was the best of all possible worlds, and that whatever is, is right. When Voltaire heard the news he wrote a very long poem. Had Lisbon more vices than London or Paris? Lisbon is in ruins, and in Paris they dance. A few years later he wrote a novel called Candide. There’s a philosopher in it who stands in the ruins of Lisbon and explains that all is for the best. Rousseau wrote to him to say that it wasn’t nature that had put up twenty thousand houses of six or seven storeys there. In Königsberg a lecturer who was thirty-one published three essays, which said that it had nothing to do with God, and had to do with what is under the ground. His name was Kant.
 
 === quebec
-@meta 1759.7|1759年9月13日|13 September 1759|b|魁北克战役（亚伯拉罕平原）|Battle of the Plains of Abraham|七年战争|Seven Years’ War|-71.22,46.8|EN FR CA
+@meta 1759.7|1759年9月13日|13 September 1759|b|魁北克战役（亚伯拉罕平原）|Battle of the Plains of Abraham|七年战争|Seven Years’ War|-71.22,46.8|EN FR
 @zb 打了大概一刻钟，两边的将军都死了。北美洲后来说英语，跟这一刻钟有很大关系。
 @eb It lasted about a quarter of an hour, and both generals were killed. That quarter of an hour has a good deal to do with why people speak English in North America.
 @key Kingdom of Great Britain|1759

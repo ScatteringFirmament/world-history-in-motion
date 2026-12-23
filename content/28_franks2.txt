@@ -1,0 +1,452 @@
+=== soissons486
+@meta 486.5|486年|486|e|苏瓦松的花瓶|The vase of Soissons|法兰克王国|The Kingdom of the Franks|3.3236,49.3817|FK RO
+@zb 国王想多要一个花瓶。有个士兵说不行，一斧子砍碎了。国王没有说什么，等了一年。
+@eb The King asked for a vase. A soldier said no and smashed it. The King said nothing, and waited a year.
+@key Kingdom of the Franks|486
+@who clovis|克洛维/Clovis|法兰克国王/King of the Franks;syagrius|西阿格里乌斯/Syagrius|高卢的罗马统帅/Roman commander in Gaul;gregoryt|图尔的格列高利/Gregory of Tours|主教、史家/Bishop and historian
+@zh
+西罗马帝国没有了十年，高卢北边还剩一块地方，没有人来通知它。那里的统帅叫西阿格里乌斯，照样穿罗马的铠甲，照罗马的法律判案，写信的人管他叫“罗马人的国王”。他还学会了日耳曼话，说得太好，日耳曼人在他面前都怕自己说错。
+
+法兰克人住在莱茵河下游，有好几个小国王，都留着长头发，长头发就是王冠，剪了就不算国王。其中一个叫克洛维，十五岁接的位，手下能打仗的有几百个人。486 年他二十岁，写信给西阿格里乌斯，说约个地方打一仗吧，地方你挑。
+
+打完了，西阿格里乌斯跑到南边的西哥特人那里去躲，西哥特人怕惹事，把他捆起来送了回来，克洛维叫人悄悄把他杀了。高卢最后一块罗马的地就是这样没有的。
+
+法兰克人那时候还不信基督，路上抢了不少教堂。有个教堂丢了一只大花瓶，特别大，特别好看，主教派人来说，别的都算了，能不能把这个还给我。克洛维想跟主教交个朋友，说，跟我到苏瓦松去，在那里分东西，轮到我，我就拿来给你。
+
+东西堆在中间，规矩是抽签，国王也只能拿自己那一份。克洛维说，勇士们，除了我那一份，能不能再多给我这只花瓶？大家说，这儿的东西都是您的，您要什么就拿什么。有一个人不同意，举起斧子把花瓶砍了，说，除了抽签抽到的，你什么也别想拿。
+
+大家都吓呆了。国王脸上没有生气，把碎片捡起来，给了主教的人。
+
+过了一年，3 月里检阅，全军拿着兵器站好，国王一个一个看过去，走到砍花瓶的人跟前，说，没有人把兵器弄得像你这样脏，你的矛，你的剑，你的斧子，都不像话。把他的斧子拿过来，扔在地上。那人弯腰去捡。国王两手举起自己的斧子，劈在他头上，说，你在苏瓦松就是这样对那只花瓶的。
+
+然后叫大家解散。写书的主教说，这样一来，大家都很怕他。
+
+他后来把别的几位长头发国王也一个个收拾了，差不多都是亲戚。有一位的儿子，他挑拨着把父亲杀了，再叫人把儿子杀了，然后去跟那边的人说，我可什么也没有做啊，你们不如归我管。到老了，他有一回在大会上叹气，说我真可怜，像个异乡人，一个能帮忙的亲戚也没有。主教写道，他不是伤心，他是想看看还有没有剩下的。
+@en
+The western empire had been gone for ten years, but there was a piece of it left in the north of Gaul. Nobody had told it. The commander there was called Syagrius. He wore Roman armour and judged cases by Roman law, and people who wrote to him called him the King of the Romans. He had also learned German. He spoke it so well that Germans were afraid of making mistakes in front of him.
+
+The Franks lived on the lower Rhine and had several small kings. They all had long hair. That was the crown, and a king whose hair had been cut wasn’t one any more. One of them was called Clovis. He had become king at fifteen, with a few hundred fighting men. In 486 he was twenty, and he sent a message to Syagrius to say that they ought to have a battle. Syagrius could pick the place.
+
+Afterwards Syagrius fled south to the Visigoths. They didn’t want trouble, and sent him back in chains, and Clovis had him quietly killed. So the last Roman piece of Gaul was gone.
+
+The Franks weren’t Christians yet, and on the way they had robbed a good many churches. One of these had lost a vase, which was wonderfully large and beautiful. The bishop sent to say that he would let the other things go, but could he have that back. Clovis wanted to be on good terms with the bishop. He told the messenger to come along to Soissons, where everything would be shared out.
+
+It was all put in a heap. By custom they drew lots, and a king had one share like anybody else. “Brave warriors,” said Clovis, “would you let me have that vase, as well as my share?” Everything there was his, they said, and he should take what he liked. One man didn’t agree. He lifted his axe and brought it down on the vase. “You will get nothing here,” he said, “but what you draw.”
+
+They were all struck dumb. The King didn’t look angry. He picked up the pieces and gave them to the messenger.
+
+The next year, in March, there was an inspection. The whole army stood with its weapons, and the King went down the line. He came to the man who had broken the vase. Nobody’s weapons were in such a state, he said, not the spear, nor the sword, nor the axe. He took the man’s axe and threw it on the ground. The man bent down to pick it up. The King raised his own axe in both hands and brought it down on his head. “That,” he said, “is what you did to the vase at Soissons.”
+
+Then he dismissed the parade. By this, says the bishop who tells the story, he made them very much afraid of him.
+
+Later he dealt with the other long-haired kings, one after another. Most of them were his relations. He talked one king’s son into killing his father, and then had the son killed. After that he told their people that he had had nothing to do with it, and that they had better have him. When he was old he once sighed in front of an assembly. How sad it was, he said, to be left like a stranger, without one kinsman who could help him. He wasn’t grieving, says the bishop. He wanted to know if there were any left.
+
+=== vouille507
+@meta 507.4|507年春|Spring 507|b|武耶战役|The battle of Vouillé|法兰克王国|The Kingdom of the Franks|0.2,46.66|FK WG
+@zb 克洛维说，我实在看不下去，这些异端占着高卢最好的一块地。
+@eb It pained him, said Clovis, that heretics should have the best part of Gaul.
+@key Visigothic Kingdom|506
+@st 渡过维埃纳河/Across the Vienne|507年春/Spring 507|507.38|507年春/Spring 507
+@st 武耶平原决战/The plain of Vouillé|数日后/Some days later|507.4|507年春/Spring 507
+@col F=#2b4f9e G=#7a4f86
+w|F|7|0|0.4,46.75 0.36,46.71 0.33,46.67|克洛维从图尔南下/Clovis, from Tours|e d=-14,-8 k=f:kar i=frk_inf,34,.3,-34,0,n
+w|F|6|0|0.33,46.67 0.27,46.665 0.22,46.66|一头鹿带他们找到浅滩/A deer shows them the ford|e d=10,22
+w|G|6|0|0.33,46.58 0.25,46.61 0.19,46.635|阿拉里克从普瓦捷出城/Alaric leaves Poitiers|s d=10,12 k=f:fvis i=frk_cav,56,.5,0,32,f
+b|F|1|f1|0.2,46.672|70,13|-6|法兰克步兵/Frankish infantry|m d=0,-22 k=f:kar
+b|G|1|g1|0.195,46.648|70,13|-6|西哥特军/Visigoths|m d=0,24 k=f:fvis
+w|F|7|1|0.205,46.672 0.2,46.662 0.197,46.653|克洛维亲手杀了国王/Clovis kills the King himself|s d=16,0 i=frk_cav,56,.1,44,-10,f
+w|G|5|1|0.18,46.642 0.17,46.62 0.16,46.59|南撤/South|e d=-12,4 dash
+x|1|0.197,46.656|
+p|普瓦捷/Poitiers|*|0.34,46.58|s d=10,8
+p|武耶/Vouillé|*|0.167,46.64|e d=-10,4
+g|维埃纳河/Vienne|14|0|0.38,46.69|dk
+c|clovis|F|kar|*|0.13,46.72|克洛维/Clovis|法兰克国王/King of the Franks
+c|alaric2|G|fvis|*|0.3,46.605|阿拉里克二世/Alaric II|西哥特国王/King of the Visigoths
+@tags 战役/Battle,法兰克/Franks
+@res 法兰克胜/Frankish victory
+@A kar 法兰克军/Franks;clovis|克洛维/Clovis|国王/King;theuderic1|提乌德里克/Theuderic|其子/His son
+@B fvis 西哥特军/Visigoths;alaric2|阿拉里克二世/Alaric II|国王/King
+@u frk_inf|不明/Unknown|不明/Unknown|军队/Army|不明/Unknown|很大/Heavy|frk_cav
+@note 战场有武耶和武隆两种说法，地图按前一种。/Vouillé and Voulon both claim the battle; the map follows the first.
+@zh
+高卢的南边，从卢瓦尔河一直到西班牙，是西哥特人的王国。他们住得比法兰克人早，宫殿在图卢兹，会洗澡，会写法律。国王阿拉里克二世，就是洗劫罗马那位阿拉里克的后代。
+
+他们信基督，不过信的是阿里乌那一派，说圣子比圣父低一点。当地的罗马人跟主教们信的是另一派，星期天各进各的教堂。克洛维刚受过洗，受的是主教们那一派。这件事比他多带一万兵还有用。
+
+两位国王在河中间的岛上见过一面，吃了饭，喝了酒，说永远是朋友。意大利的东哥特国王狄奥多里克是两边的亲戚，娶了一位的妹妹，嫁了女儿给另一位，写信劝大家，你们都年轻，火气大，别为几句话打起来。
+
+507 年春天，克洛维跟手下说，我看不下去，这些信阿里乌的占着高卢，咱们跟上帝一起去，把那块地拿过来。大家都说好。
+
+路过图尔，那是圣马丁的地方，他下令除了草跟水什么都不准拿。有个士兵拿了一捆干草，说干草也是草，克洛维一剑把他砍了，说，得罪了圣马丁，还怎么赢？
+
+走到维埃纳河，下了大雨，水涨了，不知道哪里能过。早上有一头很大的母鹿走到河边，一步一步蹚了过去，全军跟着鹿走。
+--
+阿拉里克本来不想急着打，等意大利的援兵。他手下的人说，咱们又不比他们差，你是不是不敢？他就打了。
+
+在武耶的平地上，西哥特人喜欢远远地骑着马投枪，法兰克人喜欢走到跟前拿斧子砍，两边都照自己喜欢的来。写书的主教说得很短，克洛维亲手杀了阿拉里克，正在这时候，两个哥特人从两边拿长矛一起扎他，他靠铠甲跟一匹快马逃了命。
+
+国王死了，军队就散了。克洛维一直走到图卢兹，把阿拉里克的金库拿到手，据说里头还有当年从罗马抢来的东西。狄奥多里克的援兵后来赶到，把海边那一条替外孙保了下来。西哥特人从此搬到西班牙去住，在那里又过了两百年，直到有一天从海峡对面来了一条船。
+
+东罗马皇帝听说有人在西边打了异端，很高兴，寄来一件紫袍，一个名誉执政官的头衔。克洛维在图尔的教堂里把袍子穿上，戴上王冠，骑着马一路撒金币，撒到主教堂门口。
+
+然后他挑了一个地方住下来，塞纳河中间的一座小岛，叫巴黎。四年以后他死在那里，四十五岁。法兰克人的规矩，王国跟家里的羊一样，儿子们平分。他有四个儿子。
+@en
+The south of Gaul, from the Loire down into Spain, was the kingdom of the Visigoths. They had been there longer than the Franks. They had a palace in Toulouse, and took baths, and wrote laws. Their king was Alaric II, a descendant of the Alaric who sacked Rome.
+
+They were Christians, but of the kind that followed Arius and put the Son a little below the Father. The local Romans and their bishops were of the other kind, and on Sundays each went to their own church. Clovis had just been baptised, and he had chosen the bishops’ kind. That was worth more to him than ten thousand men.
+
+The two kings had met once, on an island in the river. They ate and drank and promised to be friends for ever. Theodoric, the King of the Ostrogoths in Italy, was related to both, since he had married one’s sister and given the other his daughter. He wrote to tell them that they were young and hot-headed, and shouldn’t go to war over a few words.
+
+In spring 507 Clovis told his people that it pained him that these Arians should hold part of Gaul. With God’s help they would go and take it. Everybody thought that this was a good idea.
+
+The road went past Tours, which belonged to St Martin. He gave orders that nothing was to be taken there but grass and water. One soldier took some hay from a poor man, because hay was grass. Clovis killed him on the spot. How could they win, he asked, if they offended St Martin?
+
+When they got to the Vienne it had been raining and the river was up, and nobody knew where to cross. In the morning a huge doe came down to the bank and waded over, and the army followed the doe.
+--
+Alaric would rather have waited for help from Italy. His people said that they were just as good as the Franks, and was he afraid? So he fought.
+
+The Visigoths liked to ride about and throw javelins from a distance. The Franks liked to walk up to people and use an axe. On the plain of Vouillé both sides did what they liked. The bishop who wrote it down is very brief. Clovis killed Alaric with his own hand. At that moment two Goths ran at him with spears, one from each side, and he was saved by his mail coat and a fast horse.
+
+With the King dead the army broke up. Clovis went all the way to Toulouse and got the treasure. It was said that some of it had come from Rome. Theodoric’s soldiers did arrive in the end, and saved the strip along the sea for his grandson. The Visigoths moved to Spain. They had two hundred years there, until one day a boat came over the straits.
+
+The Emperor in Constantinople was pleased that somebody in the west was beating heretics, and sent Clovis a purple robe and the title of honorary consul. Clovis put it on in the church at Tours, with a crown, and rode to the cathedral throwing gold coins to people.
+
+Then he chose somewhere to live. It was a small island in the Seine, called Paris. He died there four years later, at forty-five. Among the Franks a kingdom was like a flock of sheep, and the sons divided it equally. He had four.
+
+=== fredegund575
+@meta 575.9|575年底|Late 575|e|两位王后|The two queens|墨洛温王朝|The Merovingians|2.98,50.33|FK
+@zb 布伦希尔德的姐姐给丈夫勒死了，换上了一个丫头。这笔账算了四十年。
+@eb Brunhilda’s sister was strangled by her husband, who then married the maid. It took forty years to settle.
+@key Kingdom of the Franks|575
+@who fredegund|弗雷德贡德/Fredegund|纽斯特里亚王后/Queen of Neustria;brunhilda|布伦希尔德/Brunhilda|奥斯特拉西亚王后/Queen of Austrasia;sigebert1|西吉贝尔特一世/Sigebert I|奥斯特拉西亚国王/King of Austrasia;chilperic1|希尔佩里克一世/Chilperic I|纽斯特里亚国王/King of Neustria
+@zh
+克洛维的王国分给四个儿子，又合起来，又分给四个孙子。最小的两个，一个叫西吉贝尔特，在东边，住在兰斯；一个叫希尔佩里克，在西边，住在苏瓦松。
+
+国王们娶的多半是家里的丫头。西吉贝尔特嫌这不像样，派人带着重礼去西班牙，娶了西哥特国王的女儿布伦希尔德，漂亮，有学问，会说话，办得很体面。希尔佩里克看了眼红，说我也要，她不是还有个姐姐吗？答应把别的女人都送走。姐姐叫加尔斯温特，走的时候跟母亲抱着哭了几天，坐着一辆银车子来了。
+
+过了不多久，她跟国王说，我受了气，嫁妆留给你，放我回家吧。国王好言好语哄了她。有天早上，大家发现她死在床上，是勒死的。国王哭了几天，然后娶了一个叫弗雷德贡德的，从前是伺候王后的丫头。
+
+布伦希尔德要替姐姐报仇，她丈夫就跟弟弟打了起来。打到 575 年，弟弟输光了，跟老婆孩子躲在图尔奈城里，西边的贵族们说，那我们改奉西吉贝尔特当国王吧，在维特里把他抬在盾牌上，绕着军队走三圈，这是法兰克人立国王的办法。
+
+弗雷德贡德找来两个小伙子，给他们喝了酒，一人一把叫斯克拉马萨克斯的长刀，刀上抹了毒。两人走到新国王跟前，说有事要讲，一边一个扎进他的腰里。国王喊了一声，倒下了。军队当场散了，希尔佩里克从城里出来，又是国王。
+
+布伦希尔德带着五岁的儿子正在巴黎，给人抓住，钱没有了。儿子装在一个口袋里，从窗子里递出去，送回东边，圣诞节那天当了国王。她自己关在鲁昂，没有几个月，希尔佩里克前妻生的儿子跑来娶了她，这是希尔佩里克的亲儿子，娶的是亲婶婶。弗雷德贡德为了叫自己的儿子接位，本来就在找这几个继子的毛病，一个一个都没有了。
+
+给她做事的人很多，出门带着毒刀，没有办成的回来要砍手砍脚。有位主教骂过她，复活节在教堂里给人扎了，她去床边看他，说要请医生，主教说，我知道是谁干的。她跟自己的女儿吵架，说你打开那只大箱子，喜欢什么随便拿，女儿弯腰伸手进去，她把箱盖压下来，压在女儿脖子上，要不是丫头喊人，就压死了。
+
+584 年，希尔佩里克打猎回来，扶着人的肩膀下马，给人扎了两刀，不知道是谁派的。她带着四个月大的儿子躲进教堂，后来替他管着国，打仗的时候抱着孩子走在队伍前面。597 年她死在自己床上。这在那一家是少见的。
+
+剩下布伦希尔德。她还要再活十六年。
+@en
+Clovis’s kingdom was divided among four sons, put together again, and then divided among four grandsons. The two youngest were Sigebert, in the east, at Reims, and Chilperic, in the west, at Soissons.
+
+The kings mostly married their maids. Sigebert thought this undignified. He sent to Spain with expensive presents and married a daughter of the King of the Visigoths. Her name was Brunhilda. She was beautiful and well read and talked well, and it was a splendid wedding. Chilperic was jealous. She had a sister, hadn’t she? He promised to send his other women away. The sister was called Galswintha. She and her mother held on to each other and wept for days, and then she came north in a silver carriage.
+
+It wasn’t long before she told the King that she was being insulted. He could keep the dowry, she said, if he would let her go home. He spoke kindly to her. One morning she was found dead in bed. She had been strangled. The King wept for a few days, and then married Fredegund, who had once been a servant to a queen.
+
+Brunhilda wanted vengeance for her sister, and so her husband made war on his brother. By 575 Chilperic had lost almost everything, and was shut up in Tournai with his wife and children. His nobles said that in that case they would have Sigebert. At Vitry they lifted him up on a shield and carried him three times round the army, which was how the Franks made a king.
+
+Fredegund found two young men. She gave them something to drink, and each of them a long knife with poison on it. They went up to the new king as if they had something to tell him, and stabbed him from both sides. He cried out and fell. The army broke up on the spot. Chilperic came out of Tournai and was king again.
+
+Brunhilda was in Paris with her son, who was five. She was arrested and her money was taken. The boy was handed out of a window in a sack and carried back to the east, and on Christmas Day he was made king. She was sent to Rouen. In a few months a young man arrived and married her. He was Chilperic’s son by his first wife, and so her nephew by marriage. Fredegund had sons of her own and had no use for stepsons, and one by one there weren’t any.
+
+A good many people worked for her. They went out with poisoned knives, and if they came back without having done it they could lose their hands and feet. A bishop who had spoken against her was stabbed in his cathedral on Easter Day. She came to his bedside and offered him her doctors. He knew very well who had done it, he said. She quarrelled with her daughter as well. One day she told her to look in the big chest and take whatever she liked. The girl leaned in, and her mother brought down the lid on her neck. If a maid hadn’t screamed, that would have been the end of her.
+
+In 584 Chilperic came back from hunting. He was getting off his horse with a hand on somebody’s shoulder when he was stabbed twice. Nobody knows who had sent the man. Fredegund took refuge in a church with a son of four months, and afterwards ruled for him. She carried him in her arms in front of the army when there was a battle. In 597 she died in her bed. In that family it was unusual.
+
+That left Brunhilda. She had sixteen years to go.
+
+=== brunhilda613
+@meta 613.8|613年秋|Autumn 613|e|布伦希尔德之死|The death of Brunhilda|墨洛温王朝|The Merovingians|5.2,47.45|FK
+@zb 她替儿子、孙子、曾孙管了三十多年国家。最后大贵族们把她交给了仇人的儿子。
+@eb She had ruled for a son, two grandsons and a great-grandson. Then the nobles handed her to her enemy’s son.
+@key Kingdom of the Franks|613
+@who brunhilda|布伦希尔德/Brunhilda|太后/Dowager queen;clothar2|克洛泰尔二世/Clothar II|弗雷德贡德之子/Fredegund’s son;arnulf|阿努尔夫/Arnulf|贵族，后为主教/Noble, later bishop;pippin1|老丕平/Pepin the Elder|贵族/Noble
+@zh
+布伦希尔德七十来岁了。儿子当了二十年国王，死了，两个孙子一人一半，她住在哪个孙子那里，就替哪个孙子管事。
+
+她是在西班牙的罗马式宫廷里长大的，总觉得国家应该有国家的样子。她修路，今天法国东北、比利时有几条笔直的老路，乡下人还叫“布伦希尔德大路”。她收税，要有钱的人也交；她用从罗马人里挑出来的人当官；贵族犯了法，她也照样杀。教宗给她写过好些封客气的信，请她照应去英格兰传教的人。
+
+法兰克的大贵族们不喜欢这些。他们说，一个外国女人，管得比男人还多。有一回贵族们拿着刀要杀她的一个大臣，她披上铠甲，自己站到两支军队中间，说，别为了一个人把国家打坏了。他们说，女人，走开，你丈夫在的时候你管过，够了，现在是你孙子的国家，再不走，马蹄子把你跟泥踩在一起。她没有走，后来他们散了。
+
+两个孙子打了起来，她站在小孙子这边，大孙子输了，剃了头送进修道院，后来死在里面。小孙子接着要去打弗雷德贡德的儿子克洛泰尔，半路上得痢疾死了，剩下一个十一岁的曾孙。照老规矩，国家又该分给好几个孩子，她说不分了，就让大的一个人当。贵族们看出来，这是她还要再管十年。
+
+领头的有两个人，一个叫阿努尔夫，一个叫老丕平。他们写信给克洛泰尔，说你来吧，我们不打。
+
+613 年秋天，两边的军队在埃纳河边对面站着，号角一响，布伦希尔德这边的人转过身，慢慢地走回家去了。
+
+她在日内瓦湖附近给抓住，带到克洛泰尔跟前，在第戎北边一个叫勒内夫的村子。克洛泰尔是弗雷德贡德当年抱在怀里的那个孩子，二十九岁。他说，有十位法兰克国王都是你害死的，一个一个念给她听，里头有几个明明是他母亲干的，还有几个是他自己刚刚杀的。
+
+折磨了三天。叫她骑在骆驼上，给全军看。然后把她的头发、一只手、一只脚，绑在一匹野马的尾巴上。
+
+法兰克又是一位国王了，这是第三回合起来。第二年他在巴黎下了一道诏书，答应贵族们，以后哪里的官就用哪里的人，意思是，再也不从外面派人来管你们。
+
+阿努尔夫的儿子娶了老丕平的女儿。过了七十来年，他们的孙子打赢了一仗；过了一百来年，曾孙在图尔挡住了阿拉伯人；再过两代，有一个叫查理曼。
+
+十九世纪有人说，瓦格纳歌剧里那位骑马的布伦希尔德，名字就是从她这里来的。
+@en
+Brunhilda was about seventy. Her son had been king for twenty years and was dead. Two grandsons had half each. She lived with one or the other, and wherever she lived she did the governing.
+
+She had grown up at a Roman sort of court in Spain, and thought that a country ought to look like one. She mended the roads. In the north-east of France and in Belgium there are some long straight ones that country people still call Brunhilda’s roads. She collected taxes, and expected the rich to pay too. She gave offices to Romans who could do the work, and when nobles broke the law she had them executed. The Pope wrote her very civil letters, and asked her to look after the missionaries whom he was sending to England.
+
+The great Frankish nobles didn’t care for any of this. She was a foreign woman, and she did more than a man would. Once they were about to kill one of her ministers. She put on armour and stood between the two armies, and told them not to ruin the country for the sake of one person. “Go away, woman,” they said. “You ruled under your husband, and that was enough. This is your son’s kingdom now. Go, or the horses will trample you into the ground.” She didn’t go, and after a time they did.
+
+The two grandsons went to war, and she took the side of the younger. The elder lost, had his head shaved, and died in a monastery. The younger was on his way to attack Fredegund’s son, Clothar, when he died of dysentery. That left a great-grandson of eleven. By custom the kingdom should have been shared out among him and his brothers. It wouldn’t be divided this time, she said. The nobles could see what that meant. It meant ten more years of her.
+
+There were two leaders. One was called Arnulf, and the other was Pepin. They wrote to Clothar that he should come, and that they wouldn’t fight.
+
+In the autumn of 613 the armies stood facing each other near the Aisne. The trumpets blew. Brunhilda’s side turned round and walked slowly home.
+
+She was caught near the Lake of Geneva and brought to Clothar at Renève, a village north of Dijon. He was the baby whom Fredegund had carried in front of her army, and he was twenty-nine. She was guilty, he said, of the deaths of ten kings of the Franks, and he read out the names. Some of those had been killed by his mother. Some of them he had just killed himself.
+
+It went on for three days. She was put on a camel and led past the whole army. Then they tied her by her hair, one arm and one leg to the tail of a wild horse.
+
+The Franks had one king again, for the third time. The next year he gave the nobles an edict in Paris. From now on the officials of each district would be chosen from the people of that district. In other words, nobody would be sent from outside to tell them what to do.
+
+Arnulf’s son married Pepin’s daughter. Seventy years later their grandson won a battle. Then came a great-grandson, who stopped the Arabs near Tours. Two generations after him there was one called Charlemagne.
+
+=== tertry687
+@meta 687.5|687年|687|b|泰尔特里战役|The battle of Tertry|宫相与懒王|Mayors of the palace|3.07,49.86|FK
+@zb 国王每年坐着牛车出来一次。管事的是他的管家。这一仗打的是谁来当管家。
+@eb The King came out once a year in an ox cart. His steward ran the country. This battle was about who should be the steward.
+@key Kingdom of the Franks|687
+@st 隔河列阵/Across the stream|黎明/Dawn|687.499|687年/687
+@st 侧面突袭/The flank attack|清晨/Early morning|687.5|687年/687
+@col P=#2b4f9e N=#a8322d
+b|P|0|p1|3.1,49.875|60,13|10|丕平的奥斯特拉西亚军/Pepin’s Austrasians|s d=20,-14 k=f:kar
+b|N|0|n1|3.055,49.852|60,13|10|贝尔夏的纽斯特里亚军/Berchar’s Neustrians|e d=-20,16
+w|P|6|0|3.11,49.873 3.14,49.86 3.13,49.845|天亮前绕到东边/Round to the east before dawn|s d=14,0 k=f:kar i=frk_inf,34,.3,30,0,f
+b|P|1|p1|3.095,49.848|50,13|80|丕平从日出方向进攻/Pepin attacks out of the sunrise|s d=20,10 k=f:kar
+w|P|7|1|3.12,49.848 3.09,49.85 3.068,49.853||
+b|N|1|n1|3.055,49.852|44,13|30|纽斯特里亚军/Neustrians|e d=-20,0
+w|N|5|1|3.045,49.85 3.0,49.84 2.96,49.83|向西溃退/Flight to the west|e d=-10,14 dash
+x|1|3.066,49.852|
+p|泰尔特里/Tertry|*|3.068,49.86|m d=0,-10
+g|奥米尼翁河/Omignon|13|*|3.02,49.866|dk
+c|pepin2|P|kar|*|3.18,49.88|赫斯塔尔的丕平/Pepin of Herstal|东部宫相/Mayor of Austrasia
+c|berchar|N|0|*|2.97,49.86|贝尔夏/Berchar|西部宫相/Mayor of Neustria
+@tags 战役/Battle,法兰克/Franks
+@res 奥斯特拉西亚胜/Austrasian victory
+@A kar 奥斯特拉西亚/Austrasia;pepin2|赫斯塔尔的丕平/Pepin of Herstal|宫相/Mayor of the palace
+@B 0 纽斯特里亚/Neustria;berchar|贝尔夏/Berchar|宫相/Mayor of the palace;theuderic3|提乌德里克三世/Theuderic III|国王/King
+@u frk_inf|不明/Unknown|不明/Unknown|军队/Army|不明/Unknown|不明/Unknown|frk_inf
+@zh
+克洛泰尔的儿子达戈贝尔特以后，法兰克的国王就没有什么可写的了。他们登基的时候大多是小孩，二十几岁就死了，留着长头发跟长胡子，坐在椅子上，使者来了，把别人教的话说一遍。每年三月出来一次，坐着牛车，赶车的是个乡下人，见一见大家，再坐回去。后来的人叫他们“懒王”。
+
+其实是换来的。国王要贵族听话就得送地，送了几代，国王自己只剩下一座庄园，几个仆人。
+
+管事的叫宫相，本来是管家，管厨房、马棚跟账目。管着管着，军队也归他管。东边跟西边各有一位宫相，就轮到这两位打仗。
+
+有一位宫相性子急，在东边想让自己的儿子当国王，把真国王剃了头送到爱尔兰去了。早了一百年，父子俩都给杀了。这件事大家记住了。
+
+687 年，西边的宫相叫贝尔夏，矮个子，不会做人，西边好些贵族受不了，跑到东边去。东边管事的是丕平，就是阿努尔夫跟老丕平两家共同的孙子。他派人去说，让这些人回家吧，把他们的地还给他们。贝尔夏说，不用你说，我正要去你那儿找他们。
+--
+两边在泰尔特里隔着一条小河扎了营。丕平又提了一回和，还说愿意给钱，对方说不要。
+
+夜里他叫人把帐篷烧了，看着像是撤了。其实人都悄悄过了河，绕到东边。太阳出来的时候，贝尔夏的人看见他的营地在冒烟，正高兴，丕平从太阳那边打了过来，晃得睁不开眼。
+
+贝尔夏逃回去，第二年他的丈母娘叫人把他杀了，扔进了河里。国王提乌德里克三世在巴黎，丕平进城去见他，很恭敬，国王还是国王，牛车照样坐，宝库的钥匙归丕平。
+
+从这以后，全法兰克只有一位宫相，国王是谁，写书的人有时候都懒得记。丕平管了二十七年，没有想过要当国王，那位急性子的事还没有忘。他正经的儿子都死在他前头，传给了六岁的孙子，一个六岁的管家替一个十几岁的国王管国家，由奶奶抱着。
+
+他另外有个儿子，是没有名分的，给奶奶关在科隆的牢里。这个人叫查理，后来人家叫他“锤子”。他从牢里跑了出来。
+@en
+After Clothar’s son Dagobert there is nothing much to write about the kings of the Franks. Most of them were children when they came to the throne, and died in their twenties. They had long hair and long beards and sat on a chair. When ambassadors came they said what they had been taught to say. Once a year, in March, the King came out in an ox cart, with a countryman driving, showed himself, and went home again. Later on people called them the do-nothing kings.
+
+It had been a kind of exchange. If a king wanted the nobles to obey he had to give them land. After a few generations of this he had one farm left and a few servants.
+
+The person in charge was called the mayor of the palace. He had begun as a steward, who saw to the kitchens and the stables and the bills. Little by little he was seeing to the army as well. The eastern kingdom and the western kingdom each had one, and now it was the stewards who fought.
+
+One mayor in the east had been in a hurry. He wanted his own son to be king, and had the real one’s hair cut and sent him to Ireland. It was a hundred years too soon. Father and son were both killed, and people remembered it.
+
+In 687 the mayor in the west was called Berchar, a small man who couldn’t get on with anybody. Some of his nobles couldn’t stand it, and went over to the east. There the man in charge was Pepin, a grandson of both Arnulf and the old Pepin. He sent to ask that they might be allowed to go home and have their land back. He needn’t trouble, said Berchar. He was just coming to fetch them himself.
+--
+They camped at Tertry, with a stream between them. Pepin offered peace once more, and money too, and was told that they didn’t want it.
+
+In the night he had his tents set on fire, so that it looked as if he had gone. His men had quietly crossed the stream and walked round to the east. When the sun rose, Berchar’s people saw the smoke from the camp and were delighted. Then Pepin came at them out of the sun, and they couldn’t see.
+
+Berchar got away. The next year his mother-in-law had him killed, and he was thrown in a river. King Theuderic III was in Paris. Pepin went to see him and was most respectful. The King was still king, and still had his ox cart. Pepin had the keys to the treasury.
+
+After that there was only one mayor for all the Franks. Sometimes the chronicles don’t trouble to say who the king was. Pepin ran the country for twenty-seven years, and never thought of being king himself. The man who had been in a hurry wasn’t forgotten yet. His proper sons died before him, and he left it all to a grandson of six. So a steward of six was to govern for a king in his teens, with his grandmother holding him.
+
+There was another son, who wasn’t a proper one. The grandmother had put him in prison in Cologne. His name was Charles, and later he was called the Hammer. He got out.
+
+=== pavia774
+@meta 774.45|774年6月|June 774|e|查理曼成为伦巴第国王|Charlemagne takes the Lombard crown|查理曼|Charlemagne|9.155,45.187|FK PO
+@zb 围了九个月，城里的国王出来，剃了头发，去当修士。查理曼给自己多加了一个头衔。
+@eb After nine months the king inside came out, had his hair cut, and became a monk. Charlemagne added a title to his own.
+@key Kingdom of the Franks|774
+@who charlemagne|查理曼/Charlemagne|法兰克国王/King of the Franks;desiderius|德西德里乌斯/Desiderius|伦巴第国王/King of the Lombards;hadrian1|哈德良一世/Hadrian I|教宗/Pope
+@zh
+丕平剃了懒王的头发，自己当了国王，给教宗打了两回伦巴第人，送了一块地。他死后，国家照规矩平分给两个儿子，查理跟卡洛曼，两兄弟互相看不顺眼。
+
+母亲贝尔特拉达想让大家和气，给查理说了一门亲事，娶伦巴第国王德西德里乌斯的女儿。教宗写信说，怎么可以娶这种臭名远扬的民族的女人。查理还是娶了，过了一年，把她送回了娘家，也没有说为什么。书上说，这是他跟母亲唯一吵过的一回。
+
+德西德里乌斯很生气。正好 771 年，二十岁的弟弟忽然死了，查理马上把弟弟那一半拿了过来。弟媳妇带着两个小孩翻过山，投奔了德西德里乌斯。他说好极了，你们才是真的国王，就带着孩子去罗马，要教宗给他们抹油加冕，教宗哈德良不肯，他就占教宗的地。教宗派人坐船去找查理，路上全让他堵了。
+
+773 年夏天，查理带兵翻阿尔卑斯山，伦巴第人守着山口，过不去。据说有个走江湖唱歌的说，我知道一条没有人看的小路，要什么赏？他说，我站在山顶上吹号，能听见号声的地方都归我。
+
+德西德里乌斯跑回都城帕维亚，关上城门。几十年后有个修士写过一段，说国王跟一位从法兰克逃来的贵族站在塔楼上看，先来了辎重队，国王问，这就是查理吗？说还不是。来了各地的大军，问，这回是吧？还不是。来了禁卫队，问，是了吧？还不是，等你看见田里长出铁来，那才是查理。然后西边天黑下来，查理来了，铁头盔，铁手套，铁胸甲，左手举着铁矛，连马都像是铁的，街上的人都喊，哎呀，铁啊！那位贵族昏了过去。
+
+帕维亚很结实，围了九个月。复活节快到了，查理留下军队，自己去罗马过节，这是他头一回去。教宗派人拿着旗子到三十里外迎接。他一级一级亲着台阶走上圣彼得大教堂，跟教宗拉着手走进去，把父亲送地的那张单子又念了一遍，签了字。这块地方后来就是教宗国，一直到 1870 年。
+
+774 年 6 月，城里在闹病，德西德里乌斯出来投降，给送到法兰克的修道院里，听说念经念得很好。弟媳妇跟两个孩子后来怎么样，书上没有写。
+
+别人打下一个国家，就并进自己的国家。查理没有，他让伦巴第还是伦巴第，用伦巴第的法律，自己管自己叫“法兰克人和伦巴第人的国王”。在意大利加冕用的王冠里头有一圈薄薄的铁，据说是钉过耶稣的钉子打的，叫铁王冠，一千年以后，拿破仑也去戴了一回。
+@en
+Pepin had cut off the hair of the last do-nothing king, and become king himself. He had fought the Lombards twice for the Pope, and given him some land. When he died the kingdom was divided between his two sons, Charles and Carloman, who couldn’t bear each other.
+
+Their mother, Bertrada, wanted everybody to be friends. She arranged for Charles to marry a daughter of Desiderius, King of the Lombards. The Pope was horrified, and wrote that they were a stinking people. Charles married her all the same. A year later he sent her home, and didn’t say why. It was the only time, says his biographer, that he and his mother ever quarrelled.
+
+Desiderius was very angry. Then in 771 Carloman suddenly died, at twenty. Charles took over his half at once. The widow crossed the mountains with two small boys and went to Desiderius. That suited him. They were the rightful kings, he said, and he took them to Rome to be anointed. Pope Hadrian wouldn’t do it, and so Desiderius began to take the Pope’s towns. The Pope had to send to Charles by sea, because Desiderius had blocked the roads.
+
+In the summer of 773 Charles took an army over the Alps. The Lombards were holding the passes and he couldn’t get through. There is a story about a travelling singer, who said that he knew a path that nobody was watching. What did he want for it? He would stand on a hilltop and blow his horn, he said, and wherever it could be heard should belong to him.
+
+Desiderius got back to his capital, Pavia, and shut the gates. A monk wrote a piece about it a century later. The King is on a tower with a nobleman who has fled from the Franks. The baggage train comes in sight. Is that Charles, asks the King. Not yet. Then come the levies of the whole empire. Surely that is Charles? Not yet. Then comes the guard. When you see iron growing in the fields, says the nobleman, then it will be Charles. The west goes dark, and there he is, with an iron helmet, iron gloves and an iron breastplate. There is an iron spear in his left hand, and even the horse seems to be iron. “Oh, the iron!” cry the people in the streets, and the nobleman faints.
+
+Pavia was strong, and it took nine months. At Easter Charles left the army there and went to Rome for the first time. The Pope sent people with banners thirty miles to meet him. He kissed every step on the way up to St Peter’s, and he and the Pope walked in hand in hand. The list of lands that his father had promised was read out again, and he signed it. It became the Papal States, and lasted until 1870.
+
+In June 774 there was sickness in Pavia. Desiderius came out and surrendered. He was sent to a monastery in the land of the Franks, and is said to have been good at it. What became of the widow and the two boys isn’t written down anywhere.
+
+When people conquered a kingdom they usually made it part of their own. Charles didn’t. Lombardy stayed Lombardy and kept its laws, and he called himself King of the Franks and of the Lombards. The crown that they used in Italy has a thin band of iron inside. It was supposed to have been one of the nails from the Cross, and it is called the Iron Crown. A thousand years later Napoleon went there and tried it on.
+
+=== verden782
+@meta 782.8|782年秋|Autumn 782|e|韦尔登屠杀|The massacre of Verden|查理曼|Charlemagne|9.2349,52.9234|FK HR
+@zb 编年史上写，一天之内，四千五百人。
+@eb Four thousand five hundred, says the chronicle, in one day.
+@key Kingdom of the Franks|782
+@who charlemagne|查理曼/Charlemagne|法兰克国王/King of the Franks;widukind|维杜金德/Widukind|萨克森首领/Leader of the Saxons;alcuin|阿尔昆/Alcuin|学者/Scholar
+@zh
+法兰克东北边，过了莱茵河，是萨克森人的地方，森林跟沼泽，没有国王，没有城市。每年各个地方派人到威悉河边开一次会，贵族、自由人、半自由人各来一些。他们拜的是树跟泉水。最大的圣物叫伊尔明苏尔，一根很高的木柱子，他们说天是它撑着的。
+
+772 年查理曼头一回去，把这根柱子砍倒了，拿走了旁边的金银。从那以后，他夏天来，萨克森人投降，交人质，受洗；他一走，萨克森人把教堂烧了，把修士赶走。明年夏天他再来。这样过了十年。
+
+777 年，他在帕德博恩开大会，叫萨克森人都来受洗，差不多都来了，只有一个叫维杜金德的贵族没有来，他去了丹麦国王那里。
+
+782 年，查理曼觉得这里已经是自己的了，派了伯爵来管。法兰克有三位将军带兵路过，听说维杜金德回来了，在一座山边集合人。三个人怕功劳让别人抢去，没有等后面的步兵，骑上马各跑各的就冲上去。萨克森人排好了队在等。死了两位将军，四位伯爵，二十来个贵族。
+
+查理曼听到消息，秋天赶来，走到韦尔登，把萨克森的首领们都叫来，问是谁干的。他们说，是维杜金德。维杜金德又到丹麦去了。他说，那把跟着他的人交出来。
+
+交了四千五百个。法兰克王家的编年史上写，这些人在一天之内，在阿勒尔河边的韦尔登，都砍了头，事情办完以后，国王回蒂永维尔过圣诞节跟复活节。
+
+写这几行的人没有觉得需要解释。近代有人说这个数不可信，大概多了一个零，也有人说原文抄错了一个字，本来写的是迁走。没有找到坟。没有哪一种说法能让大家都同意。
+
+后来他定了一部给萨克森人的法律，烧教堂的处死，杀神父的处死，大斋期间吃肉的处死，不肯受洗、躲起来的处死，照老规矩火化死人的也处死。教会还要他们交十分之一的收成。
+
+打了三年更厉害的。785 年，维杜金德自己来了，受了洗，查理曼当他的教父，送了好多礼。这个人以后就不见于记载，有人说他当了修士。
+
+查理曼身边最有学问的人叫阿尔昆，是从英格兰请来的，他的祖上就是从萨克森过海的。他写信说，信仰是自己愿意的事，不是强迫的事，人可以给拉到洗礼盆跟前，没有办法给拉到信仰跟前。他还说，要是把收税的劲头用在讲道上，也许他们就不会反了。这部法律后来改轻了一些。
+
+前后打了三十二年，最后把易北河那边的一万人连同老婆孩子搬走，分到别处去住。萨克森成了王国的一部分。一百多年以后，东边那半个王国没有国王了，大家选了一位萨克森的公爵。再下一位，就是在罗马加冕的奥托。
+@en
+North-east of the Franks, beyond the Rhine, were the Saxons. It was a country of forests and bogs, with no king and no towns. Once a year every district sent some nobles, some free men and some half-free men to a meeting on the Weser. They worshipped trees and springs. Their holiest thing was the Irminsul, a tall wooden pillar. They said that it held up the sky.
+
+In 772 Charlemagne came for the first time, cut the pillar down, and took the gold and silver that was with it. After that he came in summer, and the Saxons surrendered, gave hostages and were baptised. When he had gone they burned the churches and drove out the monks. The next summer he came again. It went on like that for ten years.
+
+In 777 he held an assembly at Paderborn, and told the Saxons to come and be baptised. Nearly all of them did. A nobleman called Widukind didn’t. He had gone to the King of the Danes.
+
+By 782 Charlemagne thought that the country was his, and appointed counts. Three of his commanders were passing through with cavalry when they heard that Widukind was back and was collecting men by a hill. They were afraid that somebody else would get the credit. They didn’t wait for the infantry, and rode at the hill as fast as each man’s horse would go. The Saxons were drawn up and waiting. Two of the commanders were killed, and four counts, and about twenty other nobles.
+
+Charlemagne came that autumn, as soon as he heard. At Verden he sent for the chief men of the Saxons and asked them who had done it. Widukind, they said. Widukind had gone back to Denmark. Then they must hand over the ones who had followed him.
+
+They handed over four thousand five hundred. The royal annals of the Franks say that all of these were beheaded on one day at Verden on the Aller, and that when this had been done the King went to Thionville, and kept Christmas and Easter there.
+
+Whoever wrote the lines didn’t feel that they needed any explanation. In modern times some have said that the number can’t be right, and that it is ten times too high. Others think that one word was miscopied, and that it ought to say that they were deported. No graves have been found. Nobody has an answer that everybody accepts.
+
+Afterwards he gave the Saxons a law. It was death to burn a church, and death to kill a priest. It was death to eat meat in Lent. It was death to hide and refuse baptism, and death to burn one’s dead in the old way. They also had to give a tenth of everything to the Church.
+
+There were three more years of fighting, and they were worse. In 785 Widukind came by himself and was baptised. Charlemagne was his godfather and gave him many presents. After that there is no more about him. Some say that he became a monk.
+
+The most learned man at Charlemagne’s court was Alcuin, who came from England. His own forefathers had crossed the sea from Saxony. Faith, he wrote, is a matter of will and not of force. A man can be dragged to the font, but he can’t be dragged to belief. If the sermons had been pressed on them as hard as the tithes, perhaps they wouldn’t have rebelled. Later the law was made a little milder.
+
+It took thirty-two years altogether. At the end ten thousand people from beyond the Elbe were taken away with their wives and children, and settled in other places. Saxony was part of the kingdom. A little more than a hundred years later the eastern half of that kingdom had no king, and a duke of Saxony was elected. The next one was Otto, who was crowned in Rome.
+
+=== school796
+@meta 796.5|796年前后|About 796|e|亚琛的宫廷学校|The palace school at Aachen|查理曼|Charlemagne|6.083,50.7747|FK
+@zb 查理曼五十多岁学写字，把小木板压在枕头底下。学得太晚了，没有学好。
+@eb In his fifties Charlemagne was learning to write. He kept a slate under his pillow. He had started too late.
+@key Kingdom of the Franks|796
+@who charlemagne|查理曼/Charlemagne|法兰克国王/King of the Franks;alcuin|阿尔昆/Alcuin|宫廷学校校长/Head of the palace school;einhard|艾因哈德/Einhard|传记作者/Biographer;angilbert|安吉尔伯特/Angilbert|诗人/Poet
+@zh
+查理曼一年到头在打仗。打完伦巴第打萨克森，打完萨克森，796 年他的儿子又把多瑙河边的阿瓦尔人端了，从他们的大圆寨里拉回来十五辆四头牛的车，装的都是金银，两百年里各国皇帝交的保护费都在里头。有了这笔钱，他想办学校。
+
+他自己会骑马，会游泳，会说拉丁话，听得懂一些希腊话，就是不会写字。他个子很高，一米九，嗓子细，跟人不大相称。吃饭的时候叫人念书，喜欢听奥古斯丁。
+
+他到处请人。最要紧的一位是阿尔昆，英格兰约克来的。还有意大利人，西班牙的哥特人，爱尔兰人。课就在宫里上，国王、王后、儿子、女儿、卫队里的小伙子一起坐着听。为了不拘束，每人起一个外号，查理曼叫大卫王，阿尔昆叫贺拉斯，有个诗人叫荷马。阿尔昆出算术题，说一个人带一只狼、一只羊、一棵白菜过河，船一次只能带一样，怎么过？这道题今天的小学生还在做。
+
+他发现各地修士写来的信，意思是好的，字句错得不像话。他说，要是连信都写不对，《圣经》会不会也抄错了？就下命令，每座主教堂、每座修道院都要办学校，教男孩子念书，不管是贵族的孩子还是种地的孩子。
+
+那时候各地写的字都不一样，连成一片，中间不空格，谁也认不出别处的。修士们理出一种清楚的小写字母，圆圆的，一个个分开，词跟词之间空一格，句子完了点一个点。他们拿这种字把能找到的旧书都抄了一遍，恺撒、西塞罗、维吉尔，好多书今天能看见，最早的一本就是那时候抄的。七百年后意大利人翻出来，以为这是古罗马人自己的字，照着刻了铅字。英文、法文今天印的小写字母，就是这么来的。
+
+亚琛有温泉，他喜欢洗澡，一百多个人一起下水，就在那里盖了宫殿跟一座八角形的教堂，柱子是从罗马跟拉文纳搬来的，今天还在。802 年，巴格达的哈里发哈伦送来一头大象，叫阿布勒·阿巴斯，由一个叫以撒的犹太人牵着，从巴格达走到亚琛，走了好几年。查理曼到哪里都带着它。还有一座水钟，到整点掉下铜球，小门里出来十二个骑士，大家看了都害怕，以为里头有人。
+
+给他写传记的艾因哈德是学校里的小个子学生，他说，国王也想学写字，把蜡板跟小本子放在床上枕头底下，有空就拿出来，练着把手弯过来画字母，不过努力得太晚，成绩不大好。
+
+他签名是别人写好 K、R、L、S 四个字母，摆成一个十字，中间留一小横，他自己把那一横画上。
+@en
+Charlemagne was at war every year. After the Lombards came the Saxons, and then in 796 his son broke open the great ring fort of the Avars on the Danube. Fifteen wagons came home, each drawn by four oxen, full of gold and silver. Emperors had been paying the Avars to stay away for two hundred years, and it was all there. Now that he had some money he wanted schools.
+
+He could ride and swim, and spoke Latin, and understood some Greek. What he couldn’t do was write. He was very tall, about six foot three, with a thin voice that didn’t go with the rest of him. At dinner he had books read aloud. He was fond of St Augustine.
+
+He sent for people from everywhere. The most important was Alcuin, from York. There were Italians, and Goths from Spain, and Irishmen. They taught in the palace, and the King, the Queen, his sons and daughters and the young men of the guard sat together and listened. So that nobody should be shy they all had nicknames. Charlemagne was King David, Alcuin was Horace, and one of the poets was Homer. Alcuin set them sums. A man has to cross a river with a wolf, a goat and a cabbage, and there is room in the boat for only one of them. Children are still given that one.
+
+The King noticed that when monks wrote to him what they meant was very good, and the grammar was dreadful. If they couldn’t write a letter, he thought, might they not be making mistakes in the Bible? He gave orders that every cathedral and every monastery should have a school. Boys were to be taught to read, the sons of serfs as well as of free men.
+
+Every region had its own handwriting, all run together, without spaces, and nobody could read anybody else’s. The monks worked out a small, clear, round letter. Each one stood by itself, there was a space between words, and at the end of a sentence there was a dot. In this hand they copied every old book that they could find. For a good many authors, Caesar among them, the oldest copies we have are the ones that were made then. Seven hundred years later the Italians came across them, and thought that this was how the Romans had written, and cut type to match. The small letters that you are reading now come from there.
+
+There were hot springs at Aachen. He loved bathing, and a hundred people would get in with him. So he built his palace there, and an eight-sided church, with columns brought from Rome and Ravenna. It is still standing. In 802 an elephant arrived from Harun, the Caliph in Baghdad. Its name was Abul-Abbas, and a Jew called Isaac had led it all the way, which took years. Charlemagne took it with him wherever he went. There was also a water clock. On the hour it dropped bronze balls, and twelve horsemen came out of little doors. People were frightened of it, and thought that there was somebody inside.
+
+One of the pupils was a very small man called Einhard, who wrote his life. The King tried to learn to write, he says. He kept tablets and notebooks under the pillows on his bed, so that when he had a moment he could get his hand used to making letters. But he had begun too late in life, and it didn’t go very well.
+
+When he signed something, a clerk drew the letters K, R, L and S in the shape of a cross and left out one small stroke in the middle. The King put in the stroke.
+
+=== lies833
+@meta 833.5|833年6月|June 833|e|谎言之地|The Field of Lies|加洛林王朝|The Carolingians|7.36,48.08|FK PO
+@zb 皇帝带着大军去见三个儿子。过了几天，早上起来一看，军队都到儿子那边去了。
+@eb The Emperor went with his army to meet his three sons. After a few days he got up in the morning, and the army was over there.
+@key Kingdom of the Franks|833
+@who louis1p|虔诚者路易/Louis the Pious|皇帝/Emperor;lothair|洛泰尔/Lothair|长子/Eldest son;judith|朱迪丝/Judith|皇后/Empress;gregory4|格列高利四世/Gregory IV|教宗/Pope
+@zh
+查理曼有好几个儿子，活到最后的只有一个，路易。所以帝国没有分，整个给了他，这是运气。
+
+路易很虔诚，从小爱读经。一上台就把父亲宫里的歌女跟闲人都赶走，把几个没嫁人就生了孩子的妹妹送进修道院。他看笑话也不笑，不肯露牙齿。
+
+他觉得帝国是上帝给的，不能像羊一样分，817 年定了规矩，大儿子洛泰尔当皇帝，两个小的，丕平跟路易，各管一边，听哥哥的。他有个侄子在意大利，听说没有自己的份，造了反，又投降了，路易判他死刑，后来说改轻一点，把眼睛弄瞎，做得不好，两天就死了。路易难过了好多年，自己走到教堂里，当着大家认罪，主教们看了觉得，原来皇帝也可以跪下来。
+
+皇后死了，他说想去当修士，大臣们怕了，把各家的姑娘都领来给他挑，他挑了最漂亮的朱迪丝，第二年生了个儿子，叫查理。这就麻烦了，地已经分完了。朱迪丝天天说，那查理呢？皇帝就从大的几份里各切一块下来给查理。
+
+三个大儿子不干，830 年把父亲关过一回，又因为分赃不均，把他放了出来。
+
+833 年 6 月，三兄弟的军队合在一起，把教宗也从罗马请来了，到了阿尔萨斯，科尔马附近的一片平地上。父亲带着自己的军队来，两边面对面扎了营，中间派人来来去去，说要讲和，教宗也过来谈了几回。
+
+谈了几天，每天晚上，皇帝这边都有人悄悄往对面走，有的收了钱，有的听了许诺，有的看见别人走了。写书的人说，像一条河流过去一样。到 6 月 30 日早上，皇帝的营地里差不多只剩帐篷。他对还留着的几个人说，你们也去我儿子那边吧，我不想有人为了我丢了胳膊丢了腿。大家哭着走了。他带着老婆跟十岁的查理，自己走到儿子们跟前。
+
+那片地原来叫红地，从此叫谎言之地。
+
+洛泰尔叫主教们把父亲带到苏瓦松的教堂，让他念一张长长的认罪书，一条一条，把佩剑解下来放在祭坛上，换上灰布衣服，照规矩，做过这种忏悔的人一辈子不能再拿兵器，也就不能当皇帝了。
+
+老大当上皇帝，两个弟弟一看，怎么比父亲还凶，又过来把父亲放了。主教们又把佩剑给他挂上。每换一回，地图就重新画一回，前后画了十来回。
+
+840 年路易在莱茵河的一座岛上死了，还在去打儿子的路上。他说，我原谅他，可是要让他知道，是他让我白了头发进坟墓的。然后三个儿子接着打，第二年在丰特努瓦一天死了几万人，有人说，从那以后法兰克人再也没有力气守自己的边境了。第三年，他们坐下来签了《凡尔登条约》。
+@en
+Charlemagne had several sons, but when he died only one of them was left, whose name was Louis. So the empire wasn’t divided, and he got all of it. That was luck.
+
+Louis was pious, and had read his Bible since he was a boy. The first thing he did was to clear his father’s singing girls and idlers out of the palace. His sisters had had children without being married, and he sent them to convents. When there were jesters he didn’t laugh, or show his teeth.
+
+The empire came from God, he thought, and couldn’t be cut up like a flock of sheep. In 817 he laid it down that his eldest son, Lothair, would be emperor. The two younger ones, Pepin and Louis, would each have a side, and do as their brother told them. A nephew in Italy found that he wasn’t in it, rebelled, and gave himself up. Louis condemned him to death, and then made it milder, and had him blinded. It was badly done, and he died in two days. Louis grieved over it for years. In the end he went into a church and confessed in front of everybody. The bishops saw that an emperor could be got on to his knees.
+
+His wife died, and he talked of becoming a monk. The nobles were alarmed, and brought him their daughters to choose from. He chose the most beautiful, Judith, and in time they had a son, Charles. That was awkward, because there wasn’t any land left. And what about Charles, asked Judith, every day. So the Emperor cut a piece off each of the others.
+
+The three elder sons weren’t having it. In 830 they had already locked him up once. Then they quarrelled about the shares, and let him out.
+
+In June 833 the three brothers put their armies together and fetched the Pope from Rome. They came to a plain in Alsace, near Colmar. Their father came with his own army, and the two camps were pitched opposite each other. Messengers went to and fro about making peace, and the Pope came over and talked.
+
+This went on for some days. Every night people slipped across from the Emperor’s side. Some had been given money, and some had been given promises, and some had seen the others go. It ran away, says a chronicler, like a stream. On the morning of 30 June there was hardly anything in the Emperor’s camp but tents. He told the few who had stayed to go to his sons as well. He didn’t want anybody to lose life or limb on his account. They went in tears. He took his wife, and Charles, who was ten, and walked over to his sons.
+
+The place had been called the Red Field. After that it was called the Field of Lies.
+
+Lothair had the bishops take his father to a church in Soissons and give him a long confession to read out. He had to take off his sword and lay it on the altar, and put on grey clothes. By the rules a man who had done that kind of penance could never carry weapons again, and so couldn’t be emperor.
+
+The two younger brothers now found that the eldest was worse than their father, and they came and let him out. The bishops buckled his sword on again. Every time this happened there was a new map, and there were about ten of them altogether.
+
+Louis died in 840 on an island in the Rhine, on his way to fight one of his sons. He forgave him, he said, but he should know that he had brought his father’s grey hairs to the grave. Then the sons went on without him. The next year tens of thousands were killed in one day at Fontenoy, and it was said that after that the Franks never had the strength to guard their own coasts. Two years later they sat down and signed the Treaty of Verdun.

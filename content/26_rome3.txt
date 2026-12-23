@@ -1,0 +1,493 @@
+=== rome64
+@meta 64.55|公元64年7月18日|18 July AD 64|e|罗马大火|The Great Fire of Rome|罗马帝国|The Roman Empire|12.4855,41.886|RO
+@zb 都说尼禄在城墙上弹琴看火。那天他不在城里，小提琴也还没有发明。
+@eb They say that Nero fiddled while Rome burned. He was out of town, and there were no fiddles.
+@key Roman Empire|64
+@who nero|尼禄/Nero|罗马皇帝/Roman emperor;seneca|塞涅卡/Seneca|哲学家、帝师/Philosopher, his old tutor;peter|彼得/Peter|使徒/Apostle
+@zh
+奥古斯都以后，皇帝就在他家里传，传到第五个，是尼禄。他十六岁当的皇帝，头几年听老师塞涅卡的话，大家说从来没有这么好的皇帝。后来他嫌母亲管得多，造了一条开到海上会自己散架的船送她。船散了，母亲游泳回来了，他只好派人去家里杀。
+
+他喜欢唱歌，登台表演，剧场的门锁上，不准中途出去，有人在里头生孩子，有人装死让人抬出来。
+
+罗马这时候有一百万人，住的多半是五六层的木头楼，巷子窄得对面的人能握手。公元 64 年 7 月 18 日夜里，大赛马场旁边的铺子起了火，风很大，烧了六天，停了停，又烧三天，十四个区烧完三个，烧坏七个。
+
+尼禄那天在五十多公里外的海边。他连夜赶回来，开了自己的花园让人住，从别处运粮，把价钱压下来。这些都写在恨他的人的书里。不过有个说法传开了，说城着火的时候，他在家里换上戏服，对着火唱了一段特洛伊的陷落。大家想想他平时的样子，都信了。
+
+火灭以后，他在烧空的地方给自己盖了一座宫殿，叫金宫，里头有湖，有葡萄园，有会转的餐厅，天花板打开来撒花瓣，门口立着他自己的铜像，三十多米高。搬进去那天他说，总算可以住得像个人了。于是大家更相信是他放的。
+
+得有个人来顶。城里有一群人，大家不大懂他们，从犹太那边来的，不去神庙，晚上聚会，说吃谁的肉喝谁的血，还说世界要给火烧掉。他抓了他们，给一些人披上兽皮，放狗咬，把另一些人钉起来，抹上油，天黑了点着，照亮他的花园。写这件事的塔西佗也不喜欢他们，可是他说，大家还是可怜他们，因为觉得他们不是为了公家死的，是为了一个人的残忍。照教会的说法，彼得就死在这一回，倒着钉的，因为他说自己不配跟老师一个样子。
+
+城重新修了，街道宽了，楼不准盖太高，每家得备水桶。钱不够，铜钱里掺东西。四年以后军队反了，元老院宣布他是公敌。他逃到城外一个仆人家里，听见马蹄声，自己下不了手，叫人帮忙。最后一句话是，多么了不起的一位艺术家要死了。
+
+奥古斯都的家就没有人了。接下来一年换了四个皇帝，最后一个是韦斯巴芗，正在犹太打仗。他把金宫的湖填了，在上面盖了一座给大家看戏的圆房子。旁边还站着尼禄那尊大铜像，叫科洛苏斯，圆房子后来就跟着叫斗兽场，Colosseum。
+@en
+After Augustus the emperors came from his family, and the fifth of them was Nero. He was sixteen. For the first few years he listened to his tutor, Seneca, and people said that there had never been such a good emperor. Then he found that his mother interfered too much, and gave her a boat that was built to fall apart at sea. It fell apart, and she swam home. He had to send somebody round.
+
+He loved singing, and performed in public. The doors of the theatre were locked, and nobody was allowed to go out. Women had babies in there. Men pretended to be dead, and were carried out.
+
+There were a million people in Rome. Most of them lived in wooden blocks five or six floors high, in lanes where you could shake hands with the people opposite. On the night of 18 July AD 64 a fire started in the shops beside the Circus. There was a strong wind. It burned for six days, stopped, and burned for three more. Of the fourteen districts three were gone and seven were badly damaged.
+
+Nero was at the seaside, thirty-five miles away. He came back the same night. He opened his own gardens to people who had nowhere to go, had food brought in, and kept the price down. We know this from writers who hated him. But a story went round that while the city was burning he had put on his costume and sung about the fall of Troy. When people thought about what he was like, they believed it.
+
+After the fire he built himself a palace on the empty ground. It was called the Golden House, and had a lake, and vineyards, and a dining room that went round, with a ceiling that opened and dropped flower petals. In front stood a bronze statue of himself, a hundred feet high. When he moved in he said that at last he could live like a human being. After that they were quite sure that he had started it.
+
+Somebody had to take the blame. There were some people in the city whom nobody understood very well. They had come from Judaea. They didn’t go to the temples, and they met in the evenings and talked about eating somebody’s flesh. They also said that the world would end in fire. He had them arrested. Some were sewn into skins and torn by dogs. Others were nailed up, and when it got dark they were lit, to light his gardens. Tacitus, who wrote it down, didn’t like them either. All the same, he says, people were sorry for them, because they weren’t dying for the public good. They were dying because one man was cruel. The Church says that Peter was one of them, and that he asked to be crucified upside down, because he didn’t deserve to die like his master.
+
+The city was rebuilt with wider streets, and lower houses, and every house had to have water ready. There wasn’t enough silver for it, so there was less of it in the coins. Four years later the army rebelled, and the Senate declared him a public enemy. He hid in a servant’s house outside Rome. When he heard the horses coming he couldn’t do it himself, and somebody helped. “What an artist dies in me!” he said.
+
+That was the end of the family of Augustus. There were four emperors in the next year. The last was Vespasian, who had been fighting a war in Judaea. He drained the lake of the Golden House, and on the spot he put up a great round building where everybody could go and watch shows. Nero’s bronze giant, the Colossus, was still standing next to it. That is where the Colosseum got its name.
+
+=== jerusalem70
+@meta 70.6|公元70年4–9月|April–September AD 70|b|罗马军攻陷耶路撒冷|The fall of Jerusalem|犹太战争|The Jewish War|35.2355,31.778|RO
+@pid jeru2
+@zb 城里三派人还在互相打，罗马人已经到了城外。
+@eb Inside the city three parties were fighting each other. Outside it were the Romans.
+@key Roman Empire|70
+@st 攻破外墙/The outer walls|4–6月/April–June|70.4|公元70年5月/May AD 70
+@st 圣殿被焚/The Temple burns|8月/August|70.6|公元70年8月/August AD 70
+@col R=#a8322d J=#5b7f8c
+a|J|0|35.2275,31.7765 35.2285,31.7805 35.231,31.7825 35.2365,31.7815 35.2375,31.778 35.237,31.774 35.2355,31.771 35.232,31.7705 35.2285,31.7725
+a|J|1|35.2275,31.7765 35.2305,31.777 35.234,31.7775 35.237,31.7765 35.237,31.774 35.2355,31.771 35.232,31.7705 35.2285,31.7725
+f|J|*|35.2275,31.7765 35.2285,31.7805 35.231,31.7825 35.2365,31.7815 35.2375,31.778 35.237,31.774 35.2355,31.771 35.232,31.7705 35.2285,31.7725 35.2275,31.7765|wall
+f|J|0|35.224,31.7785 35.225,31.783 35.2295,31.7855 35.235,31.7845 35.2375,31.781|wall
+w|R|7|0|35.219,31.7825 35.223,31.7815 35.227,31.7808|提图斯，四个军团/Titus, four legions|e d=-10,-14 k=f:emp i=hast,34,.2,-20,24,n
+w|R|6|0|35.2275,31.787 35.2285,31.784 35.2295,31.7818|连破两道外墙/Two outer walls taken|s d=14,-6
+f|R|1|35.226,31.7845 35.24,31.7835 35.2415,31.776 35.2385,31.7695 35.23,31.769 35.225,31.773 35.226,31.7845|wall
+w|R|7|1|35.2335,31.7835 35.2345,31.7815 35.235,31.7795|攻占安东尼亚堡/The Antonia fortress is taken|e d=-14,-10 k=f:emp i=hast,34,.2,-34,6,n
+x|1|35.2354,31.778|
+p|圣殿/The Temple|*|35.2356,31.7775|s d=10,4
+p|上城/Upper City|*|35.2295,31.7738|m d=0,14
+p|橄榄山/Mount of Olives|*|35.2445,31.7785|m d=0,14
+g|罗马人的围墙/Roman siege wall|12|1|35.2255,31.7698|
+g|耶路撒冷城墙/City walls|12|*|35.2325,31.7692|
+c|titus|R|emp|*|35.2175,31.776|提图斯/Titus|罗马统帅/Roman commander
+c|johngischala|J|0|*|35.243,31.773|吉斯卡拉的约翰/John of Gischala|守军首领/Rebel leader
+@tags 围城/Siege,犹太/Judaea
+@res 罗马胜/Roman victory
+@A emp 罗马军/Romans;titus|提图斯/Titus|皇帝之子/The Emperor’s son;tiberiusa|提比略·亚历山大/Tiberius Alexander|参谋长/Chief of staff
+@B 0 犹太起义者/Jewish rebels;johngischala|吉斯卡拉的约翰/John of Gischala|首领/Leader;simonbg|西门·巴尔·吉奥拉/Simon bar Giora|首领/Leader
+@u hast|约 60,000/c. 60,000|不明/Unknown|军队/Army|约 23,000/c. 23,000|大部阵亡或被俘/Most killed or captured|gaul
+@unote 约瑟夫斯说死了一百一十万人，这个数字今人多不相信，实际仍然很大。/Josephus gives 1,100,000 dead. Few now believe the figure, but it was very large.
+@zh
+犹太是罗马的一个小省，只信一个神，不肯拜皇帝。换了几任总督，一个比一个贪，最后一个从圣殿的钱库里拿了十七塔兰特。前后闹起来，66 年，起义的人把罗马守军杀了，又打败了来平乱的一个军团，大家觉得神在自己这边。
+
+皇帝派老将韦斯巴芗来，一座城一座城地打。有座小城的守将叫约瑟夫斯，城破以后跟四十个人躲在洞里，大家说好抽签，一个杀一个，不当俘虏。抽到最后剩两个，有一个是他，他跟另一个说，咱们投降吧。见了韦斯巴芗，他说，您要当皇帝了。两年以后真当了。这场战争我们知道得这么细，是因为他写了一本书，写的时候住在罗马皇帝的旧房子里。
+
+韦斯巴芗去当皇帝，把儿子提图斯留下来，三十岁，带着四个军团，70 年逾越节的时候到了耶路撒冷，城里挤满了来过节的人。
+
+城里的起义者分成三派，抢街，抢圣殿，互相放火，把够吃好几年的粮仓也烧了。罗马人的撞锤响起来，他们才合到一起。
+
+耶路撒冷有三道墙。罗马人用了十五天打下第一道，几天以后打下第二道。
+--
+提图斯不想急着送人命，叫大家修一圈墙，把城整个围起来，七公里，三天修好。以后再没有一个人出得去。
+
+约瑟夫斯绕着城墙走，喊里头的人投降，挨了一石头。城里的事他后来写了，有人拿皮带煮了吃，有人为了一把麦子打自己的父亲。有一位母亲的事，他说本来不想写，怕后人不相信。饿死的人从墙上扔下来，壕沟里都是。提图斯看见了，举起手对着天说，这不是我做的。
+
+8 月初，安东尼亚堡丢了，跟它连着的就是圣殿。圣殿里每天早晚两次的献祭停了，几百年来头一回，没有羊了。提图斯开会，照约瑟夫斯的说法，他说要把圣殿留下。第二天，一个士兵站在同伴肩膀上，从窗子里扔进去一根火把。提图斯跑来喊人救火，没有人听见，或者装没有听见。那天犹太历是阿布月初九，前后，跟六百多年前巴比伦人烧掉第一座圣殿是同一天。
+
+又过了一个月，上城也没有了。活下来的，老的杀掉，年轻的送去埃及的矿山，好看的留下来在罗马游街。圣殿里的金灯台跟号角也游了街，刻在提图斯的凯旋门上，今天还能看见。斗兽场就是用这些钱盖的。
+
+圣殿剩下西边一段墙，是当初垫地基用的。没有圣殿了，献祭就不能做了，祭司也没有事做。有一位老师叫约哈南，据说是躺在棺材里给学生抬出城的，他求提图斯让他在海边一座小镇上办学校。从那以后，犹太人走到哪里，带的是书。
+@en
+Judaea was a small province. The people there believed in only one god, and wouldn’t sacrifice to the emperor. The governors were greedy, and each was worse than the last. The final one helped himself to seventeen talents from the Temple treasury. In 66 there was a rising. The rebels killed the garrison, and then they beat a legion that had come to put things right, and people felt that God was with them.
+
+The Emperor sent an old general, Vespasian, who took one town after another. The commander in one of them was called Josephus. When it fell he was hiding in a cave with forty others. They agreed to draw lots and kill each other in turn. In the end there were two left, and he was one of them, and he said to the other that they might surrender. When he was brought to Vespasian he told him that he was going to be emperor. Two years later he was. We know so much about this war because Josephus wrote a book. He wrote it in Rome, in the Emperor’s old house.
+
+When Vespasian went off to be emperor he left his son Titus, who was thirty, with four legions. They reached Jerusalem at Passover in the year 70. The city was packed with people who had come for the feast.
+
+The rebels inside were in three parties. They fought for the streets and for the Temple, and set fire to each other’s stores, and burned corn that would have lasted for years. When the Roman rams began they joined together.
+
+There were three walls. The Romans took fifteen days over the first, and a few more over the second.
+--
+Titus didn’t want to throw men away. He had a wall built round the whole city, nearly five miles of it, in three days. After that nobody got out.
+
+Josephus walked round outside, calling to them to give in, and was hit by a stone. Later he wrote down what went on inside. People boiled leather belts. They beat their own fathers for a handful of barley. There was something about a mother that he would have liked to leave out, he says, because nobody would believe him. The dead were thrown over the walls, and the ditches were full of them. When Titus saw it he raised his hands to heaven and said that this was not his doing.
+
+Early in August the Antonia fortress fell. It was joined to the Temple. In the Temple the daily sacrifice stopped, for the first time in centuries. There were no more lambs. Titus held a meeting, and, according to Josephus, he decided that the Temple should be spared. The next day a soldier got up on another’s shoulders and threw a burning stick through a window. Titus came running and shouted to them to put it out. Nobody heard, or they pretended not to. By the Jewish calendar it was about the ninth of Av. The Babylonians had burned the first Temple on the same day, more than six hundred years before.
+
+A month later the Upper City was gone too. Of the people who were left, the old were killed, the strong were sent to the mines in Egypt, and the handsome ones were kept to walk through Rome in the procession. So were the golden lampstand and the trumpets from the Temple. You can still see them, carved on the Arch of Titus. The Colosseum was built with the money.
+
+Part of a wall was left on the western side, which had held up the platform. Without a Temple there could be no sacrifices, and the priests had nothing to do. There was a teacher called Yohanan. It is said that his pupils had carried him out of the city in a coffin. He asked for leave to open a school, in a small town near the coast. From then on, wherever the Jews went, what they took with them was books.
+
+=== pompeii79
+@meta 79.81|公元79年秋|Autumn AD 79|e|庞贝被埋|The burial of Pompeii|罗马帝国|The Roman Empire|14.487,40.75|RO
+@zb 海对岸有个十七岁的学生在写作业。他看见一朵云，形状像一棵松树。
+@eb Across the bay a student of seventeen was doing his homework. He saw a cloud shaped like a pine tree.
+@key Roman Empire|79
+@who plinyelder|老普林尼/Pliny the Elder|舰队司令、博物学家/Admiral and naturalist;plinyyounger|小普林尼/Pliny the Younger|他的外甥/His nephew;titus|提图斯/Titus|罗马皇帝/Roman emperor
+@zh
+维苏威脚下的庞贝，住着一万多人，卖鱼露，卖葡萄酒，墙上写满了字。今天还看得见，有人写，苏克塞苏斯爱上了酒店的丫头伊里斯，她不爱他。有人在底下回，你就是嫉妒。有人写，墙啊，你驮着这么多废话还没有塌，真了不起。
+
+十七年前地震过一次，房子还没有修完。这几天地又在晃，井水干了，大家没有当回事，这一带常晃。
+
+那天中午，山顶上轰的一声，升起来一根柱子，三十公里高，在上头散开。海湾对面的米塞努姆是海军基地，司令是老普林尼，写过一部三十七卷的书，把天底下的事都记进去了。他洗过澡，躺着看书，妹妹跑来叫他看云，他叫人备船，要去看看。外甥也叫普林尼，十七岁，舅舅问他去不去，他说作业还没有写完。
+
+正要出门，一封信送来，朋友的太太困在山脚下，求他去接。他就换了几条大船，本来是去看，变成了去救人。石头跟热灰往甲板上掉，掌舵的说回去吧，他说，运气帮胆子大的人。上了岸，走不了，风是往里吹的。他安慰大家，吃了晚饭，睡了一觉，打呼噜，外头的人都听见了。
+
+庞贝城里先是下石子，很轻，一个钟头积十五厘米。大多数人这时候走了。留下来的有的等家里人，有的守着钱箱。屋顶一间间压塌。第二天天没亮，山上那根柱子塌下来，贴着地冲过来的是热气跟灰，三百度，比马跑得快。一条拴着的狗没有跑掉。有十三个人倒在一个园子里，一个压着一个。
+
+海边，大家把枕头绑在头上，举着火把走出去，天该亮了，比夜里还黑。老普林尼要水喝，躺下，再也没有起来。他胖，气喘。
+
+外甥跟母亲在路上走，四面都是人喊，喊爸爸，喊孩子，喊丈夫，靠声音认人。有的求神，更多的人说，没有神了，这是世界最后一个晚上。太阳后来出来了，发黄，像日食的时候，什么都盖着灰，像下过雪。二十五年以后，历史学家塔西佗写信问他舅舅是怎么死的，他回了两封信，这是世上头一篇写火山的文章。
+
+庞贝埋在六米深的灰底下，大家回来挖过东西，挖不动，后来连在哪儿都忘了。1748 年有人挖井挖到了。灰里有些空洞，考古的人往里头灌石膏，等硬了敲开，是一个个的人，有一个用手捂着脸。面包房里还有八十一个面包，烤好了没有取出来。
+@en
+Pompeii lay at the foot of Vesuvius. It had more than ten thousand people, who sold wine and fish sauce and wrote on the walls. You can still read it. Successus, says one hand, loves the barmaid Iris, and she doesn’t love him. You are just jealous, says another. “I wonder, wall,” wrote somebody else, “that you haven’t fallen down under all this rubbish.”
+
+There had been an earthquake seventeen years before, and they were still repairing the houses. That week the ground was shaking again and the wells were dry. Nobody minded much. It often shook there.
+
+At midday there was a great noise, and a column went up from the top of the mountain, nearly twenty miles high, and spread out. Across the bay, at Misenum, was the naval base. The admiral was called Pliny. He had written thirty-seven books, and everything in the world was in them. He had had his bath and was lying down with something to read when his sister told him to come and look at a cloud. He ordered a boat, so as to see it better. His nephew, who was also Pliny and was seventeen, was asked if he would like to come. He said that he hadn’t finished his work.
+
+As the admiral was leaving, a note came from a friend’s wife, who was trapped under the mountain. So he took the big ships, and what had been an outing became a rescue. Stones and hot ash fell on the deck. The helmsman wanted to turn back. “Fortune favours the brave,” said the admiral. They landed, and then they couldn’t leave, because the wind was blowing straight in. He cheered everybody up, had dinner, and went to bed. People outside the door heard him snoring.
+
+In Pompeii it was raining stones. They were very light, and lay six inches deeper every hour. Most people left while they could. Some stayed to wait for their families, and others for their money. The roofs began to fall in. Before dawn the next day the column over the mountain collapsed. What came down along the ground was ash and gas, at three hundred degrees, and faster than a horse. A dog was on a chain. Thirteen people were lying in a garden, one across another.
+
+On the beach they had tied pillows on their heads and gone out with torches. It should have been morning, and it was darker than night. The admiral asked for water, and lay down, and didn’t get up. He was stout, and had never been able to breathe very well.
+
+The nephew was on the road with his mother. All round them people were calling out for their parents, or their children, or their husbands, and knew each other only by the voice. Some prayed. More of them said that there weren’t any gods now, and that this was the last night of the world. In the end the sun came out, yellow, as in an eclipse, and everything was covered with ash like snow. Twenty-five years later the historian Tacitus asked him how his uncle had died. He wrote two letters. They are the first description of an eruption that anybody ever wrote.
+
+Pompeii was under twenty feet of ash. People came back and tried to dig, and gave up, and after a time nobody knew where it had been. In 1748 some workmen found it. There were hollows in the ash. The archaeologists poured plaster into them, let it set, and broke the ash away, and it was people. One of them has his hands over his face. In a bakery there were eighty-one loaves in the oven.
+
+=== dacia106
+@meta 106.6|公元101–106年|AD 101–106|b|图拉真征服达契亚|Trajan’s Dacian Wars|罗马帝国|The Roman Empire|23.31,45.62|RO
+@zb 达契亚国王把金子埋在河底，把河水又放了回去。知道的人都杀了，漏了一个。
+@eb The King of Dacia buried his gold under a river and turned the water back over it. He killed everybody who knew, except one.
+@key Roman Empire|100
+@st 第一次战争/The first war|101–102年/101–102|101.8|公元101年/AD 101
+@st 多瑙河大桥/The bridge on the Danube|103–105年/103–105|105.4|公元105年/AD 105
+@st 攻占王都/The capital falls|106年夏/Summer 106|106.6|公元106年夏/Summer AD 106
+@col R=#a8322d D=#3f6b4c
+w|R|7|0|21.3,44.72 21.7,45.1 22.3,45.45|图拉真从西边进军/Trajan, from the west|e d=-12,10 k=f:emp i=leg,34,.4,-34,-8,n
+w|D|5|0|23.2,45.55 22.8,45.5 22.45,45.48|德凯巴鲁斯守山口/Decebalus holds the pass|s d=10,-16
+x|0|22.42,45.5|塔帕埃/Tapae
+w|D|5|0|24.6,45.2 25.4,44.3 26.3,43.9|达契亚人渡河反攻/The Dacians strike across the Danube|s d=14,0 dash
+w|R|7|1|22.7,44.35 22.67,44.62 22.75,44.95|石墩大桥/A bridge on stone piers|s d=14,16 k=f:emp
+w|R|7|2|22.68,44.65 23.0,45.1 23.25,45.5|经大桥北上/North over the bridge|e d=-14,8 k=f:emp i=leg,34,.4,-36,0,n
+w|R|6|2|24.4,43.75 24.3,44.8 23.9,45.4 23.45,45.58|沿奥尔特河/Up the river Olt|s d=14,8
+w|D|4|2|23.35,45.65 23.8,45.95 24.3,46.2|国王出逃/The King flees|s d=0,-20 dash
+x|2|23.31,45.62|萨米泽盖图萨/Sarmizegetusa
+p|德罗贝塔/Drobeta|01|22.66,44.63|s d=10,-6
+p|萨米泽盖图萨/Sarmizegetusa|01|23.31,45.62|s d=10,4
+g|多瑙河/Danube|17|*|23.7,43.78|dk
+g|喀尔巴阡山/Carpathians|17|*|25.0,45.55|
+c|trajan|R|emp|*|21.4,44.1|图拉真/Trajan|罗马皇帝/Roman emperor
+c|decebalus|D|0|*|25.3,46.2|德凯巴鲁斯/Decebalus|达契亚国王/King of Dacia
+@tags 战役/Campaign,罗马帝国/Roman Empire
+@res 罗马胜/Roman victory
+@A emp 罗马军/Romans;trajan|图拉真/Trajan|皇帝/Emperor;apollodorus|阿波罗多洛斯/Apollodorus|工程师/Engineer
+@B 0 达契亚/Dacia;decebalus|德凯巴鲁斯/Decebalus|国王/King
+@u leg|约 100,000–150,000/100,000–150,000|不明/Unknown|军队/Army|约 50,000–100,000/50,000–100,000|大部阵亡或被俘/Most killed or captured|gaul
+@zh
+韦斯巴芗以后几十年，有好皇帝有坏皇帝。98 年轮到图拉真，西班牙人，军人出身，第一个不是意大利生的皇帝。大家都喜欢他，后来新皇帝上任，元老院的贺词总是说，愿你比奥古斯都更走运，比图拉真更好。
+
+多瑙河北边是达契亚，今天的罗马尼亚，山里有金矿。国王德凯巴鲁斯打败过罗马人两回，前面那位皇帝没有办法，每年给他送钱，还送工程师。图拉真不想给了。
+
+101 年他带兵过河。有天打得厉害，绷带不够，他把自己的衣服撕了给大家包伤口。第二年德凯巴鲁斯跪下来求和，说以后都听罗马的。
+--
+图拉真不大信，叫工程师阿波罗多洛斯在多瑙河上修一座桥。河宽一公里，底下二十个石头桥墩，上面是木头，全长一千一百多米，两年修好了。以后一千年里，世界上没有比它更长的拱桥。
+
+德凯巴鲁斯果然又动手了，占了罗马人的地方，还请一位罗马将军来谈判，把他扣下了，写信给图拉真说，要人就撤兵。那位将军不想让皇帝为难，叫仆人偷偷弄来毒药，等仆人走远，自己喝了。
+--
+106 年，大军踏着桥过来，从几条山谷一起往王都走。王都在一千多米高的山上，石头墙，水管给罗马人切断了。最后城里的贵人围着一口大锅，一人一杯，把毒药分着喝了。
+
+国王骑马逃走，罗马骑兵追到一棵树下，他拿弯刀割了自己的脖子。追他的骑兵叫马克西穆斯，把这件事刻在自己的墓碑上，墓碑 1965 年在希腊一块地里给犁了出来。
+
+金子不见了。国王早先叫俘虏把一条河改了道，在河底挖了坑，把金银放进去，盖好，再把水放回来，然后把俘虏全杀了。他忘了一位朋友也知道。罗马人照着他说的去挖，据书上写，挖出来一百六十多吨金子，三百多吨银子，这个数大概多写了十倍，剩下的也够多了。
+
+图拉真拿这些钱在罗马办了一百二十三天的庆典，一万个角斗士，一万一千头野兽。又盖了新的广场、市场、图书馆，广场上立了一根三十多米高的石柱，把整个战争从下到上绕着圈刻在上面，两千五百多个人，一百多幅画，像一本连环画。站在底下看不清上头，好在旁边就是图书馆，可以上楼去看。
+
+罗马人搬到达契亚去住，说拉丁话。一百六十多年以后罗马守不住，走了，话留了下来。那里的人今天还管自己叫罗马人，国家叫罗马尼亚。图拉真接着又去打帕提亚，一直走到波斯湾，看着船往印度开，说，我要是再年轻点就好了。那是罗马最大的时候。
+@en
+After Vespasian there were good emperors and bad ones. In 98 came Trajan, who was a soldier and a Spaniard, and the first emperor who hadn’t been born in Italy. Everybody liked him. For centuries afterwards the Senate greeted a new emperor by hoping that he would be luckier than Augustus and better than Trajan.
+
+North of the Danube was Dacia, which is now Romania. There was gold in the mountains. Its king, Decebalus, had beaten the Romans twice, and an earlier emperor had agreed to pay him every year and send him engineers. Trajan didn’t care to go on with that.
+
+He crossed the river in 101. After one battle they ran out of bandages, and he tore up his own clothes for the wounded. The next year Decebalus went down on his knees, and promised to do as Rome told him.
+--
+Trajan wasn’t convinced. He told his engineer, Apollodorus, to build a bridge over the Danube. The river was more than half a mile wide. There were twenty stone piers with timber on top, and it was finished in two years. For a thousand years there wasn’t a longer arched bridge in the world.
+
+Decebalus did begin again. He took some Roman posts, and invited a Roman general to a conference and kept him. If the Emperor wanted him back, he wrote, he must withdraw. The general didn’t want to put the Emperor in that position. He got a servant to bring him poison, waited until the servant was safely away, and drank it.
+--
+In 106 the army came over the bridge, and closed in on the capital up several valleys at once. It stood on a mountain, nearly four thousand feet up, with a stone wall, and the Romans cut the water pipe. At the end the nobles gathered round a big pot, and it was handed round, a cup for each. It was poison.
+
+The King got away on horseback. The Roman cavalry caught up with him under a tree, and he cut his own throat with his curved sword. The trooper who had been nearest was called Maximus, and he had the scene carved on his tombstone. A farmer in Greece ploughed it up in 1965.
+
+The gold was missing. Before the end the King had made some prisoners move a river out of its bed. They dug a pit there and put in the gold and silver, and covered it, and the water was let back. Then he had the prisoners killed. He forgot that one of his friends knew as well. The Romans dug where the friend told them. According to the book there were more than a hundred and sixty tons of gold and three hundred of silver. That is probably ten times too much, and what is left is still a great deal.
+
+Trajan spent it on a hundred and twenty-three days of games, with ten thousand gladiators and eleven thousand animals. He also built a new forum, with a market and libraries. In the middle stood a column a hundred feet high, and the whole war was carved on it, winding round from bottom to top like a comic strip, with more than two and a half thousand people. You couldn’t see the top part from the ground. But the libraries were next to it, and you could go upstairs and look.
+
+Romans went to live in Dacia, and spoke Latin. After a hundred and sixty years or so it couldn’t be held any longer and they left. The language stayed. The people there still call themselves Romans, and the country Romania. Trajan went on to fight Parthia, and got as far as the Persian Gulf. He watched a ship leaving for India, and said that if only he were younger. The empire was never as big again.
+
+=== auction193
+@meta 193.24|193年3月28日|28 March 193|e|禁卫军拍卖皇位|The empire is auctioned|罗马帝国|The Roman Empire|12.507,41.906|RO
+@zb 禁卫军把皇帝杀了，站在营房的墙上喊价：谁要当皇帝？
+@eb The Guards had killed the Emperor. They stood on the wall of their barracks and asked for bids.
+@key Roman Empire|193
+@who didius|狄第乌斯·尤利安努斯/Didius Julianus|元老、富翁/Rich senator;pertinax|佩蒂纳克斯/Pertinax|罗马皇帝/Roman emperor;severus|塞普蒂米乌斯·塞维鲁/Septimius Severus|多瑙河军团统帅/Commander on the Danube
+@zh
+图拉真之后还有几位好皇帝，最后一位是马可·奥勒留，在军营的帐篷里写哲学书。他有一点没有做好，前面几位都没有儿子，挑的是能干的人，他有儿子，就传给了儿子康茂德。康茂德觉得自己是赫拉克勒斯，披着狮子皮，到斗兽场里跟人打，对手拿的是铅做的剑。192 年最后一天，他要杀的人的名单给一个小孩拿出来玩，名单上的人看见了，先给他下毒，他吐了，就叫一个摔跤手把他掐死在澡盆里。
+
+接替他的是佩蒂纳克斯，奴隶的儿子，当过小学老师，六十六岁，很节省，想把账理清楚，叫禁卫军守规矩。禁卫军是专门保护皇帝的，忍了他八十七天。三百来个人拔着剑走进皇宫，他自己出来跟他们讲道理，讲得很好，有的人已经把剑收起来了，有一个没有听进去。
+
+头挑在长矛上，抬回了营房。然后大家想起来，没有皇帝了。这时候老皇帝的岳父正好在营里，说那我来当。士兵们觉得不能随便给，就派几个嗓门大的站到墙头上喊，皇位要卖，谁出得多就给谁。
+
+元老狄第乌斯·尤利安努斯在家里吃饭，他很有钱，老婆女儿跟朋友都说，去呀。他就去了，门不开，他站在墙底下喊价，那位岳父在墙里头喊价，士兵在中间跑来跑去传话，那边已经出到一人五千了，你加多少？加到每人两万，他说，两万五！还伸出手指头比画。成交，搬梯子让他上来。一个兵两万五，差不多是十年的饷。
+
+他到元老院去，对大家说，我看你们缺一位皇帝，没有人比我更合适。元老们看着门口站的兵，说恭喜恭喜。老百姓朝他扔石头，喊，偷皇位的！
+
+消息送到边境上，三支大军各选了自己的将军当皇帝。最近的是多瑙河的塞维鲁，他带着兵往罗马走，盔甲都不脱。尤利安努斯先派人去刺杀他，没有成；又叫禁卫军挖壕沟，禁卫军好多年不干活了，挖得不像样；牵来马戏团的大象，大象把背上的塔楼甩掉了；最后提出两个人一起当皇帝。
+
+第六十六天，元老院投票，判他死刑。一个兵走进宫里，他一个人在，哭着说，我做错什么了？我杀过谁吗？
+
+塞维鲁到了罗马城外，叫禁卫军不带武器出来欢迎，把他们围住，骂了一顿，全部开除，不准走近罗马一百六十公里以内。两万五那笔钱，尤利安努斯其实还没有付清。
+
+塞维鲁临死的时候跟两个儿子说，你们要和气，要让士兵发财，别的人可以不管。儿子们听了一半。
+@en
+There were several good emperors after Trajan. The last was Marcus Aurelius, who wrote philosophy in his tent. He made one mistake. The ones before him had had no sons, and had picked somebody capable. He had a son, and picked him. The son, Commodus, thought that he was Hercules. He wore a lion skin and fought in the arena against men who had been given swords made of lead. On the last day of 192 a small boy was playing with a piece of paper. It was the list of the people who were to be killed that night, and some of them saw it. They gave Commodus poison, and he was sick. So they sent in a wrestler, who strangled him in the bath.
+
+The next was Pertinax. His father had been a slave, and he had been a schoolmaster. He was sixty-six and careful with money. He wanted to get the accounts straight, and he wanted the Praetorian Guard to behave. The Guard was there to protect the emperor. It put up with him for eighty-seven days. Then about three hundred of them walked into the palace with their swords out. He came to meet them and reasoned with them. He did it so well that some of them had already put their swords away, but there was one who hadn’t been listening.
+
+They carried his head back to barracks on a spear, and then it struck them that there wasn’t an emperor. His father-in-law happened to be in the camp, and offered to do it. The soldiers thought that one shouldn’t just give a thing like that away. They chose a few men with loud voices, who got up on the wall and shouted that the empire was for sale, and would go to whoever bid most.
+
+A senator called Didius Julianus was at dinner. He was very rich, and his wife and his daughter and his friends all told him to go. The gate was shut. He stood under the wall and shouted his bids, and the father-in-law shouted his from inside. The soldiers ran to and fro between them. The gentleman in there had gone to five thousand a man, they said, and what would he say to that? It got to twenty thousand. “Twenty-five!” shouted Julianus, and held up his fingers. They put down a ladder for him. It was about ten years’ pay for each man.
+
+He went to the Senate. They needed an emperor, he told them, and he couldn’t think of anybody better. The senators looked at the soldiers by the door and congratulated him. The people in the street threw stones and shouted that he had stolen the empire.
+
+On the frontiers three armies each chose their own general. Septimius Severus was the nearest, on the Danube. He marched on Rome, and it was said that his men didn’t take their armour off on the way. Julianus sent assassins, and they failed. He told the Guard to dig trenches. They hadn’t done any work for years, and weren’t good at it. He got elephants from the circus, and they threw off their towers. In the end he offered to share.
+
+On the sixty-sixth day the Senate condemned him to death. A soldier found him alone in the palace, crying. “But what have I done wrong?” he said. “Whom have I killed?”
+
+Outside Rome Severus told the Guard to come and welcome him without their weapons. He had them surrounded, told them what he thought of them, and dismissed them all. They weren’t to come within a hundred miles of Rome again. Julianus had never finished paying them.
+
+On his deathbed Severus gave his two sons some advice. They should live in harmony, make the soldiers rich, and not bother about anybody else. They took about half of it.
+
+=== edessa260
+@meta 260.45|260年夏|Summer 260|e|瓦勒良皇帝被俘|The capture of Valerian|三世纪危机|The crisis of the third century|38.79,37.16|RO SS
+@zb 罗马皇帝头一回给敌人活捉了。波斯王把这件事刻在山崖上，刻了好几处。
+@eb For the first time a Roman emperor was taken alive. The King of Persia had it carved on a cliff, several times.
+@key Roman Empire|260
+@who valerian|瓦勒良/Valerian|罗马皇帝/Roman emperor;shapur1|沙普尔一世/Shapur I|波斯国王/King of Persia;gallienus|加里恩努斯/Gallienus|其子、共治皇帝/His son and co-emperor
+@zh
+塞维鲁家的人死完以后，五十年里罗马换了二十几个皇帝，只有一两个是病死的。皇帝要士兵拥护，士兵要钱，哪支军队的将军打了个胜仗，军队就说，你来当吧。有的不肯当，不肯当也得死，因为已经喊出口了。
+
+北边日耳曼人过了莱茵河，哥特人过了多瑙河，还有一位皇帝陷在沼泽里，尸首都没有找到。这时候又来了一场瘟疫，罗马城里一天死五千人。东边的帕提亚没有了，换了波斯人自己的萨珊家，比从前厉害。
+
+国王沙普尔一世已经打败过两位罗马皇帝，一位死了，一位拿五十万金币买了和平。253 年瓦勒良当皇帝，快六十了，元老家庭出身，名声很好，跟儿子分工，儿子管西边，他管东边。他想，瘟疫、打败仗，大概是神不高兴，因为有人不拜神，就下命令抓基督徒。
+
+260 年，他带着七万人到了埃德萨。军队里在闹瘟疫，波斯人把他们围住了。罗马的书上说，沙普尔说有事想当面谈，瓦勒良带几个人去了，没有回来。沙普尔自己的说法刻在石头上，用了三种文字，说在埃德萨那边打了一场大仗，我亲手抓住了瓦勒良，连同禁卫军长官，元老，将军，都带到了波斯。
+
+罗马人不知道该怎么办，这种事没有例子。儿子加里恩努斯听说以后，说了一句很有哲学味的话，我知道我父亲是会死的人。没有拿钱去赎。
+
+基督徒写的书说，沙普尔上马的时候，拿瓦勒良的背当凳子踩，踩了好几年，等他死了，剥下皮来染红，填上草挂在庙里，给罗马使者看。写的人恨他，不能全信。俘虏们倒是真的派上了用场，罗马的工兵在波斯西南修了一座五百多米长的水坝桥，当地人到今天叫它“恺撒坝”。
+
+皇帝没有了，帝国裂成三块，西边高卢自己立了皇帝，东边交给沙漠里的商城帕尔米拉，城里有位寡妇叫芝诺比娅，后来把埃及也占了。大家都觉得罗马完了。
+
+结果没有完。来了一批皇帝，全是多瑙河边农民出身的老兵，说话有口音，打仗厉害，十几年把三块又缝了起来，给罗马城重新砌了一圈高墙。这圈墙说明了一件事，从前罗马是不需要墙的。
+@en
+When the family of Severus had died out, Rome got through more than twenty emperors in fifty years. One or two of them died in bed. An emperor needed the soldiers, and the soldiers needed money. Whenever a general won a battle, his army told him that he was emperor. Some didn’t want to be. It made no difference, because once it had been shouted they would be killed for it anyway.
+
+The Germans had crossed the Rhine and the Goths had crossed the Danube. One emperor went down in a swamp, and his body was never found. There was a plague as well, and in Rome five thousand people died of it in a day. In the east Parthia had gone. The Persians had it back, under a new family, the Sasanians, who were a good deal more trouble.
+
+King Shapur I had already beaten two emperors. One had died, and the other had bought peace for half a million gold pieces. Valerian became emperor in 253. He was nearly sixty, came of a good family, and was well thought of. He gave the west to his son and took the east himself. He thought that so much plague and defeat must mean that the gods were offended, because some people wouldn’t worship them. He gave orders to arrest the Christians.
+
+In 260 he was at Edessa with seventy thousand men. There was plague in the camp, and the Persians were all round it. According to the Roman books, Shapur said that he would like to discuss things in person, and Valerian went with a few men, and didn’t come back. Shapur’s own version is on a rock, in three languages. There was a great battle beyond Edessa, it says, and with my own hands I took the Emperor Valerian. He took the praetorian prefect as well, and senators, and officers, and settled them in Persia.
+
+The Romans didn’t know what one did. It had never happened before. His son Gallienus made a remark that everybody thought very philosophical. “I knew,” he said, “that my father was mortal.” He didn’t offer a ransom.
+
+Christian writers say that Shapur used Valerian’s back as a step for getting on his horse. He did it for years, they say, and when Valerian died he had the skin taken off, dyed red, stuffed with straw, and hung in a temple, where Roman ambassadors could see it. They hated him, so one can’t believe all of it. The prisoners certainly came in useful. Roman engineers built a bridge and dam, a third of a mile long, in the south-west of Persia. The people there call it Caesar’s Dam to this day.
+
+With no emperor in the east, the empire came apart in three pieces. Gaul had an emperor of its own. The east was left to a rich trading city in the desert called Palmyra. There was a widow there, Zenobia, who presently took Egypt too. Everybody thought that Rome was finished.
+
+It wasn’t. Then came some emperors who were all old soldiers from peasant families on the Danube. They had an accent, and they could fight. In a dozen years or so they had sewn the three pieces together again. They also built a high wall round the city of Rome. It hadn’t needed one before, and that tells you something.
+
+=== diocletian305
+@meta 305.33|305年5月1日|1 May 305|e|戴克里先退位|Diocletian retires|罗马帝国|The Roman Empire|16.44,43.508|RO
+@zb 当了二十年皇帝，他自己不干了，回老家种白菜。有人来请他复出，他请人看白菜。
+@eb After twenty years he gave up being emperor and went home to grow cabbages. When they asked him to come back, he told them about the cabbages.
+@key Roman Empire|305
+@who diocletian|戴克里先/Diocletian|东部皇帝/Emperor of the east;maximian|马克西米安/Maximian|西部皇帝/Emperor of the west;galerius|伽列里乌斯/Galerius|副皇帝/Junior emperor
+@zh
+三块缝起来以后，皇帝还是一个接一个给人杀掉。284 年，一位皇帝坐着轿子行军，好几天不露面，说眼睛不好，怕光。后来轿子里有了味道，打开一看，早死了。大家要找凶手，卫队长戴克里先站到台上，说是禁军长官干的，拔出剑来，当场就把那人杀了，没有让他说话。戴克里先接着当了皇帝。
+
+他是达尔马提亚人，父亲给人当过奴隶，脑子很清楚。他想，帝国太大，一个人管不过来，哪边一打仗，哪边就冒出一个皇帝。那不如先把皇帝的位子都占满。他找来老战友马克西米安，一个管东，一个管西；过几年又各找一个副的，等正的退了，副的升上去，再找新的副的。四个人，四座都城，没有一座是罗马。威尼斯圣马可教堂的墙角有一座紫石头雕像，四个人两两抱在一起，手都按着剑，就是他们。
+
+从前皇帝跟元老们像朋友一样说话，他不要，穿上绣金的丝袍，戴珍珠冠，见他得趴下去亲袍子边。省从五十个切成一百个，军队加了一大半，收税的人也加了，有人抱怨，领钱的人比交钱的人还多。
+
+钱不值钱，东西一天天贵。他说这是因为有人贪心，301 年下了一道命令，把一千多样东西的价钱全定死，一斤猪肉多少，理一次发多少，一头狮子多少，刻在石头上立在各地，谁卖贵了杀头。于是店里就什么都没有了。过了几年，这块石头也没有人提了。
+
+他又想叫大家的信仰也整齐一点。303 年开始拆教堂，烧经书，抓神父。这是罗马对基督徒最后一次，也是最厉害的一次。过了十年，坐在他位子上的人自己信了基督。
+
+305 年 5 月 1 日，他六十来岁，生过一场大病，在尼科米底亚城外当着军队的面说，我累了，把紫袍脱下来，披在副皇帝身上，坐一辆马车回老家。从来没有一位罗马皇帝自己走下来过。马克西米安同一天在米兰也脱了，他不愿意，是答应好了的。
+
+戴克里先在斯普利特的海边给自己盖了一座宫殿，有城墙，有十六座塔楼，今天里头还住着三千来人，开着饭馆，晾着衣服。
+
+他一走，副的跟正的就打起来了，三年里一度有六七个皇帝。马克西米安来劝他，回来吧，咱们把这事收拾一下。戴克里先说，你要是看见我亲手种的白菜，就不会叫我去管那些事了。
+
+白菜是真的。他看着自己安排好的东西一样一样散掉，老婆跟女儿给别的皇帝赶来赶去，写信去求情，没有人回。没有几年他就死了。
+@en
+The three pieces of the empire had been sewn together, but its emperors were still being killed one after another. In 284 one of them was travelling in a closed litter. He had trouble with his eyes, they said, and couldn’t bear the light. After some days there was a smell, and when they looked he had been dead for a while. The army wanted to know who had done it. The commander of the guard, Diocletian, got up on the platform and said that it was the praetorian prefect, and killed him with his sword before he could say anything. After that Diocletian was emperor.
+
+He came from Dalmatia, and his father is said to have been a slave. He had a very clear mind. The empire, he thought, was too big for one man. Wherever there was a war another emperor popped up. So it would be better to fill all the places beforehand. He took an old comrade, Maximian. One of them had the east and the other the west. A few years later each took a junior partner, who would move up when the senior ones retired, and then choose another junior. There were four emperors, and four capitals, and none of the four was Rome. On a corner of St Mark’s in Venice there is a group in purple stone, two pairs of men with their arms round each other. All of them have a hand on their swords. That is supposed to be them.
+
+Emperors used to talk to senators more or less as friends. He stopped that. He wore gold silk and a crown of pearls, and people had to lie down and kiss the hem. He cut fifty provinces into a hundred. He made the army much larger, and the tax office too. There were more people being paid, somebody complained, than people paying.
+
+Money was worth less every month. That was because of greed, said Diocletian. In 301 he fixed the price of more than a thousand things, a pound of pork, a haircut, a lion, and had the list cut in stone and set up everywhere. Anybody who charged more would be executed. The shops emptied at once. After a few years nobody mentioned it.
+
+He also wanted religion to be tidier. In 303 churches were pulled down, books were burned, and priests were arrested. It was the last time that Rome did this to the Christians, and the worst. Ten years later the man in his seat was on their side.
+
+On 1 May 305 he was about sixty, and had been very ill. In front of the army, outside Nicomedia, he said that he was tired. He took off his purple cloak, put it round the junior emperor’s shoulders, got into a carriage, and went home. No Roman emperor had ever stepped down by himself before. On the same day in Milan Maximian took off his too. He didn’t want to, but he had promised.
+
+Diocletian built himself a palace by the sea at Split, with walls and sixteen towers. About three thousand people live inside it now, with restaurants and washing lines.
+
+As soon as he had gone the seniors and the juniors began to fight. At one time there were six or seven emperors. Maximian came to see him. Couldn’t he come back, and they would sort it out? “If you could see the cabbages that I have planted with my own hands,” said Diocletian, “you wouldn’t ask me.”
+
+There really were cabbages. He watched everything that he had arranged come apart. His wife and daughter were being chased from place to place by another emperor. He wrote to ask for them back, and got no answer. He died a few years later.
+
+=== milvian312
+@meta 312.82|312年10月28日|28 October 312|b|米尔维安桥战役|The battle of the Milvian Bridge|罗马帝国|The Roman Empire|12.467,41.943|RO
+@zb 守城的皇帝去问神谕。神说，今天罗马的敌人会死。他高高兴兴出了城。
+@eb The emperor in Rome asked the oracle. Today, it said, the enemy of Rome will die. He went out in good spirits.
+@key Roman Empire|312
+@st 背水列阵/Backs to the river|上午/Morning|312.818|312年10月28日/28 October 312
+@st 浮桥断裂/The bridge gives way|中午/Midday|312.82|312年10月28日/28 October 312
+@col C=#7b3a7e M=#a8322d
+b|C|0|c1|12.475,41.978|70,13|-14|君士坦丁军/Constantine|m d=0,-24 k=f:emp
+b|C|0|c2|12.452,41.975|28,9|-14|骑兵/Cavalry|e cav d=-20,-4
+b|M|0|m1|12.48,41.957|78,13|-10|马克森提乌斯军/Maxentius|s d=46,6 k=f:emp
+b|M|0|m2|12.4715,41.949|34,10|-10|禁卫军/Praetorian Guard|e d=-24,6
+w|C|7|0|12.454,41.972 12.46,41.965 12.467,41.96||
+w|C|8|1|12.474,41.965 12.472,41.956 12.47,41.947|骑兵先冲，步兵跟上/Cavalry first, then infantry|s d=16,-10 k=f:emp i=rom_cav,58,.2,-46,0,n
+w|M|7|1|12.476,41.95 12.47,41.942 12.4665,41.936|退向桥头/Back to the bridges|s d=16,6 dash
+b|M|1|m2|12.461,41.948|24,9|-20|禁卫军死守/The Guard stands its ground|e d=-20,-6
+x|1|12.4672,41.9405|
+p|米尔维安桥/Milvian Bridge|*|12.4668,41.9355|e d=-12,8
+p|罗马城/Rome|*|12.478,41.912|m d=0,16
+g|台伯河/Tiber|15|*|12.5,41.947|dk
+g|弗拉米尼亚大道/Via Flaminia|12|*|12.488,41.97|r=-60
+c|constantine|C|emp|*|12.435,41.96|君士坦丁/Constantine|西部皇帝/Emperor in the west
+c|maxentius|M|emp|*|12.505,41.93|马克森提乌斯/Maxentius|罗马城的皇帝/Emperor in Rome
+@tags 战役/Battle,内战/Civil war
+@res 君士坦丁胜/Victory for Constantine
+@A emp 君士坦丁/Constantine;constantine|君士坦丁/Constantine|皇帝/Emperor
+@B emp 马克森提乌斯/Maxentius;maxentius|马克森提乌斯/Maxentius|皇帝/Emperor
+@u leg|约 40,000/c. 40,000|不明/Unknown|军队/Army|约 75,000/c. 75,000|很大，数千人淹死/Heavy; thousands drowned|leg
+@unote 双方人数出自后来的史书，出入很大。/The numbers come from later writers, who disagree.
+@zh
+戴克里先种白菜的时候，皇帝们打来打去，西边剩下两个。一个是君士坦丁，在不列颠给军队喊成皇帝的，从高卢下来；一个是马克森提乌斯，老皇帝马克西米安的儿子，占着罗马城。君士坦丁娶了马克森提乌斯的妹妹，所以是跟大舅子打。
+
+君士坦丁带着四万人翻过阿尔卑斯山，一路赢到罗马城下。马克森提乌斯本来打得很稳，守城就行，罗马新砌的墙高得很，粮食存够了，前面两拨来打的都是在墙底下给耗走的。他把城北台伯河上的石桥也拆断了。
+
+10 月 28 日是他当皇帝六周年，斗兽场里正开庆祝会，观众喊起来了，君士坦丁是打不赢的！他有点坐不住，叫人去翻西比尔的神谕书，回来报告说，书上写，今天罗马的敌人会死。那不就是君士坦丁吗？他就带兵出去了，在断桥旁边用船搭了一座浮桥，中间拿铁扣子扣着，打算万一敌人追上来就拔掉。
+
+君士坦丁这边，前一天出了件事。后来他自己跟主教发过誓，说中午过后，他跟全军都看见天上太阳上头有一个发光的十字，旁边写着，凭这个你会赢。夜里又做梦，梦见基督叫他把这个记号画在旗上。离得更近的另一本书只说做了梦，叫他画在盾牌上。反正第二天早上，士兵们盾牌上多了一个没见过的记号。
+--
+马克森提乌斯把兵摆得离河太近，后面没有地方退。君士坦丁的高卢骑兵一冲，两边的骑兵就垮了，步兵往后挤，一挤就挤到河边，要么下水，要么上桥。
+
+禁卫军没有动，他们是他从倒霉里提拔起来的，全死在站着的地方。
+
+浮桥上全是人跟马，扣子断了，或者是有人慌了去拔，桥一下子散开。马克森提乌斯穿着铁甲连人带马掉进台伯河，第二天在淤泥里找到。头给挑在矛上，先进罗马城，再送到非洲去，让那边的人放心。神谕是对的，今天罗马的敌人是死了，它没有说是谁的敌人。
+
+君士坦丁进了城，禁卫军撤了，营房拆了，从此再也没有禁卫军。照规矩，凯旋的人要上卡比托利欧山给朱庇特献祭，他好像没有上去。元老院给他立了一座凯旋门，不知道该怎么写才好，就写，因为神的指引，没有说哪位神。门上好多雕像是从图拉真、哈德良那里拆来的，把脸换成了他。
+
+他一直到临死才受洗，当时好多人这样，一次把一辈子的罪洗干净，之后没有机会再犯。
+@en
+While Diocletian was growing cabbages the emperors went on fighting. In the west there were two left. Constantine’s army had proclaimed him in Britain, and he had come down through Gaul. Maxentius was the son of old Maximian, and held Rome. Constantine had married Maxentius’s sister, so he was fighting his brother-in-law.
+
+He crossed the Alps with forty thousand men and won his way down to Rome. Maxentius had only to sit still. The new walls were high and there was plenty of food. Two other armies had already worn themselves out in front of them. He had also broken the stone bridge over the Tiber, north of the city.
+
+28 October was the sixth anniversary of his becoming emperor, and there were races. The crowd began to chant that Constantine couldn’t be beaten. It got on his nerves. He had the Sibylline Books looked up, and was told that on this day the enemy of Rome would die. That could only be Constantine. So he went out. Beside the broken bridge he had made another out of boats. It was held together in the middle with iron pins, which could be pulled out if the enemy was chasing him.
+
+Something had happened on Constantine’s side. He himself swore it to a bishop years afterwards. A little after noon, he said, he and his whole army had seen a cross of light above the sun, and beside it the words “Conquer by this”. That night he dreamed that Christ told him to put the sign on his standard. Another book, written nearer the time, has only the dream, and the sign was to go on the shields. In any case, the next morning the soldiers’ shields had something on them that nobody had seen before.
+--
+Maxentius had drawn up his army too close to the river, and there was no room behind it. Constantine’s horsemen from Gaul charged, and the cavalry on the wings broke. The infantry was pushed back, and after a few steps it was at the water. One could go in, or one could go for the bridge.
+
+The Praetorian Guard didn’t move. He had picked them up when nobody wanted them. They died in their places.
+
+The bridge of boats was covered with men and horses. The pins broke, or somebody lost his head and pulled them, and it came apart. Maxentius fell into the Tiber with his horse, in full armour. They found him in the mud the next day. His head went into Rome on a spear, and then to Africa, so that the people there needn’t worry. The oracle had been right. An enemy of Rome had died that day. It hadn’t said whose.
+
+Constantine did away with the Guard and pulled down its barracks, and there was never one again. A general in triumph was supposed to go up to the Capitol and sacrifice to Jupiter. It seems that he didn’t. The Senate put up an arch for him, and wasn’t sure what to say on it. He had won, it says, by the prompting of the divinity. It doesn’t say which. Many of the carvings had been taken off monuments of Trajan and Hadrian, and the faces were changed.
+
+He wasn’t baptised until he was dying. A good many people did it like that. All one’s sins were washed off at once, and there wasn’t time for any more.
+
+=== nicaea325
+@meta 325.4|325年5–7月|May–July 325|e|尼西亚公会议|The Council of Nicaea|罗马帝国|The Roman Empire|29.72,40.43|RO
+@zb 三百位主教坐在一起，为了一个希腊字母吵了两个月。
+@eb Three hundred bishops sat together for two months and argued about one letter of the Greek alphabet.
+@key Roman Empire|325
+@who constantine|君士坦丁/Constantine|罗马皇帝/Roman emperor;arius|阿里乌/Arius|亚历山大城的神父/Priest of Alexandria;athanasius|亚他那修/Athanasius|年轻执事/Young deacon;nicholas|尼古拉/Nicholas|米拉主教/Bishop of Myra
+@zh
+君士坦丁把另一位皇帝也打败了，帝国又归一个人管。他喜欢基督教，一个神，一个皇帝，一个帝国，听着整齐。等他到了东边一看，基督徒们自己正打得不可开交。
+
+事情出在亚历山大城。有位神父叫阿里乌，瘦高个，会写歌，他说，圣子既然是圣父生的，那就有个时候还没有圣子，所以圣子比圣父低一点。主教说，你胡说，两个一样高，一样早。阿里乌把道理编成小调，码头工人、磨坊工人都会唱。有人说，那时候你去买面包，面包师跟你讲，父比子大；你问洗澡水热了没有，伙计说，子是从无中造出来的。
+
+皇帝给两边各写了一封信，说我看了，这事很小，是闲得没事干的人问出来的，不值得吵，你们和好，让我也睡个安稳觉。没有用。
+
+他就把全帝国的主教请到尼西亚来，路费公家出，坐驿站的马车。来了三百来位。十几年前抓基督徒的时候，他们好些人还在牢里，有的瞎了一只眼，有的手上烫伤伸不直，这回皇帝请他们吃饭，兵站在两边举着剑，剑不是对着他们的。有人说，还以为是到了天国。皇帝见了瞎一只眼的那位，还亲了亲那个空眼窝。
+
+皇帝穿着紫袍坐在金椅子上，先等大家点头才坐下。他拿出一大捆信来，都是主教们写来互相告状的，他说没有看，当着大家的面烧了。
+
+然后吵。最后找到一个词，说圣子跟圣父“同质”。有人想改一个字母，加个 i，变成“类质”，意思是相像。就差一个希腊字母里最小的那个，大家都不肯让。后来有位英国历史学家笑他们，为了一个 i 打破了头。可是要是不当真，也就没有人会坐牢了。
+
+表决，只有两位不签字，跟阿里乌一起流放。会上写成的那段话，教堂里到今天还念。据说米拉的主教尼古拉气得上去打了阿里乌一个耳光，当时的记录里没有他，是几百年后的人讲的。他夜里往穷人家窗子里扔过钱袋子，后来成了圣诞老人。
+
+会上还定了复活节哪天过，规矩定得很细，结果后来东西两边还是过不到一天去。
+
+皇帝以为这下好了。没过几年他自己改了主意，又把阿里乌叫回来，把最反对阿里乌的亚他那修赶走。亚他那修一辈子给赶走五回，他说，那就我一个人跟全世界对着干。又吵了五十多年，才算是他赢了。哥特人、汪达尔人那几十年正好信教，去传教的是阿里乌那一派，这件事后来惹出好多麻烦。
+@en
+Constantine had beaten the last of the other emperors, and the empire belonged to one man again. He liked Christianity. One God, one emperor and one empire sounded tidy. Then he got to the east, and found the Christians at each other’s throats.
+
+It had begun in Alexandria. There was a priest there called Arius, tall and thin, with a gift for writing songs. If the Father begot the Son, he said, there must have been a time when there was no Son, and so the Son was a little lower. Nonsense, said his bishop. They were equal, and always had been. Arius put his arguments to music, and the dockers and the millers sang them. A bishop complained that if you asked the price of a loaf, the baker told you that the Father was greater than the Son. If you asked if your bath was ready, the attendant said that the Son was made out of nothing.
+
+The Emperor wrote to both sides. He had looked into it, he said, and it was a very small thing, the sort of question that people ask when they haven’t enough to do. Would they please make it up, and let him sleep. It didn’t help.
+
+So he invited the bishops of the whole empire to Nicaea. The state paid, and they could use the post horses. About three hundred came. A dozen years earlier many of them had been in prison. Some had lost an eye, and some had hands so badly burned that they couldn’t open them. Now they went in to dinner with the Emperor. Soldiers stood on both sides with drawn swords, and the swords weren’t meant for them. One man thought that he must be in the kingdom of heaven. The Emperor kissed one of them on the empty eye socket.
+
+He sat on a golden chair in his purple, but not until they had nodded to him to sit down. He had brought a large bundle of letters. They were from the bishops, complaining about each other. He hadn’t read them, he said, and he burned them all.
+
+Then they argued. In the end they found a word. The Son was “of one substance” with the Father. Some people wanted to put in one more letter, an i, which would have made it “of like substance”. It is the smallest letter in Greek, and nobody would give way. An English historian made fun of them for it later on. But if they hadn’t taken such things seriously, they wouldn’t have been in prison.
+
+Only two bishops refused to sign, and they went into exile with Arius. What the others signed is still said in church. There is a story that Nicholas, Bishop of Myra, was so angry that he hit Arius in the face. The lists of the time don’t have him, and the story turns up centuries later. He is the one who threw bags of money through poor people’s windows at night, and ended up as Father Christmas.
+
+They also decided when Easter should be. The rule was very exact, and the eastern and western churches still can’t manage to have it on the same day.
+
+The Emperor thought that that was settled. In a few years he had changed his mind. He called Arius back, and sent away Athanasius, who was the one most against him. Athanasius was exiled five times in his life. In that case, he said, it was him against the world. It took fifty years more, and then he had won. Just in those years the Goths and the Vandals were becoming Christians, and the men who went to teach them had been on the side of Arius. That caused a great deal of trouble later.
+
+=== constantinople330
+@meta 330.36|330年5月11日|11 May 330|e|君士坦丁堡落成|Constantinople is founded|罗马帝国|The Roman Empire|28.98,41.008|RO BY
+@pid constantinople
+@zb 皇帝拿着长矛在地上画城墙。随从问还要走多远，他说，走到我前面那位停下来为止。
+@eb The Emperor walked along drawing the city wall with a spear. How much further, they asked. Until the one in front of me stops, he said.
+@key Roman Empire|330
+@who constantine|君士坦丁/Constantine|罗马皇帝/Roman emperor;helena|海伦娜/Helena|他的母亲/His mother
+@zh
+罗马城已经好几十年没有皇帝住了，离哪条边境都远。君士坦丁想要一座新的都城，离多瑙河近，离波斯也近，先看上了特洛伊，连城门都修了，夜里做梦，说不是这儿。
+
+海峡边上有座老城叫拜占庭，三面是水，一面是陆地，还有一个天生的港口。一千年前，有一群希腊人来这一带找地方，去问神谕，神说，住到瞎子对面去。他们到了一看，对岸已经有一座城了，明明这边好得多，那些人偏偏住在那边，那不是瞎子是什么？就在这边盖了城。
+
+324 年 11 月，君士坦丁拿着长矛，在前面走，矛尖拖在地上，算是画城墙。走了三公里多，随从们说，陛下，这已经比什么城都大了。他说，我还得走，走到我前面那位停下来。他前面没有人。大家不再问。
+
+六年要盖好一座城。工匠免税，木头不够就从黑海运。要好看，就从各地搬，雅典的，罗马的，埃及的，把神庙里的神像一车一车拉来，摆在街上跟澡堂里。德尔斐神庙那根三条蛇拧在一起的铜柱子也搬来了，那是一百多年希波战争打完，用普拉提亚抢来的波斯兵器铸的，刻着三十一个城的名字，今天还立在伊斯坦布尔的广场上，蛇头没有了。有人说，为了打扮这一座城，把别的城都扒光了衣服。
+
+要有人住，就送房子，送面包，每天八万份。也有元老院，元老们比罗马的低一级。据说他想叫罗马的大贵族搬来，他们舍不得家，他就悄悄叫人照他们罗马的房子，一模一样盖好了，连门前的风景都一样，把他们骗来一看，都搬了。
+
+330 年 5 月 11 日办落成礼，热闹了四十天。广场中间立着一根紫石头柱子，顶上是他的像，原先是阿波罗，把头换了。柱子底下，听说埋着特洛伊的护城女神像，诺亚造船用的斧头，还有耶稣拿五个饼喂饱五千人剩下的面包渣，哪边的神都照顾到了。
+
+他母亲海伦娜从前是客店里的女招待，八十来岁去了一趟耶路撒冷，回来说找到了真的十字架。她儿子把其中的钉子打成了自己的马嚼子。
+
+城的正式名字叫新罗马，没有人这么叫，都叫君士坦丁的城。他是把都城搬过来了，也不知道自己到底搬走了什么。一百多年以后，西边的罗马没有了，这边的人照常上班。他们一直说自己是罗马人，说到 1453 年。
+@en
+No emperor had lived in Rome for decades. It was too far from every frontier. Constantine wanted a new capital, near the Danube and near Persia. At first he liked the look of Troy, and had already put up the gates when he was told in a dream that it was the wrong place.
+
+On the straits there was an old town called Byzantium, with water on three sides and a harbour that nobody had had to dig. A thousand years earlier some Greeks had been looking for somewhere to settle, and an oracle told them to live opposite the blind. When they got there they saw a town on the far shore. The near side was much better, and those people had gone and lived over there. If that wasn’t blind, what was? So they built theirs here.
+
+In November 324 Constantine walked in front with a spear, and dragged the point along the ground to mark the wall. After two miles his staff said that it was already bigger than any city ought to be. He must go on, he said, until the one in front of him stopped. There was nobody in front of him. They didn’t ask again.
+
+It had to be ready in six years. Builders paid no tax, and timber came down from the Black Sea. To make it beautiful he sent for things from Athens, and Rome, and Egypt. Gods came out of their temples by the cartload, and were put up in the streets and the baths. From Delphi came a bronze column of three snakes twisted together. The Greeks had made it out of the Persian weapons that they took at Plataea, and there are thirty-one cities’ names on it. It still stands in a square in Istanbul, without the heads. He dressed one city, somebody said, by stripping all the others.
+
+People had to be persuaded to live there. They got houses, and free bread, eighty thousand rations a day. There was a Senate too, whose members ranked just below the ones in Rome. The great families of Rome didn’t want to leave home. It is said that he had their houses copied, exactly, down to the view, and then invited them to come and look. They moved in.
+
+It was opened on 11 May 330, and the festivities lasted forty days. In the middle of the forum was a purple column with a statue of him on the top. It was an Apollo with the head changed. Under the column, so people said, were the goddess who used to guard Troy, the axe that Noah had built his ark with, and the crumbs from the loaves that fed the five thousand. All sides had been thought of.
+
+His mother, Helena, had once been a barmaid at an inn. When she was about eighty she went to Jerusalem, and came back and said that she had found the True Cross. Her son had one of the nails made into a bit for his horse.
+
+The official name was New Rome. Nobody used it. It was Constantine’s city. He had moved the capital, and couldn’t have known how much he had moved with it. In a hundred and fifty years there was no emperor in the west any more, and here they went to work as usual. They called themselves Romans, and went on doing so until 1453.

@@ -391,7 +391,7 @@ c|azana|R|0|012|1.5,38.5|阿萨尼亚/Manuel Azaña|共和国总统/President of
 @tags 内战/Civil war,西班牙/Spain
 @res 国民军胜/Nationalist victory
 @A es 国民军/Nationalists;franco|佛朗哥/Francisco Franco|大元帅/Generalísimo;mola|莫拉/Emilio Mola|北方军/Northern army
-@B b:共:#b8860b:#3a1d12 共和国/Republic;azana|阿萨尼亚/Manuel Azaña|总统/President;negrin|内格林/Juan Negrín|总理/Prime Minister;ibarruri|“热情之花”/La Pasionaria|议员/Deputy
+@B sp31 共和国/Republic;azana|阿萨尼亚/Manuel Azaña|总统/President;negrin|内格林/Juan Negrín|总理/Prime Minister;ibarruri|“热情之花”/La Pasionaria|议员/Deputy
 @u fr40|约 60–100 万人/600,000–1,000,000|0|军队（1938年）/Army (1938)|约 45–70 万人/450,000–700,000|0|sov_inf
 @u he111|德、意提供约 1,500 架/c. 1,500 from Germany and Italy|0|飞机/Aircraft|苏联提供约 650–800 架/c. 650–800 from the USSR|0|il2
 @unote 死亡约五十万人，其中后方被处决者约十五万至二十万。/About 500,000 died, of whom 150,000–200,000 were executed behind the lines.

@@ -1,0 +1,532 @@
+=== sumter1861
+@meta 1861.28|1861年4月12–13日|12–13 April 1861|b|萨姆特堡|Fort Sumter|美国南北战争|The American Civil War|-79.875,32.752|US CO
+@zb 打了三十四个钟头，三千多发炮弹，一个人也没有打死。然后死了六十多万。
+@eb They fired more than three thousand shells in thirty-four hours and killed nobody. After that came more than six hundred thousand dead.
+@key Confederate States of America|1861
+@st 炮击碉堡/The bombardment|4月12日凌晨四点半/12 April, 4.30 am|1861.277|1861年4月12日/12 April 1861
+@st 降旗撤离/The flag comes down|4月13–14日/13–14 April|1861.28|1861年4月14日/14 April 1861
+@col U=#2f5f9e C=#7a5a3a
+b|U|*|u1|-79.8747,32.7523|16,16|0|萨姆特堡，八十五名守军/Fort Sumter, 85 men|m d=0,26 k=f:us61
+w|C|6|0|-79.9,32.73 -79.89,32.739 -79.879,32.748|约翰逊堡，头一炮/Fort Johnson, the first shot|e d=-12,10 k=f:csa
+w|C|6|0|-79.875,32.72 -79.874,32.733 -79.874,32.746|卡明斯角的铁甲炮台/The iron battery on Cummings Point|s d=12,12 k=f:csa
+w|C|6|0|-79.857,32.76 -79.864,32.757 -79.871,32.754|莫尔特里堡/Fort Moultrie|s d=12,-6 k=f:csa
+w|C|5|0|-79.885,32.775 -79.881,32.767 -79.877,32.757|浮动炮台/Floating battery|e d=-10,-10
+b|U|0|u2|-79.81,32.7|34,12|20|救援船，风浪太大进不来/Relief ships, kept out by the sea|m d=0,22 k=f:us61
+w|U|6|1|-79.872,32.75 -79.85,32.735 -79.815,32.705|守军带着旗子坐船离开/The garrison leaves with its flag|m d=0,-24 k=f:us61 dash
+p|查尔斯顿/Charleston|*|-79.93,32.777|e d=-8,-6
+g|查尔斯顿港/Charleston Harbor|15|*|-79.905,32.758|dk
+g|大西洋/Atlantic Ocean|16|*|-79.8,32.735|dk
+c|anderson|U|us61|*|-79.85,32.785|安德森/Robert Anderson|守将，少校/Major, commanding the fort
+c|beauregard|C|csa|*|-79.95,32.745|博雷加德/P. G. T. Beauregard|南军将军/Confederate general
+@tags 战役/Battle,南北战争/Civil War
+@res 南方邦联胜/Confederate victory
+@A us61 联邦/Union;anderson|安德森/Robert Anderson|少校/Major;lincoln|林肯/Abraham Lincoln|总统/President
+@B csa 南方邦联/Confederacy;beauregard|博雷加德/P. G. T. Beauregard|将军/General;davis|杰斐逊·戴维斯/Jefferson Davis|邦联总统/Confederate president
+@u 0|85/85|战斗中 0/None in the battle|守军/Men|约 6,000 以上/Over 6,000|0/None|0
+@u gun18|60 门，用得上的不到一半/60, half of them usable|0|大炮/Guns|约 43 门/c. 43|0|gun18
+@zh
+宪法里那笔账，拖了七十四年。北边开工厂、修铁路、收外国来的移民；南边种棉花，棉花一年卖两亿块，占全国出口一大半，都是四百万个奴隶摘的，一个壮年男人值一千多块，比地还值钱。新加的州里许不许有奴隶，每加一个就吵一回。
+
+1852 年斯托夫人写了《汤姆叔叔的小屋》，一年卖三十万本。1857 年最高法院说，黑人从来没有什么白人非得尊重的权利。1859 年约翰·布朗带着二十来个人去抢军火库，想叫奴隶起来，给绞死了，北边敲钟，南边害怕。
+
+1860 年选总统，四个人争，亚伯拉罕·林肯得了四成，十个南方州的票上连他的名字也没有印。他是木屋里生的，上学加起来不到一年，自己念成律师，一米九三，有个小姑娘写信说您留胡子会好看一点，他就留了。他说，我不动现在有奴隶的州，可是不许再多。12 月，南卡罗来纳就退出了联邦，到 2 月走了七个州，自己成立一个国家，选了戴维斯当总统。
+
+萨姆特堡在查尔斯顿港的一座小岛上，砖还没有砌完，守将安德森少校是肯塔基人，太太是佐治亚人。面包快没有了。林肯通知南方，我只送吃的，不送兵。这样谁先开炮，就是谁的事。
+
+4 月 12 日凌晨四点半，一颗炮弹从约翰逊堡升起来，在碉堡顶上炸开。指挥的博雷加德将军，从前在西点是安德森的学生。城里的人都爬上屋顶看，穿着礼服，拿着望远镜，每打中一下就喊好。有个六十几岁的老先生拉芬，一直盼着打仗，请他拉了一炮的绳子。四年以后南方输了，他披着邦联的旗子朝自己开了一枪。
+--
+碉堡里头到早饭以后才还手，因为布袋不够，几个人拿大家的衬衣袜子缝火药袋。旗杆打断了，又钉上去。打了三十四个钟头，兵营着了火，烟大得只能趴在地上拿湿布捂着嘴。南边的人看见他们还在开炮，在对岸给他们叫好。
+
+13 日下午挂了白旗。一个人也没有死。第二天走的时候说好放一百响礼炮，放到第四十七响，火星掉在火药上，炸死一个叫霍夫的，这是头一个。安德森把旗子叠好夹在胳膊底下，坐船去纽约。
+
+林肯叫各州出七万五千人，干三个月。北边一下子来了九万多。弗吉尼亚这边又走了四个州。有位上校，美国最好的军官，林肯请他当全军的统帅，他在屋里走了一夜，说我不能朝自己的家乡动手，写了辞职信，他叫罗伯特·李。
+
+7 月，两边在马纳萨斯头一回真打，华盛顿的议员带着野餐篮子坐马车来看，下午跟败兵挤在一条路上跑回去。大家这才明白，三个月是不够的。
+@en
+The bill in the Constitution had been put off for seventy-four years. The North built factories and railways and took in immigrants. The South grew cotton. It was more than half of everything that the country exported, and four million slaves picked it. A strong young man cost over a thousand dollars, and altogether they were worth more than the factories and railways. Was slavery to be allowed in the new states? They quarrelled about it every time that there was one.
+
+In 1852 Mrs Stowe wrote Uncle Tom’s Cabin, and three hundred thousand copies were sold in a year. In 1857 the Supreme Court said that black people had no rights which the white man was bound to respect. In 1859 John Brown and some twenty others attacked an arsenal to give weapons to the slaves. He was hanged. In the North they rang the church bells for him, and in the South they were frightened.
+
+In 1860 there were four candidates for president. Abraham Lincoln got forty per cent. In ten southern states he wasn’t even on the ballot. He had been born in a log cabin, had had less than a year of school, and had taught himself law. He was six foot four. A little girl had written to him that he would look better with whiskers, and he grew some. He wouldn’t touch slavery where it was, he said, but there mustn’t be any more of it. In December South Carolina left the Union. By February seven states had gone, and they had a country of their own with Jefferson Davis as president.
+
+Fort Sumter was on a little island in Charleston harbour, and the bricklayers hadn’t finished. Its commander, Major Anderson, came from Kentucky, and his wife from Georgia. They were nearly out of bread. Lincoln let the South know that he was sending food and no soldiers. So whoever fired first, it would be his doing.
+
+At half past four in the morning of 12 April a shell went up from Fort Johnson and burst over the fort. General Beauregard was in command. At West Point he had been Anderson’s pupil. The people of the town sat on their roofs in evening dress with opera glasses, and cheered when something hit. Old Mr Ruffin, who was sixty-seven, had looked forward to a war for years, and was allowed to fire a gun. Four years later, when the South had lost, he shot himself, and some say that he had wrapped himself in the flag.
+--
+The fort didn’t answer until after breakfast. They hadn’t enough powder bags, and some of them sat and sewed more out of shirts and socks. The flagpole was shot off, and they nailed the flag up again. It went on for thirty-four hours. The barracks burned, and the men lay on the ground with wet cloths over their mouths. When they still fired a shot, now and then, the enemy across the water cheered them.
+
+On the afternoon of the 13th they put up a white flag. Nobody had been killed. They were allowed a salute of a hundred guns before they left. At the forty-seventh a spark fell on some powder, and a man called Hough was killed. He was the first. Anderson took the flag under his arm and went to New York.
+
+Lincoln asked the states for seventy-five thousand men for three months, and more came. Virginia and three other states now left as well. The best officer in the army was a colonel, and Lincoln offered him the command of it. He walked up and down all night. He couldn’t raise his hand against his own home, he said, and he wrote his resignation. His name was Robert E. Lee.
+
+In July they had their first real battle, at Manassas. Congressmen had driven out from Washington with picnic baskets to watch. In the afternoon they were on the same road back as the soldiers, and in as much of a hurry. By then it was clear that three months wouldn’t do.
+
+=== antietam1862
+@meta 1862.71|1862年9月17日|17 September 1862|b|安提塔姆战役|Antietam|美国南北战争|The American Civil War|-77.745,39.473|US CO
+@zb 美国历史上死伤最多的一天。林肯一直在等一场胜仗，好把抽屉里的那张纸拿出来。
+@eb It was the bloodiest day in American history. Lincoln had been waiting for a victory, because he had a paper in his drawer.
+@key United States of America|1862
+@st 玉米地/The cornfield|清晨六点/6 am|1862.709|1862年9月17日/17 September 1862
+@st 血巷/Bloody Lane|上午十点/10 am|1862.71|1862年9月17日/17 September 1862
+@st 伯恩赛德桥/Burnside’s Bridge|下午/Afternoon|1862.711|1862年9月17日/17 September 1862
+@col U=#2f5f9e C=#7a5a3a
+b|C|*|c1|-77.752,39.482|10,50|10|杰克逊/Jackson|e d=-18,-8 k=f:csa
+b|C|*|c2|-77.747,39.468|34,10|-30|希尔/D. H. Hill|e d=-22,10 k=f:csa
+b|C|*|c3|-77.742,39.452|10,40|-10|朗斯特里特/Longstreet|e d=-18,8 k=f:csa
+w|U|8|0|-77.745,39.502 -77.746,39.495 -77.747,39.486|胡克/Hooker|s d=12,-10 k=f:us61
+w|U|6|0|-77.732,39.495 -77.738,39.49 -77.743,39.484|曼斯菲尔德/Mansfield|s d=10,-6
+x|0|-77.748,39.484|玉米地/The Cornfield
+w|U|8|1|-77.725,39.48 -77.733,39.476 -77.74,39.472|萨姆纳/Sumner|s d=12,-10 k=f:us61
+x|1|-77.742,39.469|血巷/Bloody Lane
+w|U|7|2|-77.725,39.45 -77.732,39.45 -77.738,39.452|伯恩赛德过桥/Burnside crosses the bridge|s d=12,14 k=f:us61
+w|C|7|2|-77.76,39.43 -77.752,39.438 -77.743,39.446|A. P. 希尔从哈珀斯费里赶到/A. P. Hill arrives from Harpers Ferry|e d=-12,10 k=f:csa
+x|2|-77.736,39.4505|
+p|夏普斯堡/Sharpsburg|*|-77.7488,39.4576|e d=-14,-4
+g|安提塔姆溪/Antietam Creek|12|*|-77.722,39.462|r=80 dk
+g|波托马克河/Potomac|14|*|-77.785,39.455|r=75 dk
+c|mcclellan|U|us61|*|-77.7,39.485|麦克莱伦/George McClellan|联邦军统帅/Union commander
+c|lee|C|csa|*|-77.775,39.475|罗伯特·李/Robert E. Lee|邦联军统帅/Confederate commander
+@tags 战役/Battle,南北战争/Civil War
+@res 战术平手，战略上联邦胜/A draw on the field, a Union success
+@A us61 联邦/Union;mcclellan|麦克莱伦/George McClellan|统帅/Commander;burnside|伯恩赛德/Ambrose Burnside|军长/Corps commander
+@B csa 南方邦联/Confederacy;lee|罗伯特·李/Robert E. Lee|统帅/Commander;jackson_s|“石墙”杰克逊/Stonewall Jackson|军长/Corps commander
+@u 0|约 87,000/c. 87,000|约 12,400/c. 12,400|军队/Army|约 38,000–45,000/38,000–45,000|约 10,300–13,700/10,300–13,700|line_nap
+@zh
+罗伯特·李当了南军统帅，把北军从里士满城下一直赶回华盛顿。1862 年 9 月，他想，在北边地里打赢一仗，英国跟法国就会承认我们，他们的纱厂等着棉花。四万多人过了波托马克河，一多半没有鞋，沿路吃没有熟的玉米跟青苹果，拉肚子。
+
+北军这边是麦克莱伦，外号小拿破仑，兵练得好，兵也爱他，可是他老觉得对面比自己多三倍。林肯说，要是他不用这支军队，我想借来用一下。
+
+9 月 13 日，两个北军小兵在草地上歇着，看见一个信封，里头是三支雪茄，拿一张纸包着，他们先高兴雪茄，后来看了看纸，是李将军的全部计划，哪一军往哪里走，李把自己的人分成了四份。麦克莱伦说，有了这个再打不赢，我就回家。然后他又等了十八个钟头。
+
+17 日天刚亮，在安提塔姆溪边，胡克的一军从北边打进一块玉米地，玉米比人高。前后几个钟头，那块地换了十五回手。胡克写报告说，玉米秆给打得像拿刀割过一样齐，倒下的人一排一排，还跟几分钟以前站着的时候一样整齐。
+--
+上午，仗打到中间，南军趴在一条走车走得凹下去的土路里，当现成的壕沟，前两拨人都给打回去，第三拨人找到一个地方，可以顺着沟往里打，后来沟里没有土，全是人，从此叫血巷。中间开了一个口子，李只剩几门炮，朗斯特里特自己的参谋在装炮弹。麦克莱伦有两万多人没有用过，他想了想，没有用。
+--
+南头有座石桥，伯恩赛德将军带一万多人过，对面山坡上只有四百来个佐治亚人，他过了三个钟头，那条溪大半地方不到腰深。过了桥又整了两个钟头队，快到夏普斯堡了，李眼看要完，南边忽然来了一队人，穿着刚缴来的蓝军装，A. P. 希尔从哈珀斯费里跑了二十七公里赶到，把他们打回桥边。天黑了。
+
+两边一天死伤两万三千，比独立战争跟 1812 年战争加起来还多。有位护士克拉拉·巴顿，低头给一个兵喝水，一颗子弹从她袖子里穿过去，把那个兵打死了，她后来办了美国红十字会。摄影师加德纳拍了地里的死人，在纽约挂出来，大家头一回看见打仗是什么样子。
+
+第二天李过河走了，麦克莱伦没有追。林肯到军营里看他，两个人坐在帐篷里照了一张相，谁也不看谁。11 月把他换了。
+
+可是李走了，就算赢了。9 月 22 日，林肯把夏天就写好的那张纸拿了出来，从 1863 年 1 月 1 日起，造反的州里，所有的奴隶，永远自由。他管不着那些州，所以那天其实没有放出来几个。可是从那天起，打仗是为了什么，就定了，英国也不好帮南边了，黑人排着队来当兵，前后十八万。
+@en
+When Robert E. Lee took over the Southern army he drove the Northerners from Richmond all the way back to Washington. If he won on Northern ground, he thought in September 1862, Britain and France would recognise the South. Their mills needed its cotton. More than forty thousand men crossed the Potomac. Many of them had no shoes, and on the way they ate unripe corn and green apples, which didn’t agree with them.
+
+On the other side was McClellan, the Young Napoleon. He had trained his men very well, and they loved him. But he always believed that there were three times as many on the other side. If General McClellan didn’t want to use the army, said Lincoln, he would like to borrow it for a time.
+
+On 13 September two Northern soldiers were resting in a meadow and saw an envelope. It had three cigars in it with a paper round them. They were pleased about the cigars. Then they looked at the paper. It was Lee’s whole plan, with where each part of his army was going, and he had divided it. “Here is a paper,” said McClellan, “with which, if I cannot whip Bobby Lee, I will be willing to go home.” Then he waited eighteen hours.
+
+At daybreak on the 17th, by Antietam Creek, Hooker’s corps came from the north into a field of corn that was taller than a man. In a few hours it changed hands again and again. Every stalk was cut as closely as with a knife, Hooker wrote, and the slain lay in rows precisely as they had stood in their ranks a few moments before.
+--
+By ten o’clock they were fighting in the centre. The Southerners lay in a sunken lane that the carts had worn down, and had a ready-made trench. They drove back the first attacks. Then some Northerners found a place from which they could fire along it. In the end one could have walked the length of it without touching the ground. It has been called Bloody Lane ever since. There was a hole in the line. Lee had a few guns left, and Longstreet’s own staff were loading them. McClellan had more than twenty thousand men who hadn’t been used. He thought about it, and didn’t use them.
+--
+In the south there was a stone bridge. General Burnside had over ten thousand men, and on the slope opposite were some four hundred from Georgia. It took him three hours to get across. In most places one could have waded the creek. Then he spent two hours putting his men in order again. They were almost in Sharpsburg, and Lee was nearly finished, when some troops came up from the south in blue coats that they had just captured. It was A. P. Hill. He had marched seventeen miles from Harpers Ferry, and he drove them back to the bridge. Then it was dark.
+
+Twenty-three thousand men were dead, wounded or missing in one day. A nurse called Clara Barton was giving a soldier a drink when a bullet went through her sleeve and killed him. She founded the American Red Cross later. Gardner photographed the dead on the field. The pictures were shown in New York, and people saw for the first time what a battle looks like.
+
+The next night Lee went back over the river, and McClellan didn’t follow. Lincoln visited him in camp. There is a photograph of the two of them in a tent, and they don’t look very friendly. In November he was replaced.
+
+But Lee had gone, and so it was a victory. On 22 September Lincoln brought out the paper that he had written in the summer. From 1 January 1863 all slaves in the rebel states were free for ever. He didn’t control those states, and so not many were actually freed on that day. But now it was settled what the war was about. Britain couldn’t very well help the South any more. Black men queued up to be soldiers, and in the end there were a hundred and eighty thousand of them.
+
+=== lincoln1865
+@meta 1865.29|1865年4月14日|14 April 1865|e|林肯遇刺|The assassination of Lincoln|美国南北战争|The American Civil War|-77.0257,38.8967|US CO
+@pid washington1814
+@zb 仗打完五天了。总统说，今晚去看个喜剧吧。
+@eb The war had been over for five days. Let us go and see a comedy, said the President.
+@key United States of America|1865
+@who lincoln|林肯/Abraham Lincoln|美国总统/President;booth|约翰·威尔克斯·布斯/John Wilkes Booth|演员/Actor;grant|格兰特/Ulysses S. Grant|联邦军总司令/Union general-in-chief;stanton|斯坦顿/Edwin Stanton|陆军部长/Secretary of War
+@zh
+葛底斯堡以后又打了快两年。格兰特当了总司令，他不会打漂亮仗，咬住了不松口。谢尔曼把亚特兰大烧了，一路六十公里宽走到海边，铁轨烧红了绕在树上。南边的钱买不到面包。1865 年 3 月林肯第二次就职，讲得很短，说，对谁也不怀恶意，对所有的人都怀着善心，把国家的伤口包起来。底下站着一个演员，叫约翰·威尔克斯·布斯。
+
+4 月 3 日里士满丢了，林肯第二天就走进城去，牵着小儿子，街上的黑人围着他，有个老人跪下，他说，别跪我，只能跪上帝。9 日，李在阿波马托克斯投降，格兰特让他们把马带回家去春耕，兵们要放炮庆祝，他说别放，他们现在又是我们的同胞了。
+
+11 日晚上，林肯站在白宫窗口讲话，说有些黑人应该可以投票。布斯在草地上听着，跟旁边的人说，这是他最后一次演讲。他本来打算把林肯绑走换俘虏，现在改了主意。
+
+14 日是耶稣受难日。总统心情很好，开会的时候讲他昨晚做了一个梦，坐在一条看不清的船上，很快地往一片黑岸漂过去，每回有大事以前都做这个梦。晚上去福特剧院，演的是《我们的美国表亲》。格兰特太太不喜欢林肯太太，推掉了，换了一位少校跟未婚妻陪着。
+
+布斯是名演员，剧院里谁都认识他，中午来取信，听说总统要来，下午上去在包厢门上钻了一个小洞。晚上十点多，保镖不知道哪里去了，有的说在隔壁喝酒。他等着台上那句最好笑的话，全场哈哈大笑的时候，开了一枪，跳到台上，靴子上的马刺挂住了旗子，摔断了左腿，喊了一句拉丁话，暴君永远是这个下场。大家以为是戏里的。
+
+总统太高，抬到对街一家裁缝的小屋里，床不够长，斜着放。第二天早上七点二十二分他死了，五十六岁。陆军部长斯坦顿站在旁边说，现在他属于千古了，也有人听的是属于天使了。同一天晚上，国务卿在床上给人砍了几刀，没有死，要杀副总统的那位先去喝酒，喝着喝着没有敢去。
+
+布斯瘸着跑了十二天，在一座烟草仓里给打死了，他在日记里写，大家怎么都骂我，我还以为是英雄。
+
+一列黑色的火车，走了两千七百公里，把林肯送回伊利诺伊，铁路两边站满了人，有的地方半夜点着火堆等。车上还带着一口小棺材，是他死在白宫的儿子威利。
+
+那年 12 月，宪法加了第十三条，没有奴隶了。后来那些年叫重建，有黑人当了议员，当了参议员，1877 年北边的兵撤走，又一样一样没有了。
+@en
+After Gettysburg it went on for nearly two years. Grant was in command now. There was nothing brilliant about him. He got his teeth in and didn’t let go. Sherman burned Atlanta and marched to the sea on a front of sixty miles, and his men heated the rails and wound them round the trees. In the South a bag of money wouldn’t buy a loaf. In March 1865 Lincoln took the oath a second time and made a very short speech. With malice toward none, he said, with charity for all, let us bind up the nation’s wounds. In the crowd stood an actor called John Wilkes Booth.
+
+Richmond fell on 3 April. The next day Lincoln walked through it, holding his youngest son by the hand. The black people came round him, and an old man went down on his knees. He mustn’t kneel to him, said Lincoln, but only to God. On the 9th Lee surrendered at Appomattox. Grant let them take their horses home for the spring ploughing. His men began to fire salutes, and he stopped them. The rebels were their countrymen again, he said.
+
+On the evening of the 11th Lincoln spoke from a window of the White House. Some of the black men ought to have the vote, he said. Booth was standing on the lawn. That was the last speech that he would ever make, he told the man beside him. He had been planning to kidnap him. Now he thought of something else.
+
+The 14th was Good Friday. The President was in very good spirits. At the cabinet meeting he told them about a dream. He was on some indescribable vessel, moving with great speed towards a dark shore. He had always had it before something important happened. In the evening he went to Ford’s Theatre, where they were giving Our American Cousin. Mrs Grant didn’t care for Mrs Lincoln, and the Grants had excused themselves. A major and his fiancée came instead.
+
+Booth was famous, and everybody in the theatre knew him. He had come in at noon for his letters, and heard that the President would be there. There was a little hole in the door of the box, and it’s said that he had bored it. After ten in the evening the policeman wasn’t at his post. Booth waited for the funniest line in the play. When the whole house roared with laughter he fired. He jumped down on to the stage, his spur caught in a flag, and he broke his leg. Thus always to tyrants, he shouted in Latin. People thought that it was part of the play.
+
+They carried the President across the street to a tailor’s house. He was too long for the bed, and they laid him across it. He died at twenty-two minutes past seven the next morning. He was fifty-six. Now he belonged to the ages, said Stanton, the Secretary of War, or perhaps he said to the angels. On the same evening somebody stabbed the Secretary of State in his bed, and he lived. The man who was to kill the Vice-President went to have a drink first, and didn’t dare.
+
+Booth limped about for twelve days, and was shot in a tobacco barn. He was hunted like a dog, he wrote in his diary, for doing what Brutus was honoured for.
+
+A black train took Lincoln home to Illinois, seventeen hundred miles. People stood along the line all the way, and at night they lit bonfires. There was a small coffin with him. It was his son Willie, who had died in the White House.
+
+In December the Thirteenth Amendment was passed, and there were no more slaves. The years after that are called Reconstruction. There were black congressmen, and black senators. In 1877 the Northern soldiers went home, and bit by bit it was all taken away again.
+
+=== spike1869
+@meta 1869.36|1869年5月10日|10 May 1869|e|太平洋铁路通车|The transcontinental railway|美国向西|America goes west|-112.5475,41.6179|US QN EN
+@zb 州长抡起锤子去砸那根金道钉，没有砸中。电报员还是照发了，两个字母一个点：完工。
+@eb The governor swung the hammer at the golden spike and missed. The telegraph operator sent the message anyway. It said DONE.
+@key United States of America|1869
+@who stanford|利兰·斯坦福/Leland Stanford|中央太平洋铁路总裁/President of the Central Pacific;durantt|托马斯·杜兰特/Thomas Durant|联合太平洋铁路副总裁/Vice-president of the Union Pacific;crocker|查尔斯·克罗克/Charles Crocker|工程负责人/In charge of construction
+@zh
+从纽约去旧金山，坐船绕合恩角六个月，坐马车几个月，路上有沙漠跟山。1862 年仗打得正紧，林肯签了字，修一条铁路，两家公司，一家从东边往西，一家从西边往东，每修一公里，政府借一笔钱，再送铁路两边一大块地。平地借得少，山地借得多，于是有人请了一位地质学家来证明，山从很远的平地上就开始了。
+
+东边那家用的是打完仗没有事的兵，南边的北边的都有，还有爱尔兰人。跟着铁路走的有一座帐篷城，赌钱、喝酒、打枪，铁路修过去，城也拆了往前搬，大家叫它车轮上的地狱。
+
+西边那家一开头就是内华达山脉。招来的白人一听说山里有银子就跑了。工程负责人克罗克说，试试华人吧，监工说他们太矮，吃米饭的，干不了。克罗克说，长城都是他们修的。先试五十个，后来一万多，十个工人里八九个，多半从广东台山那边来，一个月二三十块，比白人少，伙食自己管。他们喝煮开的茶水，不大得病。
+
+山里有十五条隧道要打，花岗岩，一天往前二十来厘米，后来用硝化甘油。冬天雪十几米厚，人住在雪底下的地道里，从宿舍到工地几个月见不到太阳，雪崩把整个工棚推下去，春天雪化了才找到人，手里还拿着铲子。1867 年六月他们一起坐下来不干了，要跟白人一样的钱，一样的钟点，很安静，克罗克断了他们的粮，八天。死了多少没有人记，有人说几百，有人说一千多，报上写过一句，运回去的骨头有两万磅。
+
+到了平地两家比赛，早就碰面了还各修各的，平行修了三百多公里，因为修一公里算一公里的钱。1869 年 4 月，克罗克跟人赌一万块，一天修了十六公里，八个爱尔兰人抬了一整天的铁轨，这个纪录很久没有人破。
+
+5 月 10 日，犹他的普罗蒙特里，一片荒地上，两个火车头面对面停着。斯坦福带来一根金道钉，电报线接在锤子上，好叫全国听见那一声。他一锤砸在枕木上，杜兰特头疼，前一晚喝了酒，也没有砸中。电报员自己按了几下，完工。费城敲了自由钟，纽约放了一百响炮。
+
+照了一张很有名的相，两边的人握手，举着酒瓶。相片里找不到华人。那天最后几根枕木是他们铺的。
+
+从此七天就到了。平原上本来有几千万头野牛，坐火车的人开着窗户打，二十年以后剩下几百头。印第安人靠野牛过日子。
+
+1882 年，国会立了一条法律，华工不许再来。
+@en
+From New York to San Francisco took six months round Cape Horn, and nearly as long by wagon through deserts and mountains. In 1862, in the middle of the war, Lincoln signed a law for a railway. One company would build from the east and another from the west. For every mile the government lent them money and gave them land along the line. It lent more for mountains than for plains. So they got a geologist to certify that the mountains began a long way out on the plain.
+
+In the east they had soldiers who were out of work after the war, from both sides, and Irishmen. A town of tents went along with the railway, with gambling and drink and shooting. When the line had gone further the town was packed up and moved. It was called Hell on Wheels.
+
+The western company had the Sierra Nevada right at the start. The white men heard that there was silver in the hills, and ran away. They should try Chinese, said Crocker, who was in charge. They were too small, said his foreman, and lived on rice. They had built the Great Wall, said Crocker. They began with fifty, and in the end it was more than ten thousand, eight or nine out of every ten of the workmen. Most of them came from near Canton. They got about thirty dollars a month, less than the whites, and paid for their own food. They drank boiled tea, and weren’t ill so often.
+
+There were fifteen tunnels to be made through granite, at a few inches a day, and later they used nitroglycerine. In winter there were forty feet of snow. The men lived in tunnels under it, and walked from bed to work without seeing daylight for months. Avalanches swept away whole camps. In spring they were found with their shovels in their hands. In June 1867 they all sat down, very quietly, and asked for the same money and hours as the whites. Crocker stopped their food for a week. Nobody counted the dead. Some say hundreds, and some more than a thousand. There was one line in a newspaper, about twenty thousand pounds of bones that were being sent home.
+
+On the flat it became a race. They had met, and went past each other and built two hundred miles side by side, because every mile was paid for. In April 1869 Crocker won a bet of ten thousand dollars. His men laid ten miles in one day, and eight Irishmen lifted every one of the rails.
+
+On 10 May, on an empty piece of ground at Promontory in Utah, two engines stood nose to nose. Stanford had brought a spike of gold. A telegraph wire was fixed to the hammer so that the whole country could hear the blow. He swung and hit the sleeper. Durant had a headache from the night before, and missed too. The operator tapped it out himself. DONE. They rang the Liberty Bell in Philadelphia, and fired a hundred guns in New York.
+
+There is a famous photograph, in which they shake hands and hold up bottles. One can’t find a Chinese in it. The last sleepers that day had been laid by them.
+
+Now it took a week. There had been tens of millions of buffalo on the plains. People shot them out of the train windows, and twenty years later there were a few hundred. The Indians had lived on them.
+
+In 1882 Congress passed a law that no more Chinese labourers could come in.
+
+=== bighorn1876
+@meta 1876.48|1876年6月25–26日|25–26 June 1876|b|小巨角河战役|The Little Bighorn|美国向西|America goes west|-107.43,45.555|US
+@zb 卡斯特怕印第安人跑掉，没有等援军。他们没有打算跑。
+@eb Custer was afraid that the Indians would get away, and didn’t wait. They had no intention of getting away.
+@key United States of America|1876
+@st 分兵三路/Custer divides his men|6月25日下午三点/25 June, 3 pm|1876.479|1876年6月25日/25 June 1876
+@st 最后的山头/Last Stand Hill|6月25日下午五点/25 June, 5 pm|1876.48|1876年6月25日/25 June 1876
+@col U=#2f5f9e S=#a8322d
+b|S|*|s1|-107.45,45.545|16,110|-25|苏族、夏延与阿拉帕霍营地/Camp of the Lakota, Cheyenne and Arapaho|e d=-24,20
+w|U|7|0|-107.37,45.49 -107.41,45.5 -107.425,45.515|里诺，从南边冲营地/Reno, against the south end|e d=-16,14 k=f:us67
+w|U|8|0|-107.355,45.5 -107.375,45.53 -107.4,45.56|卡斯特，两百一十人/Custer, 210 men|s d=14,8 k=f:us67 i=dragoon,60,.4,32,8,f
+w|U|5|0|-107.36,45.475 -107.4,45.465 -107.44,45.46|本廷，被派去绕路/Benteen, sent off to the side|m d=0,22 dash
+w|S|8|1|-107.44,45.565 -107.435,45.58 -107.42,45.573|疯马绕到北边/Crazy Horse, round the north|e d=-12,-10
+w|S|8|1|-107.44,45.55 -107.43,45.555 -107.42,45.56|高尔正面压上/Gall, straight up the hill|e d=-34,34
+b|U|1|u1|-107.418,45.567|24,12|20|卡斯特的部队/Custer’s men|s d=16,-10 k=f:us67
+x|1|-107.424,45.568|
+b|U|1|u2|-107.39,45.51|22,12|20|里诺与本廷守在山上/Reno and Benteen, on their hill|s d=16,10 k=f:us67
+g|小巨角河/Little Bighorn|13|*|-107.435,45.53|r=-65 dk
+c|custer|U|us67|*|-107.34,45.545|卡斯特/George Armstrong Custer|第7骑兵团/7th Cavalry
+c|sittingbull|S|0|*|-107.5,45.575|坐牛/Sitting Bull|苏族首领/Lakota chief
+c|crazyhorse|S|0|1|-107.46,45.6|疯马/Crazy Horse|苏族战士/Lakota warrior
+@tags 战役/Battle,印第安战争/Indian Wars
+@res 苏族与夏延胜/Lakota and Cheyenne victory
+@A us67 美国第7骑兵团/US 7th Cavalry;custer|卡斯特/George Armstrong Custer|中校，阵亡/Lieutenant-colonel, killed;reno|里诺/Marcus Reno|少校/Major
+@B 0 苏族、夏延、阿拉帕霍/Lakota, Cheyenne and Arapaho;sittingbull|坐牛/Sitting Bull|首领/Chief;crazyhorse|疯马/Crazy Horse|战士/War leader;gall|高尔/Gall|战士/War leader
+@u dragoon|约 700/c. 700|268 人阵亡/268 killed|兵力/Men|约 1,500–2,500/1,500–2,500|约 31–100/31–100|0
+@zh
+1868 年美国跟苏族签了约，黑山永远归苏族，那是他们的圣山。六年以后，卡斯特中校带着骑兵、记者跟十六把提琴的乐队进黑山看了一圈，说草根底下都有金子。淘金的来了几千人。政府说六百万买下来，苏族说，谁会卖自己的母亲呢。政府就说，不去保留地报到的，1876 年 1 月 31 日以后都算敌人。那时候正下大雪，走也走不了。
+
+6 月，坐牛在太阳舞上割了自己胳膊一百块肉，跳了一天两夜，看见一个幻象，许多穿军装的兵像蚂蚱一样头朝下掉进营地里来，没有耳朵。
+
+卡斯特三十六岁，西点最后一名毕业的，南北战争里二十三岁就当了将军，金黄的长头发，喜欢上报纸。这回他把头发剪短了。上司说，给你几挺加特林机枪吧，他说太慢；多带几个连吧，他说第七骑兵够了。
+
+6 月 25 日，乌鸦族的侦察兵从山上看，说底下马多得像虫子在爬，你跟我今天都要走一条没有走过的路。卡斯特没有看出来，他怕他们跑，把六百来人分成三份，说包过去。
+
+里诺少校先冲营地南头，那是平原上从来没有过的大营地，七八千人，一千多顶帐篷，能打的两千。里诺旁边的侦察兵给打中，脑浆溅了他一脸，他下令上马，下马，又上马，然后往河对岸跑。
+--
+卡斯特从山上沿着河往北走，他派最后一个号兵马丁回去带条子，来，大营地，快，带弹药。马丁是意大利人，英语说不好，他是活下来的最后一个见过卡斯特的白人。
+
+疯马骑着马喊，今天是个好日子，胆小的留在后头！从北边绕上去，高尔从河边上去，他的两个太太跟三个孩子刚给里诺的人打死。好多人拿着连发枪，骑兵的单发枪打热了退不出弹壳，拿小刀抠。没有画里那样围成一圈举着旗，大概前后不到一个钟头。有个夏延人后来说，就跟饿的人吃一顿饭那么久。
+
+两百一十个人，一个也没有剩下，活的有一匹马，叫科曼奇，身上七处伤，后来军队里养着，谁也不许骑它。里诺跟本廷在南边山头上守了两天，27 日大队人马到了，看见山坡上白花花的。
+
+消息到东边正好是 7 月 4 日前后，在费城，全国庆祝独立一百年，展览会上摆着电话。大家气坏了，派来的兵多了几倍。冬天里一家一家投降，疯马第二年在军营里给刺刀扎死了，坐牛去了加拿大，饿得回来，后来跟着水牛比尔的马戏团出场，一星期五十块，钱都给了街上的穷孩子。
+
+1980 年最高法院说黑山确实是抢的，赔一亿零六百万。苏族没有要，说我们要山。利息滚到现在十几亿，还在银行里。
+@en
+In 1868 the United States had signed a treaty with the Lakota. The Black Hills were theirs for ever, and holy to them. Six years later Lieutenant-Colonel Custer took a look round the Black Hills with his cavalry, some reporters, and a band of sixteen. There was gold from the grass roots down, the papers said, and thousands of miners went. The government offered six million dollars. One didn’t sell one’s mother, said the Lakota. Then everybody who hadn’t reported to a reservation by 31 January 1876 was an enemy, said the government. It was deep winter, and they couldn’t have travelled if they had wanted to.
+
+In June Sitting Bull had a hundred pieces of flesh cut from his arms at the Sun Dance, and danced for a day and a night. He saw soldiers falling into the camp upside down, like grasshoppers. They had no ears.
+
+Custer was thirty-six. He had been last in his class at West Point and a general at twenty-three in the Civil War. He had long golden hair and liked to be in the papers. For this campaign he had had it cut. He was offered some Gatling guns, and they were too slow. He was offered four more companies, and the Seventh Cavalry could manage.
+
+On 25 June his Crow scouts looked down from a hill. The horses down there were like worms crawling, they said, and today they would all go home by a road that they didn’t know. Custer couldn’t see it. He was afraid that they would run away. He divided some six hundred men into three, to surround them.
+
+Major Reno went first, against the south end of the camp. It was one of the largest that there had ever been on the plains, with seven thousand people and about two thousand warriors. The scout beside him was shot in the head, and it went all over his face. He told his men to mount, and to dismount, and to mount again, and then they fled across the river.
+--
+Custer rode north along the hills above the river. He sent back a trumpeter with a note. “Come on. Big village. Be quick. Bring packs.” The man was an Italian called Martin, who didn’t speak much English. He was the last white man who had seen Custer and lived.
+
+It was a good day to die, Crazy Horse is supposed to have shouted, and he rode round the north side. Gall came up from the river. Reno’s men had just killed his two wives and three children. Many of them had repeating rifles. The cavalry’s fired one shot at a time, and when they got hot the case stuck and had to be dug out with a knife. It wasn’t as in the pictures, with a ring of men round a flag. It was over in less than an hour. It had taken as long as a hungry man takes to eat his dinner, a Cheyenne said afterwards.
+
+Two hundred and ten men were dead, all of them. One horse was found alive, called Comanche, with seven wounds. The army looked after him from then on, and nobody was allowed to ride him. Reno and Benteen held out for two days on another hill. When the main force came on the 27th they saw something white all over the slope.
+
+The news reached the east just about on the Fourth of July. It was the hundredth, and there was an exhibition in Philadelphia with a telephone in it. People were furious, and many more soldiers were sent. In the winter one band after another surrendered. Crazy Horse was bayoneted the next year inside a fort. Sitting Bull went to Canada, and hunger brought him back. For a while he appeared in Buffalo Bill’s show for fifty dollars a week, and gave most of it to the poor children in the streets.
+
+In 1980 the Supreme Court found that the Black Hills had indeed been taken wrongfully, and awarded a hundred and six million dollars. The Lakota won’t accept it. They want the hills. With interest it comes to well over a billion now, and it is still in the bank.
+
+=== panama1914
+@meta 1914.62|1914年8月15日|15 August 1914|e|巴拿马运河通航|The Panama Canal|美国与世界|America and the world|-79.68,9.12|US FR,Republic of Colombia
+@zb 法国人挖了八年，死了两万多人。美国人先花两年打蚊子。
+@eb The French dug for eight years, and more than twenty thousand people died. The Americans spent the first two years on mosquitoes.
+@key United States of America|1914
+@who roosevelt_t|西奥多·罗斯福/Theodore Roosevelt|美国总统/President of the United States;gorgas|戈加斯/William Gorgas|军医/Army doctor;goethals|戈瑟尔斯/George Goethals|总工程师/Chief engineer;lesseps|德·雷赛布/Ferdinand de Lesseps|苏伊士运河的开凿者/Builder of the Suez Canal
+@zh
+修好苏伊士运河的德·雷赛布七十四岁了，说我再来一条。他到巴拿马看了几天，正好是旱季，说这比苏伊士容易。苏伊士是平的沙地，巴拿马中间有山，有一条雨季里一天能涨十米的河。1881 年开工，八十万法国人买了股票，好些是一辈子的积蓄。
+
+医院的病床脚都泡在水碗里，挡蚂蚁，水碗里养的全是蚊子，那时候没有人知道是蚊子。黄热病，早上还说笑，晚上吐黑水。棺材一船一船运来，铁路公司把没有人认的尸体泡在桶里卖给医学院。画家高更也在那里挖过两个星期的土。1889 年公司破产，股票成了纸，议员们收过钱，闹成大丑闻，工程师埃菲尔也判了刑。
+
+圣胡安山那位罗斯福当了总统，他的军舰从太平洋绕到古巴走了六十七天，他就说一定得有一条。巴拿马那时候是哥伦比亚的一个省，哥伦比亚的参议院嫌钱少，没有批。1903 年 11 月，巴拿马忽然独立了，革命用了一天，死了一位华人店主跟一头驴，美国军舰正好在港口外面。两个星期以后就签了约。罗斯福后来说，我拿下了运河区，让国会去吵，它吵着，运河也修着。
+
+头一年又跟法国人一样乱，黄热病来了，四分之三的美国人跑回家。医生戈加斯说，是蚊子。上头说，胡说，应该是臭味。总统说听医生的。四千个人，两年里挨家挨户堵水缸，往水坑上倒煤油，给房子装纱窗，城里 1905 年以后再没有黄热病。
+
+然后才挖。不挖平了，是在河上筑一道大坝，拦出一个当时世上最大的人造湖，离海面二十六米，船坐水闸上去，开过湖，再坐水闸下来，一条船过一次，用两亿升水，全靠自己流，没有一台水泵。中间的山切开十三公里，六十几台蒸汽铲，山坡老往下滑，早上来上班，铁轨都埋了。挖出来的土装火车可以绕地球几圈。
+
+干活的多半是巴巴多斯跟牙买加来的黑人，一个钟头一毛钱，住在另外的房子里。发工钱分金册跟银册，白人拿金，黑人拿银，邮局、饮水的地方也分。美国人手里又死了五千六百人，多数是他们。
+
+1914 年 8 月 15 日，一条运水泥的旧船“安孔”号头一个走过去，九个多钟头。原来打算大庆祝的，那时候欧洲已经打了两个星期，报纸登在里头几页。
+
+从纽约到旧金山少走一万两千多公里。1999 年最后一天中午，美国人把它还给了巴拿马。
+@en
+Lesseps, who had built the Suez Canal, was seventy-four, and he was going to build another. He looked at Panama for a few weeks, in the dry season, and said that it would be easier than Suez. Suez was flat sand. Panama had mountains, and a river that could rise thirty feet in a day when it rained. They began in 1881. Hundreds of thousands of French people bought shares, and many had put in their life’s savings.
+
+In the hospital the legs of the beds stood in bowls of water, against the ants. The bowls were full of mosquitoes. Nobody knew that it was the mosquitoes. With yellow fever somebody was making jokes in the morning, and in the evening he vomited black. Coffins came by the shipload. The railway company pickled the bodies that nobody claimed and sold them to medical schools. Gauguin, the painter, dug there for two weeks. In 1889 the company was bankrupt. It turned out that members of parliament had taken money, and Eiffel, the engineer, was sentenced too.
+
+Roosevelt, the one from San Juan Hill, was President now. One of his battleships had needed sixty-seven days to get round from the Pacific to Cuba, and he said that there must be a canal. Panama belonged to Colombia, and the Colombian senate thought that it wasn’t enough money. In November 1903 Panama was suddenly independent. The revolution took a day, and a Chinese shopkeeper and a donkey were killed. An American warship happened to be lying outside. Two weeks later the treaty was signed. He had taken the Canal Zone, Roosevelt said afterwards, and let Congress debate, and while the debate went on the canal did also.
+
+The first year was as bad as with the French. Yellow fever came, and three out of four Americans went home. It was mosquitoes, said the doctor, Gorgas. Nonsense, said his superiors, it was the smell. The President said that they should listen to the doctor. Four thousand men went from house to house, covered the water jars, poured oil on the puddles, and put up screens. After 1905 there was no more yellow fever.
+
+Then they dug. They didn’t take the whole mountain away. They dammed the river and made a lake, which was the biggest artificial one in the world, eighty-five feet above the sea. A ship goes up in locks, crosses the lake, and goes down in locks. Each time it takes more than forty million gallons of water, and all of it runs by itself. There isn’t a pump. For eight miles they did have to cut through the hills, with some sixty steam shovels. The slopes kept sliding, and often the rails were buried when they came to work.
+
+Most of the workers were black men from Barbados and Jamaica. They got ten cents an hour, and had separate houses. There was a gold roll and a silver roll. White people were paid in gold and black people in silver, and there were gold and silver counters in the post office, and gold and silver drinking fountains. Another 5,600 people died under the Americans, and most of those were on the silver roll.
+
+On 15 August 1914 an old cement boat, the Ancon, was the first ship to go through officially. It took her nine and a half hours. There was to have been a great celebration. But Europe had been at war for two weeks, and it was on the inside pages.
+
+From New York to San Francisco it was nearly eight thousand miles shorter. At noon on the last day of 1999 the Americans gave it back to Panama.
+
+=== argonne1918
+@meta 1918.78|1918年9月26日–11月11日|26 September – 11 November 1918|b|默兹-阿戈讷战役|The Meuse-Argonne|第一次世界大战|The First World War|5.05,49.35|US FR DE
+@zb 美国人来得晚，来得多。一百二十万人挤在三条路上，打到最后一天的最后一分钟。
+@eb The Americans came late, and there were a great many of them. There were 1.2 million on three roads, and they fought until the last minute of the last day.
+@key United States of America|1918
+@st 首攻/The first attack|9月26日–10月3日/26 Sept – 3 Oct|1918.74|1918年9月26日/26 September 1918
+@st 克里姆希尔德防线/The Kriemhilde line|10月4–31日/4–31 Oct|1918.79|1918年10月16日/16 October 1918
+@st 推进到色当/To Sedan|11月1–11日/1–11 Nov|1918.86|1918年11月11日/11 November 1918
+@col A=#2f5f9e G=#45494e
+w|A|8|0|4.85,49.12 4.88,49.18 4.9,49.24|美国第1集团军/US 1st Army|e d=-16,10 k=f:us48
+w|A|8|0|5.05,49.14 5.07,49.2 5.09,49.27||
+w|A|7|0|5.2,49.15 5.22,49.21 5.25,49.29||
+x|0|5.14,49.27|蒙福孔/Montfaucon
+w|A|7|1|4.92,49.24 4.94,49.29 4.96,49.33|阿戈讷森林，“失踪的营”/The Argonne forest, the Lost Battalion|e d=-18,8 k=f:us48
+w|A|7|1|5.1,49.28 5.1,49.32 5.08,49.36||
+x|1|5.05,49.345|克里姆希尔德防线/Kriemhilde line
+w|A|8|2|5.0,49.38 5.0,49.48 4.96,49.62|向色当推进/On to Sedan|e d=-14,0 k=f:us48
+w|A|7|2|5.15,49.36 5.18,49.42 5.22,49.48||
+b|G|0|g1|5.1,49.33|70,11|0|德国第5集团军/German 5th Army|s d=30,-16 k=f:gem
+b|G|1|g2|5.05,49.4|70,11|0|||
+p|凡尔登/Verdun|*|5.385,49.16|s d=8,8
+p|色当/Sedan|*|4.945,49.7|s d=10,-4
+p|兰斯/Reims|*|4.03,49.26|e d=-8,0
+g|默兹河/Meuse|14|*|5.32,49.35|r=65 dk
+g|阿戈讷森林/Argonne Forest|13|*|4.8,49.2|r=80
+c|pershing|A|us48|*|4.6,49.1|潘兴/John J. Pershing|美国远征军总司令/American Expeditionary Forces
+c|gallwitz|G|gem|*|5.6,49.5|加尔维茨/Max von Gallwitz|德国集团军群/German army group
+@tags 战役/Battle,一战/First World War
+@res 协约国胜/Allied victory
+@A us48 美国与法国/Americans and French;pershing|潘兴/John J. Pershing|总司令/Commander-in-chief;liggett|利格特/Hunter Liggett|第1集团军/1st Army;york_a|约克/Alvin York|下士/Corporal
+@B gem 德国/Germany;gallwitz|加尔维茨/Max von Gallwitz|集团军群/Army group
+@u us_inf|约 1,200,000/c. 1,200,000|约 122,000，其中 26,000 阵亡/c. 122,000, of whom 26,000 killed|军队/Army|约 450,000/c. 450,000|约 90,000–120,000/90,000–120,000|ger_inf
+@zh
+威尔逊总统再选的时候，口号是，他没有让我们打仗。选上五个月，1917 年 4 月，打了。德国的潜艇见船就沉，德国外长又发了一封电报给墨西哥，说你们跟我们一起，回头把得克萨斯拿回去，给英国人破译了。
+
+美国那时候的陆军排在葡萄牙后面。一年半以后派来两百万，坐船来的，一天一万。他们个子高，牙齿白，唱着歌，法国人看哭了。英国跟法国说，把人给我们，填到我们的沟里来，潘兴将军说不行，美国人自己打自己的，他脸上从来不笑，外号黑杰克。
+
+1918 年 9 月 26 日，凡尔登西边，左边是阿戈讷森林，右边是默兹河，两边高处都是德国人的炮，中间一条走廊，德国人修了四年，三道防线起的是歌剧里女巫的名字。好多美国兵一枪没有放过，有的问旁边的人子弹怎么装。三个钟头打的炮弹，比整个南北战争还多。有位炮兵上尉眼镜很厚，密苏里来的，开过店，叫杜鲁门。
+
+头两天走了十来公里，然后三条路都堵死了，大炮、伤兵、饭车，堵了几天。
+--
+10 月，森林里有五百多人冲过了头，给围了五天，叫失踪的营，自己人的大炮还打在他们头上。最后一只鸽子叫“亲爱的朋友”，带着条子飞出去，胸口中了一枪，腿也断了，二十五分钟飞到。条子上写，看在老天份上别打了。活着走出来的一百九十四个。那只鸽子死后做成了标本，在华盛顿。
+
+有个田纳西来的下士约克，教堂里的人，本来不肯当兵，说《圣经》不许杀人，长官跟他对着念了一晚上《圣经》。10 月 8 日他一个人打掉一串机枪，抓回来一百三十二个，将军问他是不是把整个德国军队都抓了，他说，没有，长官，一百三十二个。
+
+那时候军营里在闹一种流感，早上说头疼，第三天脸就紫了。美国兵病死的跟打死的差不多，全世界死了几千万。
+--
+10 月底最后一道防线破了，11 月往北跑，跑到色当，1870 年法国皇帝投降的地方，美国兵让了让，请法国人先进去。
+
+11 日早上五点签了停战，十一点开始。中间六个钟头，有的将军觉得还可以再打一打。最后一个阵亡的美国兵叫冈瑟，巴尔的摩银行里的小职员，不久前给降了级，想挣回来，十点五十九分，一个人端着枪冲过去，德国人挥手叫他回去，喊，马上就完了，他还在跑。
+
+十一点整，前线静下来。有人说，听见了自己手表的声音。
+
+默兹-阿戈讷是美国人打过的最大的一仗，两万六千人死在那里，今天多半的美国人没有听说过。
+@en
+When President Wilson was re-elected they had said that he kept us out of war. Five months later, in April 1917, they were in it. The German submarines sank whatever they saw. The German foreign minister had also sent Mexico a telegram. If it joined in, it could have Texas back. The British had read it.
+
+At the time the American army was about as big as Portugal’s. A year and a half later there were two million men in France, and they came by ship, ten thousand a day. They were tall, had white teeth, and sang, and the French wept to see them. Britain and France wanted them to fill up their own trenches. No, said General Pershing, the Americans would fight for themselves. He never smiled, and his nickname was Black Jack.
+
+They attacked on 26 September 1918, west of Verdun. On the left was the Argonne forest and on the right the river Meuse, with German guns on the heights on both sides. In between was a sort of corridor, and the Germans had had four years to build in it. Their three lines were named after the witches in Wagner. Many of the Americans had never fired a rifle, and some asked the next man how one loaded it. In three hours more shells were fired than both sides had fired in the whole Civil War. One of the battery captains had very thick glasses and came from Missouri. His name was Truman.
+
+In the first days they got six or seven miles. Then all three roads were jammed with guns, wounded and field kitchens, and nothing moved.
+--
+In October more than five hundred men in the forest went too far and were cut off for five days. They were called the Lost Battalion, and their own artillery was firing on them. They had one pigeon left, called Cher Ami. It flew off with a note, was shot through the breast, lost a leg, and got there in twenty-five minutes. “For heaven’s sake stop it,” said the note. A hundred and ninety-four walked out. The pigeon was stuffed and is in Washington.
+
+There was a corporal from Tennessee called York, who hadn’t wanted to be a soldier. The Bible said that one mustn’t kill. An officer had sat up with him and they had read the Bible at each other. On 8 October he put a whole row of machine guns out of action more or less by himself, and brought back prisoners. The general had heard that he had captured the whole damned German army. No, sir, he said. Only a hundred and thirty-two.
+
+There was influenza in the camps. Somebody had a headache in the morning, and two days later his face was blue. About as many American soldiers died of illness as were killed. In the whole world it was tens of millions.
+--
+At the end of October the last line broke, and in November they ran north. They were outside Sedan, where a French emperor had surrendered in 1870, and stepped aside to let the French go in first.
+
+The armistice was signed at five in the morning on the 11th, and was to begin at eleven. That left six hours, and some generals thought that they might as well use them. The last American to be killed was called Gunther. He was a bank clerk from Baltimore who had lately been reduced to private, and wanted to make up for it. At one minute to eleven he ran at a machine gun with his bayonet. The Germans waved to him to go back, and shouted that it was nearly over. He went on running.
+
+At eleven it was quiet. One man said that he could hear his watch.
+
+It was the biggest battle that Americans have ever fought. Twenty-six thousand of them were killed in it, and today most Americans have never heard of it.
+
+=== prohibition1920
+@meta 1920.05|1920年1月17日|17 January 1920|e|禁酒令|Prohibition|美国与世界|America and the world|-87.6298,41.8781|US CW
+@zb 全国不许卖酒。纽约的酒馆从一万五千家变成了三万两千家。
+@eb Nobody in the country could sell a drink. New York had had fifteen thousand bars, and now it had thirty-two thousand.
+@key United States of America|1920
+@who capone|阿尔·卡彭/Al Capone|芝加哥黑帮头子/Chicago gangster;nation|嘉莉·内申/Carrie Nation|禁酒活动家/Temperance campaigner;volstead|沃尔斯特德/Andrew Volstead|众议员/Congressman;ness|埃利奥特·内斯/Eliot Ness|禁酒探员/Prohibition agent
+@zh
+美国人从前喝得很凶，十九世纪初一个大人一年要喝九十瓶威士忌，早饭也喝，水不干净，酒便宜。工钱星期六发，星期天就没有了，太太跟孩子等在酒馆门口。所以带头不许喝酒的，多半是女人跟牧师。
+
+有位嘉莉·内申，头一个丈夫是喝死的，一米八，拿着一把斧子，走进堪萨斯一家家酒馆，说，上午好，毁灭灵魂的人，然后就砸。抓过三十回，罚金是卖小斧头纪念品挣来的。
+
+一战的时候，粮食得省，啤酒厂又都是德国人开的，谁还好意思替啤酒说话？1919 年宪法加了第十八条，1920 年 1 月 17 日零点起，全国不许造、不许卖、不许运。没有说不许喝。头天夜里大家推着婴儿车去酒铺，有位牧师给酒办了一场葬礼，棺材六米长，说，监狱要改成粮仓了，男人会直着腰走路，女人会笑。
+
+六十几分钟以后，芝加哥就有人抢了一车药用威士忌。
+
+医生可以开方子，一年开了一千一百万张。神父做弥撒可以用葡萄酒，信教的人一下子多了很多。葡萄园卖一种葡萄砖，包装上写着，千万别把它溶在四升水里，放在柜子里二十天，那样会变成酒。加拿大的酒从结冰的河上开车运过来。有人在浴缸里做金酒，工业酒精里政府加了毒，免得人喝，还是有人喝，死了上万。
+
+地下酒馆门上开个小窗，说暗号进去。女人从前不进酒馆，现在也来了，剪短头发，跳查尔斯顿，黑人乐队在台上吹爵士，那一段叫爵士时代。
+
+阿尔·卡彭二十六岁，在芝加哥管着这桩买卖，一年六千万美元，警察一半领他的钱，他说，我卖的是大家想要的东西，顾客里有城里最体面的人，我卖就叫走私，他们拿银盘子端出来，就叫好客。1929 年情人节，他的人穿着警察衣服，把对头七个人叫到车库墙边，打了七十枪。谁也没法判他的罪，最后是查账的，说他没有交所得税，十一年。
+
+税也少收了一大块。1929 年股票垮了，四个人里一个没有工作，大家想，酒厂要是开着，至少有人上班，有人交税。罗斯福，就是另外那位罗斯福，1933 年当了总统，说，我想现在来一杯啤酒正合适。12 月 5 日，禁酒令废了，这是宪法里唯一给另一条划掉的一条。
+
+喝酒的人倒确实比从前少了，过了四十来年才喝回原来的数。那些练熟了的走私的人，后来去做别的买卖了。
+@en
+Americans had once been tremendous drinkers. At the beginning of the nineteenth century a grown-up got through ninety bottles of whiskey a year, some of it at breakfast. The water was bad and whiskey was cheap. Wages were paid on Saturday, and by Sunday they were gone, and the wife and children stood waiting outside the saloon. So it was mostly women and clergymen who wanted to stop it.
+
+There was a Mrs Carrie Nation, whose first husband had drunk himself to death. She was nearly six foot tall. In Kansas she used to walk into a bar with a hatchet. “Good morning, destroyer of men’s souls,” she would say, and then she smashed it up. She was arrested some thirty times, and paid the fines by selling little souvenir hatchets.
+
+In the war one had to save grain, and the breweries belonged to Germans, so who was going to speak up for beer? In 1919 the Eighteenth Amendment was added to the Constitution. From midnight on 17 January 1920 nobody could make alcohol, or sell it, or carry it about. It didn’t say anything about drinking it. On the last evening people went to the shops with prams. A preacher held a funeral for it with a twenty-foot coffin. The prisons would be turned into barns, he said. Men would walk upright now, women would smile, and children would laugh.
+
+Within an hour a load of medicinal whiskey had been stolen in Chicago.
+
+Doctors could prescribe it, and they wrote eleven million prescriptions a year. Priests could have wine for the Mass, and there was a great increase in religion. The vineyards sold bricks of pressed grapes with a warning. Do not dissolve in a gallon of water and leave in a cupboard for twenty days, it said, because it would turn into wine. From Canada it was driven over the frozen river. People made gin in the bath. The government put poison into industrial alcohol so that nobody would drink it. They drank it, and some ten thousand died.
+
+The new bars had a little window in the door, and one had to know the password. Women had never gone to saloons, and now they came too. They cut their hair short and danced the Charleston, and black bands played jazz. It was called the Jazz Age.
+
+Al Capone was twenty-six when he had the business in Chicago. It brought in sixty million dollars a year, and half of the police were paid by him. He supplied a demand, he said. When he sold liquor it was called bootlegging, and when his customers served it on silver trays it was called hospitality. On St Valentine’s Day 1929 some men in police uniform, who are thought to have been his, stood seven others against a garage wall and fired seventy shots. Nobody could prove anything against him. In the end it was the accountants. He hadn’t paid his income tax, and got eleven years.
+
+The government was missing a lot of tax too. In 1929 the stock market crashed. By and by one man in four was out of work. If the breweries were open, people thought, there would at least be some jobs. Roosevelt, the other Roosevelt, became President in 1933. “I think this would be a good time for a beer,” he said. On 5 December it was repealed. It is the only amendment that has been crossed out by another.
+
+People really did drink less than before, and it was some forty years before they had caught up. The smugglers had learned a great deal, and went on to other goods.
+
+=== hiroshima1945
+@meta 1945.6|1945年8月6日与9日|6 and 9 August 1945|e|广岛与长崎|Hiroshima and Nagasaki|第二次世界大战|The Second World War|132.4536,34.3955|JP US
+@zb 八点十五分，天很晴。一架飞机，一颗炸弹。
+@eb It was a quarter past eight, and the sky was clear. There was one plane, and one bomb.
+@key Empire of Japan|1945
+@who oppenheimer|奥本海默/Robert Oppenheimer|洛斯阿拉莫斯主任/Director at Los Alamos;truman|杜鲁门/Harry Truman|美国总统/President of the United States;tibbets|蒂贝茨/Paul Tibbets|“埃诺拉·盖伊”号机长/Pilot of the Enola Gay;hirohito|裕仁/Hirohito|日本天皇/Emperor of Japan
+@zh
+1939 年夏天，两位从匈牙利逃出来的物理学家开车去长岛找爱因斯坦，迷了路，问一个小孩，才找到。他们说铀可以做炸弹，德国人可能已经在做了，您给总统写封信吧。信是他签的，他后来说这是他一生里最大的错。
+
+美国花了二十亿美元，用了十三万人，多半不知道自己在干什么。在新墨西哥的山顶上修了一座地图上没有的城，头头是奥本海默，瘦，抽烟，念梵文诗。1945 年 7 月 16 日天没亮在沙漠里试了一颗，沙子化成了绿玻璃。他后来说，他想起《薄伽梵歌》里的一句，我现在成了死神，世界的毁灭者。那时候德国已经投降两个多月了。
+
+罗斯福 4 月死了，副总统杜鲁门当了总统十二天以后，才有人告诉他有这样一个东西。日本的城市已经烧了六十几座，3 月里一夜东京烧死十万人。冲绳刚打完，死了二十万，照那个样子上本土，算下来要死多少，将军们各有各的数目。有些做炸弹的科学家写信说，先扔在没有人的地方给他们看看吧，信没有送到总统手里。要日本投降的公告，日本首相说了一个词，可以翻成“不予置评”，也可以翻成“不理睬”。
+
+8 月 6 日，“埃诺拉·盖伊”号，机长蒂贝茨拿自己母亲的名字起的。早上八点十五分，广岛很晴，大人在上班的路上，中学生在街上拆房子做防火道。七点多响过警报，解除了，因为只有一架。
+
+炸弹在五百八十米高的地方炸开，地面上有几千度。有个人坐在银行门口的石阶上等开门，石头上留下了一片影子。活着的人往河边走，手伸在前面，因为皮挂着，走得很安静。有人问，给我水。喝了就死了。后来下了黑的雨。
+
+到年底死了大约十四万人。好些看起来没有伤的，过了十来天头发掉了，牙床出血，也死了，医生不知道那是什么病。
+
+9 日，苏联出兵。同一天上午十一点零二分，长崎，本来是要去小仓的，小仓有云，绕了三圈，油不够了。炸在日本最大的天主教堂旁边，到年底死了七万多。有位工程师山口彊，6 日在广岛出差烧伤了，回到家，9 日正在办公室跟老板讲，说一颗炸弹把整座城炸没了，老板不信，窗户就亮了。他活到九十三岁。
+
+会议开到半夜，三比三，天皇说，忍受不能忍受的。15 日中午他在广播里念了一篇话，大家头一回听见他的声音，话很文，好些人没有听懂是投降。
+
+该不该扔，八十年了还在争。有的说少死了几百万人，有的说日本反正快完了。争的人里，没有在那座城里的。
+
+有个女孩佐佐木祯子，那年两岁，离得一公里半，十一岁得了白血病，听说折一千只纸鹤病就会好。她折了一千多只。现在广岛每年收到世界各地寄来的纸鹤，有十吨。
+@en
+In the summer of 1939 two physicists who had got away from Hungary drove out to Long Island to find Einstein. They lost their way, and a small boy showed them the house. One could make a bomb out of uranium, they said, and perhaps the Germans were doing it already. Would he write to the President? He signed the letter. It was the one great mistake of his life, he said later.
+
+It cost America two billion dollars. A hundred and thirty thousand people worked on it, and most of them didn’t know what it was. On a mountain in New Mexico there was a town that wasn’t on any map. The head of it was Robert Oppenheimer, who was thin, smoked all the time, and read Sanskrit. They tried one out in the desert before dawn on 16 July 1945, and the sand melted into green glass. He had thought of a line from the Bhagavad Gita, he said afterwards. “Now I am become Death, the destroyer of worlds.” Germany had surrendered more than two months before.
+
+Roosevelt had died in April. Harry Truman, his vice-president, had been President for twelve days before anybody properly explained to him that there was such a thing. More than sixty Japanese cities had been burned already. In Tokyo, in March, a hundred thousand people had died in one night. Okinawa was just over, with two hundred thousand dead. If they had to land in Japan itself, how many would it be? The generals had different figures. Some of the scientists had written that it should first be shown to the Japanese in some empty place. The letter didn’t get to the President. Japan was called upon to surrender. The Prime Minister answered with a word that can mean “no comment”, and can also mean “we ignore it”.
+
+On 6 August the plane was the Enola Gay. The pilot, Tibbets, had named it after his mother. At a quarter past eight in the morning it was a clear day in Hiroshima. People were on their way to work, and schoolchildren were in the streets pulling down houses to make firebreaks. There had been an alarm after seven, and then the all-clear, since it was only one plane.
+
+The bomb went off nineteen hundred feet up. On the ground it was several thousand degrees. Somebody had been sitting on the steps of a bank and waiting for it to open, and there was a shadow on the stone. Those who could walk went towards the river. They held their arms out in front of them, because the skin was hanging down. It was very quiet. They asked for water. Later there was black rain.
+
+By the end of the year about a hundred and forty thousand people had died. Many had seemed not to be hurt. After ten days or so their hair fell out and their gums bled, and they died as well. The doctors didn’t know what it was.
+
+On the 9th the Soviet Union declared war. At two minutes past eleven that same morning it was Nagasaki. It was to have been Kokura, but there was cloud over Kokura. They circled three times, and the fuel was running low. It exploded close to the biggest Catholic church in Japan, and over seventy thousand had died by the end of the year. An engineer called Yamaguchi had been in Hiroshima on business on the 6th, and was burned. He went home. On the 9th he was in the office, telling his boss that one bomb had destroyed a whole city. His boss didn’t believe him. Then the window went white. He lived to be ninety-three.
+
+The council sat until after midnight, and it was three to three. They must bear the unbearable, said the Emperor. At noon on the 15th he spoke on the wireless. Nobody had ever heard his voice before. The language was so old-fashioned that many people didn’t understand that it was a surrender.
+
+Whether it was right has been argued about for eighty years. Some say that it saved millions of lives, and others that Japan was finished anyhow.
+
+A girl called Sadako Sasaki had been two years old, and a mile away. At eleven she had leukaemia. She had heard that if one folded a thousand paper cranes one would get well. She folded more than a thousand. Every year Hiroshima is sent paper cranes from all over the world, about ten tons of them.
+
+=== montgomery1955
+@meta 1955.92|1955年12月1日|1 December 1955|e|蒙哥马利公车抵制|The Montgomery bus boycott|美国|The United States|-86.3077,32.3792|US
+@zb 女裁缝下班坐车，司机叫她把座位让给白人。她说，不。
+@eb A seamstress was going home from work. The driver told her to give up her seat to a white man. No, she said.
+@key United States of America|1955
+@who parks|罗莎·帕克斯/Rosa Parks|女裁缝/Seamstress;king|马丁·路德·金/Martin Luther King|牧师，二十六岁/Minister, aged 26;nixon_ed|E. D. 尼克松/E. D. Nixon|铁路行李员，民权组织者/Pullman porter and organiser
+@zh
+南北战争以后，南边慢慢又写了一套规矩，学校分开，医院分开，水龙头分开，坟地也分开，牌子上写着“白人”跟“有色人”。最高法院 1896 年说，分开可以，一样就行。从来没有一样过。黑人投票要先考试，问一块肥皂里有多少个泡。
+
+二战里一百多万黑人去打希特勒，回来还是坐后面。1948 年军队里不分了。1954 年最高法院改口，说学校分开，本身就不平等。南边说，不理它。1955 年 8 月，十四岁的埃米特·蒂尔从芝加哥来密西西比看亲戚，说他跟一个白人女店员吹了口哨，给两个男人拖出去打死，扔在河里。母亲叫把棺材打开，让全世界看。陪审团商量了一个多钟头，说无罪，还说中间要不是停下来喝汽水，用不了那么久。
+
+亚拉巴马的蒙哥马利，公共汽车前十排是白人的，后面是黑人的，中间几排可以坐，白人来了得站起来，一整排都得站。黑人要先从前门上来付钱，再下去，从后门上，有的司机等他们下去就把车开走了。
+
+12 月 1 日星期四晚上，罗莎·帕克斯，四十二岁，在百货公司改裤脚的，坐在中间第一排。前面坐满了，有一位白人站着，司机布莱克叫那一排四个人都起来，三个起来了。他问，你起不起来？她说不。他说那我叫警察了。她说，您可以叫。后来大家说她脚累了，她说，我不是身上累，我累的是老让步。她十二年前就给这个司机赶下过车。
+
+罚了十四块钱。那天晚上，一位大学女老师偷偷用学校的油印机印了三万五千张纸条，星期一，别坐车。星期一早上，车一辆一辆空着开过去。
+
+大家说那就接着来，得有个头，选了一位新来的牧师，二十六岁，城里还没有人跟他吵过架，叫马丁·路德·金。他只有二十分钟准备，跟几千人说，我们累了，可是我们手里只拿一样东西，就是抗议，不许有暴力。
+
+三百八十一天。四万人走路上班，或者搭顺风车，教堂买了旅行车接送，有白人太太自己开车去接保姆，因为没有人做饭。有位老太太说，我的脚累了，我的灵魂歇过来了。金的家给人扔了炸弹，太太跟孩子在里头，外面围上来几百个拿着家伙的黑人，他站在炸坏的门廊上说，把武器拿回家去，我们得爱我们的敌人。
+
+1956 年 12 月，最高法院说，公共汽车也不许分。21 日清早，金上了头一班车，坐在前面，司机说，您是金牧师吧？很高兴今天早上载您。
+
+罗莎·帕克斯丢了工作，搬到底特律去了。那辆车在田里当了三十年仓库，现在在博物馆，可以上去坐。
+@en
+After the Civil War the South had bit by bit written itself some new rules. There were separate schools, separate hospitals, separate drinking fountains and separate graveyards, with signs that said “White” and “Colored”. In 1896 the Supreme Court had said that separate was all right if it was equal. It never was. If black people wanted to vote they had to pass a test, and might be asked how many bubbles there were in a bar of soap.
+
+More than a million of them had served in the war against Hitler. They came home and sat at the back. In 1948 the army stopped separating them. In 1954 the Supreme Court said that separate schools were in themselves unequal. The South took no notice. In August 1955 Emmett Till, who was fourteen, came from Chicago to stay with relations in Mississippi. It was said that he had whistled at a white woman in a shop. Two men took him away and killed him and threw him in the river. His mother had the coffin left open, so that all the world could see. The jury found the men not guilty after an hour. It wouldn’t have taken so long, one of them said, if they hadn’t stopped for a soft drink.
+
+In the buses of Montgomery, Alabama, the first ten seats were for whites, and the back was for blacks. Blacks could sit in the middle until a white person wanted to, and then the whole row had to stand up. They paid at the front, got out, and got in again at the back, and sometimes the driver left before they had got there.
+
+On the evening of Thursday 1 December Rosa Parks was sitting in the first of the middle rows. She was forty-two and altered clothes in a department store. The front was full, and a white man was standing. The driver, Blake, told all four in the row to get up, and three did. Was she going to stand up, he asked. No, she said. Then he would have her arrested. “You may do that,” she said. People said later that her feet were tired. She hadn’t been tired physically, she wrote, only tired of giving in. The same driver had put her off his bus twelve years before.
+
+She was fined fourteen dollars. That night a woman who taught at the college secretly used its duplicator, and printed thousands and thousands of leaflets. Don’t ride the bus on Monday, they said. On Monday morning the buses drove past empty.
+
+They decided to go on with it, and needed somebody to lead them. They took a new minister of twenty-six, who hadn’t been in town long enough to quarrel with anybody. He was called Martin Luther King. He had twenty minutes to prepare his speech to several thousand people. They were tired, he said. The only weapon that they had in their hands was the weapon of protest, and there would be no violence.
+
+It lasted for 381 days. Forty thousand people walked to work or shared cars. The churches bought station wagons. Some white ladies fetched their maids themselves, because nobody was cooking. “My feets is tired,” said an old woman, “but my soul is rested.” A bomb was thrown at King’s house while his wife and baby were in it. Hundreds of black people gathered outside, and some had guns. He stood on the broken porch and told them to take their weapons home. They must love their enemies.
+
+In December 1956 the Supreme Court had decided about buses too. Early on the 21st King got into the first one and sat down in front. “I believe you are Reverend King,” said the driver. “We are glad to have you this morning.”
+
+Rosa Parks had lost her job, and moved to Detroit. The bus stood in a field for thirty years and was used as a shed. Now it is in a museum, and one can go in and sit down.

@@ -1,0 +1,371 @@
+=== brunanburh937
+@meta 937.7|937年秋|Autumn 937|b|布鲁南堡战役|The battle of Brunanburh|英格兰的形成|The making of England|-3.05,53.36|EN AS SC VK
+@zb 三位国王合起来打他一个。打完以后，他成了第一位全英格兰的国王。
+@eb Three kings joined forces against him. Afterwards he was the first king of all England.
+@key Kingdom of England|937
+@st 联军登陆/The allies land|937年秋/Autumn 937|937.69|937年秋/Autumn 937
+@st 一日血战/A day’s battle|同年秋/That autumn|937.7|937年秋/Autumn 937
+@col E=#a8322d N=#2b5a9e
+w|N|7|0|-3.6,53.45 -3.35,53.41 -3.15,53.38|都柏林的奥拉夫渡海而来/Olaf, over the sea from Dublin|e d=-10,-14 k=f:rav i=longship,66,.3,0,-28,f
+w|N|6|0|-2.75,53.75 -2.85,53.6 -2.98,53.45|苏格兰与斯特拉斯克莱德军/Scots and Strathclyde men|s d=14,-6 k=f:sc
+w|E|7|0|-2.5,53.1 -2.7,53.2 -2.9,53.29|埃塞尔斯坦兄弟/Athelstan and his brother|s d=12,12 i=sax,34,.4,30,-8,f
+b|N|1|n1|-3.04,53.375|60,13|-30|奥拉夫与苏格兰国王/Olaf and the King of Scots|e d=-34,-8
+b|E|1|e1|-3.01,53.35|60,13|-30|英格兰军/The English|s d=36,10
+w|E|7|1|-3.01,53.35 -3.03,53.365 -3.055,53.38|盾墙被砍开/The shield wall is cut open|s d=30,-34
+w|N|5|1|-3.06,53.385 -3.15,53.41 -3.3,53.43|残部逃回船上/The rest flee to the ships|e d=-10,-14 dash
+x|1|-3.035,53.364|
+g|默西河/Mersey|14|*|-2.98,53.41|dk
+g|爱尔兰海/Irish Sea|16|*|-3.6,53.35|dk
+c|athelstan|E|0|*|-2.7,53.35|埃塞尔斯坦/Athelstan|英格兰国王/King of the English
+c|olafg|N|rav|*|-3.5,53.58|奥拉夫·古思弗里特松/Olaf Guthfrithson|都柏林国王/King of Dublin
+@tags 战役/Battle,英格兰/England
+@res 英格兰胜/English victory
+@A 0 英格兰/England;athelstan|埃塞尔斯坦/Athelstan|国王/King;edmund1|埃德蒙/Edmund|弟弟，十六岁/His brother, aged sixteen
+@B rav 都柏林、苏格兰与斯特拉斯克莱德/Dublin, Scotland and Strathclyde;olafg|奥拉夫·古思弗里特松/Olaf Guthfrithson|都柏林国王/King of Dublin;constantines|康斯坦丁二世/Constantine II|苏格兰国王/King of Scots
+@u sax|不明/Unknown|很大/Heavy|军队/Army|不明/Unknown|五位国王、七位伯爵阵亡/Five kings and seven earls killed|vik
+@note 战场在哪里有三十多种说法，地图按最常见的一种，在威勒尔半岛。/More than thirty places claim the battle. The map follows the commonest view, the Wirral.
+@zh
+阿尔弗雷德从沼泽里走出来，把丹麦人挡住了，那是五十九年前。他儿子跟女儿又一座城一座城把中部收回来。到孙子埃塞尔斯坦，927 年连约克也拿下了，北边的国王们都来见他，他就在钱币上刻，全不列颠的国王。
+
+他三十来岁，头发是亚麻色的，编着金线，一辈子没有结婚，喜欢收集圣人的骨头跟书，把几个妹妹嫁到欧洲各国去，有一位嫁给了后来当皇帝的奥托。他还定了一条法律，不满十二岁的小偷不杀，后来觉得十二岁还小，改成十五。
+
+老国王们不甘心。苏格兰的康斯坦丁，都柏林的维京国王奥拉夫，斯特拉斯克莱德的国王，本来谁也看不上谁，这回凑在一起。937 年秋天，几百条船来了，一路抢，埃塞尔斯坦好些日子没有动静，有人写诗骂他。
+--
+打仗的地方叫布鲁南堡，在哪里，现在谁也不知道，有三十几个村子说是自己。打的是什么样，只有一首诗写进了编年史，那是编年史上少有的几首诗。
+
+诗里说，从太阳升起来，上帝的明亮的蜡烛，滑过大地，一直到它落下去，田里都是滑的。埃塞尔斯坦跟十六岁的弟弟埃德蒙，拿剑把盾墙劈开了。五位年轻的国王躺在那里睡着了，还有奥拉夫的七位伯爵。白头发的康斯坦丁也不必高兴，他把儿子留在了战场上。奥拉夫坐船逃回都柏林，难为情得很。他们把死人留给了黑羽毛的乌鸦、灰狼跟白尾巴的老鹰。
+
+诗的最后一句说，从书上看，自从盎格鲁人跟撒克逊人从东边渡海过来，这座岛上还没有死过这么多人。
+
+过了一百年，大家还管它叫“那场大仗”。
+
+两年以后埃塞尔斯坦死了，苏格兰跟维京人又回来过，约克又丢了又拿回来，拿到 954 年才算完。可是从那天起，大家心里头有一个国家，叫英格兰。
+
+今天问英国人第一位国王是谁，多半说不上来，知道阿尔弗雷德，因为他烤糊过饼。
+@en
+Fifty-nine years earlier Alfred had come out of the marshes and stopped the Danes. His son and his daughter took back the Midlands town by town. His grandson Athelstan took York in 927. The northern kings came to pay their respects, and he had “King of all Britain” put on his coins.
+
+He was in his thirties, with flaxen hair and gold thread in it. He never married. He collected saints’ bones and books, and sent his sisters to be married all over Europe. One of them got Otto, who later became emperor. He also made a law that thieves under twelve shouldn’t be put to death. Later he thought that twelve was still too young, and made it fifteen.
+
+The older kings weren’t happy. There was Constantine of the Scots, and Olaf, the Viking king of Dublin, and the King of Strathclyde. None of them could stand the others, but this time they came together. In the autumn of 937 there were hundreds of ships, and they plundered as they went. Nothing was heard from Athelstan for a long time, and somebody wrote a rude poem about it.
+--
+The place was called Brunanburh. Nobody knows where that is, and more than thirty villages say that it was theirs. What it was like we know from a poem in the Anglo-Saxon Chronicle, which doesn’t often have poems.
+
+From when the sun, God’s bright candle, came up and glided over the earth, it says, until it went to its rest, the field was slippery with blood. Athelstan and his brother Edmund, who was sixteen, cut the shield wall open with their swords. Five young kings lay there, put to sleep, and seven of Olaf’s earls. White-haired Constantine had no cause to boast. He had left his son on the field. Olaf went back over the deep water to Dublin, ashamed. They left the dead to the black raven, the grey wolf and the white-tailed eagle.
+
+There had never been such a slaughter in this island, the poem ends, since the Angles and Saxons came here over the sea from the east, as the books tell us.
+
+A century later people still called it the great battle.
+
+Athelstan died two years after it. The Scots came back, and the Vikings too, and York was lost and won again until 954. But from that day on people had a country in their heads, and it was called England.
+
+If you ask in England who the first king was, hardly anybody can tell you. They know Alfred, because he burned the cakes.
+
+=== domesday1086
+@meta 1086.58|1086年|1086|e|《末日审判书》|The Domesday Book|诺曼人的英格兰|Norman England|-1.7945,51.0693|EN
+@zb 征服者威廉派人去数全国有多少头猪。一头也没有漏，写的人说，写出来都难为情。
+@eb William the Conqueror sent men to count every pig in England. They didn’t leave out one, says the chronicle, and it is shameful to tell.
+@key Kingdom of England|1086
+@who william1|征服者威廉/William the Conqueror|英格兰国王/King of England;lanfranc|兰弗朗克/Lanfranc|坎特伯雷大主教/Archbishop of Canterbury
+@zh
+黑斯廷斯以后二十年，威廉五十多岁，胖了。法国国王笑话他，说他躺在床上像要生孩子。
+
+英格兰原来的贵族差不多没有了，四千来个地主换成了两百来个诺曼人。诺曼人住在城堡里，说法国话，吃的是 beef、pork、mutton，都是法国词；养牛养猪养羊的英格兰人，管它们叫 cow、pig、sheep。北边造过一次反，1069 年冬天，威廉把约克一带的粮食、牲口、犁都烧了，饿死的人有说十万的，有人卖自己当奴隶换吃的。临死前他说，这一件他心里过不去。
+
+1085 年，听说丹麦人又要来，他从海那边雇了好多兵，分给大家养，养不起，要收税。可是收多少？谁有多少地？他自己也不知道。圣诞节在格洛斯特，他跟大臣们想了很久，谈了很深，然后派人到每一个郡去问。
+
+每个地方都叫来神父、村长，还有六个村里人，发了誓再答，爱德华国王那时候这块地是谁的？现在是谁的？有多少张犁？多少自由人，多少农奴，多少奴隶？多少树林，够养几头猪？磨坊几座，鱼塘几口？那时候值多少，现在值多少？能不能多收一点？问完，另外再派一批人，去查头一批人。
+
+编年史上写，他叫人查得这么细，没有一寸地，没有一头牛，没有一只母鸡，没有一头猪给漏下，写出来难为情，他做出来倒不难为情。
+
+不到一年就查完了，一万三千四百来个地方。一个人用一支笔，抄成厚厚一大本，拉丁文，用了好多缩写，羊皮是九百来只羊的。漏了伦敦，也没有查最北边，因为那里烧过以后，没有什么可查。好多约克郡的村子后头只写着一个词，荒地。
+
+老百姓管它叫末日审判书，因为写在上头的话，跟最后审判一样，没法上诉。
+
+1086 年 8 月 1 日，有地的人都到索尔兹伯里来，不管是谁的手下，一个个跪下来向国王发誓。地是国王的，你们只是替他拿着。
+
+第二年威廉就死了，肚子太大，塞不进石头棺材，一使劲，破了，教堂里的人都跑了出去。
+
+那本书一直有人用。1960 年代还有人在法庭上翻出来，查某一个村子在 1086 年是不是已经有了集市。1986 年，英国广播公司花了好多钱，做了一部电子的新末日书，存在光盘上，过了十五年，机器坏了，谁也读不出来。九百年前那本，还能看。
+@en
+Twenty years after Hastings William was in his fifties, and had grown so stout that the King of France asked when the baby was due.
+
+There were hardly any of the old English nobles left. The land of some four thousand lords had gone to about two hundred Normans. They lived in castles and spoke French, and ate beef and pork and mutton, which are French words. The English who looked after the animals called them cows and pigs and sheep. The north had rebelled once. In the winter of 1069 William burned the corn, the cattle and the ploughs all round York. Some say that a hundred thousand people starved. People sold themselves as slaves to get food. On his deathbed he said that this was the thing that troubled him.
+
+In 1085 it was heard that the Danes were coming. He hired a great many soldiers from over the sea, and they had to be fed, and so he needed a tax. But how much could he ask for? Who owned what? He didn’t know himself. At Christmas in Gloucester he had much thought and very deep discussion with his council. Then he sent men to every shire.
+
+In each place the priest, the reeve and six of the villagers were put on oath. Who had held this land in King Edward’s day? Who held it now? How many ploughs were there? How many free men, villeins and slaves? How much wood was there, and for how many pigs? How many mills and fishponds? What had it been worth, and what was it worth now, and could one get more out of it? When they had finished, others were sent to check on them.
+
+So very closely did he have it looked into, says the Chronicle, that there was not a yard of land, nor an ox, nor a cow, nor a pig that was left out. It was shameful to tell of, though he didn’t think it shameful to do.
+
+In less than a year they had done thirteen thousand four hundred places. One man wrote it all out with a pen, in Latin, with a great many abbreviations, on the skins of some nine hundred sheep. London is missing. So is the far north, where there was nothing to put down since the burning. After many a village in Yorkshire there is one word, “waste”.
+
+The people called it Domesday, because like the Last Judgement it left you nobody to appeal to.
+
+On 1 August 1086 everybody who held land of any account had to come to Salisbury. It didn’t matter whose man he was, he knelt down and swore to the King. The land was the King’s. They were only holding it for him.
+
+William died the next year. He was too big for his stone coffin. They pushed, and he burst, and everybody ran out of the church.
+
+The book went on being used. In the 1960s people were still looking things up in it for court cases. In 1986 the BBC spent a great deal of money on a new, electronic Domesday, and stored it on discs. Fifteen years later the machines were gone and nobody could read it. You can still read the old one.
+
+=== becket1170
+@meta 1170.99|1170年12月29日|29 December 1170|e|贝克特遇刺|The murder of Thomas Becket|金雀花王朝|The Plantagenets|1.083,51.2798|EN PO
+@zb 国王发脾气说，就没有人替我除掉这个教士吗？四个骑士听见了，当真了。
+@eb The King lost his temper. Would nobody rid him of this priest? Four knights thought that he meant it.
+@key Kingdom of England|1170
+@who henry2|亨利二世/Henry II|英格兰国王/King of England;becket|托马斯·贝克特/Thomas Becket|坎特伯雷大主教/Archbishop of Canterbury;eleanor|埃莉诺/Eleanor of Aquitaine|王后/Queen
+@zh
+威廉的孙子辈为了王位打了十九年内战，有人说，那时候基督跟他的圣徒都睡着了。1154 年轮到亨利二世，二十一岁，红头发，坐不住，开会站着，做弥撒的时候画画。他从父亲那里得了安茹，从母亲那里得了英格兰跟诺曼底，从老婆埃莉诺那里得了半个法国。埃莉诺本来是法国王后，比他大十来岁，离了婚八个星期就嫁给了他。
+
+他最要好的朋友是伦敦商人的儿子托马斯·贝克特，当他的大法官，管公文，也管打猎跟打仗，衣服一天换几回，请客的银盘子比国王还多。有回冬天两个人骑马过街，看见一个要饭的，国王说，给他件暖和衣服是不是好事？贝克特说是。国王就伸手去扯他身上的新斗篷，两个人在马上扭了半天。
+
+坎特伯雷大主教死了，亨利想，叫他当吧，自己人，教会从此就听我的了。贝克特笑着指指自己一身花衣服说，您挑了一位好虔诚的人，咱们的交情要完了。
+
+他当了主教，第二天就变了，贴身穿粗毛的衣服，里头有虱子，吃素，每天早上给十三个穷人洗脚，拿鞭子抽自己。国王说，教士杀了人，应该由国王的法官判。教士自己的法庭顶多叫他别再当教士。贝克特说不行，一个人不能为一件事罚两回。吵到后来，他半夜化装逃到法国，一住六年。
+
+1170 年勉强和好了，贝克特回来，老百姓站在水里接他的船。他一回来，先把几位替国王办事的主教开除出教会。亨利在诺曼底过圣诞节，听到这个，气得在床单上打滚，后来大家说他喊的是，我养的都是些什么可怜虫，让一个出身低贱的教士这样耍我！
+
+四个骑士没有出声，出去就找船。
+
+12 月 29 日下午，他们先进来跟他吵了一架，出去穿盔甲。修士们把贝克特往教堂里推，要闩门，他说，不行，上帝的房子不能弄成堡垒。天快黑了，正在唱晚祷，他们拿着剑进来喊，叛徒在哪里？他说，我在这里，不是叛徒，是大主教。他们想把他拖到外面去，他抱着柱子，他个子大，推倒了一个。第一剑削掉了头顶，旁边一个修士的胳膊也断了。第三剑他跪了下来，最后一剑太重，剑尖在石头地上断了。有个跟来的拿剑把脑子拨出来，说，走吧，这一个起不来了。
+
+修士们收拾的时候才看见他里头穿的衣服。天亮以前，城里人拿布来蘸他的血。两年零两个月，教宗封他为圣人，比谁都快。
+
+国王关了门三天不吃东西。他说他没有那个意思，他也罚自己，1174 年 7 月，光着脚走进坎特伯雷，趴在墓前，叫主教们一人打五鞭，修士们八十来个，一人打三鞭，躺在石头地上过了一夜。第二天听说北边抓住了苏格兰国王，大家说，圣人原谅他了。
+
+两百年里来拜他的人不断，路上无聊，就讲故事。乔叟写的那一队，就是去看贝克特的。
+@en
+William’s grandchildren had fought over the crown for nineteen years. It was said that Christ and his saints were asleep. In 1154 it came to Henry II, who was twenty-one, had red hair, and couldn’t keep still. He stood up at meetings, and drew pictures during Mass. From his father he had Anjou, from his mother England and Normandy, and from his wife, Eleanor, half of France. She was about ten years older, and had been Queen of France. She had married him eight weeks after the divorce.
+
+His best friend was a London merchant’s son, Thomas Becket. He was Henry’s chancellor, and looked after the letters, and also the hunting and the wars. He changed his clothes several times a day, and had more silver on his table than the King. They were once riding through London in winter and saw a beggar. Wouldn’t it be a good deed to give that man a warm cloak, said the King. It would, said Becket. The King began to pull off Becket’s new one, and they wrestled for it on horseback.
+
+When the Archbishop of Canterbury died Henry thought of his friend. Then the Church would do as he told it. Becket smiled and pointed at his clothes. The King had picked a very holy person, he said. It would be the end of their friendship.
+
+The day after he was made archbishop he was somebody else. He wore a hair shirt next to his skin, with lice in it. Every morning he washed the feet of thirteen poor men, and he had himself whipped. If a priest committed a murder, said the King, a royal judge should deal with him. The Church’s own courts could only stop him being a priest. No, said Becket. A man couldn’t be punished twice for the same thing. In the end he had to escape to France at night in disguise, and he stayed there for six years.
+
+In 1170 they more or less made it up. When he came back people waded out to meet his boat. The first thing he did was to excommunicate some bishops who had obliged the King. Henry was in Normandy for Christmas. When he heard, he rolled about and shouted. What he shouted was, more or less, that he had brought up miserable drones and traitors in his household, who let their lord be made a fool of by a low-born priest.
+
+Four knights went out without a word and found a ship.
+
+On the afternoon of 29 December they came in and had an argument with him, and went out to put on their armour. The monks pushed Becket into the cathedral and wanted to bolt the door. God’s house wasn’t to be made into a fortress, he said. It was getting dark, and they were singing vespers. The knights came in with their swords. Where was the traitor? “Here I am,” he said. “No traitor, but a priest of God.” They tried to drag him outside. He held on to a pillar. He was a big man, and he threw one of them down. The first blow took off the top of his head and went into the arm of the monk beside him. At the third he was on his knees. The last was so hard that the sword broke on the floor. A clerk who had come with them scattered the brains with the point of his sword. “Let us go,” he said. “This fellow won’t get up again.”
+
+When the monks undressed him they found out what he wore underneath. Before morning people were dipping cloths in his blood. In a little over two years the Pope had made him a saint, which was a record.
+
+The King shut himself up for three days and wouldn’t eat. He hadn’t meant it, he said. In July 1174 he walked into Canterbury barefoot and lay down at the tomb. Each of the bishops gave him five strokes, and each of the eighty monks gave him three, and he spent the night on the stones. The next day there was news that the King of Scots had been captured in the north. The saint had forgiven him, people said.
+
+For more than three hundred years pilgrims went to see Becket. To pass the time on the road they told each other stories. That is where Chaucer’s people are going.
+
+=== evesham1265
+@meta 1265.05|1265年1月–8月|January–August 1265|e|德·孟福尔的议会|De Montfort’s Parliament|金雀花王朝|The Plantagenets|-0.1257,51.4995|EN FR
+@pid crystal
+@zb 他把国王抓在手里，叫每座城派两个人来开会。这种会后来一直开到今天。
+@eb He had the King in his hands, and told every town to send two men to a meeting. They have been meeting ever since.
+@key Kingdom of England|1265
+@who montfort|西蒙·德·孟福尔/Simon de Montfort|莱斯特伯爵/Earl of Leicester;henry3|亨利三世/Henry III|英格兰国王/King of England;edward1|爱德华王子/Prince Edward|后来的爱德华一世/The future Edward I
+@zh
+签《大宪章》的约翰王死的时候，儿子亨利三世九岁。他当了五十六年国王，喜欢盖教堂，威斯敏斯特大教堂就是他重盖的，不大会管钱，把好位子都给了老婆跟母亲那边的法国亲戚。
+
+大贵族里有个西蒙·德·孟福尔，自己就是法国来的，父亲是打阿尔比那边异端的那一位。他二十来岁跑到英格兰来要一笔遗产，要到了，又悄悄娶了国王守寡的妹妹。妹妹本来发过誓不再嫁。国王气得要命，也没有办法。有回国王坐船，在泰晤士河上碰见打雷下雨，躲到一座房子里，正好是西蒙的，西蒙出来说，陛下别怕，雨快停了。国王说，我怕雷怕得要死，可是我怕你，比怕全世界的雷都厉害。
+
+国王答应过照《大宪章》办，答应了好几回，手里拿着蜡烛，跟主教们一起把蜡烛扔在地上说，谁要是不守约，叫他在地狱里这样冒烟。过一阵又忘了。1258 年贵族们穿着盔甲来开会，说以后国王办事，得有一个十五个人的会看着。国王答应了，后来求教宗说那次不算，教宗说不算。
+
+1264 年在刘易斯打了一仗，西蒙从马上摔断了腿，坐着马车去的，把国王跟王子爱德华都抓住了，国王躲在一座风车里，外面的兵朝里喊，出来吧，坏磨坊主。
+
+国家现在归他管，可是好些贵族不服。他想，那我得多找些人来。1265 年 1 月，他用国王的名义发信，叫每个郡派两位骑士，这个从前也有过；又叫约克、林肯这些城，每座派两个市民。买卖人进来跟伯爵、主教坐在一起，商量国家的事，这是头一回。会开到 3 月。没有人觉得这有什么了不起，多半嫌路远。
+
+5 月，王子爱德华二十五岁，给看着，天天骑马散心，跟看守的人说，我们来试试谁的马快，把他们的马一匹匹都骑累了，自己换上一匹没有骑过的，说，先生们，再见，代我问我父亲好。
+
+8 月 4 日在伊夫舍姆，爱德华把他围在河湾里。早上，西蒙看见来的旗子是自己儿子的，很高兴，后来看清了，是敌人缴了儿子的旗打着的。他说，他们走得真整齐，这还是跟我学的，愿上帝收我们的灵魂，我们的身体是他们的了。下着大雷雨。他死了，给切成几块，送到几个地方去。
+
+老国王穿着西蒙给他的盔甲，差点给自己人砍了，喊，我是温切斯特的亨利，你们的国王，别杀我！
+
+爱德华当了国王以后，要打苏格兰，要钱，想了想，也写信叫每座城派两个人来，他说，关系到大家的事，得大家同意。人是他杀的，办法他留下了。
+@en
+When King John, the one of Magna Carta, died, his son Henry III was nine. He was king for fifty-six years. He liked building churches, and Westminster Abbey is his. He was no good with money, and gave the best posts to his wife’s relations and his mother’s, who were all French.
+
+There was a great noble called Simon de Montfort. He was French himself, and his father was the one who had fought the heretics round Albi. In his twenties he came to England to ask for an inheritance, and got it. Then he secretly married the King’s sister, who was a widow and had sworn never to marry again. The King was furious, and there was nothing to be done about it. He was once on the Thames when a thunderstorm came up, and took shelter in a house. It was Simon’s. Simon told him that there was nothing to be afraid of now. “I am very much afraid of thunder and lightning,” said the King, “but by God’s head I fear you more than all the thunder and lightning in the world.”
+
+He had promised several times to keep Magna Carta. He and the bishops held candles and threw them on the ground, so that whoever broke it should smoke in Hell like that. After a while he forgot. In 1258 the barons came to a meeting in armour. From now on, they said, a council of fifteen would keep an eye on what he did. He agreed. Then he asked the Pope to say that it didn’t count, and the Pope said so.
+
+In 1264 there was a battle at Lewes. Simon had broken his leg in a fall from his horse and went there in a cart. He captured the King, and Prince Edward as well. The King’s brother had hidden in a windmill, and the soldiers shouted to him to come out, the bad miller.
+
+Now Simon had the country. But a good many of the barons wouldn’t have him. He had better find some more people, he thought. In January 1265 he wrote in the King’s name, and told every shire to send two knights, which had been done before. He also told towns, such as York and Lincoln, to send two of their citizens each. Shopkeepers sat down with earls and bishops to talk about the country, and that hadn’t been done before. It went on until March. Nobody thought that it was anything much. Most of them complained about the journey.
+
+Prince Edward was twenty-five, and was being guarded. He was allowed to ride for exercise. One day in May he proposed to see whose horse was the fastest, and tired them all out one by one. Then he got on one that nobody had ridden yet. “Lordings,” he said, “I bid you good day. Greet my father for me.”
+
+On 4 August Edward caught him at Evesham, in a loop of the river. In the morning Simon was delighted, because he saw his son’s banners coming. Then he saw that the enemy had captured the banners. “They come on in good order,” he said. “They learned that from me. God have mercy on our souls, for our bodies are theirs.” There was a great thunderstorm. He was killed, and cut up, and the pieces were sent to various places.
+
+The old King had been put into some of Simon’s armour, and his own side nearly killed him. “I am Henry of Winchester, your King!” he shouted. “Don’t kill me!”
+
+When Edward was king he needed money for a war in Scotland. After some thought he wrote and told every town to send two men. What touches all, he said, should be approved by all. He had killed the man, and he kept the idea.
+
+=== tyler1381
+@meta 1381.45|1381年6月|June 1381|e|瓦特·泰勒起义|The Peasants’ Revolt|百年战争|The Hundred Years’ War|-0.1,51.5185|EN
+@pid crystal
+@zb 十四岁的国王骑马走到几万个农民跟前说，我就是你们的头领，跟我来。
+@eb A king of fourteen rode up to thousands of rebels. “I will be your captain,” he said. “Follow me.”
+@key Kingdom of England|1381
+@who richard2|理查二世/Richard II|英格兰国王/King of England;tyler|瓦特·泰勒/Wat Tyler|起义首领/Leader of the rebels;ball|约翰·鲍尔/John Ball|神父/Priest
+@zh
+黑死病过去三十年，英格兰少了将近一半人。活下来的种地的说，现在人手不够，工钱得涨。议会里坐的都是要付工钱的人，就定了一条法律，工钱不准比闹瘟疫以前高。
+
+跟法国的仗还在打，克雷西跟普瓦捷是老一辈的事了，现在是花钱不见响。三年里收了三回人头税，1381 年这一回，不管有钱没钱，满十五岁的，一人一先令，种地的要干差不多半个月。交上来的名册，人口忽然少了三分之一，寡妇、妹妹、丈母娘都没有写。政府就派人下乡去数，据说有个数的人掀起姑娘的裙子，看看够不够十五岁。
+
+有位神父叫约翰·鲍尔，到处讲，亚当种地、夏娃纺线的时候，哪里有什么老爷？关进监狱三回。
+
+6 月里，埃塞克斯跟肯特的人都来了，拿着弓、斧子、生锈的剑，领头的叫瓦特·泰勒。他们把监狱打开，把鲍尔放出来，把官府的册子堆在一起烧掉。走两天就到了伦敦城外。国王在船上看了看他们，没有敢下来。
+
+伦敦有人替他们放下了桥。他们烧了国王叔叔的萨沃伊宫，不准拿东西，有一个人偷了只银杯子，给一起扔进了火里，说我们是来讲理的，不是来偷的。
+
+国王理查二世十四岁，跟大臣们躲在伦敦塔里。14 日他说我去见他们，在城东迈尔安德，几万人跪下来说，欢迎陛下，我们不要别的国王。他们要不再当农奴，地租一亩四便士。他说，好，都答应，叫三十个抄写员当场写，一村一份，盖章。好多人拿着就回家了。
+
+正在写的时候，另一帮人走进了伦敦塔，卫兵没有拦，他们坐在国王母亲的床上，请她亲一下，把坎特伯雷大主教从小教堂里拖出来，砍了八下才把头砍下来。他是管钱的大法官，人头税算在他账上。
+
+第二天在史密斯菲尔德又见。瓦特·泰勒一个人骑着小马过来，跟国王握手说，兄弟，别发愁。他要把主教的地也分了，全国除了国王谁也不比谁高。天热，他要了水漱口，吐在地上，又喝了一大杯麦酒。旁边有人骂了他一句，他拔出匕首，伦敦市长一剑砍在他脖子上。
+
+对面几千张弓都抬了起来。十四岁的国王踢了一下马，自己一个人走过去，说，先生们，你们要射你们的国王吗？我就是你们的头领，你们要什么，跟我来。他们就跟着他走，走到田里，后面军队围上来了。他没有让人动手，叫大家回家。
+
+过了两个星期，有人拿着那张盖了章的纸来问，还算数吗？他说，你们从前是农奴，以后还是，而且比从前还要厉害。鲍尔吊死了，切成四块。
+
+人头税没有再收，过了六百零九年才又有人收，是撒切尔夫人，伦敦又打了一架，她下了台。农奴呢，后来慢慢没有了，不是谁答应的，是人手一直不够。
+@en
+It was thirty years since the Black Death, and nearly half of England had died. The ones who worked the land said that there were fewer of them now, and that they ought to be paid more. The people in Parliament were the ones who did the paying. They made it a law that wages mustn’t be higher than before the plague.
+
+The war with France was still going on. Crécy and Poitiers were in their fathers’ time. Now it only cost money. There were three poll taxes in four years. This one was a shilling for everybody over fifteen, rich or poor. That was about two weeks’ work for a labourer. When the lists came in a third of the population had disappeared. Widows, sisters and mothers-in-law weren’t on them. The government sent men to the villages to count again. It is said that one of them lifted girls’ skirts to see if they were fifteen.
+
+A priest called John Ball went about preaching. “When Adam delved and Eve span,” he said, “who was then the gentleman?” He had been put in prison three times.
+
+In June the people of Essex and Kent came with bows and axes and rusty swords. Their leader was Wat Tyler. They opened the prisons and let out Ball, and made bonfires of the manor rolls. In two days they were outside London. The King had a look at them from a boat, and didn’t land.
+
+Somebody in London let down the bridge for them. They burned the Savoy, the palace of the King’s uncle, and nobody was allowed to take anything. One man had put a silver cup inside his shirt, and he went into the fire with it. They were lovers of truth and justice, they said, and not thieves.
+
+Richard II was fourteen. He was in the Tower with his ministers. On the 14th he said that he would go and see them, and he met them at Mile End. Thousands knelt down. “Welcome, King Richard,” they said. “We want no other king but you.” They wanted not to be serfs any more, and to have land at fourpence an acre. He said yes to everything. Thirty clerks sat down and wrote it out, one for each village, with a seal. Many of them took theirs and went home.
+
+While the clerks were writing, some others had walked into the Tower. The guards didn’t stop them. They sat on the King’s mother’s bed and asked her for a kiss. They dragged the Archbishop of Canterbury out of the chapel and cut off his head, which took eight strokes. He was the Chancellor, and they blamed him for the tax.
+
+The next day they met again at Smithfield. Wat Tyler came over by himself on a little horse, and shook the King by the hand. “Brother,” he said, “be of good cheer.” The Church’s land should be shared out, he said, and nobody should be above anybody else except the King. It was hot. He asked for water, and rinsed his mouth and spat, and then drank a large jug of ale. Somebody called him a thief. He drew his dagger, and the Mayor of London cut him down.
+
+Across the field thousands of bows went up. The boy put his heels to his horse and rode over to them, all alone. “Sirs,” he said, “will you shoot your King? I will be your captain. You shall have from me what you seek.” They followed him out into the fields, and there the soldiers came round them. He wouldn’t have them touched. He told them to go home.
+
+Two weeks later some men came to him with one of the sealed papers. Was it still good? “Villeins you were,” he said, “and villeins you are, and you will stay in bondage, not as before, but incomparably harsher.” Ball was hanged and cut in four.
+
+There wasn’t another poll tax for more than two hundred and fifty years. In 1990 Mrs Thatcher tried it again, and there was a riot in London, and she fell. The serfs gradually stopped being serfs. Nobody had granted it. There just went on being too few of them.
+
+=== towton1461
+@meta 1461.24|1461年3月29日|29 March 1461|b|陶顿战役|The battle of Towton|玫瑰战争|The Wars of the Roses|-1.27,53.84|EN
+@zb 圣枝主日，下着大雪。风往一边吹，所以一边的箭够得着，另一边的够不着。
+@eb It was Palm Sunday and it was snowing. The wind blew one way, and so one side’s arrows arrived and the other’s didn’t.
+@key Kingdom of England|1461
+@st 雪中对射/Arrows in the snow|上午/Morning|1461.239|1461年3月29日/29 March 1461
+@st 溃败/The rout|下午/Afternoon|1461.24|1461年3月29日/29 March 1461
+@col Y=#2b4f9e L=#a8322d
+b|L|0|l1|-1.272,53.846|80,14|4|兰开斯特军/Lancastrians|m d=0,-22
+b|Y|0|y1|-1.27,53.833|74,14|4|爱德华四世，约克军/Edward IV, Yorkists|m d=0,24
+w|Y|5|0|-1.28,53.834 -1.281,53.839 -1.282,53.844|顺风放箭/Shooting with the wind|e d=-14,8 i=longbow,34,.1,-30,18,n
+b|Y|1|y1|-1.271,53.838|74,14|-10|约克军/Yorkists|e d=-42,14
+w|Y|8|1|-1.245,53.82 -1.25,53.831 -1.258,53.84|诺福克公爵的援兵/The Duke of Norfolk arrives|s d=14,8 i=manarms,34,.3,34,0,f
+w|L|7|1|-1.275,53.845 -1.288,53.853 -1.295,53.865|逃向科克溪/Flight to Cock Beck|e d=-14,-8 dash
+x|1|-1.27,53.842|
+p|陶顿/Towton|*|-1.265,53.851|s d=10,-4
+p|萨克斯顿/Saxton|*|-1.275,53.823|e d=-10,6
+g|科克溪/Cock Beck|13|*|-1.297,53.842|r=70 dk
+c|edward4|Y|0|*|-1.225,53.835|爱德华四世/Edward IV|约克家的国王/Yorkist king
+c|somerset|L|0|*|-1.24,53.862|萨默塞特公爵/Duke of Somerset|兰开斯特军统帅/Lancastrian commander
+@tags 战役/Battle,玫瑰战争/Wars of the Roses
+@res 约克胜/Yorkist victory
+@A 0 约克/York;edward4|爱德华四世/Edward IV|国王/King;warwick|沃里克伯爵/Earl of Warwick|“造王者”/The Kingmaker
+@B 0 兰开斯特/Lancaster;somerset|萨默塞特公爵/Duke of Somerset|统帅/Commander;henry6|亨利六世/Henry VI|国王，未到场/King, not present
+@u longbow|约 20,000–36,000/20,000–36,000|约 5,000–8,000/5,000–8,000|军队/Army|约 25,000–42,000/25,000–42,000|约 8,000–20,000/8,000–20,000|manarms
+@unote 当时的信里说死了 28,000 人，今人多认为少一些。/Letters written at the time give 28,000 dead. Modern estimates are lower.
+@zh
+打法国的仗输光了，在法国打仗的贵族跟士兵都回了家，没有事做。国王亨利六世人很好，心软，看见跳舞的姑娘露着胸就转过脸去说，呸，呸，不害臊。1453 年听说波尔多丢了，他忽然谁也不认识了，坐着不动，坐了一年半，儿子生下来抱给他看，也没有反应。
+
+有两家人都是国王的后代，兰开斯特家，也就是亨利这一家，用红玫瑰；约克家用白玫瑰。约克公爵先当摄政，后来说王位本来是我的。1460 年底他死了，对方把他的头挂在约克城门上，戴了一顶纸做的王冠。
+
+他儿子爱德华十八岁，一米九三，长得漂亮。表哥沃里克伯爵帮他在伦敦当了国王。于是英格兰有两位国王。他说，先把另一位解决掉。
+
+1461 年 3 月 29 日，圣枝主日，在约克南边的陶顿，天刚亮就下雪。两边加起来五六万人，全英格兰能拿兵器的人，五十个里头来了一个。
+--
+兰开斯特军站在坡上，雪迎着脸吹。约克这边一位老将叫弓箭手往前走几步，射一轮，再退回来。对面看不清，就拼命还射，箭逆着风，全落在前面的雪地里，等他们射光了，约克人走上去，把他们的箭拔起来，再射回去。
+
+兰开斯特人受不了，冲了下来。斧头、锤子、长戟，打了大半天，死人堆高了，中间得停一停，把死人搬开再打。两边说好了，谁也不留活口，贵族也不留。爱德华站在自己的旗子底下，跟步兵一起打，哪里要垮就到哪里。
+
+下午，诺福克公爵的人从旁边来了，兰开斯特军一点一点给推着转，然后垮了。后面是一条小河，叫科克溪，涨着水，河边坡很陡，穿着棉甲湿透了，后面的人踩着前面的人过去，当地人说有一座桥是人堆的。追了一夜，追到约克城。
+
+当时的信里说，死了两万八千人，算下来是英国地面上死人最多的一天。1996 年修房子的时候挖出来一个坑，四十几个人，每个头上都有好几处伤，有的十几处，从后面砍的。
+
+亨利六世那天在约克城里祷告，没有来，过节不打仗。后来他给抓住，关在伦敦塔，放出来过一次，再关进去，1471 年死了，说是伤心死的，后来打开棺材，头骨是碎的。
+
+爱德华四世胖了，1483 年死在床上。他有两个小儿子，叔叔理查说，我来照顾他们。
+@en
+The war in France was lost, and the nobles and soldiers who had been fighting there were back home with nothing to do. King Henry VI was a kind and gentle man. When some dancers appeared with bare bosoms he turned away. “Fie, fie, for shame!” he said. In 1453 he heard that Bordeaux had gone, and all at once he didn’t know anybody. He sat still for a year and a half. When his son was born and was shown to him, he didn’t notice.
+
+Two families were descended from the same king. Lancaster, which was Henry’s, had a red rose, and York had a white one. The Duke of York was made Protector. Later he said that the crown was really his. At the end of 1460 he was killed, and they put his head on a gate of the city of York with a paper crown on it.
+
+His son Edward was eighteen, six foot four and very good-looking. His cousin, the Earl of Warwick, helped to make him king in London. So there were two kings in England, and Edward thought that the first thing was to deal with the other one.
+
+On 29 March 1461, which was Palm Sunday, they met at Towton, south of York. It began to snow at dawn. There were fifty or sixty thousand men there. It is as if one in every ten who could have fought had come.
+--
+The Lancastrians stood on a rise with the snow blowing in their faces. An old captain on the Yorkist side told the archers to go forward a little, shoot once, and step back. The others couldn’t see, and shot back as fast as they could. It was against the wind, and everything fell short. When they had used up their arrows the Yorkists walked up, pulled them out of the snow, and shot those as well.
+
+The Lancastrians couldn’t stand it, and came down the hill. They fought with axes and hammers and bills for most of the day. The dead lay so high that they had to stop and move them before they could go on. It had been agreed on both sides that there would be no prisoners, not even lords. Edward fought on foot under his banner, and went wherever the line was giving way.
+
+In the afternoon the Duke of Norfolk’s men came up at one end. The Lancastrian line was pushed round little by little, and then it broke. Behind it was a stream, Cock Beck, in flood, at the bottom of a steep bank. The men were in soaked padded jackets. The ones behind got over on the ones in front, and local people say that there was a bridge made of bodies. The chase went on all night, as far as York.
+
+According to letters of the time twenty-eight thousand were killed. That would make it the bloodiest day there has ever been in England. In 1996 some builders found a pit with about forty men in it. All of them had been hit on the head, many times, and often from behind.
+
+Henry VI was in York that day, saying his prayers. He hadn’t come, because one didn’t fight on Palm Sunday. Later he was caught and put in the Tower, let out once, and put back. He died in 1471, of grief, it was announced. When the coffin was opened long afterwards the skull was found to be broken.
+
+Edward IV grew fat, and died in his bed in 1483. He had two young sons. Their uncle Richard said that he would look after them.
+
+=== henry1534
+@meta 1534.84|1534年11月|November 1534|e|亨利八世自立教会|Henry VIII breaks with Rome|都铎王朝|The Tudors|-0.1257,51.4995|EN PO SP
+@pid crystal
+@zb 他想换个老婆，教宗不批。他就把教宗换掉了。
+@eb He wanted a new wife and the Pope wouldn’t allow it. So he got rid of the Pope.
+@key Kingdom of England|1534
+@who henry8|亨利八世/Henry VIII|英格兰国王/King of England;catherinea|阿拉贡的凯瑟琳/Catherine of Aragon|王后/Queen;boleyn|安妮·博林/Anne Boleyn|后来的王后/The next queen;more|托马斯·莫尔/Thomas More|大法官/Lord Chancellor
+@zh
+博斯沃思打赢的那位都铎，给大儿子娶了一位西班牙公主，凯瑟琳，父母就是送哥伦布出海的那两位。大儿子十五岁死了，嫁妆两百万，舍不得退回去，就让她嫁给弟弟。照《圣经》不能娶哥哥的老婆，请教宗批了一张条子，说可以。
+
+弟弟就是亨利八世，十七岁当国王，一米八八，会打猎、摔跤、作曲、讲拉丁文，写过一本书骂路德，教宗送他一个头衔，信仰的保卫者。英国的钱币上今天还刻着。
+
+两个人过了二十年，生了六个孩子，活下来一个女儿，叫玛丽。没有儿子，玫瑰战争又要来。亨利翻《圣经》，翻到一句，娶兄弟的妻子，必无子女。他说，原来是因为这个，那张条子批错了，我这二十年都没有结过婚。
+
+这时候宫里有位姑娘叫安妮·博林，黑眼睛，在法国长大，会说话。她姐姐已经当过国王的情人，后来就没人理了，她说，我不当情人。亨利给她写了十七封情书，现在在梵蒂冈的图书馆里，不知道是谁偷去的。
+
+教宗那边派了人来，在伦敦开庭。凯瑟琳走过去跪在亨利面前说，我嫁给您的时候是处女，您知道是不是真的。然后站起来走了，叫她也不回头。教宗不能答应，凯瑟琳的外甥就是皇帝查理五世，两年前刚把罗马抢了。这案子一拖六年。大臣沃尔西办不成，丢了官，死在押去受审的路上。
+
+1533 年安妮怀孕了，不能再等。亨利悄悄跟她结了婚，叫自己新挑的大主教宣布，从前那次不算，这次算。9 月孩子生下来，占星的都说是男孩，喜报上的“王子”已经印好了，加了一个 s。是女孩，叫伊丽莎白。
+
+教宗把他开除出教会。1534 年 11 月，议会通过一条法律，国王，就是英格兰教会在世上唯一的最高首领，从来就是。这样他要离婚，就自己批给自己。
+
+每个人都要发誓。大法官托马斯·莫尔不肯，他也不说为什么，只说我不说话。他是亨利的老朋友，国王从前搂着他的脖子在花园里散步。第二年在塔山砍了头，走上去梯子有点晃，他跟军官说，请扶我上去，下来我自己会想办法。又把胡子拨到旁边，说它没有犯叛国罪。
+
+接着把八百多座修道院都关了，修士发点钱回家，地跟金银归国王，铅皮屋顶拆下来熔掉，书拿去擦靴子。地便宜卖给了乡绅，所以他们从此再也不愿意跟罗马和好。
+
+过了三年，安妮生了个死的儿子，亨利说她是巫婆，跟五个男人好过，请了一位法国剑手来砍的头，因为砍得利落。第三位生了儿子，死了。第四位画像比本人好看，离了。第五位砍了。第六位活得比他长。
+
+他要的那个儿子当了六年国王，十五岁死了。后来管了英格兰四十五年的，是那个女孩。
+@en
+The Tudor who won at Bosworth had married his eldest son to a Spanish princess, Catherine, whose parents were the ones who sent Columbus. The boy died at fifteen. The dowry was very large, and nobody wanted to pay it back, so she was to marry his brother. By the Bible one can’t marry one’s brother’s wife, and they got a paper from the Pope that said that one could.
+
+The brother was Henry VIII. He was king at seventeen, over six foot tall, and could hunt, wrestle, write music and speak Latin. He wrote a book against Luther, and the Pope gave him the title of Defender of the Faith. It is still on British coins.
+
+They were married for twenty years and had six children, and one of them lived, a girl called Mary. If there was no son there would be the Roses all over again. Henry looked in the Bible and found that if a man takes his brother’s wife they shall be childless. So that was it, he said. The paper had been a mistake, and he hadn’t been married these twenty years.
+
+There was a young woman at court called Anne Boleyn. She had black eyes, had been brought up in France, and was good at talking. Her sister had been the King’s mistress, and nobody took any notice of her now. Anne said that she wouldn’t be a mistress. Seventeen of his love letters to her are in the Vatican Library, and nobody knows who stole them.
+
+The Pope sent somebody to hold a court in London. Catherine crossed the room and knelt down in front of Henry. When she married him she had been a true maid, she said, and whether that was so or not she put to his conscience. Then she got up and walked out. They called her back, and she didn’t turn round. The Pope couldn’t say yes. Catherine’s nephew was the Emperor Charles V, whose army had just sacked Rome. It went on for six years. Cardinal Wolsey, who couldn’t get it done, lost his posts, and died on the way to his trial.
+
+In 1533 Anne was expecting, and it couldn’t wait. Henry married her in secret, and his new archbishop announced that the first marriage had never been one and that this one was. The astrologers were all sure of a boy, and the letters were ready, with “prince” in them. An s was squeezed in at the end. It was a girl. They called her Elizabeth.
+
+The Pope excommunicated him. In November 1534 Parliament passed an act. The King was the only supreme head on earth of the Church of England, and it said that he always had been. After that, if he wanted a divorce, he could ask himself.
+
+Everybody had to swear to it. Sir Thomas More, who had been Lord Chancellor, wouldn’t. He didn’t say why. He only said that he would rather not say. He was an old friend, and the King used to walk in his garden with an arm round his neck. The next year he was beheaded. The scaffold was shaky. “See me safe up,” he said to the officer, “and for my coming down let me shift for myself.” He moved his beard out of the way, because it hadn’t committed treason.
+
+Then eight hundred monasteries were closed. The monks got a pension, and the King got the land and the silver. The lead was stripped off the roofs, and the books were used for cleaning boots. The land was sold cheaply to the gentry, and after that they never wanted to make it up with Rome.
+
+Three years later Anne had a son who was born dead. Henry said that she was a witch, and had had five lovers. A swordsman was sent for from France, because he was neat. The third wife had a son, and died. The fourth was less pretty than her portrait, and was divorced. The fifth was beheaded, and the sixth outlived him.
+
+The son for whom he had done all this was king for six years, and died at fifteen. The one who ruled England for forty-five years was the girl.

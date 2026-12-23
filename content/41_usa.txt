@@ -1,0 +1,371 @@
+=== lexington1775
+@meta 1775.3|1775年4月19日|19 April 1775|b|莱克星顿的枪声|Lexington and Concord|美国独立战争|The American War of Independence|-71.23,42.45|US EN
+@zb 英军半夜出城，去没收一批火药。有人骑着马先走了一步。
+@eb The British left Boston at night to seize some gunpowder. Somebody on a horse had left before them.
+@key Kingdom of Great Britain|1775
+@st 夜行/By night|4月18–19日/18–19 April|1775.297|1775年4月19日/19 April 1775
+@st 康科德北桥/The North Bridge|4月19日上午/19 April, morning|1775.299|1775年4月19日/19 April 1775
+@st 退回波士顿/The road back|4月19日下午/19 April, afternoon|1775.3|1775年4月19日/19 April 1775
+@col B=#a8322d A=#2f5f9e
+w|B|8|0|-71.07,42.36 -71.12,42.38 -71.17,42.415 -71.225,42.447|史密斯，七百英军/Smith, 700 British|m d=0,28 k=f:uk1
+w|A|5|0|-71.055,42.375 -71.1,42.41 -71.16,42.43 -71.225,42.452|保罗·里维尔骑马报信/Paul Revere rides|m d=0,-24 dash
+x|0|-71.23,42.449|
+w|B|7|1|-71.23,42.449 -71.28,42.46 -71.335,42.462|英军进康科德/On to Concord|m d=0,24 k=f:uk1
+b|A|1|a1|-71.36,42.473|34,10|30|民兵/Minutemen|s d=6,-24 
+x|1|-71.351,42.469|北桥/North Bridge
+w|B|8|2|-71.34,42.461 -71.27,42.455 -71.2,42.43 -71.13,42.395 -71.08,42.375|一路挨打退回查尔斯顿/Back under fire to Charlestown|m d=0,30 dash k=f:uk1
+w|A|5|2|-71.3,42.5 -71.29,42.48 -71.28,42.463|各镇民兵从墙后、树后开枪/Militia from every town, behind walls and trees|e d=-6,-14
+w|A|5|2|-71.25,42.41 -71.24,42.43 -71.225,42.445||
+w|A|5|2|-71.13,42.44 -71.14,42.42 -71.15,42.408||
+p|波士顿/Boston|*|-71.06,42.357|s d=8,8
+p|莱克星顿/Lexington|*|-71.23,42.449|s d=12,16
+p|康科德/Concord|*|-71.345,42.46|e d=-10,12
+c|gage|B|uk1|*|-71.02,42.33|盖奇/Thomas Gage|英军统帅兼总督/British commander and governor
+c|parker|A|0|01|-71.2,42.49|约翰·帕克/John Parker|莱克星顿民兵上尉/Captain of the Lexington militia
+@tags 战役/Battle,美国独立战争/American War of Independence
+@res 殖民地民兵胜/Colonial victory
+@A 0 殖民地民兵/Colonial militia;parker|约翰·帕克/John Parker|上尉/Captain;revere|保罗·里维尔/Paul Revere|银匠/Silversmith
+@B uk1 英国/Britain;gage|盖奇/Thomas Gage|统帅/Commander;smithf|弗朗西斯·史密斯/Francis Smith|中校/Lieutenant-colonel
+@u 0|最多约 3,800/Up to c. 3,800|49 人阵亡/49 killed|兵力/Men|约 1,500/c. 1,500|73 人阵亡，约 200 负伤/73 killed, c. 200 wounded|line_nap
+@zh
+倒完茶叶，英国把波士顿港封了，派盖奇将军来当总督，带四千个兵，住在老百姓家旁边。乡下的人开始存火药，每个镇挑一批能一分钟出门的，叫一分钟民兵。盖奇太太是美国人，有人说消息是她漏出去的，这个没有证据。
+
+1775 年 4 月 18 日晚上，七百个英军坐小船过河，去康科德收火药。银匠保罗·里维尔叫人在老北教堂的塔上挂灯，一盏是走陆路，两盏是走水路，挂了两盏。他自己划小船从英国军舰底下过去，拿布包着桨，借一匹马，一家一家敲门，说正规军出来了。跟他一起报信的还有几十个人，后来诗人只写了他，因为名字好押韵。他到莱克星顿以后又往前走，半路上就给巡逻的抓住了。
+
+天刚亮，莱克星顿的草地上站着七十来个民兵，领头的帕克上尉得着肺病，据说他讲，他们不开枪你们别开枪，要是他们想打，就从这里开始吧。英国军官骑马过来喊，散开，你们这些叛徒！真的有人在散开了。然后有一声枪响。两边都说是对面放的，到今天不知道。英国兵没有等命令就开了，死了八个。
+--
+英军走到康科德，火药多半已经搬走埋在地里了，上头还犁过一遍。他们找到些面粉扔进水塘，把几个炮架烧了。镇外山上的民兵看见冒烟，以为在烧房子，四百来人走下来，走到北桥。英国兵先开枪，民兵的少校跳起来喊，开枪，看在上帝份上，开枪！
+
+这是殖民地的人头一回听着命令朝国王的兵开枪。爱默生的爷爷住在桥边，从窗户里看见的，孙子后来写，这一枪全世界都听见了。
+--
+回去有二十六公里，太阳晒着，路两边是石头墙跟树林。每走过一个镇，那个镇的人就赶来打，趴在墙后面放一枪，跑到前头去，再放一枪。有个叫惠特莫尔的七十八岁，打倒三个，自己给打穿了脸，又挨了十几刀，后来活到九十六。英国人觉得不讲规矩。到了莱克星顿他们快跑起来了，幸好来了一千援军，带着两门炮。
+
+天黑退到查尔斯顿，躺在地上起不来。第二天早上，波士顿外面围了一圈营火，两万民兵，做饭的，修鞋的。
+
+六月在邦克山打了一回，英国人赢了，死伤了一千多。国王说他们造反了。他们自己还在给国王写信，说我们是您忠实的臣民。又过了一年，才写了另外一份东西。
+@en
+After the tea the British closed the port of Boston, and sent General Gage as governor with four thousand soldiers. In the country people began to store gunpowder. Every town picked some men who could be out of the door in a minute, and they were called minutemen. General Gage’s wife was an American, and some say that it was she who talked. Nobody has proved it.
+
+On the evening of 18 April 1775 seven hundred British soldiers crossed the river in boats to fetch the powder at Concord. Paul Revere, a silversmith, had lanterns hung in the tower of the Old North Church, one if they went by land, and two if by water. There were two. He was rowed past a British warship with cloth round the oars, borrowed a horse, and knocked at one door after another. The regulars were out, he said. Dozens of others rode that night as well. A poet later wrote about him, because his name rhymed with hear. He got to Lexington, went on, and was caught by a patrol.
+
+At sunrise some seventy men were standing on the green at Lexington. Their captain, Parker, had consumption. They shouldn’t fire unless they were fired upon, he is supposed to have said. But if they mean to have a war, let it begin here. A British officer rode up and shouted at the rebels to disperse, and some of them were in fact dispersing. Then there was a shot. Each side said that it was the other, and nobody knows to this day. The soldiers fired without an order, and eight men were killed.
+--
+When the British got to Concord most of the powder had been buried, and the field had been ploughed over it. They threw some flour into the pond and burned a few gun carriages. The militia on the hill saw the smoke and thought that it was the houses. About four hundred of them came down to the North Bridge. The soldiers fired first. “Fire, fellow soldiers!” shouted a major of the militia. “For God’s sake, fire!”
+
+It was the first time that Americans had been ordered to fire on the King’s troops. Emerson’s grandfather lived beside the bridge and saw it from his window. The grandson wrote that the shot was heard round the world.
+--
+It was sixteen miles back, in the sun, with stone walls and woods on both sides. Whenever they passed a town, that town came too. They lay behind a wall and fired, ran ahead, and fired again. A man called Whittemore, who was seventy-eight, shot three of them. He was shot through the face himself and bayoneted a dozen times, and lived to be ninety-six. The British thought that it wasn’t fair. By Lexington they were almost running. Luckily a thousand more were there to meet them, with two cannon.
+
+At dark they were in Charlestown and lay on the ground and couldn’t get up. In the morning there were campfires all round Boston. It was going to be twenty thousand militia, with their own shoemakers and cooks.
+
+In June there was a battle on Bunker Hill. The British won it, and lost over a thousand men. They were in rebellion, said the King. They themselves were still writing to him as his faithful subjects. It was another year before they wrote something else.
+
+=== saratoga1777
+@meta 1777.79|1777年9月19日–10月17日|19 September – 17 October 1777|b|萨拉托加战役|Saratoga|美国独立战争|The American War of Independence|-73.625,43.0|US EN FR
+@zb 英国将军带着三十车行李在森林里走，等南边的同僚来会合。同僚去了费城。
+@eb A British general marched through the forest with thirty carts of his own luggage. He was to meet a colleague from the south, who had gone to Philadelphia.
+@key United States of America|1777
+@st 弗里曼农场/Freeman’s Farm|9月19日/19 Sept|1777.72|1777年9月19日/19 September 1777
+@st 贝米斯高地/Bemis Heights|10月7日/7 Oct|1777.77|1777年10月7日/7 October 1777
+@st 投降/The surrender|10月8–17日/8–17 Oct|1777.79|1777年10月17日/17 October 1777
+@col A=#2f5f9e B=#a8322d
+f|A|*|-73.64,42.985 -73.632,42.992 -73.62,42.993 -73.61,42.987|
+b|A|*|a1|-73.625,42.983|60,13|0|盖茨，贝米斯高地工事/Gates, on Bemis Heights|s d=34,20 k=f:us77
+w|B|8|0|-73.62,43.04 -73.63,43.025 -73.638,43.012|伯戈因/Burgoyne|s d=10,-10 k=f:uk1 i=line_nap,34,.3,30,0,f
+w|B|7|0|-73.655,43.035 -73.655,43.023 -73.65,43.013|弗雷泽/Fraser|e d=-10,-8 k=f:uk1
+w|B|5|0|-73.6,43.03 -73.6,43.015 -73.615,43.01|黑森军沿河来援/Hessians, along the river|s d=12,0
+w|A|7|0|-73.635,42.99 -73.64,42.998 -73.642,43.007|摩根的步枪手与阿诺德/Morgan’s riflemen and Arnold|e d=-16,8 k=f:us77
+x|0|-73.642,43.01|
+w|A|8|1|-73.635,42.991 -73.645,43.0 -73.65,43.015|阿诺德冲破堡垒/Arnold storms the redoubt|e d=-14,0 k=f:us77
+w|A|7|1|-73.622,42.993 -73.625,43.0 -73.628,43.012||
+b|B|1|b1|-73.632,43.018|52,11|0|英军工事/British lines|s d=18,-14 k=f:uk1
+x|1|-73.648,43.017|
+w|B|6|2|-73.62,43.02 -73.6,43.05 -73.585,43.09|退到萨拉托加，被围/Back to Saratoga, and surrounded|s d=12,-10 dash k=f:uk1
+g|哈德孙河/Hudson|15|*|-73.6,42.995|r=75 dk
+c|gates|A|us77|*|-73.69,42.975|盖茨/Horatio Gates|美军统帅/American commander
+c|burgoyne|B|uk1|*|-73.69,43.05|伯戈因/John Burgoyne|英军统帅/British commander
+@tags 战役/Battle,美国独立战争/American War of Independence
+@res 美国胜/American victory
+@A us77 美国/United States;gates|盖茨/Horatio Gates|统帅/Commander;arnold|本尼迪克特·阿诺德/Benedict Arnold|少将/Major-general;morgand|丹尼尔·摩根/Daniel Morgan|步枪手上校/Colonel of riflemen
+@B uk1 英国/Britain;burgoyne|伯戈因/John Burgoyne|统帅/Commander;fraser|弗雷泽/Simon Fraser|准将，阵亡/Brigadier, killed
+@u 0|约 9,000 增至 15,000 以上/9,000, rising to over 15,000|约 330–500/330–500|军队/Army|约 7,200 减至 6,000/7,200, falling to 6,000|约 1,000 伤亡，其余投降/c. 1,000 casualties, the rest surrendered|line_nap
+@zh
+独立宣言签了以后，华盛顿丢了纽约，退过特拉华河，兵只剩几千，圣诞节夜里又划船回来，趁黑森雇佣兵喝醉了赢了一场。打仗的钱是印出来的，越印越不值钱。
+
+英国将军伯戈因，会写戏，爱打牌，跟人赌五十个金币，说一年里得胜回来。他的主意是从加拿大往南走，豪将军从纽约往北走，在奥尔巴尼碰头，把新英格兰切下来。伦敦的大臣写好了给豪的命令，那天急着去乡下过周末，听说没有签字就走了，后来忘了寄。豪就按自己的主意，坐船打费城去了。
+
+伯戈因走进森林，七千人，半路里有黑森人，有印第安人，有女人小孩，还有三十车是他自己的，有香槟跟换洗的衣服。美国人在前面砍树横在路上，一天走一公里半。粮食不够，派一千人去本宁顿找马，差不多没有回来。
+
+9 月 19 日到了弗里曼农场，美国人守着前头一座山，工事是波兰人科希丘什科设计的。盖茨将军外号“老奶奶”，不肯出来，手下阿诺德求了半天，放他带人去打。摩根的步枪手爬在树上专打军官，拿火鸡叫声当口令。英国人占住了地，死伤六百。
+--
+又等了十八天，一口粮减了三分之一，晚上听见狼在挖尸体。10 月 7 日再试一回，打了不到一个钟头就给压回来。阿诺德跟盖茨吵翻了，已经给撤了职，坐在帐篷里喝闷酒，听见枪声骑马就冲出去，盖茨派人追也没有追上。他带着别人的兵打下了一座碉堡，一条腿断了。
+
+要是他那天死了，今天到处都是他的像。三年以后他嫌别人升得比自己快，欠着债，把西点要塞卖给英国人，两万镑，没有卖成，跑了。萨拉托加有一块碑，刻着一只靴子，没有写名字。
+--
+伯戈因往后退，下着大雨，在萨拉托加给围住，四面都是民兵，越来越多。17 日他换上最好的红军装，把剑交给盖茨，说，盖茨将军，打仗的运气叫我当了您的俘虏。盖茨穿着普通的蓝外套，把剑还了给他，请他吃饭，吃火腿、鹅跟苹果酒。
+
+消息到了巴黎。富兰克林在那里已经住了一年，戴一顶皮帽子，太太们都喜欢他，国王就是不肯松口。这下路易十六签了字，承认美国，出兵，出船，出钱。钱是借的，借到 1789 年。
+@en
+After the Declaration Washington lost New York and went back over the Delaware with a few thousand men. On Christmas night he rowed across again, when the hired Hessians had been celebrating, and won. The war was paid for with money that they printed, and it was worth less and less.
+
+General Burgoyne wrote plays and was fond of cards. He had bet fifty guineas that he would be home victorious within a year. His idea was to come down from Canada while General Howe came up from New York. They would meet at Albany, and New England would be cut off. The minister in London had an order drawn up for Howe. It is said that he was in a hurry to get to the country for the weekend, and that the fair copy wasn’t ready to sign, and then nobody thought of it again. Howe followed a plan of his own, and sailed off to take Philadelphia.
+
+Burgoyne went into the forest with seven thousand men, Hessians and Indians among them, and women and children, and thirty carts of his own things, with champagne. The Americans felled trees across the path, and he made a mile a day. He sent a thousand men to Bennington to find horses, and hardly any came back.
+
+On 19 September he was at Freeman’s Farm. In front of him was a hill, and the works on it had been laid out by a Pole called Kościuszko. General Gates, whose men called him Granny, wouldn’t come out. Benedict Arnold begged until he was allowed to go. Morgan’s riflemen sat in the trees and picked off the officers, and called to each other like turkeys. The British held the ground, and it cost them six hundred men.
+--
+Burgoyne waited eighteen days more. The rations were cut by a third, and at night one could hear the wolves at the graves. On 7 October he tried again, and in less than an hour they were driven back. Arnold had quarrelled with Gates and been relieved of his command. He was sitting in his tent, and when he heard the guns he got on his horse and was gone. Gates sent somebody after him who couldn’t catch him. He led other men’s soldiers into a redoubt and had his leg smashed.
+
+If he had been killed that day there would be statues of him everywhere. Three years later others had been promoted over his head, and he was in debt. He tried to sell West Point to the British for twenty thousand pounds. It came out, and he fled. At Saratoga there is a monument with a boot on it, and no name.
+--
+Burgoyne went back in the pouring rain, and at Saratoga he was surrounded. There was more and more militia. On the 17th he put on his best red uniform and gave Gates his sword. The fortune of war had made him his prisoner, he said. Gates, in a plain blue coat, gave it back, and they had dinner together, ham and goose, and rum and water to drink.
+
+The news went to Paris. Franklin had been there for nearly a year, in a fur cap. The ladies adored him, and the King wouldn’t commit himself. Now Louis XVI signed. He recognised the United States, and sent soldiers, ships and money. The money was borrowed, and that went on until 1789.
+
+=== philadelphia1787
+@meta 1787.71|1787年5月25日–9月17日|25 May – 17 September 1787|e|费城制宪会议|The Constitutional Convention|美国|The United States|-75.15,39.9489|US
+@zb 五十五个人关着窗户坐了一个夏天，本来是来改几条旧章程的，结果写了一部新的。
+@eb Fifty-five men sat all summer with the windows shut. They had come to mend the old rules, and wrote new ones.
+@key United States of America|1787
+@who washington|华盛顿/George Washington|会议主席/President of the Convention;madison|麦迪逊/James Madison|弗吉尼亚代表/Virginia;franklin|富兰克林/Benjamin Franklin|宾夕法尼亚代表，八十一岁/Pennsylvania, aged 81;hamiltona|汉密尔顿/Alexander Hamilton|纽约代表/New York
+@zh
+仗打赢了，十三个州各过各的。有一份《邦联条例》，像一张朋友之间的约，国会可以开口要钱，州里可以不给。没有总统，没有法院。纽约收康涅狄格的柴火税，马里兰跟弗吉尼亚为了河里的牡蛎吵架，欠打仗老兵的钱没有发。1786 年冬天，马萨诸塞的农民还不起债，老兵谢司带着头，拿着枪把法院关了。华盛顿在家里看报，说，我的上帝，这是怎么了？
+
+1787 年 5 月，大家到费城开会，说是把条例改一改。来了五十五位，十二个州，罗得岛不肯来。平均四十二岁，一半是律师，有二十几个人家里有奴隶。杰斐逊跟亚当斯在欧洲当公使，没有来。大家选华盛顿坐在上头，他差不多没有讲过话，可是他坐在那里，大家就讲得客气一点。
+
+那年夏天费城热得很，他们把窗户关上，门口站着哨兵，说好什么也不许往外讲。富兰克林八十一岁，有痛风，是四个犯人抬轿子送来的，他爱讲故事，听说晚上吃饭都有人跟着他，讲多了拉住他。小个子的麦迪逊坐在最前头，每天从头记到尾，晚上回去誊清，他把古希腊、荷兰、瑞士那些联邦怎么散掉的都读过一遍，带了一份草稿来。
+
+他的草稿是把国会按人口分位子。小州说，那我们还有什么说的，新泽西的代表说，我宁可听一位国王的，也不听大州的。吵了一个多月，差一点散了。最后康涅狄格的人说，那就两个院，众议院按人口，参议院每州两个，一样多。就这样定了。
+
+还有一样更难说。南方的奴隶，算不算人口？要算进去分位子的时候，南方说算，要按人头交税的时候说不算。最后定的是五个人算三个。又说二十年里不许禁止贩运。整部宪法里没有写“奴隶”两个字，写的是“其他人”。有位代表说，这件事老天会算账的。老天等了七十四年。
+
+总统怎么选也换了好几回主意，怕老百姓选，怕国会选，最后弄了一种叫选举人的，今天美国人自己也得想半天。总统管军队，国会管钱，法院管法律，谁也别让谁太舒服。这是跟孟德斯鸠学的。
+
+9 月 17 日签了字，三十九个人。富兰克林请人念了一篇话，说，这部宪法有几条我现在不赞成，不过我活得久，好些事情从前我很有把握，后来改了主意；我同意它，因为我不指望有更好的，也不敢说它不是最好的。签字的时候他看着华盛顿椅子背上刻的半个太阳说，这几个月我老在看它，不知道是升起来还是落下去，现在我高兴地知道，是升起来的。
+
+出了门，有位太太问他，博士，咱们有了什么，是共和国还是国王？他说，共和国，要是你们守得住。
+
+然后十三个州一个一个吵过去，纽约吵得最凶，汉密尔顿跟麦迪逊几个人在报上写了八十五篇文章。大家说里头没有写老百姓的权利，1791 年补了十条。
+
+1789 年华盛顿当了第一任总统。该怎么叫他，参议院讨论了三个星期，有人说叫殿下，最后就叫总统先生。这部宪法一共四张羊皮纸，到今天改过二十七回，还在用。
+@en
+They had won the war, and the thirteen states lived each for itself. There were some Articles of Confederation, which were like an agreement between friends. Congress could ask for money, and the states didn’t have to give it. There was no president and no court. New York taxed firewood from Connecticut. Maryland and Virginia quarrelled about the river between them. The old soldiers hadn’t been paid. In the winter of 1786 farmers in Massachusetts couldn’t pay their debts. One of those old soldiers, Shays, led them with their guns and closed the courts. Washington read about it at home. “Good God!” he wrote. Who could have foreseen it?
+
+In May 1787 they met in Philadelphia, in order to mend the Articles, as they put it. Fifty-five came, from twelve states. Rhode Island wouldn’t. On average they were forty-two. More than half were lawyers, and about twenty-five owned slaves. Jefferson and Adams were ministers in Europe and weren’t there. They elected Washington to the chair. He hardly ever spoke, but since he was sitting there the others were a little more polite.
+
+It was a hot summer. The windows were shut, there were sentries at the door, and they had agreed that nobody would say a word outside. Franklin was eighty-one and had gout, and four convicts from the prison carried him there in a chair. He liked to tell stories. It is said that at dinner there was always somebody beside him to stop him in time. Little Madison sat right at the front and wrote it all down, and copied it out at night. He had read up how all the leagues had come to grief, the Greek ones, the Dutch and the Swiss, and he had brought a draft.
+
+In his draft the seats went by population. Then the small states would have nothing to say, said the small states. Rather a king than the big states, said a man from New Jersey. It went on for more than a month and very nearly broke up. In the end the Connecticut men suggested two houses. In one it would go by population. In the other every state would have two votes. That was how it was settled.
+
+There was something harder. Did slaves count? When it came to seats the South said yes, and when it came to taxes it said no. They agreed that five should count as three. For twenty years nobody could forbid the trade in them. The word slave isn’t in the Constitution. It says “other persons”. Providence punished nations for this kind of thing, said one of the members, and he was a slave owner himself. Providence waited for seventy-four years.
+
+How to elect the president they changed several times. They were afraid of leaving it to the people, and afraid of leaving it to Congress. It ended with something called electors, and Americans still have to think about that for a while. The president had the army, Congress had the money, and the courts had the law, so that nobody should be too comfortable. They had it from Montesquieu.
+
+On 17 September thirty-nine of them signed. Franklin had a speech read out. There were several parts of this Constitution that he did not at present approve, it said. But he had lived long, and had often been sure of something and then changed his mind. He consented because he expected no better, and because he wasn’t sure that it wasn’t the best. While they were signing he looked at Washington’s chair, which had half a sun carved on the back. All these months he hadn’t been able to tell whether it was rising or setting, he said. Now he had the happiness to know that it was rising.
+
+Outside a lady asked him what they had got, a republic or a monarchy. “A republic,” he said, “if you can keep it.”
+
+Then all thirteen states had to argue it out. In New York it was worst, and Hamilton, Madison and Jay wrote eighty-five articles in the papers. It didn’t say anything about the rights of the people, many complained, and in 1791 ten articles were added.
+
+In 1789 Washington was the first President. The Senate debated for three weeks what to call him. Some wanted His Highness. In the end it was Mr President. The Constitution is on four sheets of parchment. It has been amended twenty-seven times, and it is still in use.
+
+=== louisiana1803
+@meta 1803.33|1803年4月30日|30 April 1803|e|购买路易斯安那|The Louisiana Purchase|美国向西|America goes west|-90.0637,29.9575|US FR
+@zb 美国人想买一座港口。法国人说，剩下的要不要一起拿走？
+@eb The Americans wanted to buy one port. Would they like the rest as well, asked the French.
+@key United States of America|1804
+@who jefferson|杰斐逊/Thomas Jefferson|美国总统/President of the United States;livingston|利文斯顿/Robert Livingston|驻法公使/Minister to France;monroe|门罗/James Monroe|特使/Special envoy;talleyrand|塔列朗/Talleyrand|法国外长/French foreign minister
+@zh
+美国人已经翻过阿巴拉契亚山，在肯塔基、田纳西种地。玉米跟腌肉太重，翻不回山去，只能顺着密西西比河漂到新奥尔良，再装海船。新奥尔良在西班牙人手里，后来听说西班牙悄悄还给了法国。
+
+杰斐逊当总统，他喜欢法国，喜欢法国的酒跟书，可是他写信说，地球上只有一个地方，谁占着谁就是我们的天敌，那就是新奥尔良。他叫公使利文斯顿去问，能不能买下这座城，出到一千万美元，又派了门罗去帮忙。
+
+拿破仑本来想在美洲再建一个帝国，从海地开始，海地的奴隶早就自己解放了自己，他派妹夫带三万兵去，杜桑·卢维杜尔给骗上船，死在法国的冰冷碉堡里，可是黄热病来了，兵死了大半，妹夫也死了。他吃饭的时候骂，该死的糖，该死的咖啡，该死的殖民地！马上又要跟英国打，路易斯安那反正守不住。
+
+1803 年 4 月 11 日，他的两个兄弟跑来劝他别卖，他正坐在浴缸里，气得往下一坐，把水泼了兄弟一身，旁边的仆人吓晕了。同一天，塔列朗问利文斯顿，要是把整个路易斯安那都给你们，你们出多少？利文斯顿耳朵不大好，以为听错了。
+
+谈了两个多星期，1500 万美元，合一亩地两三厘钱。地有多大，他们也不清楚，利文斯顿问东边界线在哪里，塔列朗说，我不知道，你们买了一桩好买卖，自己好好用吧。后来量出来有两百一十多万平方公里，美国一下子大了一倍，今天那里有十五个州，或者州的一块。
+
+钱是跟英国的巴林银行借的，英国马上要跟法国打仗，巴林还是把钱给了拿破仑。拿破仑说，我给英国找了一个海上的对头，早晚要杀它的傲气。
+
+杰斐逊有点难为情，他一向说宪法里没有写的事总统不许做，宪法里没有写可以买地。他想了想，没有大声说。
+
+地上本来住着的人，苏族，奥塞奇族，科曼奇族，没有人问过。卖的是法国人从来没有去过的地方。
+
+第二年他派自己的秘书刘易斯跟克拉克上尉往西走，看看买了什么。四十来个人，走了两年四个月，走到太平洋又走回来，一路画地图，寄回来一只活的草原犬鼠。帮他们说话的是一位肖肖尼姑娘萨卡加维亚，十六岁，背着刚生的孩子。
+@en
+The Americans had already crossed the Appalachians and were farming in Kentucky and Tennessee. Maize and salt pork were too heavy to take back over the mountains. They floated them down the Mississippi to New Orleans, and put them on ships. New Orleans belonged to Spain. Then they heard that Spain had quietly given it back to France.
+
+Jefferson was President. He loved France, and French wine and books. But there was one single spot on the globe, he wrote, whose possessor was their natural enemy, and it was New Orleans. He told his minister in Paris, Livingston, to ask whether they could buy the city. He would go to ten million dollars, and he sent Monroe over to help.
+
+Napoleon had wanted an empire in America again, and it was to begin with Haiti. The slaves there had freed themselves long ago. He sent his brother-in-law with some thirty thousand men. Toussaint Louverture was tricked on to a ship, and died in a freezing French fortress. But then came yellow fever, and most of the soldiers died, and the brother-in-law too. “Damn sugar, damn coffee, damn colonies!” said Napoleon at dinner. There would soon be war with England again, and he couldn’t have held Louisiana anyhow.
+
+In April 1803 two of his brothers came to talk him out of selling it. He was in the bath. He got so angry that he threw himself back, and the water went all over them, and the valet fainted. On 11 April Talleyrand asked Livingston what they would give for the whole. Livingston was rather deaf, and thought that he hadn’t heard properly.
+
+They haggled for a little over two weeks, and it came to fifteen million dollars, or about three cents an acre. Nobody knew quite how much land it was. Where was the border, asked Livingston. He didn’t know, said Talleyrand. They had made a noble bargain, and he supposed that they would make the most of it. It turned out to be over eight hundred thousand square miles. The United States was twice as big. There are fifteen states there today, or parts of them.
+
+The money was borrowed from Barings, a bank in London. Britain was about to go to war with France, and Barings paid it to Napoleon all the same. He had given England a rival at sea, he said, who would sooner or later humble her pride.
+
+Jefferson was a little embarrassed. He had always maintained that a president couldn’t do anything that wasn’t in the Constitution. Buying land wasn’t in it. He thought about it, and didn’t mention it too loudly.
+
+There were people living there, the Sioux, the Osage and the Comanche. Nobody had asked them. What was being sold was mostly land that no Frenchman had ever seen.
+
+The next year Jefferson sent his secretary, Lewis, and Captain Clark to go and see what he had bought. There were about forty of them. They were away for two years and four months, went to the Pacific and back, drew maps, and sent home a live prairie dog. A Shoshone girl called Sacagawea spoke for them. She was about sixteen, and had a baby on her back.
+
+=== washington1814
+@meta 1814.65|1814年8月24日–9月14日|24 August – 14 September 1814|b|火烧华盛顿|The burning of Washington|1812年战争|The War of 1812|-76.87,38.95|US EN
+@zb 总统的晚饭还摆在桌上，英国军官坐下来吃了，然后放火烧了房子。
+@eb The President’s dinner was still on the table. The British officers sat down and ate it, and then set fire to the house.
+@key United States of America|1814
+@st 布莱登斯堡/Bladensburg|8月24日/24 August|1814.647|1814年8月24日/24 August 1814
+@st 炮轰麦克亨利堡/Fort McHenry|9月12–14日/12–14 Sept|1814.7|1814年9月13日/13 September 1814
+@col B=#a8322d A=#2f5f9e
+w|B|8|0|-76.68,38.55 -76.77,38.7 -76.85,38.85 -76.935,38.94|罗斯，四千五百人/Ross, 4,500 men|s d=14,8 k=f:uk i=line_nap,34,.4,34,4,f
+b|A|0|a1|-76.95,38.945|30,11|60|民兵/Militia|e d=-14,-12 k=f:us95
+x|0|-76.938,38.94|布莱登斯堡/Bladensburg
+w|B|6|0|-76.945,38.935 -76.98,38.915 -77.02,38.9|进首都/Into the capital|e d=-12,14 k=f:uk
+w|B|8|1|-76.3,39.05 -76.38,39.13 -76.5,39.2|舰队逆水而上/The fleet comes up the river|s d=14,8 k=f:uk i=galleon,66,.2,0,30,f
+w|B|6|1|-76.4,39.2 -76.46,39.26 -76.52,39.285|陆军，罗斯中弹身亡/The army. Ross is shot|s d=10,-12 k=f:uk
+b|A|1|a2|-76.58,39.263|18,18|0|麦克亨利堡，大旗/Fort McHenry and its flag|e d=-18,8 k=f:us95
+x|1|-76.56,39.25|
+p|华盛顿/Washington|*|-77.03,38.895|e d=-10,0
+p|巴尔的摩/Baltimore|*|-76.61,39.295|e d=-10,-6
+g|切萨皮克湾/Chesapeake Bay|15|*|-76.4,38.9|r=80 dk
+c|ross|B|uk|*|-76.6,38.75|罗伯特·罗斯/Robert Ross|英军少将/British major-general
+c|madison|A|us95|0|-77.1,39.05|麦迪逊/James Madison|美国总统/President of the United States
+c|armistead|A|us95|1|-76.75,39.35|阿米斯特德/George Armistead|麦克亨利堡少校/Major at Fort McHenry
+@tags 战役/Battle,1812年战争/War of 1812
+@res 华盛顿失守，巴尔的摩守住/Washington lost, Baltimore held
+@A us95 美国/United States;madison|麦迪逊/James Madison|总统/President;winder|温德/William Winder|准将/Brigadier;armistead|阿米斯特德/George Armistead|少校/Major
+@B uk 英国/Britain;ross|罗伯特·罗斯/Robert Ross|少将，阵亡/Major-general, killed;cockburn|科伯恩/George Cockburn|海军少将/Rear-admiral
+@u 0|布莱登斯堡约 6,000，巴尔的摩约 10,000/6,000 at Bladensburg, 10,000 at Baltimore|约 160 与约 340/c. 160 and c. 340|军队/Army|约 4,500–5,000/4,500–5,000|约 250 与约 350/c. 250 and c. 350|line_nap
+@zh
+英国正跟拿破仑打，在海上拦美国船，把船上看着像英国人的都抓去当水兵。国会里有些年轻议员想要加拿大，说开过去就是了。1812 年麦迪逊总统宣了战，就是写宪法草稿的那位小个子。他们去了加拿大，底特律一枪没放就丢了。第二年打到约克，今天叫多伦多，烧了人家的议会。
+
+1814 年拿破仑倒了，英国有空了，派来威灵顿手下的老兵四千五百人，由罗斯将军带着，在切萨皮克湾上岸。陆军部长说他们不会来华盛顿，那儿什么也没有。那时候华盛顿确实没有什么，八千人，泥路，盖了一半的房子。
+
+8 月 24 日在布莱登斯堡，六千民兵站好了队，总统自己也骑着马来看。英国人放一种火箭，打不准，响得吓人，民兵跑了。这一仗后来叫布莱登斯堡赛马。只有海军的几百个水兵守着大炮，打到炮弹没有了。
+
+总统太太多莉在家里请了四十个人吃饭，桌子摆好了，她拿望远镜看见自己人在跑，先叫人把华盛顿的画像从墙上弄下来，螺丝拧不开，把框子砸了。她走了一会儿，英国人进来，菜还是热的，酒是冰过的，军官们坐下来喝总统的健康，把椅子堆到桌上点了火。国会、国库也烧了。专利局的局长站在门口说，这里头是全人类的东西，你们烧它，就跟土耳其人烧亚历山大图书馆一样，他们就没有烧。第二天来了一场大风暴，把火浇灭了，还刮倒了房子，英国人走了。
+
+那房子后来重新刷了白漆。它本来就是白的。
+--
+过了三个星期他们去打巴尔的摩。罗斯骑在前面，给一个打枪的小伙子打中，死了。海上，十六条船从 13 日早上开始朝麦克亨利堡打，打了二十五个钟头，一千五百多颗炸弹，天黑下着雨，一颗一颗像红灯笼。
+
+有位律师弗朗西斯·斯科特·基，为了接一位被抓的老大夫，坐船去英国舰队，英国人说可以带他走，不过得等打完，因为你们听见我们商量了。他在船上看了一夜。只要还在炸，就是碉堡没有投降。凌晨不炸了，他不知道是为什么。天亮了，拿望远镜看，一面很大的旗升了起来，九米乘十二米多，是少校请一位寡妇缝的，他说我要一面叫英国人从老远就看得见的。
+
+他在一封信背面写了四段诗，配上英国一首喝酒的歌的调子，音很高，不好唱。1931 年成了国歌。
+
+年底在根特讲和，一切照旧，谁也没有得到什么。消息要走六个星期，两个星期以后，安德鲁·杰克逊在新奥尔良又跟英国人打了一仗，大赢。美国人觉得整场仗都是自己赢的，加拿大人也觉得是自己赢的，英国人不大记得有这回事。
+@en
+Britain was fighting Napoleon. It stopped American ships and took off anybody who looked English, and made sailors of them. Some young men in Congress wanted Canada, and said that one need only march in. In 1812 President Madison declared war. He was the little man who had drafted the Constitution. They marched, and lost Detroit without firing a shot. The next year they got to York, which is Toronto now, and burned the parliament.
+
+In 1814 Napoleon had fallen, and the British had time. They sent four and a half thousand of Wellington’s veterans under General Ross, who landed from Chesapeake Bay. They wouldn’t come to Washington, said the Secretary of War. There was nothing there. And there wasn’t much. It had eight thousand people, mud roads, and half-finished buildings.
+
+On 24 August six thousand militia were drawn up at Bladensburg, and the President had ridden out himself to watch. The British fired a sort of rocket. It couldn’t hit anything, but it made a dreadful noise, and the militia ran. The Bladensburg Races, people called it. Only a few hundred sailors stayed by their guns until they had nothing left to fire.
+
+The President’s wife, Dolley, was expecting forty people to dinner, and the table was laid. Through a spyglass she saw her own side running. First she wanted Washington’s portrait off the wall. The screws wouldn’t come out, and they broke the frame. A little later the British were there. The food was still warm and the wine was cold. The officers sat down and drank the President’s health, and then they piled the chairs on the table and set fire to them. They burned the Capitol and the Treasury too. The head of the Patent Office stood in his doorway. What was in there belonged to all mankind, he said, and if they burned it they would be like the Turks at the library of Alexandria. They left it. The next day there was a tremendous storm which put out the fires and blew down some more houses, and the British went.
+
+The house was painted white again. It had been white before.
+--
+Three weeks later they went to Baltimore. Ross rode in front and was shot dead by a sharpshooter. From the morning of the 13th sixteen ships fired at Fort McHenry for twenty-five hours, more than fifteen hundred bombs. It was dark and raining, and they came over like red lanterns.
+
+A lawyer called Francis Scott Key had gone out to the British fleet to fetch an old doctor whom they had arrested. He could have him, they said, but he must wait until it was over, since he had heard what they were planning. He watched all night from a boat. As long as there were explosions the fort hadn’t surrendered. Before dawn they stopped, and he didn’t know what that meant. Then it got light. He looked through a glass, and a very big flag was going up. It was thirty feet by forty-two, and a widow had sewn it. The Major had wanted one so large that the British would have no difficulty in seeing it.
+
+On the back of a letter he wrote four verses. They were set to an English drinking song which goes very high and is hard to sing. Since 1931 it has been the national anthem.
+
+At the end of the year they made peace in Ghent. Everything was to be as before. The news took six weeks to get there, and two weeks after it was signed Andrew Jackson fought the British at New Orleans and won handsomely. The Americans feel that they won the war. So do the Canadians. The British hardly remember it.
+
+=== tears1838
+@meta 1838.8|1838–1839年|1838–1839|e|血泪之路|The Trail of Tears|美国向西|America goes west|-84.9,34.55|US
+@zb 切罗基人有自己的报纸、宪法和最高法院的判决书。总统说，那就请法官自己来执行吧。
+@eb The Cherokee had a newspaper, a constitution, and a judgement from the Supreme Court. Then let the judge enforce it, said the President.
+@key United States of America|1838
+@who jackson|杰克逊/Andrew Jackson|美国总统/President;sequoyah|塞阔雅/Sequoyah|切罗基字母的发明人/Inventor of the Cherokee script;rossj|约翰·罗斯/John Ross|切罗基首领/Cherokee chief
+@zh
+切罗基人住在佐治亚那一带的山里。独立以后，华盛顿跟他们说，学着像我们一样过日子，就没有人赶你们。他们就学了，盖砖房，办学校，种棉花，有几家还买了黑奴。
+
+有个银匠塞阔雅，腿瘸，一个英文字也不认，看见白人在纸上说话，觉得这没有什么难的。他在树皮上画了十二年，太太以为他中了邪，把树皮都烧了，他重新画。1821 年画成八十六个字，一个字一个音。他叫六岁的女儿站在屋外头，自己把头领们说的话写下来，女儿进来一念，一个字也不差。几个月里，差不多全族都认了字，比旁边的白人认字的还多。1828 年他们有了报纸，一半英文，一半自己的字，还照着美国的样子写了一部宪法。
+
+就在那年，他们的地里发现了金子。
+
+安德鲁·杰克逊当了总统，边境上长大的，老兵们都爱他。1830 年他签了一条法律，密西西比河以东的印第安人都得搬到河西去，说是为他们好。国会里只多了五票。佐治亚把切罗基的地拿来抽签分给白人。
+
+切罗基人没有打仗，他们去打官司，打到最高法院，1832 年赢了，首席法官马歇尔说，切罗基是一个自己的国家，佐治亚的法律在那里不管用。据说杰克逊讲，马歇尔判了，那让他自己去执行吧。这句话可能是别人编的，不过后来的事情跟这句话一样。
+
+1835 年有二十来个人，没有谁委托，签了一份约，说五百万块卖了，两年里搬走。首领约翰·罗斯送去一份请愿，一万五千人签的名，全族一共一万六千。参议院多一票通过了那份约。
+
+1838 年 5 月，七千个兵来了，吃着饭的从桌边带走，小孩从田里带走，有的人走到山坡上回头，看见房子已经在烧，牛已经给人牵走了。先关在木栅栏里过夏天，拉肚子，死了很多。然后一千三百公里，多半是走路，秋天出发，冬天到伊利诺伊，密西西比河上全是冰，过不去，在雪地里等，一条毯子盖几个人。约翰·罗斯的太太把毯子给了一个生病的孩子，自己得了肺炎，埋在路上。
+
+一万六千人里，估计死了四千。切罗基话里叫这条路“他们哭过的地方”。一位跟着走的老兵后来说，我打过南北战争，见过几千人给打碎，可是把切罗基人赶走，是我知道的最残忍的差事。
+
+别的还有乔克托、克里克、奇克索、塞米诺尔，前后十来万人。
+
+那边的地，说好只要草还长、水还流，就永远是他们的，叫印第安领地。1907 年成了俄克拉何马州。
+@en
+The Cherokee lived in the hills in and around Georgia. After independence Washington told them that if they learned to live like white people nobody would drive them out. So they learned. They built brick houses and schools and grew cotton, and some of them bought black slaves.
+
+There was a lame silversmith called Sequoyah, who couldn’t read a word of English. He had seen that white people could talk on paper, and it didn’t seem to him so very difficult. He scratched on pieces of bark for twelve years. His wife thought that he was bewitched and burned them, and he began again. In 1821 he had eighty-six signs, one for each syllable. He sent his little daughter outside and wrote down what the chiefs were saying. She came in and read it out, and there wasn’t a word wrong. In a few years nearly the whole nation could read, and more of them than of their white neighbours. In 1828 they had a newspaper, half in English and half in their own script, and they already had a constitution like the American one.
+
+At about the same time somebody found gold on their land.
+
+Andrew Jackson was elected President. He had grown up on the frontier, and the old soldiers loved him. In 1830 he signed a law that all the Indians east of the Mississippi were to be moved to the other side. It was for their own good. It had passed the House with five votes to spare. Georgia raffled the Cherokee land among white people.
+
+The Cherokee didn’t go to war. They went to court, right up to the Supreme Court, and in 1832 they won. Theirs was a distinct nation, said Chief Justice Marshall, and the laws of Georgia had no force there. “John Marshall has made his decision,” Jackson is supposed to have said. “Now let him enforce it.” That may have been made up. But that is what happened.
+
+In 1835 some twenty of them, whom nobody had asked, signed a treaty. The land was sold for five million dollars, and everybody would leave within two years. Their chief, John Ross, handed in a petition with more than fifteen thousand names. There were sixteen thousand of them altogether. The Senate passed the treaty with one vote to spare.
+
+In May 1838 seven thousand soldiers came. People were taken from the table, and children from the fields. Some looked back from the hill, and the house was burning, and somebody was leading away the cows. They spent the summer in stockades, and many died of dysentery. Then came eight hundred miles, and most of them walked. They set out in autumn, and were in Illinois in winter. The Mississippi was full of ice, and they couldn’t cross. They waited in the snow with one blanket for several people. John Ross’s wife gave hers to a sick child, and died of pneumonia on the way.
+
+Of sixteen thousand people about four thousand died. In Cherokee it is called the place where they cried. One of the soldiers wrote about it as an old man. He had fought through the Civil War, he said, and seen men shot to pieces by thousands, but the Cherokee removal was the cruelest work he ever knew.
+
+There were also the Choctaw, the Creek, the Chickasaw and the Seminole, up to a hundred thousand people in all.
+
+The land out there was to be theirs as long as grass grew and water ran. It was called Indian Territory. In 1907 it became the state of Oklahoma.
+
+=== goldrush1848
+@meta 1848.07|1848年1月24日|24 January 1848|e|加利福尼亚淘金热|The California Gold Rush|美国向西|America goes west|-120.892,38.803|US QN MX
+@zb 木匠在水沟里捡到一粒发亮的东西。老板最怕的就是这个。
+@eb The carpenter found something shiny in the ditch. It was exactly what his employer had been afraid of.
+@key United States of America|1849
+@who sutter|约翰·萨特/John Sutter|地主/Landowner;marshallj|詹姆斯·马歇尔/James Marshall|木匠/Carpenter;brannan|山姆·布兰南/Sam Brannan|开店的/Shopkeeper;strauss|李维·施特劳斯/Levi Strauss|布商/Dry goods merchant
+@zh
+约翰·萨特是瑞士人，欠了债，丢下太太跟五个孩子跑到加利福尼亚，那时候那里还是墨西哥的，他跟总督要了两百平方公里的地，自己盖了一座碉堡，养牛种麦子，管这叫新瑞士。他要木头，叫木匠马歇尔在山里的河边修一座锯木厂。
+
+1848 年 1 月 24 日早上，马歇尔去看水沟，水底下有东西发亮，豌豆那么大。他拿石头砸，砸得扁，不碎。洗衣服的温默太太把它放进碱水锅里煮了一天，还是亮的。他骑马下山，跟萨特关上门，翻着百科全书，拿硝酸试。是金子。
+
+萨特不高兴，说这下我的磨坊完了。他叫大家保密六个星期。九天以后，墨西哥在和约上签了字，把加利福尼亚卖给了美国，谁也不知道。
+
+有个开店的山姆·布兰南，先把旧金山能买到的铁锹、锅、铲子全买了，然后手里举着一小瓶金沙在街上跑，喊，金子！美利坚河的金子！两毛钱的铁盆他卖十五块。两年里他成了加利福尼亚头一个百万富翁，一锹也没有挖。
+
+旧金山那时候八百来人，几个星期里走空了，学校关门，报纸停刊，报上最后一条写着，编辑也走了。船开进港，水手连船长都跑了，几百条船烂在那里，有的拖上岸当旅馆，今天城里的楼底下还压着几条。
+
+第二年全世界都来了，叫四九年人，九万个。从纽约绕合恩角坐船六个月，走陆路赶牛车也六个月，路上霍乱。从广东来的也多，管那里叫金山，旧金山这个名字是后来有了新金山墨尔本才叫的。一个鸡蛋一块钱。来的都是男人，有位太太走在街上，大家脱帽子站着看。
+
+头一年真有人一天挖出几千块。后来浮在面上的没有了，得用水枪冲山，多数人挖的还不够饭钱。发财的是卖东西的。有位巴伐利亚来的布商李维·施特劳斯，二十年以后跟一个裁缝合伙，把裤子口袋的角上钉了铜铆钉。
+
+萨特的工人都跑了，牛给人吃了，地里搭满了帐篷，说这地是谁的？他打了三十年官司，请国会赔，1880 年死在华盛顿一家旅馆里。马歇尔也是穷死的。
+
+那里原来有十五万印第安人，二十来年以后剩下三万，有的是病死的，有的是给人打死的，州里还替打人的报销子弹钱。
+
+1850 年加利福尼亚当了州，不许有奴隶，这样自由州就比蓄奴州多一个了。南方很不高兴。
+@en
+John Sutter was a Swiss who had debts. He left his wife and five children and got to California, which was Mexican then. The governor gave him nearly eighty square miles. He built a fort, kept cattle and grew wheat, and called it New Switzerland. He needed timber, and had a carpenter called Marshall build a sawmill on a river in the hills.
+
+On the morning of 24 January 1848 Marshall went to look at the ditch. Something was shining under the water, the size of half a pea. He hit it with a stone. It went flat and didn’t break. Mrs Wimmer, who did the washing, boiled it all day in lye, and it was still bright. He rode down to Sutter. They locked the door, looked it up in the encyclopaedia, and tried it with nitric acid. It was gold.
+
+Sutter wasn’t pleased. That would be the end of his mill, he thought. He asked them all to keep it to themselves for six weeks. Nine days later the Mexicans signed the peace, and California was sold to the United States. Neither side knew.
+
+A shopkeeper called Sam Brannan first bought up all the picks, pans and shovels that there were. Then he ran through San Francisco with a bottle of gold dust. “Gold!” he shouted. “Gold from the American River!” An iron pan had cost twenty cents, and he sold it for fifteen dollars. He was the first millionaire in California, and never dug a hole.
+
+San Francisco had about eight hundred people. In a few weeks it was empty. The school shut. The newspaper stopped, and said in its last number that everybody was leaving, the staff too. When a ship came in the crew ran away, and sometimes the captain as well. Hundreds of ships rotted in the harbour. Some were dragged ashore and used as hotels, and there are still a few under the streets.
+
+The next year the whole world came, ninety thousand people, and they were called Forty-Niners. By sea from New York, round Cape Horn, it took six months. By ox wagon it also took six months, with cholera on the way. A great many came from Canton, and they called it Gold Mountain. An egg cost a dollar. They were nearly all men. When a lady walked down the street they took off their hats and stared.
+
+In the first year some people really did dig out thousands of dollars in a day. Then the gold on the surface was gone, and one had to wash down the hills with jets of water. Most of them didn’t earn their food. The people who got rich were the ones who sold things. A dry goods merchant from Bavaria, Levi Strauss, joined up with a tailor twenty years later, and they put copper rivets on the corners of trouser pockets.
+
+Sutter’s men had all run off, his cattle had been eaten, and there were tents all over his land. He went to law for thirty years. He was still asking Congress for compensation when he died in a Washington hotel in 1880. Marshall died poor as well.
+
+A hundred and fifty thousand Indians had lived there. Some twenty years later there were thirty thousand. Many had died of disease, and many had been killed, and the state had refunded the cost of the ammunition.
+
+In 1850 California became a state, and it didn’t allow slavery. So now there was one more free state than slave states. The South didn’t like that at all.

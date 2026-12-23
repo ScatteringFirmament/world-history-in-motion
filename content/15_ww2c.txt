@@ -1,5 +1,5 @@
 === stalingrad
-@meta 1942.645|1942年8月23日–1943年2月2日|23 August 1942 – 2 February 1943|b|斯大林格勒战役|Battle of Stalingrad|第二次世界大战|Second World War|44.52,48.7|DE RU RO IT HU
+@meta 1942.645|1942年8月23日–1943年2月2日|23 August 1942 – 2 February 1943|b|斯大林格勒战役|Battle of Stalingrad|第二次世界大战|Second World War|44.52,48.7|DE RU IT HU,Kingdom of Romania
 @zb 德国人花三个月抢一座城市，抢到了九成。然后苏联人把口袋扎上了。
 @eb The Germans took three months over one city, and had nine-tenths of it. Then the Russians closed the bag.
 @key Union of Soviet Socialist Republics|1942
@@ -154,6 +154,7 @@ c|arnim|D|de|3|12.4,36.4|阿尼姆/Hans-Jürgen von Arnim|轴心国军司令/Axi
 @B de 轴心国/Axis;rommel|隆美尔/Erwin Rommel|到 3 月 9 日/Until 9 March;arnim|阿尼姆/Hans-Jürgen von Arnim|接任/His successor
 @u us_inf|约 50 万人/c. 500,000|伤亡约 7.6 万人/c. 76,000 casualties|兵力/Troops|最多约 35 万人/350,000 at most|伤亡被俘约 29–36 万人/290,000–360,000 lost|ger_inf
 @u sherman|约 1,800 辆以上/1,800 or more|0|坦克/Tanks|约 500 辆/c. 500|大部分损失/Most of them lost|pz4d
+g|马雷特防线/Mareth Line|13|2|10.62,33.3|
 @zh
 1942 年 11 月 8 日，十万英美军队在摩洛哥和阿尔及利亚上岸。那地方归法国维希政府管，美国人怕法国人恨英国人，叫有些英国兵换上美国军服，还准备了大喇叭喊，别开枪，我们是你们的朋友！有的地方还是打了三天。
 
@@ -196,7 +197,7 @@ On the afternoon of 7 May British armoured cars drove into Tunis. People were in
 The rest were crowded on to Cape Bon, and there weren’t any ships. On the 13th Alexander sent a telegram to Churchill. “It is my duty to report that the Tunisian campaign is over,” it said. “We are masters of the North African shores.” There were about two hundred and thirty thousand prisoners. They drove in to give themselves up in their own lorries, some of them with a band playing. It was more than had come out of Stalingrad, and the Germans privately called it Tunisgrad.
 
 === sicily43
-@meta 1943.52|1943年7月10日–8月17日|10 July – 17 August 1943|b|盟军登陆西西里|The invasion of Sicily|第二次世界大战|Second World War|14.4,37.4|IT DE EN US CA
+@meta 1943.52|1943年7月10日–8月17日|10 July – 17 August 1943|b|盟军登陆西西里|The invasion of Sicily|第二次世界大战|Second World War|14.4,37.4|IT DE EN US CW
 @zb 上岸之前，英国人往海里放了一具尸体，手上铐着公文包。希特勒信了包里的信。
 @eb Before they landed the British put a dead man into the sea with a briefcase chained to him. Hitler believed what was in it.
 @key Kingdom of Italy|1943

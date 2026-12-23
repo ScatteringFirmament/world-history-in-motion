@@ -120,6 +120,7 @@ c|iftikhar|F|fat|01|35.2445,31.7835|伊夫提哈尔/Iftikhar ad-Dawla|法蒂玛�
 @u crusader|约 1.2 万步兵/c. 12,000 foot|损失不明/Unknown|步兵/Infantry|数千人/A few thousand|几乎全部被杀/Nearly all killed|uma_inf
 @u knight|约 1,300 骑/c. 1,300|0|骑兵/Cavalry|约 400 骑/c. 400|放行出城/Allowed to leave|mamluk
 @unote 城内平民死亡人数无可靠统计，各家估计从三千到数万。/Civilian deaths were not reliably recorded; estimates run from 3,000 to tens of thousands.
+g|耶路撒冷城墙/City walls|12|*|35.2385,31.7765|r=88 dk
 @zh
 1095 年教宗乌尔班二世在克莱蒙的野地里讲了一番话，号召大家去夺回圣城，去了就免罪。三年多以后，出发时的几万人走到耶路撒冷，只剩一万多一点。很多人在城外看见它，跪下来哭了。
 
@@ -286,6 +287,8 @@ c|murtzuphlos|B|lab|23|28.9,41.0|阿历克塞五世/Alexios V|东罗马皇帝/Ea
 @B lab 东罗马帝国/Eastern Romans;alexios4|阿历克塞四世/Alexios IV|皇帝/Emperor;murtzuphlos|阿历克塞五世/Alexios V|皇帝/Emperor
 @u crusader|约 1.2 万人/c. 12,000|损失不大/Light losses|军队/Army|约 1.5 万人/c. 15,000|瓦兰吉卫队约 5,000/Incl. c. 5,000 Varangians|huscarl
 @u galley|约 200 艘/c. 200|0|战船/Ships|约 20 艘/c. 20|年久失修/Rotting|dromon
+g|狄奥多西城墙/Theodosian Walls|14|*|28.9075,40.9905|
+g|海墙/Sea walls|13|*|28.9555,40.9995|r=-8 dk
 @zh
 第四次十字军打算走海路去埃及，向威尼斯订了船：三万三千五百人，四千五百匹马，八万五千马克，一年之内交货。威尼斯停了全部买卖，造了一年船，交货那天一看，十字军只来了一万一千多人，钱也只凑出五万。
 

@@ -30,6 +30,8 @@ c|maslama|A|wht|01|28.887,41.056|马斯拉马/Maslama|哈里发的弟弟/The Cal
 @B lab 东罗马与保加利亚/Eastern Rome and Bulgaria;leo3i|利奥三世/Leo III|皇帝/Emperor;tervel|特尔维尔/Tervel|保加尔可汗/Khan of the Bulgars
 @u uma_inf|约 8–12 万/80,000–120,000|大部分/Most of them|军队/Army|约 1.5 万/About 15,000|不详/Unknown|rom_cav
 @u dromon|约 1,800 艘，含运输船/About 1,800, transports included|几乎全部/Nearly all|船只/Ships|不详/Unknown|不详/Unknown|dromon
+g|狄奥多西城墙/Theodosian Walls|14|*|28.9075,40.9905|
+g|海墙/Sea walls|13|*|28.9555,40.9995|r=-8 dk
 @zh
 阿拉伯人从沙漠里出来才八十多年，已经从西班牙打到了印度边上。就剩君士坦丁堡。四十年前来过一回，每年春天来，冬天走，来了好几年，城里一个叙利亚来的工匠发明了一种东西，装在船头的铜管里喷出来，碰到水也不灭，叫希腊火。配方是国家机密，后来机密到自己也忘了，到今天没有人知道是什么。
 

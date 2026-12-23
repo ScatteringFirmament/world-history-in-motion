@@ -110,6 +110,8 @@ c|sergius|B|lab|*|28.974,40.985|塞尔吉乌斯/Sergius|牧首/Patriarch
 @A fhun 阿瓦尔与波斯/Avars and Persia;avarkhagan|阿瓦尔可汗/The Khagan|阿瓦尔人/Avars;shahrbaraz|沙赫巴拉兹/Shahrbaraz|波斯将军/Persian general
 @B lab 东罗马帝国/Eastern Roman Empire;sergius|塞尔吉乌斯/Sergius|牧首/Patriarch;bonus|博努斯/Bonus|守城长官/Commander in the city;heraclius|希拉克略/Heraclius|皇帝，在外地/Emperor, abroad
 @u horse_arch|约 8 万，多数是斯拉夫人/About 80,000, mostly Slavs|不详/Unknown|军队/Army|骑兵约 1.2 万，加市民/About 12,000 horse, and the citizens|不详/Unknown|rom_cav
+g|狄奥多西城墙/Theodosian Walls|14|*|28.9075,40.9905|
+g|海墙/Sea walls|13|*|28.9555,40.9995|r=-8 dk
 @zh
 东罗马跟波斯打了二十多年，差不多打光了。叙利亚丢了，埃及丢了，耶路撒冷丢了，连那根真十字架也给搬走了。皇帝希拉克略把教堂的银盘子化了铸钱，凑了一支军队，不守，从海上绕到波斯背后去打。大家说家里怎么办？他说，托给圣母和牧首。
 
