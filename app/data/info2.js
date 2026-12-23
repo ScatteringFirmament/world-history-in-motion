@@ -255,10 +255,126 @@ Republic of Ecuador|1860:xec|基多/Quito
 Republic of Peru|1825:xpe|利马/Lima
 Brazilian Republic|||总统/President|1930.8 瓦加斯/Getúlio Vargas;1946 杜特拉/Eurico Gaspar Dutra;1951 瓦加斯/Getúlio Vargas;1954.6 菲略/Café Filho;1956 库比契克/Juscelino Kubitschek
 Argentine Republic|||总统/President|1946.4 庇隆/Juan Perón;1955.7 军政府/Military government;1958.3 弗朗迪西/Arturo Frondizi
-Territory of Papua and New Guinea|au|莫尔兹比港/Port Moresby`.split('\n');
+Territory of Papua and New Guinea|au|莫尔兹比港/Port Moresby
+Austria-Hungary|1867:ah
+Habsburg Monarchy|hab|维也纳/Vienna
+House of Habsburg|habc|1260:布鲁格、维也纳/Brugg, later Vienna
+Papal States|755:pap08,1808:pap70|罗马/Rome
+Kingdom of the Franks|462:mero,768:kar
+West Franks|kar
+East Franks|kar
+Lotharingia|kar
+Upper Burgundy|kar
+Lower Burgundy|kar
+Kingdom of France|987:ori,1190:fra0,1376:fra,1638:frw,1790.8:fr90,1794.13:fr,1814.3:frw,1830.6:fr
+Capetian House of Anjou|fra0
+House of Bourbon|1333:fra0,1376:fra
+House of Valois-Anjou|fra
+Holy Roman Empire|962:rfs,1195:hre1,1433:hre
+Holy Roman Empire Minor States|1260:hre1,1433:hre
+Swiss Confederation|1294:ch0,1841:ch
+Duchy of Brittany|1200:kdu
+Electorate of Saxony|fsax
+Brandenburg-Prussia|fbra
+Duchy of Prussia|teu
+Livonian Conference|teu
+Livonian Brothers of the Sword|teu
+County of Toulouse|1165:floc
+Duchy of Lorraine|flom
+Kingdom of Sweden|1364:tre,1562:se,1844.5:se44,1905.8:se
+United Kingdoms of Sweden and Norway|1815:se,1844.5:se44
+Kingdom of Denmark|936:rav,1100:0,1340:dk
+Old Kingdom of Norway|866:rav,1100:0,1280:nor
+Icelandic Commonwealth|rav
+Novgorod Republic|fnov|诺夫哥罗德/Novgorod
+Tsardom of Russia|1547:0,1668:ryl,1693:ru|莫斯科/Moscow
+First Bulgarian Empire|bul1|682:普利斯卡/Pliska,893:普雷斯拉夫/Preslav
+Principality of Wallachia|wal|1330:库尔泰亚-德阿尔杰什/Curtea de Argeș,1418:特尔戈维什泰/Târgoviște,1659:布加勒斯特/Bucharest
+Mexico|1824:mx23,1916:mx
+Visigoths|fvis
+Visigothic Kingdom|fvis|426:图卢兹/Toulouse,540:托莱多/Toledo
+Huns|fhun
+Hunnic Empire|fhun
+Avar Khaganate|fav
+Scythia|fscy
+Etruscans|fetr
+Parthian Empire|fpar|-239:尼萨/Nisa,-120:泰西封/Ctesiphon|万王之王/King of Kings|-239 阿萨息斯一世/Arsaces I;-171 米特里达梯一世/Mithridates I;-124 米特里达梯二世/Mithridates II;-57 奥罗德斯二世/Orodes II;-38 弗拉特斯四世/Phraates IV;12 阿尔达班二世/Artabanus II;51 沃洛加西斯一世/Vologases I;105 奥斯罗埃斯一世/Osroes I;148 沃洛加西斯四世/Vologases IV;213 阿尔达班四世/Artabanus IV
+Kingdom of Armenia|artx|阿尔塔沙特/Artaxata
+Bagratid Armenia|artx|阿尼/Ani
+Armenian Kingdom of Cilicia|rub|西斯/Sis
+Greek City-States|grk
+Greek Colonies|grk
+Achaean League|grk
+Cimmerian Bosporus|grk|潘提卡彭/Panticapaeum
+Greco-Bactrian Kingdom|grk|巴克特拉/Bactra
+Indo-Greeks|grk
+Kingdom of Numidia|fnum|锡尔塔/Cirta
+Himyarite Kingdom|fhim|扎法尔/Zafar
+Rashidun Caliphate|blk|麦地那/Medina|哈里发/Caliph|633 阿布·伯克尔/Abu Bakr;634.6 欧麦尔/Umar;644.8 奥斯曼/Uthman;656.5 阿里/Ali
+Emirate of Córdoba|wht|科尔多瓦/Córdoba
+Caliphate of Córdoba|wht|科尔多瓦/Córdoba
+Fatimid Caliphate|fat|911:马赫迪耶/Mahdia,973:开罗/Cairo
+Aghlabid Dynasty|blk|凯鲁万/Kairouan
+Samanid Empire|blk|布哈拉/Bukhara
+Tulunids|blk|福斯塔特/Fustat
+Idrisids|wht|非斯/Fez
+Great Seljuk Empire|fsel|1040:内沙布尔、赖伊/Nishapur, then Rayy,1051:伊斯法罕/Isfahan
+Ghaznavid Empire|fghz|加兹尼/Ghazni
+Almoravid Dynasty|almv|马拉喀什/Marrakesh
+Zengid Dynasty|yel|摩苏尔、阿勒颇/Mosul and Aleppo
+Ottoman Tripolitania|ott|的黎波里/Tripoli
+Regency of Algiers|ott|阿尔及尔/Algiers
+Beylik of Tunis|ott|突尼斯/Tunis
+Sultanate of Oman|oma|马斯喀特/Muscat
+Emirate of Nejd|grn|利雅得/Riyadh
+Bornu Empire|bor|恩加扎加穆/Ngazargamu
+Sokoto Caliphate|sok|索科托/Sokoto
+Kazakh Khanate|kaz
+Emirate of Afghanistan|1880:af80,1901:af01,1919:af19|喀布尔/Kabul
+Kingdom of Nepal|nep|加德满都/Kathmandu
+Gorkha Kingdom|nep
+Maurya Empire|mau|华氏城/Pataliputra|皇帝/Emperor|-318 旃陀罗笈多/Chandragupta;-297 宾头娑罗/Bindusara;-268 阿育王/Ashoka;-232 后期诸王/Later Mauryas
+Shunga Empire|mau
+Pala Empire|mau|华氏城、高达/Pataliputra and Gauda
+Anurādhapura|fsin|阿努拉德普勒/Anuradhapura
+Kingdom of Polonnaruwa|fsin|波隆纳鲁沃/Polonnaruwa
+Mughal Empire|mug
+Khmer Empire|fkhm|吴哥/Angkor
+Srivijaya|fsri|巨港/Palembang
+Majapahit|maj|特鲁乌兰/Trowulan
+Sultanate of Aceh|aceh|班达亚齐/Banda Aceh
+Sultanate of Banten|bant|万丹/Banten
+Northern Yuan|mong
+Khalkha Mongols|mong
+Tümed|mong
+Four Oirats|mong
+Eastern Moghulistan|chag
+Moghulistan|chag
+Xiongnu|fxio|龙城/Longcheng
+Protectorate of the Western Regions|b:汉:#b3201f:#f7dc86
+Nanyue|b:越:#a5342a:#f6dc8a|番禺/Panyu
+Minyue|b:越:#5a3b6b:#f3e6c4
+Yue|b:越:#3d5a48:#f3e6c4|会稽/Kuaiji
+Goguryeo|b:高:#a5342a:#f6dc8a|集安、平壤/Ji’an, later Pyongyang
+Baekje|b:百:#5a3b6b:#f3e6c4|熊津、泗沘/Ungjin, later Sabi
+Unified Silla|b:罗:#c49a2c:#3a1d12|金城/Geumseong
+Balhae|b:渤:#31486b:#f3e6c4|上京龙泉府/Sanggyeong
+Joseon|1395:b:朝:#a5342a:#f6dc8a,1800:jos,1883:kr
+Nanzhao|b:诏:#c49a2c:#3a1d12|太和城/Taihe
+Kingdom of Dali|b:理:#3f6b4c:#f3e6c4|大理/Dali
+Kara-Khitans|b:辽:#2c3f5c:#e9dcc0|虎思斡耳朵/Balasagun
+Đại Việt|b:越:#c49a2c:#3a1d12|升龙/Thăng Long
+Lê Dynasty|b:黎:#c49a2c:#3a1d12|升龙/Thăng Long
+Trịnh lords|b:黎:#c49a2c:#3a1d12|升龙/Thăng Long
+Nguyễn lords|b:阮:#a5342a:#f6dc8a|富春/Phú Xuân
+Heian Japan|sun|平安京/Heian-kyō
+Asuka Japan|sun|飞鸟、藤原京/Asuka and Fujiwara-kyō
+Warring States Japan|1468:ash|京都/Kyoto
+Netherlands Antilles|nl
+Greenland|dk`.split('\n');
 const two=s=>{const i=s.indexOf('/');return [s.slice(0,i),s.slice(i+1)]};
 for(const l of rows){const [k,f,c,t,r]=l.split('|'),o=I[k]={...(I[k]||{})};
- if(f){if(f[0]==='b')o.f=f;else if(/^-?\d/.test(f))o.f=f.split(',').map(x=>{const m=x.match(/^(-?[\d.]+)[:=](.+)$/);return [+m[1],m[2]]});else o.f=f}
+ if(f==='0')delete o.f;else if(f){if(f[0]==='b')o.f=f;else if(/^-?\d/.test(f))o.f=f.split(',').map(x=>{const m=x.match(/^(-?[\d.]+)[:=](.+)$/);return [+m[1],m[2]==='0'?null:m[2]]});else o.f=f}
  if(c)o.c=/^\d+(\.\d+)?:/.test(c)?c.split(/,(?=\d)/).map(x=>{const i=x.indexOf(':');return [+x.slice(0,i),...two(x.slice(i+1))]}):two(c);
  if(t)o.t=two(t);
  if(r){const add=r[0]==='+',v=r.slice(add?1:0).split(';').map(x=>{const i=x.indexOf(' ');return [+x.slice(0,i),...two(x.slice(i+1))]});o.r=add?[...(o.r||[]),...v]:v}}
