@@ -115,12 +115,12 @@ In our own time the germ was found in Germany, inside the teeth of people who ha
 @col B=#3b4fa0 P=#7b3a7e
 w|B|7|0|43.45,36.62 43.3,36.52 43.15,36.42 43.12,36.3|希拉克略过大扎卜河/Heraclius crosses the Great Zab|s d=14,-8 k=f:lab i=rom_cav,56,.5,-44,0,n
 w|P|6|0|43.62,36.45 43.5,36.35 43.32,36.27|拉赫扎德紧追/Rahzadh follows|s d=10,14 k=f:sas i=imm,34,.4,30,26,f
-b|B|1|b1|43.19,36.345|70,14|24|希拉克略军/Heraclius|e d=-34,-14 k=f:lab
+b|B|1|b1|43.19,36.345|70,14|24||
 b|P|1|p1|43.225,36.312|66,14|24|波斯军/Persians|s d=34,12 k=f:sas
 w|B|7|1|43.185,36.355 43.2,36.335 43.215,36.32|皇帝骑马冲在最前/The Emperor rides in front|e d=-16,-50 i=rom_cav,58,.1,-44,10,f
 x|1|43.208,36.328|
 w|B|5|1|43.23,36.28 43.4,36.05 43.6,35.8|继续南下/On to the south|s d=14,4 dash
-p|尼尼微废墟/Ruins of Nineveh|*|43.155,36.36|e d=-10,-4
+p|尼尼微废墟/Ruins of Nineveh|0|43.155,36.36|e d=-10,-12
 g|底格里斯河/Tigris|16|*|43.08,36.24|dk
 g|大扎卜河/Great Zab|14|*|43.52,36.25|dk
 c|heraclius|B|lab|*|42.98,36.4|希拉克略/Heraclius|东罗马皇帝/Roman emperor

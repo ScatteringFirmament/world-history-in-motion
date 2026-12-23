@@ -83,9 +83,9 @@ w|C|7|2|-77.76,39.43 -77.752,39.438 -77.743,39.446|A. P. 希尔从哈珀斯费�
 x|2|-77.736,39.4505|
 p|夏普斯堡/Sharpsburg|*|-77.7488,39.4576|e d=-14,-4
 g|安提塔姆溪/Antietam Creek|12|*|-77.722,39.462|r=80 dk
-g|波托马克河/Potomac|14|*|-77.785,39.455|r=75 dk
+g|波托马克河/Potomac|14|*|-77.77,39.442|r=75 dk
 c|mcclellan|U|us61|*|-77.7,39.485|麦克莱伦/George McClellan|联邦军统帅/Union commander
-c|lee|C|csa|*|-77.775,39.475|罗伯特·李/Robert E. Lee|邦联军统帅/Confederate commander
+c|lee|C|csa|*|-77.787,39.472|罗伯特·李/Robert E. Lee|邦联军统帅/Confederate commander
 @tags 战役/Battle,南北战争/Civil War
 @res 战术平手，战略上联邦胜/A draw on the field, a Union success
 @A us61 联邦/Union;mcclellan|麦克莱伦/George McClellan|统帅/Commander;burnside|伯恩赛德/Ambrose Burnside|军长/Corps commander

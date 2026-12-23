@@ -511,7 +511,7 @@ c|bach|D|de|*|20.94,52.195|巴赫-热勒夫斯基/Erich von dem Bach|德军指�
 @res 德国镇压起义/The rising was crushed
 @A pl 波兰救国军/Polish Home Army;bor|“博尔”科莫罗夫斯基/Tadeusz Bór-Komorowski|总司令/Commander-in-chief;monter|“蒙特”赫鲁希切尔/Antoni Chruściel “Monter”|华沙指挥/Commander in Warsaw
 @B de 德军/Germans;bach|巴赫-热勒夫斯基/Erich von dem Bach|指挥/Commander
-@u 0|约 40,000–50,000，有枪的不到十分之一到四分之一/40,000–50,000, few of them armed|阵亡约 15,000–18,000/15,000–18,000 killed|军队/Fighters|前后约 50,000/c. 50,000 in all|阵亡约 2,000–17,000，说法不一/2,000–17,000 killed; sources differ|ger_inf
+@u 0|约 40,000–50,000，枪很少/40,000–50,000, few guns|阵亡约 15,000–18,000/15,000–18,000 killed|军队/Fighters|前后约 50,000/c. 50,000 in all|约 2,000–17,000，说法不一/2,000–17,000, disputed|ger_inf
 @u 0|0|0|平民/Civilians|约 150,000–200,000 人死亡/150,000–200,000 died|0|0
 @zh
 1939 年 9 月，德国跟苏联把波兰分了，这是第四回。国家没有了，政府在伦敦，国内有一支地下军，叫救国军，三四十万人，上课也在地下上，一座华沙城里有上百万人，过了五年。1943 年春天，犹太人的隔都起义过，几百个年轻人拿手枪跟德国人打了四个星期，那一片给夷平了。

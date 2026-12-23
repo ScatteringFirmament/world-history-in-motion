@@ -516,7 +516,7 @@ c|tilly|T|hre|*|12.29,51.385|蒂利/Tilly|皇帝军统帅/Imperial commander
 @res 瑞典胜/Swedish victory
 @A se 瑞典与萨克森/Sweden and Saxony;gustavus|古斯塔夫·阿道夫/Gustavus Adolphus|国王/King;hornse|古斯塔夫·霍恩/Gustav Horn|将军/General
 @B hre 皇帝与天主教同盟/The Emperor and the Catholic League;tilly|蒂利/Tilly|统帅/Commander;pappenheim|帕彭海姆/Pappenheim|骑兵/Cavalry
-@u musk17|约 23,000 瑞典人，16,000–18,000 萨克森人/23,000 Swedes, 16,000–18,000 Saxons|约 5,500/c. 5,500|军队/Army|约 35,000/c. 35,000|阵亡约 7,600，被俘约 6,000–9,000/7,600 killed, 6,000–9,000 captured|pike
+@u musk17|约 39,000–41,000/39,000–41,000|约 5,500/c. 5,500|军队/Army|约 35,000/c. 35,000|阵亡约 7,600，被俘约 6,000–9,000/7,600 killed, 6,000–9,000 captured|pike
 @u gun18|约 66 门/c. 66|0|大炮/Guns|约 27 门/c. 27|全部被缴/All captured|gun18
 @zh
 白山以后十年，皇帝一直在赢，下命令叫新教徒把八十年来占的教会土地都还回来。

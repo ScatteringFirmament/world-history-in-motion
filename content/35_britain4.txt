@@ -360,7 +360,7 @@ p|苏伊士/Suez|*|32.55,29.97|e d=-10,8
 p|特拉维夫/Tel Aviv|*|34.78,32.08|e d=-8,-6
 g|西奈半岛/Sinai|18|*|33.8,29.5|
 g|苏伊士运河/Suez Canal|13|*|32.2,30.45|r=-80 dk
-c|nasser|E|eg|*|31.0,31.2|纳赛尔/Gamal Abdel Nasser|埃及总统/President of Egypt
+c|nasser|E|eg|*|30.5,31.0|纳赛尔/Gamal Abdel Nasser|埃及总统/President of Egypt
 c|dayan|I|xil|0|35.3,30.7|达扬/Moshe Dayan|以军总参谋长/Israeli chief of staff
 c|stockwell|B|uk|1|33.6,31.5|斯托克韦尔/Hugh Stockwell|英法登陆部队/Anglo-French landing force
 @tags 战役/Battle,冷战/Cold War

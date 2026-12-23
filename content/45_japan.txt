@@ -60,15 +60,15 @@ x|2|122.18,37.5|威海卫/Weihaiwei
 p|平壤/Pyongyang|*|125.75,39.03|s d=10,-4
 p|汉城/Seoul|*|126.98,37.57|s d=8,8
 p|天津/Tientsin|*|117.7,39.0|s d=8,-6
-g|黄海/Yellow Sea|17|*|124.0,36.6|dk
+g|黄海/Yellow Sea|17|*|124.9,36.4|dk
 g|渤海/Bohai Sea|15|*|119.8,38.6|dk
-c|ito_s|J|jp|*|124.9,36.6|伊东祐亨/Itō Sukeyuki|日本舰队司令/Japanese admiral
+c|ito_s|J|jp|*|123.5,36.95|伊东祐亨/Itō Sukeyuki|日本舰队司令/Japanese admiral
 c|dingrc|Q|qing|*|120.0,40.2|丁汝昌/Ding Ruchang|北洋水师提督/Admiral of the Beiyang Fleet
 @tags 战争/War,海战/Naval battle
 @res 日本胜，订《马关条约》/Japanese victory. Treaty of Shimonoseki
 @A jp 日本/Japan;ito_s|伊东祐亨/Itō Sukeyuki|联合舰队/Combined Fleet;yamagata|山县有朋/Yamagata Aritomo|第1军/1st Army;itoh|伊藤博文/Itō Hirobumi|首相/Prime minister
 @B qing 清朝/Qing China;dingrc|丁汝昌/Ding Ruchang|北洋水师/Beiyang Fleet;lihz|李鸿章/Li Hongzhang|直隶总督/Viceroy of Zhili;dengsc|邓世昌/Deng Shichang|“致远”舰长，阵亡/Captain of the Zhiyuan, killed
-@u jp_inf|约 240,000/c. 240,000|约 13,500，多数病死/c. 13,500, mostly of disease|陆军/Army|约 350,000–600,000，投入一部分/350,000–600,000, partly engaged|约 35,000/c. 35,000|0
+@u jp_inf|约 240,000/c. 240,000|约 13,500，多数病死/c. 13,500, mostly of disease|陆军/Army|约 350,000–600,000/350,000–600,000|约 35,000/c. 35,000|0
 @u jp_ca|黄海 12 艘/12 at the Yalu|0 艘，5 艘受损/None lost, 5 damaged|军舰/Ships|黄海 14 艘/14 at the Yalu|5 艘；后来全军覆没/5, and later all the rest|0
 @zh
 明治以后的日本跟洋务以后的中国，都去德国、英国买军舰。北洋水师有两条七千吨的铁甲舰“定远”“镇远”，亚洲最大，1886 年开到长崎去，日本小孩后来玩打定远的游戏。日本天皇每天少吃一顿饭，官员捐一成薪水，造快船。中国这边，太后要过六十大寿，修颐和园，海军的钱挪过去一块，最后几年一条新船也没有买。
@@ -281,7 +281,7 @@ c|hyakutake|J|ij|*|159.35,-9.45|百武晴吉/Hyakutake Harukichi|日军第17军/
 @res 盟军胜/Allied victory
 @A us48 美国与盟军/United States and Allies;vandegrift|范德格里夫特/Alexander Vandegrift|陆战队第1师/1st Marine Division;halsey|哈尔西/William Halsey|南太平洋司令/South Pacific Command
 @B ij 日本/Japan;hyakutake|百武晴吉/Hyakutake Harukichi|第17军/17th Army;tanaka_r|田中赖三/Tanaka Raizō|驱逐舰队/Destroyers
-@u us_inf|约 60,000/c. 60,000|约 7,100 阵亡，含海军/c. 7,100 killed, incl. navy|军队/Army|约 36,000/c. 36,000|约 19,000–25,000 死亡，半数以上是饿死病死/19,000–25,000 dead, more than half of hunger and disease|jp_inf
+@u us_inf|约 60,000/c. 60,000|约 7,100 阵亡，含海军/c. 7,100 killed, incl. navy|军队/Army|约 36,000/c. 36,000|约 19,000–25,000，多半饿死病死/19,000–25,000, mostly of hunger|jp_inf
 @u us_ca|29 艘沉没/29 sunk|615 架飞机/615 aircraft|军舰/Ships|38 艘沉没/38 sunk|683–880 架飞机/683–880 aircraft|jp_ca
 @zh
 珍珠港以后半年，日本拿下了香港、马来亚、新加坡、菲律宾、荷属东印度、缅甸，中途岛丢了四条航空母舰。然后美国侦察机看见，在所罗门群岛一座谁也没有听过的岛上，日本人在修一条跑道。修好了，去澳大利亚的航路就断了。

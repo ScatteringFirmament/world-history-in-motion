@@ -545,7 +545,7 @@ w|M|5|1|22.53,40.357 22.515,40.37 22.5,40.395|珀尔修斯国王先走了/King P
 x|1|22.565,40.337|
 p|彼得那/Pydna|*|22.6,40.373|e d=-10,0
 g|奥林波斯山麓/Foothills of Olympus|15|*|22.49,40.325|
-g|塞尔迈湾/Thermaic Gulf|16|*|22.655,40.34|dk
+g|塞尔迈湾/Thermaic Gulf|15|*|22.628,40.335|dk
 c|aemilius|R|rep|*|22.52,40.312|埃米利乌斯·保卢斯/Aemilius Paullus|罗马执政官/Roman consul
 c|perseus|M|mac|*|22.54,40.38|珀尔修斯/Perseus|马其顿国王/King of Macedon
 @tags 战役/Battle,马其顿/Macedon,罗马/Rome

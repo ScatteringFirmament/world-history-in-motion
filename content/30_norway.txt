@@ -120,7 +120,7 @@ x|1|12.98,54.72|
 p|吕根岛/Rügen|*|13.4,54.42|s d=10,8
 p|哥本哈根/Copenhagen|*|12.57,55.68|e d=-10,0
 g|波罗的海/Baltic Sea|17|*|14.6,55.0|dk
-c|olaf1|N|0|*|14.6,54.15|奥拉夫·特吕格瓦松/Olaf Tryggvason|挪威国王/King of Norway
+c|olaf1|N|0|*|14.0,54.05|奥拉夫·特吕格瓦松/Olaf Tryggvason|挪威国王/King of Norway
 c|svein|D|dk|*|11.2,55.0|“八字胡”斯文/Svein Forkbeard|丹麦国王/King of Denmark
 @tags 海战/Naval battle,维京时代/Viking Age
 @res 丹麦与瑞典胜/Danish and Swedish victory

@@ -57,13 +57,13 @@ w|A|8|0|16.44,48.245 16.455,48.23 16.473,48.219|希勒与贝勒加德/Hiller and
 w|A|7|0|16.5,48.25 16.498,48.235 16.495,48.218|霍恩措伦/Hohenzollern|s d=10,-12 k=f:hab
 w|A|7|0|16.56,48.225 16.54,48.215 16.516,48.207|罗森贝格/Rosenberg|s d=12,-8 k=f:hab
 w|F|7|1|16.487,48.2 16.493,48.21 16.5,48.224|拉纳中路猛攻/Lannes attacks in the centre|s d=16,-26 i=cuirass,60,.4,34,0,f
-x|1|16.462,48.168|浮桥被冲断/The bridge is swept away
+x|1|16.462,48.168|浮桥断了/Bridge down
 x|1|16.482,48.216|
 w|F|7|1|16.485,48.198 16.478,48.186 16.47,48.176|退回洛鲍岛/Back to Lobau|s d=14,12 dash k=f:fr
 p|维也纳/Vienna|*|16.4,48.208|e d=-8,0
 g|洛鲍岛/Lobau|13|*|16.52,48.172|
 g|多瑙河/Danube|15|*|16.43,48.19|r=-40 dk
-c|napoleon|F|fr|*|16.41,48.165|拿破仑/Napoleon|法国皇帝/Emperor of the French
+c|napoleon|F|fr|*|16.382,48.18|拿破仑/Napoleon|法国皇帝/Emperor of the French
 c|charlesa|A|hab|*|16.55,48.25|卡尔大公/Archduke Charles|奥地利统帅/Austrian commander
 @tags 战役/Battle,拿破仑战争/Napoleonic Wars
 @res 奥地利胜/Austrian victory
