@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="zh"><head><meta charset="utf-8"><title>世界历史演进</title>
-<meta name="claude:search" content="世界历史演进：一张会动的世界历史地图，从公元前 500 年到 1945 年。可以滚轮缩放、按年份自动播放、看各国疆域和旗帜，点开战役看分阶段地图和故事。World History in Motion: an animated historical world map and battle atlas with a timeline.">
+<meta name="claude:search" content="世界历史演进：一张会动的世界历史地图，从公元前 500 年到 1960 年。可以滚轮缩放、按年份自动播放、看各国疆域和旗帜，点开战役看分阶段地图和故事。World History in Motion: an animated historical world map and battle atlas with a timeline.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="lib/maplibre-gl.css"><link rel="stylesheet" href="style.css"></head>
 <body><div id="ui"><div id="map"></div><svg id="ov" aria-hidden="true"></svg><div id="labs" aria-hidden="true"></div><div id="ovh"></div><div class="vig"></div>
-<header class="p top"><span class="logo" id="logo"></span><div class="srch"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 5 5" stroke="currentColor" stroke-width="2"/></svg><input id="q" type="search" autocomplete="off"><div id="qr" class="pop" hidden></div></div><span class="sp"></span><button class="btn" id="tB"></button><button class="btn" id="tE"></button><button class="btn" id="tF"></button><button class="btn plain" id="ab"></button><div class="lang"><button class="btn line" id="lb" aria-haspopup="true"></button><div id="lm" class="pop" hidden></div></div></header>
+<header class="p top" id="top"><span class="logo" id="logo"></span><div class="srch"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m13 13 5 5" stroke="currentColor" stroke-width="2"/></svg><input id="q" type="search" autocomplete="off"><div id="qr" class="pop" hidden></div></div><span class="sp"></span><button class="btn" id="tB"></button><button class="btn" id="tE"></button><button class="btn" id="tF"></button><button class="btn plain" id="ab"></button><div class="lang"><button class="btn line" id="lb" aria-haspopup="true"></button><div id="lm" class="pop" hidden></div></div></header>
 <nav id="stg" hidden></nav>
 <section class="p card" id="card"></section>
 <section class="p sws" id="sws"></section>
@@ -13,5 +13,5 @@
 <footer class="p" id="tl"><div id="ctl"></div><svg id="ts"></svg></footer></div>
 <dialog id="dlg"></dialog><div id="ld"><b id="ldt">世界历史演进</b><i><s id="ldb"></s></i></div>
 <script src="lib/maplibre-gl.js"></script><script src="lib/topojson-client.min.js"></script>
-<script src="data/events.js"></script><script src="data/facts.js"></script><script src="data/info.js"></script><script src="data/story.js"></script><script src="data/scenes.js"></script><script src="data/flags.js"></script><script src="data/con.js"></script><script src="data/patches.js"></script><script src="data/areas.js"></script><script src="data/sm.js"></script>
+<script src="data/events.js"></script><script src="data/facts.js"></script><script src="data/info.js"></script><script src="data/info2.js"></script><script src="data/colour.js"></script><script src="data/rel.js"></script><script src="data/bio.js"></script><script src="data/story.js"></script><script src="data/scenes.js"></script><script src="data/flags.js"></script><script src="data/con.js"></script><script src="data/patches.js"></script><script src="data/areas.js"></script><script src="data/sm.js"></script>
 <script src="main.js"></script></body></html>

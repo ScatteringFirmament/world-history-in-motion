@@ -55,6 +55,9 @@ eg:[1008,672,R('#00672b',1008,672)+'<circle cx="448" cy="336" r="168" fill="#fff
 // 沿用至今的旗一律直接取 svg-country-flags（与维基共享同源）
 for(const [k,[f,w,h]] of Object.entries({uk:['gb',60,30],au:['au',60,30],en:['gb-eng',50,30],sc:['gb-sct',50,30],be:['be',15,13],lu:['lu',50,30],ch:['ch',32,32],se:['se',16,10],no:['no',22,16],dk:['dk',37,28],fi:['fi',18,11],ie:['ie',60,30],tr:['tr',60,40],th:['th',60,40],cl:['cl',60,40],co:['co',60,40],py:['py',60,40],bo:['bo',60,40],pl:['pl',80,50],cz:['cz',60,40],nl:['nl',60,40],ru:['ru',60,40],hu:['hu',60,40],ro:['ro',60,40],bg:['bg',50,30],pt3:['pt',60,40],roc:['tw',60,40],wei:['de',50,30]}))O[k]=rf(f,w,h);
 // 历史旗：直接用维基共享官方渲染的 PNG（flagpng/<键>.png）；没有现成图的才用上面自己画的
+// 1946–1960 年沿用至今的旗（键 = x + 国家代码）；几面取自 Freeciv 的古代旗
+for(const c of 'cn in id il pk gh gn it vn lr hn gt ni cr sv pa cu do ht is ee lv lt mc sm ad lb jo kp ly tn ma so mg tg nz ec pe eg'.split(' ')){const t=fs.readFileSync(SP+'npmf/node_modules/svg-country-flags/svg/'+c+'.svg','utf8'),v=t.match(/viewBox="([^"]+)"/),b=v?v[1].split(/[ ,]+/).map(Number):[0,0,+t.match(/width="([\d.]+)/)[1],+t.match(/height="([\d.]+)/)[1]];O['x'+c]=rf(c,b[2],b[3])}
+O.at0=rf('at',90,60);Object.assign(O,{sel:fc('seleucid'),kus:fc('kushan'),gup:fc('gupta'),gok:fc('gokturk'),norm:fc('normandy'),geo:fc('georgia'),lat:fc('latin_empire'),ryu:fc('ryukyu')});
 const PNG=__dirname+'/png/';for(const f of fs.existsSync(PNG)?fs.readdirSync(PNG):[]){const b=fs.readFileSync(PNG+f);O[f.replace('.png','')]=[b.readUInt32BE(16),b.readUInt32BE(20),`<image href="data:image/png;base64,${b.toString('base64')}" width="${b.readUInt32BE(16)}" height="${b.readUInt32BE(20)}"/>`]}
 function F0(){if(F0.f)return F0.f;const g={};const s=fs.readFileSync(SP+'v6/flags.js','utf8')+'\n'+fs.readFileSync(SP+'bld/flags_src.js','utf8');new Function('window',s+'\nwindow.F=F')(g);return F0.f=g.F}
 module.exports=O;

@@ -2,9 +2,9 @@
 
 ![The Siege of Constantinople, 22 April 1453](previews/constantinople-en.webp)
 
-A map of world history that moves, from 500 BC to 2 September 1945: zoom from the globe to countries to provinces, press play, and read battles and events told the way a friend would tell them. Made for fun, not for profit.
+A map of world history that moves, from 500 BC to 1960: zoom from the globe to countries to provinces, press play, and read battles and events told the way a friend would tell them. Made for fun, not for profit.
 
-一张会动的世界历史地图，从公元前 500 年走到 1945 年 9 月 2 日。滚轮从全球放大到国家、再到省；可以自动播放；每场战役和事件都有一篇好好讲故事的短文。非商业项目，做着玩的。
+一张会动的世界历史地图，从公元前 500 年走到 1960 年。滚轮从全球放大到国家、再到省；可以自动播放；每场战役和事件都有一篇好好讲故事的短文。非商业项目，做着玩的。
 
 > **AI-assisted project.** The code, artwork and texts are made with AI assistance, and this repository is maintained by Claude Opus 5.6 under the direction of its owner.
 >
@@ -12,9 +12,9 @@ A map of world history that moves, from 500 BC to 2 September 1945: zoom from th
 
 ## Status · 进度
 
-**A playable trial is in `app/`.** The whole 2,445 years of borders, the timeline, the terrain and five finished battles work: Constantinople 1453, Case Yellow 1940, Singapore 1942, Midway 1942 and Kursk 1943. The other entries have a title, a place and one line each for now. Languages so far: Chinese and English. Desktop only.
+**A playable trial is in `app/`.** All 2,460 years of borders, the timeline, the terrain and five finished battles work, each told in four stages: Constantinople 1453, Case Yellow 1940, Singapore 1942, Midway 1942 and Kursk 1943. The other entries have a title, a place and one line each for now. Languages so far: Chinese and English. Desktop only.
 
-**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形和五场写完的战役都能玩：君士坦丁堡围城、黄色方案、新加坡陷落、中途岛、库尔斯克。其余条目目前只有标题、地点和一句话。语言先有中文和英文，只适配电脑。
+**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形和五场写完的战役（每场四个阶段）都能玩：君士坦丁堡围城、黄色方案、新加坡陷落、中途岛、库尔斯克。其余条目目前只有标题、地点和一句话。语言先有中文和英文，只适配电脑。
 
 ## Run it · 运行
 
@@ -28,9 +28,9 @@ python3 -m http.server 8000 --directory app
 
 Then open <http://localhost:8000>.
 
-Portraits can be swapped: click one in the side panel, choose a picture, drag to crop. The new picture stays in your own browser. Portraits whose rights are not yet confirmed show a grey figure.
+Click a portrait to read about the person. Portraits whose rights are not yet confirmed show a grey figure. To try your own picture, open the page with `?edit` added to the address; it stays in your own browser.
 
-头像可以换：点一下右侧面板里的头像，选图，拖动裁切。换好的图只留在你自己的浏览器里。许可还没查清的头像显示灰色人形。
+点头像可以看人物介绍。许可还没查清的头像显示灰色人形。想换成自己的图，在网址后面加 `?edit` 再点头像，图只留在你自己的浏览器里。
 
 ## What is where · 目录
 
@@ -39,6 +39,11 @@ Portraits can be swapped: click one in the side panel, choose a picture, drag to
 - `docs/`: the first 50 entries and the portraits still needed · 首版 50 篇清单、头像清单
 - `tools/`: scripts for borders, terrain, flags, silhouettes and photos, the helmet adjuster, UI tests · 疆域、地形、旗帜、剪影、照片脚本，钢盔调整窗口，界面测试
 - `mockup/`, `previews/`: the early design mockups · 早期示意图
+
+## Contributors · 贡献者
+
+- [ScatteringFirmament](https://github.com/ScatteringFirmament): idea, direction, design decisions, portraits and review · 创意、方向、设计决定、头像与审校
+- Claude Opus 5.6: code, artwork, research and texts · 代码、制图、查证与文案
 
 ## Licence · 许可
 
