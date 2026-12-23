@@ -12,9 +12,9 @@ A map of world history that moves, from 500 BC to 1960: zoom from the globe to c
 
 ## Status · 进度
 
-**A playable trial is in `app/`.** All 2,460 years of borders, the timeline, the terrain and five finished battles work, each told in four stages: Constantinople 1453, Case Yellow 1940, Singapore 1942, Midway 1942 and Kursk 1943. The other entries have a title, a place and one line each for now. Languages so far: Chinese and English. Desktop only.
+**A playable trial is in `app/`.** All 2,460 years of borders, the timeline, the terrain and 110 battles and events, each with its full story in Chinese and English. Most of the battles are told in stages on the map, with moving arrows, unit badges and silhouettes. Desktop only. Six more languages are planned.
 
-**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形和五场写完的战役（每场四个阶段）都能玩：君士坦丁堡围城、黄色方案、新加坡陷落、中途岛、库尔斯克。其余条目目前只有标题、地点和一句话。语言先有中文和英文，只适配电脑。
+**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形，加上 110 场战役和事件，每一篇都有中英文正文；多数战役在地图上分阶段演示，有穿插箭头、部队标志和剪影。只适配电脑，另外六种语言还没做。
 
 ## Run it · 运行
 
@@ -36,7 +36,8 @@ Click a portrait to read about the person. Portraits whose rights are not yet co
 
 - `app/`: the playable trial · 试玩版
 - `PROJECT.md`: the full brief and the design decisions (Chinese) · 完整需求与设计决定
-- `docs/`: the first 50 entries and the portraits still needed · 首版 50 篇清单、头像清单
+- `content/`: the texts and battle maps in a compact plain-text format · 正文与战役地图的文本源文件
+- `docs/`: the list of entries and the portraits still needed · 条目清单、头像清单
 - `tools/`: scripts for borders, terrain, flags, silhouettes and photos, the helmet adjuster, UI tests · 疆域、地形、旗帜、剪影、照片脚本，钢盔调整窗口，界面测试
 - `mockup/`, `previews/`: the early design mockups · 早期示意图
 

@@ -47,3 +47,5 @@ dialog{border:0;border-radius:10px;padding:0;width:min(760px,92vw);max-height:86
 @keyframes fin{0%{opacity:0}40%{opacity:0}100%{opacity:1}}@keyframes fin2{0%,60%{opacity:0}100%{opacity:1}}.lb.o.in,.cmd.in{animation:fin .9s ease-out}.lb.o.in2{animation:fin2 1.5s ease-out}.who{margin-top:12px;flex-wrap:wrap}
 .lb.ul .fl{display:inline-block!important;margin:0 6px -4px 0!important}.lb.ul.e .fl{margin:0 0 -4px 6px!important}
 .lb.o{transition:opacity .25s}
+
+.bev{display:flex;flex-direction:column;gap:2px;margin-top:4px}.bev button{all:unset;cursor:pointer;display:flex;gap:12px;align-items:baseline;padding:6px 8px;margin-left:-8px;border-radius:6px;font-size:14px;line-height:1.4}.bev button:hover{background:#00000010}.bev button:focus-visible{outline:2px solid #2f6f8f}.bev span{flex:none;width:132px;color:#6a767a;font-size:12.5px}

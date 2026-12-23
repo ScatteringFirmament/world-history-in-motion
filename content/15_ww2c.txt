@@ -1,0 +1,329 @@
+=== stalingrad
+@meta 1942.645|1942年8月23日–1943年2月2日|23 August 1942 – 2 February 1943|b|斯大林格勒战役|Battle of Stalingrad|第二次世界大战|Second World War|44.52,48.7|DE RU RO IT HU
+@zb 德国人花三个月抢一座城市，抢到了九成。然后苏联人把口袋扎上了。
+@eb The Germans took three months over one city, and had nine-tenths of it. Then the Russians closed the bag.
+@key Union of Soviet Socialist Republics|1942
+@st 到伏尔加河/To the Volga|8月23日–9月/23 Aug – Sept|1942.66|1942年8月下旬/Late August 1942
+@st 老鼠战争/The war of the rats|9–11月/Sept–Nov|1942.8|1942年10月/October 1942|stalcity
+@st 天王星/Uranus|11月19–23日/19–23 Nov|1942.89|1942年11月21日/21 November 1942
+@st 冬天的雷雨/Winter Storm|12月–2月2日/Dec – 2 Feb|1942.97|1942年12月19日/19 December 1942
+@col D=#45494e R=#b5202a V=#7d6a3a
+w|D|7|0|42.7,48.75 43.4,48.9 44.1,48.85 44.6,48.85|保卢斯第6集团军/Paulus, Sixth Army|m d=-40,-26 k=f:de i=pz4d,68,.35,0,34,f
+w|D|6.5|0|42.9,47.3 43.6,47.6 44.2,48.2 44.45,48.5|霍特，第24装甲师/Hoth, 24th Panzer Div.|e d=-12,10 k=pz24
+i|he111|66|0|45.4,48.1|f
+f|R|0|42.2,49.6 43.2,49.3 44.2,49.2 44.7,48.95|
+w|D|6|1|44.38,48.72 44.44,48.715 44.5,48.71|第71、第76师/71st and 76th Divisions|e d=-10,-14 k=f:de i=ger_inf,30,.2,10,40,f
+w|D|6|1|44.44,48.8 44.52,48.8 44.58,48.79|第14装甲师，拖拉机厂/14th Panzer, the Tractor Factory|e d=-10,-4 k=f:de i=pz3,64,.2,-20,34,f
+w|D|5|1|44.4,48.63 44.46,48.65 44.5,48.67|第24装甲师/24th Panzer Div.|e d=-10,6 k=pz24
+f|R|1|44.6,48.82 44.595,48.79 44.575,48.76 44.56,48.735 44.54,48.71 44.53,48.69 44.52,48.67|
+w|R|4.5|1|44.67,48.735 44.62,48.73 44.565,48.725|近卫第13师渡河/13th Guards cross over|s d=12,-2 k=f:su i=sov_inf,28,.2,44,30,n
+w|R|3|1|44.68,48.79 44.64,48.785 44.605,48.785|
+x|1|44.537,48.742|马马耶夫岗/Mamayev Kurgan
+b|V|2|ro3|42.6,49.35|60,14|-8|罗马尼亚第3集团军/Romanian Third Army|e d=-34,-12 k=f:ro
+b|V|2|ro4|44.6,47.5|16,46|10|罗马尼亚第4集团军/Romanian Fourth Army|e d=-16,18 k=f:ro
+w|R|7.5|2|42.5,49.75 42.6,49.2 43.0,48.8 43.45,48.68|瓦图京西南方面军/Vatutin, South-Western Front|e d=-12,-6 k=f:su i=t34,64,.35,-52,14,f
+w|R|6|2|43.5,49.7 43.4,49.3 43.4,48.95|顿河方面军/Don Front|s d=14,-4 k=f:su
+w|R|7|2|45.1,47.9 44.6,47.95 44.0,48.3 43.6,48.6|叶廖缅科斯大林格勒方面军/Yeremenko, Stalingrad Front|s d=14,10 k=f:su i=t34,64,.25,40,30,n
+x|2|43.52,48.69|卡拉奇/Kalach
+b|D|23|six|44.15,48.75|58,34|0|第6集团军/Sixth Army|m d=0,-30 k=f:de
+w|D|7|3|43.0,47.5 43.6,47.75 44.0,48.05|曼施坦因，第6装甲师/Manstein, 6th Panzer Div.|e d=-12,8 k=pz6 i=pz4,70,.35,10,40,f
+w|R|6|3|44.6,48.3 44.3,48.15 44.1,48.1|近卫第2集团军挡住/2nd Guards Army holds|s d=12,8 k=f:su
+w|R|7|3|42.3,49.7 41.8,49.0 41.6,48.4|小土星：砸掉意军/Little Saturn: the Italian front goes|m d=-10,-22
+i|he111|60|3|43.2,48.4|f
+p|斯大林格勒/Stalingrad|023|44.52,48.71|s d=10,4
+p|卡拉奇/Kalach|0|43.52,48.69|m d=0,20
+p|拖拉机厂/Tractor Factory|1|44.602,48.803|s d=10,-6
+p|红十月厂/Red October|1|44.568,48.762|s d=10,2
+p|巴甫洛夫楼/Pavlov’s House|1|44.533,48.716|s d=10,2
+p|科捷利尼科沃/Kotelnikovo|23|43.14,47.63|e d=-8,14
+p|塔钦斯卡娅机场/Tatsinskaya airfield|3|41.28,48.2|s d=8,14
+g|伏尔加河/Volga|17|1|44.65,48.7|r=60 dk
+g|伏尔加河/Volga|15|023|45.3,48.75|dk
+g|顿河/Don|15|023|42.3,48.6|dk
+c|paulus|D|de|013|41.7,47.7|保卢斯/Friedrich Paulus|第6集团军/Sixth Army
+c|paulus|D|de|1|44.36,48.675|保卢斯/Friedrich Paulus|第6集团军/Sixth Army
+c|chuikov|R|su|1|44.69,48.655|崔可夫/Vasily Chuikov|第62集团军/62nd Army
+c|zhukov|R|su|2|46.4,49.3|朱可夫/Georgy Zhukov|副最高统帅/Deputy supreme commander
+c|manstein|D|de|3|46.2,47.5|曼施坦因/Erich von Manstein|顿河集团军群/Army Group Don
+@tags 战役/Battle,二战/WWII
+@res 苏军胜/Soviet victory
+@A su 苏军/Red Army;chuikov|崔可夫/Vasily Chuikov|第62集团军/62nd Army;zhukov|朱可夫/Georgy Zhukov|反攻计划/Planned the counter-blow;vatutin|瓦图京/Nikolai Vatutin|西南方面军/South-Western Front
+@B de 德国与盟国/Germany and its allies;paulus|保卢斯/Friedrich Paulus|第6集团军/Sixth Army;hoth|霍特/Hermann Hoth|第4装甲集团军/4th Panzer Army;manstein|曼施坦因/Erich von Manstein|顿河集团军群/Army Group Don
+@u sov_inf|反攻时约 114 万/c. 1,140,000 at the counter-attack|伤亡约 113 万，其中死亡失踪 48 万/c. 1,130,000 casualties, 480,000 dead or missing|兵力/Troops|反攻时约 104 万，含盟国军队/c. 1,040,000, allies included|伤亡被俘约 75–85 万/750,000–850,000 casualties|ger_inf
+@u t34|约 900 辆/c. 900|约 4,340 辆/c. 4,340 lost|坦克/Tanks|约 500 辆/c. 500|约 1,500 辆/c. 1,500 lost|pz4
+@u il2|约 1,100 架/c. 1,100|约 2,770 架/c. 2,770 lost|飞机/Aircraft|约 730 架/c. 730|约 900 架/c. 900 lost|he111
+@unote 损失按 1942 年 7 月至 1943 年 2 月的整场会战估算，各家数字差别很大。/Losses are estimates for the whole campaign, July 1942 to February 1943, and vary a great deal.
+@zh
+1942 年夏天，希特勒要的是高加索的油，斯大林格勒只是顺路要守的一个角。走着走着他两样都要，把军队劈成两半，一半去南边，一半往东。也许是因为那座城的名字。
+
+8 月 23 日，第 16 装甲师在草原上跑了一整天，傍晚看见了伏尔加河，挡在前头的高射炮打得很准，冲上去一看，炮手是一些刚从工厂出来的姑娘。那天下午六百架飞机把城炸了，木头房子和油罐全着了，死了好几万人，因为斯大林不许老百姓撤，他说，军队不会替一座空城拼命。
+
+司令部的地图上，城市已经画上了记号。第 6 集团军的司令保卢斯是个爱干净的人，一天换两次衬衣，参谋出身，从来没有带过比营大的部队打仗。
+--
+城沿着河拉成一条，几十公里长，几百米到几公里宽。守城的崔可夫把阵地摆得离德国人越近越好，近到德国飞机不敢扔炸弹，叫“抱住敌人的腰带”。一座楼里，一楼德国人，二楼苏联人，三楼又是德国人。德国兵写信说，这叫老鼠战争，厨房拿下来了，客厅还在打。
+
+火车站两个星期换了十几次手。近卫第 13 师夜里坐船过来一万人，到最后没剩几百。中士巴甫洛夫带人占了一栋四层楼，守了差不多两个月，崔可夫喜欢讲，德国人在这栋楼前死的人，比打下巴黎死的还多。拖拉机厂一边挨打一边造坦克，漆也不刷，工人开出厂门就打仗。
+
+11 月 8 日，希特勒在慕尼黑的啤酒馆里说，我们已经拿下它了，只剩几个小地方。这时候德国人手里有九成。
+--
+剩下那一成是饵。朱可夫从九月就开始攒，一百万人，夜里走，白天藏。两翼守着的不是德国人，是罗马尼亚人，没有什么反坦克炮，一直在喊，没有人理。有一个德国装甲师赶过来补位，坦克用草盖着放了很久，老鼠钻进去把电线啃了，一百多辆只开动了一小半。
+
+11 月 19 日早上大雾，八十分钟的炮，从北边打进来，20 日从南边打进来，23 日两头的坦克在卡拉奇附近碰了头，隔着老远差点打起来，看见绿色信号弹才抱到一起。里头关了二十五万到三十万人。
+
+保卢斯要突围，希特勒说，守住，空军会给你们送东西。戈林拍了胸脯，每天五百吨。
+--
+空军平均一天送了一百来吨，有一回打开箱子，是避孕套，还有一箱胡椒。曼施坦因 12 月从南边来救，走到离口袋四十八公里的地方，夜里里面的人都能看见他的炮光。保卢斯说没有命令不能动，也没有油动。苏联人又在西边砸穿了意大利人的防线，抄了飞机场，曼施坦因只好回头。
+
+圣诞节那天，柏林的广播说，现在接通斯大林格勒，那边传来一阵合唱。里头的人听见了，都知道不是他们唱的。
+
+一天面包五十克。1 月 30 日，希特勒升保卢斯当元帅，德国历史上从来没有元帅投降过，意思很清楚。第二天早上，保卢斯在百货大楼的地下室里当了俘虏，说，我不打算为这个波希米亚下士开枪自杀。2 月 2 日，北边的也停了。活着走出来九万一千人，后来回到德国的大约有五千到六千。
+
+德国的电台放了三天哀乐。
+@en
+In the summer of 1942 what Hitler wanted was the oil of the Caucasus. Stalingrad was only a corner that would have to be guarded on the way. After a while he wanted both, and cut his army in half, with one part going south and the other going east. It may have been the name.
+
+On 23 August the 16th Panzer Division crossed forty miles of steppe in a day and saw the Volga in the evening. Some anti-aircraft guns had held it up, and had been very well served. When they were overrun it turned out that the crews were girls just out of the factories. That afternoon six hundred aircraft bombed the city, and the wooden houses and the oil tanks went up. The dead were in their thousands, perhaps tens of thousands. Stalin hadn’t let the people leave. Soldiers don’t fight for an empty city, he said.
+
+General Paulus, of the Sixth Army, was very clean, and changed his shirt twice a day. He was a staff officer. He had never commanded anything larger than a battalion in battle.
+--
+The city was a long thin strip beside the river. Chuikov, who had to hold it, kept his men as near to the Germans as they could get, so near that the German pilots didn’t dare to bomb them. He called it hugging the enemy. There were houses with Germans on the ground floor, Russians on the first and Germans on the second. The soldiers wrote home that it was a war of rats. They had captured the kitchen, and were still fighting for the living room.
+
+The railway station changed hands more than a dozen times. Ten thousand men of the 13th Guards came over in boats at night, and at the end there were a few hundred. A Sergeant Pavlov held a block of flats for nearly two months. Chuikov used to say that the Germans had lost more men outside it than they had in taking Paris. The Tractor Factory went on making tanks while it was being shelled. They weren’t painted. The workers drove them out of the gate and into the battle.
+
+On 8 November Hitler told a beer hall in Munich that they had it, really, except for a few little pockets. He had about nine-tenths.
+--
+The other tenth was bait. Zhukov had been saving up since September. He had a million men who moved by night and hid by day. The Germans’ flanks were held by Romanians, who had hardly any anti-tank guns, and kept saying so. There was a panzer division in reserve behind them. Its tanks had been standing under straw for weeks, and mice had got in and eaten the wiring. Of a hundred or so, fewer than half would start.
+
+On the morning of 19 November there was thick fog. The guns fired for eighty minutes, and the tanks came in from the north. The next day they came in from the south. On the 23rd the two met near Kalach, and nearly opened fire on each other before somebody saw the green flares. There were between two hundred and fifty and three hundred thousand men inside.
+
+Paulus wanted to break out. Hitler told him to stay, and said that the air force would bring whatever he needed. Göring had promised five hundred tons a day.
+--
+They managed about a hundred. One of the crates had pepper in it, and another had contraceptives. In December Manstein came from the south to get them out, and was within forty-eight kilometres. At night they could see the flashes of his guns. Paulus said that he couldn’t move without orders, and he hadn’t the petrol to do it with. Then the Russians went through the Italians further west and overran the airfields, and Manstein had to turn back.
+
+On Christmas Eve the radio in Berlin announced that it was going over to Stalingrad, and there was the sound of a choir. The men in Stalingrad heard it too, and knew that it wasn’t them.
+
+They had fifty grams of bread a day. On 30 January Hitler made Paulus a field marshal. No German field marshal had ever been taken alive, and it was quite clear what was meant. The next morning Paulus was captured in the cellar of a department store. He had no intention, he said, of shooting himself for that Bohemian corporal. The last of them stopped on 2 February. Ninety-one thousand walked out. Five or six thousand ever got home.
+
+The German radio played solemn music for three days.
+
+=== tunisia
+@meta 1942.86|1942年11月8日–1943年5月13日|8 November 1942 – 13 May 1943|b|突尼斯战役|The Tunisian campaign|第二次世界大战|Second World War|9.8,36.2|DE IT EN US FR
+@zb 美国兵第一回跟德国人交手，在一个山口被隆美尔打跑了。两个月以后，那边二十多万人投降。
+@eb The Americans met the Germans for the first time, and Rommel chased them through a mountain pass. Less than three months later more than two hundred thousand men surrendered.
+@key United States of America|1942
+@st 赛跑/The race for Tunis|1942年11–12月/Nov–Dec 1942|1942.93|1942年12月/December 1942
+@st 卡塞林/Kasserine|1943年2月14–25日/14–25 Feb 1943|1943.14|1943年2月20日/20 February 1943
+@st 马雷特/The Mareth Line|1943年3–4月/Mar–Apr 1943|1943.23|1943年3月26日/26 March 1943
+@st 突尼斯城/Tunis|1943年5月/May 1943|1943.35|1943年5月7日/7 May 1943
+@col D=#45494e E=#a83a2c U=#2b478f F=#23408a
+w|E|6|0|7.2,36.85 8.2,36.75 9.3,36.75|安德森第1集团军/Anderson, First Army|m d=-10,-24 k=f:uk
+w|U|5|0|7.0,36.3 8.2,36.45 9.4,36.65|美军一部/Some Americans|e d=-2,20 k=us1
+w|D|6|0|11.9,37.55 11.2,37.3 10.35,36.95|空运和船运/By air and sea|s d=12,-4 k=f:de i=he111,60,.4,58,10,n
+w|D|5|0|10.1,36.8 9.8,36.75 9.65,36.7|第10装甲师/10th Panzer Div.|s d=14,14 k=pz10
+w|D|7|1|9.9,34.95 9.4,35.0 8.9,35.15 8.6,35.35|隆美尔，第21装甲师/Rommel, 21st Panzer Div.|s d=14,4 k=pz21 i=pz4d,66,.35,10,38,n
+w|D|6|1|9.7,35.35 9.2,35.45 8.75,35.6|第10装甲师/10th Panzer Div.|s d=12,-6 k=pz10
+w|D|4.5|1|9.2,34.45 8.8,34.7 8.6,35.0|意军“半人马座”师/Italian Centauro Div.|s d=14,8 k=f:it61
+b|U|1|us|8.3,35.45|36,12|65|弗雷登多尔第2军/Fredendall, II Corps|e d=-16,-8 k=us1
+x|1|8.62,35.26|卡塞林山口/Kasserine Pass
+w|E|7|2|11.35,33.4 10.8,33.5 10.35,33.65|蒙哥马利第8集团军/Montgomery, Eighth Army|m d=-20,28 k=f:uk i=sherman,62,.2,30,-36,f
+w|E|5.5|2|10.5,33.3 9.8,33.25 9.45,33.55 9.8,33.85|新西兰军绕过去/New Zealanders go round|e d=-14,12 k=f:nz
+f|D|2|10.35,33.8 10.2,33.6 10.05,33.45 9.95,33.3|wall
+w|U|5.5|2|8.6,34.4 9.0,34.35 9.45,34.3|巴顿，埃尔盖塔尔/Patton, El Guettar|e d=-10,-4 k=us1
+w|D|5.5|2|10.1,33.95 10.2,34.6 10.2,35.4|往北撤/Back to the north|s d=14,0 dash
+w|E|7|3|9.3,36.6 9.8,36.7 10.12,36.8|第6、第7装甲师/6th and 7th Armoured|e d=-6,20 k=f:uk i=sherman,62,.1,-20,48,f
+w|U|6|3|9.0,37.0 9.5,37.15 9.8,37.25|布莱德利第2军/Bradley, II Corps|m d=-20,-22 k=us1
+w|F|4.5|3|9.4,36.2 9.8,36.35 10.05,36.45|法军/French|e d=-10,8 k=f:fr
+b|D|3|cb|10.75,36.8|40,30|35|轴心国军/Axis forces|s d=30,-4 k=f:de
+p|突尼斯城/Tunis|*|10.18,36.8|s d=8,-8
+p|比塞大/Bizerte|*|9.87,37.27|s d=8,-6
+p|梅杰兹巴卜/Medjez el-Bab|03|9.61,36.65|m d=0,20
+p|斯法克斯/Sfax|*|10.76,34.74|s
+p|加贝斯/Gabès|*|10.1,33.88|s d=8,-6
+p|泰贝萨/Tébessa|1|8.12,35.4|e
+p|塔莱/Thala|1|8.67,35.57|m d=0,-10
+g|地中海/Mediterranean|18|*|11.7,35.6|dk
+g|阿特拉斯山/Atlas Mountains|15|0|7.6,35.6|
+c|rommel|D|de|12|12.6,35.0|隆美尔/Erwin Rommel|非洲集团军群/Army Group Africa
+c|eisenhower|U|us48|0|7.4,34.8|艾森豪威尔/Dwight D. Eisenhower|盟军总司令/Allied commander
+c|montgomery|E|uk|2|12.6,33.7|蒙哥马利/Bernard Montgomery|第8集团军/Eighth Army
+c|alexander_h|E|uk|3|7.7,35.6|亚历山大/Harold Alexander|第18集团军群/18th Army Group
+c|arnim|D|de|3|12.4,36.4|阿尼姆/Hans-Jürgen von Arnim|轴心国军司令/Axis commander
+@tags 战役/Battle,二战/WWII
+@res 盟军胜/Allied victory
+@A us48 盟军/Allies;eisenhower|艾森豪威尔/Dwight D. Eisenhower|总司令/Supreme commander;montgomery|蒙哥马利/Bernard Montgomery|第8集团军/Eighth Army;patton|巴顿/George S. Patton|美国第2军/US II Corps
+@B de 轴心国/Axis;rommel|隆美尔/Erwin Rommel|到 3 月 9 日/Until 9 March;arnim|阿尼姆/Hans-Jürgen von Arnim|接任/His successor
+@u us_inf|约 50 万人/c. 500,000|伤亡约 7.6 万人/c. 76,000 casualties|兵力/Troops|最多约 35 万人/350,000 at most|伤亡被俘约 29–36 万人/290,000–360,000 lost|ger_inf
+@u sherman|约 1,800 辆以上/1,800 or more|0|坦克/Tanks|约 500 辆/c. 500|大部分损失/Most of them lost|pz4d
+@zh
+1942 年 11 月 8 日，十万英美军队在摩洛哥和阿尔及利亚上岸。那地方归法国维希政府管，美国人怕法国人恨英国人，叫有些英国兵换上美国军服，还准备了大喇叭喊，别开枪，我们是你们的朋友！有的地方还是打了三天。
+
+然后是赛跑，东边八百公里就是突尼斯城，一旦拿下，隆美尔在利比亚就没有后路。德国人坐飞机，从西西里过来只要一个钟头，第一批落地的时候，法国总督还在打电话请示。英国人和美国人坐着卡车，走到离城二十多公里的地方，看见了清真寺的塔尖，下雨了，车子全陷在泥里。艾森豪威尔看见四个人推一辆摩托车，推不动，就决定过了冬天再说。
+--
+隆美尔被蒙哥马利从埃及一路追过来，追了两千多公里。他一回头，看见西边是一支没有打过仗的军队。美军第 2 军的军长叫弗雷登多尔，叫工兵在山沟里给他炸了一个大防空洞，离前线一百多公里，从来不去前面看。他发命令喜欢用自己编的暗语，“步行的小子们”“砰砰枪”，下头的人得开会猜。
+
+2 月 14 日，情人节，德国装甲师冲过来，一百多辆美国坦克一天报销了。20 日打穿卡塞林山口，美国兵扔下东西就跑，漫山遍野的卡车、罐头和香烟。隆美尔去看了缴获的东西，说他们什么都有，连修理零件都想到了。
+
+再往前，山谷里炮越打越多，汽油没有了，隆美尔就退了。他讲，美国人会打仗，只是还没学会，不过他们学得很快。艾森豪威尔把弗雷登多尔送回国去练兵，换上来一个人，这人规定上厕所也要戴钢盔打领带，不然罚二十五块钱，叫巴顿。
+--
+蒙哥马利从南边过来，前面是马雷特防线，是法国人当年修来防意大利的，现在意大利人和德国人坐在里头。正面打不动，新西兰人绕沙漠走了三百公里，从背后打开了。巴顿那边在埃尔盖塔尔，把第 10 装甲师顶了回去，美国人头一回打赢了。
+
+隆美尔病了，回去求希特勒把人撤走，说留在非洲就是等死。希特勒不听，也没让他再回来，而且接着往里送人。
+--
+4 月，海上和天上都断了。有一天，一百来架德国运输机贴着海面飞过来送汽油，打下来五六十架，盟军飞行员管这叫棕榈主日大屠杀。
+
+5 月 7 日下午，英国的装甲车开进突尼斯城，街上的人在喝咖啡，有的德国军官刚理完发走出来。人潮涌出来献花，还有几个德国兵在旁边看，等着投降，不知道找谁。
+
+剩下的都挤在邦角半岛上，没有船。13 日，亚历山大给丘吉尔发电报：突尼斯战役结束，我们是北非海岸的主人。俘虏有二十三四万人，自己开着卡车来报到，军乐队吹着曲子。人数比斯大林格勒出来的还多，德国人私下管它叫突尼斯格勒。
+@en
+On 8 November 1942 a hundred thousand British and Americans landed in Morocco and Algeria. These belonged to the Vichy French. The French were known to hate the British, and so some of the British wore American uniforms. There were loudspeakers to shout in French that they were friends. In some places there was fighting for three days all the same.
+
+Then it was a race. Tunis was eight hundred kilometres to the east, and with Tunis gone Rommel would be cut off in Libya. The Germans came by air. It was an hour from Sicily, and when the first of them landed the French governor was still on the telephone asking for instructions. The British and Americans came by lorry. They got to within twenty-odd kilometres and could see the minarets, and then it rained. Eisenhower watched four men trying to get a motorcycle out of the mud. They couldn’t do it. He decided to wait until the spring.
+--
+Rommel had been chased for more than two thousand kilometres, all the way from Egypt. Now he turned round, and to the west of him was an army that had never fought before. Its corps commander, General Fredendall, had had the engineers blast him a shelter in a ravine a hundred kilometres behind the front, and never went to look at it. He gave his orders in a private code. Infantry were “walking boys” and guns were “popguns”, and his staff had to work out the rest.
+
+The panzers came on St Valentine’s Day. More than a hundred American tanks were gone in the first day or so. On the 20th they broke through the Kasserine Pass, and the Americans ran. They left lorries, tins and cigarettes all over the hills. Rommel went to look at it. They had thought of everything, he said, even the spare parts.
+
+Further up the valley there were more and more guns, and he was running out of petrol. He turned back. The Americans didn’t know how to do it yet, he thought, but they were learning very fast. Fredendall was sent home to train recruits. The man who came instead fined you twenty-five dollars if you were seen without your helmet and tie, and that included the latrine. His name was Patton.
+--
+Montgomery came up from the south. In front of him was the Mareth Line, which the French had built to keep out the Italians. It now had Italians in it, and Germans. He couldn’t get through the front. The New Zealanders went three hundred kilometres round by the desert and opened it from behind. At El Guettar Patton’s men stopped the 10th Panzer Division, and it was the first time that Americans had beaten Germans.
+
+Rommel was ill. He flew back and told Hitler that it was suicide to stay in Africa. Hitler didn’t let him go back there, and went on sending more men.
+--
+By April nothing could get across. One day about a hundred German transport planes came over low above the sea with troops and petrol, and fifty or sixty of them were shot down. It was Palm Sunday, and the pilots called it a massacre.
+
+On the afternoon of 7 May British armoured cars drove into Tunis. People were in the cafés. Some German officers were just coming out of the barber’s. Crowds ran up with flowers. A few German soldiers stood about at the side, waiting to surrender, and not sure who to.
+
+The rest were crowded on to Cape Bon, and there weren’t any ships. On the 13th Alexander sent a telegram to Churchill. “It is my duty to report that the Tunisian campaign is over,” it said. “We are masters of the North African shores.” There were about two hundred and thirty thousand prisoners. They drove in to give themselves up in their own lorries, some of them with a band playing. It was more than had come out of Stalingrad, and the Germans privately called it Tunisgrad.
+
+=== sicily43
+@meta 1943.52|1943年7月10日–8月17日|10 July – 17 August 1943|b|盟军登陆西西里|The invasion of Sicily|第二次世界大战|Second World War|14.4,37.4|IT DE EN US CA
+@zb 上岸之前，英国人往海里放了一具尸体，手上铐着公文包。希特勒信了包里的信。
+@eb Before they landed the British put a dead man into the sea with a briefcase chained to him. Hitler believed what was in it.
+@key Kingdom of Italy|1943
+@st 一具尸体/A dead man|4月–7月9日/April – 9 July|1943.51|1943年7月9日/9 July 1943
+@st 上岸/Ashore|7月10–14日/10–14 July|1943.53|1943年7月11日/11 July 1943
+@st 巴勒莫/Palermo|7月15日–8月初/15 July – Aug|1943.56|1943年7月22日/22 July 1943
+@st 墨西拿/Messina|8月/August|1943.63|1943年8月17日/17 August 1943
+@col D=#45494e E=#a83a2c U=#2b478f I=#4c7a3f
+w|U|6|0|12.6,36.45 13.1,36.55 13.75,36.85|巴顿第7集团军/Patton, US Seventh Army|s d=14,10 k=f:us48 i=lcvp,56,.45,0,-30,f
+w|E|6|0|16.4,36.4 16.0,36.5 15.4,36.8|蒙哥马利第8集团军/Montgomery, Eighth Army|e d=-10,10 k=f:uk i=us_dd,86,.1,10,-34,n
+b|I|0|liv|13.0,37.75|50,14|0|意大利第6集团军/Italian Sixth Army|m d=0,-16 k=f:it61
+b|D|0|hg|14.4,37.15|26,12|0|戈林师/Hermann Göring Div.|m d=0,-14 k=f:de
+w|U|7|1|13.7,36.7 13.9,36.95 14.05,37.15|第1师，利卡塔、杰拉/1st Division, Licata and Gela|e d=-14,12 k=us1 i=us_inf,30,.2,-30,-30,f
+w|U|5.5|1|14.4,36.65 14.55,36.85 14.65,37.05|第45师/45th Division|m d=-6,26 k=f:us48
+w|D|6|1|14.6,37.4 14.4,37.25 14.28,37.12|戈林师反冲/Göring Div. hits back|s d=14,-6 k=f:de i=tiger,66,.2,46,-34,n
+w|E|6.5|1|15.4,36.55 15.2,36.8 15.2,37.05|第5师等/5th Division and others|s d=14,8 k=f:uk
+w|E|5|1|14.9,36.5 14.95,36.75 14.85,36.95|加拿大第1师/1st Canadian Div.|m d=-10,36 k=f:ca
+w|U|7|2|13.7,37.4 13.3,37.75 13.35,38.05|巴顿去巴勒莫/Patton goes for Palermo|e d=-14,12 k=f:us48 i=sherman,62,.35,-46,-20,n
+w|U|5|2|14.1,37.4 14.1,37.75 14.2,38.0|第1师/1st Division|e d=-8,-8 k=us1
+w|E|6|2|15.0,37.2 14.98,37.35 15.02,37.42|卡在卡塔尼亚前/Stuck before Catania|s d=14,10 k=f:uk
+w|E|5|2|14.75,37.2 14.6,37.45 14.65,37.6|加拿大第1师/1st Canadian Div.|e d=-8,14 k=f:ca
+f|D|2|14.05,38.02 14.25,37.75 14.5,37.62 14.8,37.45 15.1,37.42|
+w|U|7|3|14.2,38.02 14.9,38.15 15.5,38.23|第3师/3rd Division|m d=-30,-20 k=us3 i=us_inf,28,.4,-10,-36,f
+w|E|6|3|15.1,37.5 15.2,37.8 15.45,38.1|第50师/50th Division|s d=12,8 k=f:uk
+w|D|5|3|15.5,38.18 15.65,38.27 15.85,38.35|十几万人渡海撤走/Over 100,000 get across|s d=12,-4 dash
+p|巴勒莫/Palermo|*|13.36,38.12|m d=0,-10
+p|锡拉库萨/Syracuse|*|15.29,37.06|s
+p|杰拉/Gela|02|14.25,37.07|m d=0,18
+p|卡塔尼亚/Catania|*|15.09,37.5|s
+p|墨西拿/Messina|*|15.55,38.19|e d=-8,-6
+p|特罗伊纳/Troina|3|14.6,37.78|e
+g|埃特纳火山/Etna|15|*|15.0,37.73|
+g|地中海/Mediterranean|18|*|13.0,36.5|dk
+g|西西里/Sicily|21|03|14.0,37.6|
+c|patton|U|us48|*|11.7,37.2|巴顿/George S. Patton|第7集团军/US Seventh Army
+c|montgomery|E|uk|*|16.7,37.45|蒙哥马利/Bernard Montgomery|第8集团军/Eighth Army
+@tags 战役/Battle,二战/WWII
+@res 盟军胜/Allied victory
+@A us48 盟军/Allies;eisenhower|艾森豪威尔/Dwight D. Eisenhower|总司令/Supreme commander;patton|巴顿/George S. Patton|第7集团军/US Seventh Army;montgomery|蒙哥马利/Bernard Montgomery|第8集团军/Eighth Army
+@B it61 轴心国/Axis;guzzoni|古佐尼/Alfredo Guzzoni|意大利第6集团军/Italian Sixth Army;hube|胡贝/Hans-Valentin Hube|第14装甲军/XIV Panzer Corps
+@u us_inf|约 46.7 万人/c. 467,000|伤亡约 2.4 万人/c. 24,000 casualties|兵力/Troops|意军约 23 万，德军约 6 万/c. 230,000 Italians, 60,000 Germans|伤亡约 3 万，被俘约 14 万/c. 30,000 casualties, 140,000 captured|ger_inf
+@u sherman|约 600 辆/c. 600|0|坦克/Tanks|约 260 辆/c. 260|0|tiger
+@u us_dd|约 3,200 艘舰船/c. 3,200 ships and craft|0|舰船/Ships|0|0|0
+@zh
+谁看地图都知道，打完突尼斯，下一个就是西西里。丘吉尔说，除了该死的傻瓜，人人都知道是西西里。所以得让希特勒当一回傻瓜。
+
+伦敦有个流浪汉吃了老鼠药死了，叫格林杜尔·迈克尔。情报局把他放在冰柜里，给他换了名字，威廉·马丁少校，海军陆战队，口袋里装上未婚妻的照片、情书、买戒指的欠账单、两张戏票，手腕上拴了一只公文包，包里有一封将军写给将军的私信，说要在希腊和撒丁岛登陆。4 月，潜艇在西班牙海边把他放进水里。西班牙人捞起来，悄悄给德国人看了，再把信封好还给英国。英国人检查信纸的折痕，给丘吉尔发电报：肉馅连钩子带线全吞下去了。
+
+德国往希腊调了一个装甲师，隆美尔也去了雅典。
+--
+7 月 9 日晚上刮大风，意大利人想，今天总不会来了，去睡觉了。来了两千多条船，十六万人。伞兵和滑翔机被风吹得到处都是，一百多架滑翔机有一半掉进海里。第三天夜里，美国的增援伞兵从自己舰队头上飞过，有一门炮开了火，然后全都开了火，打下来二十三架自己的飞机。
+
+海滩上抵抗不多，有的意大利兵来帮忙卸船。英国人当天就走进了锡拉库萨。杰拉那边，戈林师开着虎式冲到离海边不到两公里的地方，军舰的炮直接打坦克，打了回去。
+--
+说好了蒙哥马利是主角，走东边的大路去墨西拿，巴顿在旁边给他护着。蒙哥马利卡在卡塔尼亚，把巴顿的一条路也要了去。巴顿气坏了，说那我去看看巴勒莫，一转头往西边跑，三天走了一百六十公里，住进了王宫，用国王的盘子吃野战口粮。
+
+有人说美国人上岸前跟黑手党打了招呼，坦克上插着写了 L 的黄旗，L 是卢西安诺，关在纽约牢里的那位。这故事很好听，没有找到证据。不过打完以后，好几个镇子新上任的镇长，就是那帮人。
+
+罗马那边，7 月 25 日，墨索里尼被自己的大委员会投票投掉了，国王请他喝茶，说你现在是意大利最招人恨的人，门口停着一辆救护车，把他拉走了。
+--
+剩下就是比谁先到墨西拿。山上全是石头，一个特罗伊纳打了六天。巴顿到医院去看伤员，有两个士兵身上没有伤，是吓坏了，他当场打了他们耳光，骂他们是胆小鬼。这事瞒了三个月，后来全国都知道了，他被迫去给大家道歉，差一点就没有后来的事。
+
+8 月 17 日早上，巴顿坐着车进了墨西拿，没过多久英国坦克来了，一位英国军官跟他握手，说，跑得真漂亮，祝贺你。
+
+比赛的这几天，德国人和意大利人就在他们眼皮底下，从三公里宽的海峡上撤走了十来万人、一万辆车，几乎一个没少。没有人去拦。
+@en
+Anyone with a map could see that after Tunis it would be Sicily. “Everybody but a bloody fool would know that it’s Sicily,” said Churchill. So Hitler had to be made into a bloody fool.
+
+A tramp called Glyndwr Michael had died in London from eating rat poison. The secret service kept him on ice and gave him a new name. He was now Major William Martin of the Royal Marines. In his pockets they put a photograph of a fiancée, her letters, a bill for the ring and two theatre tickets. Chained to him was a briefcase, and in it was a private letter from one general to another about landing in Greece and Sardinia. In April a submarine slipped him into the sea off Spain. The Spanish picked him up, let the Germans have a look, sealed the letters again and gave them back. The British looked at the folds in the paper, and a message went to Churchill: “Mincemeat swallowed rod, line and sinker.”
+
+The Germans sent a panzer division to Greece. Rommel went to Athens.
+--
+On the night of 9 July it was blowing hard. Nobody would come in that, thought the Italians, and went to bed. More than two thousand ships came, with a hundred and sixty thousand men. The parachutists and gliders were scattered all over the place. Of 144 gliders about half came down in the sea. Two nights later some American transport planes with reinforcements flew over their own fleet. One gun opened fire, and then all of them did, and twenty-three planes were shot down.
+
+There wasn’t much resistance on the beaches, and some of the Italians helped with the unloading. The British walked into Syracuse the same day. At Gela the Hermann Göring Division came down with Tiger tanks to within two kilometres of the water. The warships fired straight at the tanks and drove them back.
+--
+It had been agreed that Montgomery was the star. He would go up the east coast road to Messina, with Patton at his side to protect him. Montgomery got stuck in front of Catania and asked for one of Patton’s roads as well. Patton was furious. He thought that he might have a look at Palermo, and turned west. He was there in a few days, and moved into the royal palace, where he ate army rations off the King’s plates.
+
+They say that the Americans had squared the Mafia first, and that there were tanks flying a yellow flag with an L on it for Lucky Luciano, who was in prison in New York. It’s a very good story, and nobody has found any evidence. But when it was over, some of the new mayors were just the sort of people that you’d expect.
+
+In Rome on 25 July Mussolini was voted down by his own Grand Council. The King received him in the afternoon and told him that he was the most hated man in Italy. There was an ambulance outside, and it took him away.
+--
+After that it was a matter of who would be first to Messina. It was all mountains, and one of them, Troina, took six days. Patton visited the hospitals. There were two soldiers there who weren’t wounded. Their nerves had gone. He slapped them and called them cowards. It was kept quiet for three months. Then the whole country knew, and he had to go round apologising. We very nearly wouldn’t have heard of him again.
+
+On the morning of 17 August Patton drove into Messina. Not long afterwards some British tanks arrived, and an officer shook his hand. “It was a jolly good race,” he said. “I congratulate you.”
+
+While they were racing, the Germans and Italians had taken more than a hundred thousand men and ten thousand vehicles across the straits, which are three kilometres wide. They hardly lost a man. Nobody had tried to stop them.
+
+=== italysurr
+@meta 1943.69|1943年9月3–12日|3–12 September 1943|e|意大利投降|Italy surrenders|第二次世界大战|Second World War|12.4823,41.8933|IT DE US EN
+@zb 签了字，瞒了五天。宣布那天晚上，国王和元帅坐车跑了，忘了告诉军队该怎么办。
+@eb They signed, and kept it secret for five days. On the night that it was announced the King and the Marshal drove away, and forgot to tell the army what to do.
+@key Kingdom of Italy|1943
+@who badoglio|巴多格里奥/Pietro Badoglio|意大利首相/Prime Minister;victor3|维托里奥·埃马努埃莱三世/Victor Emmanuel III|意大利国王/King of Italy;eisenhower|艾森豪威尔/Dwight D. Eisenhower|盟军总司令/Allied commander;mussolini|墨索里尼/Benito Mussolini|前首相/The former Duce
+@zh
+墨索里尼下台那天晚上，罗马人穿着睡衣跑到街上，把他的像章扔进阴沟。接班的巴多格里奥元帅七十一岁，在广播里说，战争继续。大家听了都没当真，德国人更没当真，一车一车的兵从北边山口往里开，说是来帮忙的。
+
+意大利派了一位将军，用假护照坐火车去里斯本，见盟军的代表，说我们想换到你们那边去。盟军说，先别谈换边，先投降，无条件的。谈的时候两边互相瞒着，意大利人想知道你们在哪儿登陆、来多少人，艾森豪威尔的人说，这个不能告诉你。9 月 3 日，西西里一棵橄榄树底下的帐篷里签了字，签完大家喝了一杯威士忌。几个人折了树枝作纪念。
+
+盟军本来还打算把第 82 空降师扔到罗马去，美国的泰勒将军穿着雨衣，躲在一辆救护车里进了城，半夜把巴多格里奥从床上叫起来，老元帅穿着睡袍说，不行，现在办不到，等一等再宣布好不好。飞机已经在滑行了，才把命令喊停。
+
+艾森豪威尔不等。9 月 8 日傍晚六点半，他自己在广播里宣布意大利投降了。罗马的大臣们正在开会争要不要赖账，听见了，一个多小时后，巴多格里奥也只好去广播里念了。
+
+老百姓放鞭炮，敲钟，以为仗打完了。
+
+凌晨五点，国王、王后、王储、巴多格里奥，挤进几辆黑色轿车，从罗马出去，往东边开，到海边上了一条军舰，去了南方。留给军队的命令，最清楚的一句是，对任何方面来的攻击，予以抵抗。没有写谁。前线的将军打电话到罗马，没有人接。
+
+德国人早就准备好了，他们的计划叫“轴心”。几天里，把六七十万意大利兵缴了枪，塞进火车拉到德国去做工，说你们不算战俘，不用按公约待。希腊的凯法利尼亚岛上，意大利的“阿奎”师投票决定不交枪，打了一个星期，投降以后被枪毙了好几千人。舰队开出去投盟军，新战列舰“罗马”号半路上被德国的无线电制导炸弹打沉，一千多人跟着沉了，那是这种武器头一回打沉这么大的船。
+
+墨索里尼呢，关在大萨索山顶的滑雪旅馆里，只能坐缆车上去。9 月 12 日，十架滑翔机落在石头中间，九十个德国伞兵冲进去，一枪没有打，带队的斯科尔策尼跟他说，元首派我来救您。他戴着黑帽子出来，挤进一架只能坐两个人的小飞机，三个人，从悬崖边上掉下去，又飞起来了。希特勒给他在北边立了一个新国家，都城在湖边一座小镇上。
+
+9 月 9 日盟军在萨莱诺登陆，差点又给赶下海。丘吉尔说过，意大利是欧洲柔软的下腹部。美国的克拉克将军后来讲，那是一条老硬的肠子。罗马第二年 6 月才到手，北边打到 1945 年 5 月。意大利在这一年十月对德国宣了战，于是它同时有了两个政府，在战争的两边。
+@en
+On the night that Mussolini fell the people of Rome came out into the street in their pyjamas and threw their party badges down the drains. Marshal Badoglio, who was seventy-one, took over. “The war goes on,” he said on the radio. Nobody believed it, and least of all the Germans, who were sending trainloads of troops over the passes. They had come to help, they said.
+
+The Italians sent a general to Lisbon on the train, with a false passport, to tell the Allies that they would like to change sides. The Allies told him that they would have to surrender first, without conditions. Neither trusted the other. The Italians wanted to know where the landing was going to be, and how big. That was something that they couldn’t be told. It was signed on 3 September, in a tent under an olive tree in Sicily. They had a glass of whisky, and some of them broke off twigs to keep.
+
+There had also been a plan to drop the 82nd Airborne on Rome. General Taylor was smuggled into the city in an ambulance to have a look. In the middle of the night he had Badoglio got out of bed. The old man was in his dressing gown, and said that it couldn’t be done, and couldn’t they put off announcing it? When the order to stop came through some of the planes were already on their way to take off.
+
+Eisenhower wouldn’t put it off. At half past six in the evening on 8 September he went on the radio himself and announced that Italy had surrendered. In Rome the ministers were in the middle of discussing whether to go back on it. A little over an hour later Badoglio had to read it out as well.
+
+The church bells rang. People thought that the war was over.
+
+At five in the morning the King, the Queen, the Crown Prince and Badoglio got into some black cars and drove out of Rome to the Adriatic, where a warship took them south. They had left the army some orders. The clearest part was that it should resist attacks from any quarter whatever. It didn’t say from whom. Generals telephoned Rome, and nobody answered.
+
+The Germans had been ready for weeks. Within a few days they had disarmed the Italian army, and put six or seven hundred thousand men into goods trains to go and work in Germany. They weren’t prisoners of war, they were told, and so the rules didn’t apply. On the Greek island of Cephalonia the men of the Acqui Division took a vote, and decided not to hand over their guns. They fought for a week. After they had surrendered several thousand of them were shot. The fleet sailed to join the Allies, and on the way its newest battleship, the Roma, was sunk by a German bomb that was steered by radio. More than a thousand men went down with her.
+
+As for Mussolini, he was in a ski hotel on top of the Gran Sasso, and the only way up was by cable car. On 12 September ten gliders came down among the rocks, and ninety Germans ran in. Nobody fired a shot. “Duce, the Führer has sent me to set you free,” said an SS officer called Skorzeny. Mussolini came out in a black hat. There was a small aeroplane with room for two. Three got in. It dropped off the edge of the mountain, and then it flew. Hitler gave him a new state in the north, with its capital in a small town by a lake.
+
+The Allies had landed at Salerno on the 9th, and were very nearly thrown back into the sea. Churchill used to call Italy the soft underbelly of Europe. It was a tough old gut, said the American who had to fight there. They got to Rome the following June, and in the north it went on until May 1945. In October Italy declared war on Germany. It now had two governments, one on each side.

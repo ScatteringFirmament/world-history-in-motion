@@ -1,0 +1,412 @@
+=== normandy
+@key Nazi Germany
+@st 天上掉下来的人/Men from the sky|6月5日夜–6日凌晨/Night of 5–6 June|1944.428|1944年6月6日 2时/6 June 1944, 02:00
+@st 五片海滩/Five beaches|6月6日/6 June|1944.43|1944年6月6日 6:30/6 June 1944, 06:30|normandy2
+@st 树篱/Hedgerows|6–7月/June–July|1944.54|1944年7月中旬/Mid-July 1944|normandy3
+@st 打出去/Breaking out|7月25日–8月21日/25 July – 21 Aug|1944.62|1944年8月/August 1944|normandy3
+@col D=#45494e E=#a83a2c U=#2b478f
+w|U|6|0|-1.42,49.62 -1.4,49.53 -1.33,49.43|第82、第101空降师/82nd and 101st Airborne|s d=14,-6 k=f:us48
+w|E|5.5|0|-0.2,49.6 -0.22,49.42 -0.26,49.27|第6空降师/6th Airborne Division|s d=14,-4 k=f:uk
+x|0|-1.316,49.409|圣梅尔/Ste-Mère-Église
+b|D|0|p21|-0.3,49.05|34,14|0|第21装甲师/21st Panzer Div.|s d=24,4 k=pz21
+w|U|6.5|1|-1.0,49.49 -1.08,49.455 -1.17,49.42|第4师，犹他/4th Division, Utah|s d=14,-8 k=us4 i=lcvp,50,.4,20,32,n
+w|U|6.5|1|-0.86,49.47 -0.87,49.42 -0.88,49.37|第1师/1st Division|s d=12,-4 k=us1
+w|U|5.5|1|-0.93,49.47 -0.93,49.42 -0.92,49.375|第29师/29th Division|e d=-12,-18 k=us29
+g|奥马哈/Omaha|15|1|-0.89,49.335|
+w|E|6.5|1|-0.56,49.44 -0.57,49.39 -0.58,49.345|第50师/50th Division|m d=0,-22 k=f:uk
+g|金滩/Gold|15|1|-0.61,49.315|
+w|E|6.5|1|-0.4,49.42 -0.42,49.38 -0.44,49.335|加拿大第3师/3rd Canadian Div.|m d=6,-34 k=f:ca i=sherman,56,.2,34,2,n
+g|朱诺/Juno|15|1|-0.45,49.305|
+w|E|6.5|1|-0.2,49.38 -0.25,49.34 -0.3,49.3|英国第3师/British 3rd Div.|s d=14,-4 k=f:uk
+g|剑滩/Sword|15|1|-0.34,49.272|
+w|D|6|1|-0.4,49.13 -0.41,49.2 -0.4,49.3|第21装甲师/21st Panzer Div.|e d=-12,10 k=pz21 i=pz4d,58,.2,-52,-14,n
+w|U|6|2|-1.4,49.4 -1.55,49.5 -1.6,49.62|第4师去瑟堡/4th Division to Cherbourg|s d=14,0 k=us4
+w|U|6|2|-1.05,49.28 -1.1,49.2 -1.1,49.13|第29师，圣洛/29th Division, Saint-Lô|e d=-12,-4 k=us29 i=us_inf,28,.3,-40,16,f
+w|E|6|2|-0.7,49.27 -0.6,49.2 -0.48,49.15|第7装甲师/7th Armoured Div.|e d=-10,-10 k=f:uk i=cromwell,56,.2,-30,30,n
+w|E|7|2|-0.35,49.29 -0.36,49.24 -0.37,49.19|第3师和加拿大人/3rd Div. and Canadians|s d=14,-4 k=f:ca
+b|D|2|bk|-0.45,49.08|64,14|0|武装党卫队装甲师/Waffen-SS panzer divisions|m d=0,24 k=lssah
+i|tiger|62|2|-0.2,49.05|f
+w|U|8|3|-1.25,49.12 -1.35,48.92 -1.38,48.72|眼镜蛇行动，第4装甲师/Cobra, 4th Armored Div.|e d=-12,0 k=f:us48 i=sherman76,64,.2,44,10,f
+w|U|7|3|-1.15,48.7 -0.6,48.62 -0.12,48.74|巴顿从南边绕/Patton round the south|m d=0,-22 k=f:us48
+w|E|7|3|-0.3,49.15 -0.22,49.03 -0.15,48.9|加拿大与波兰装甲师/Canadian and Polish armour|s d=14,-6 k=f:pl
+b|D|3|pk|-0.35,48.83|60,26|-10|德国第7集团军/German Seventh Army|e d=-46,-20 k=f:de
+x|3|-0.02,48.84|法莱斯口袋/The Falaise pocket
+p|瑟堡/Cherbourg|023|-1.62,49.64|m d=0,-10
+p|卡昂/Caen|*|-0.37,49.18|s d=8,12
+p|巴约/Bayeux|0123|-0.7,49.276|e
+p|圣洛/Saint-Lô|123|-1.09,49.115|s d=8,12
+p|卡朗唐/Carentan|012|-1.24,49.303|e
+p|飞马桥/Pegasus Bridge|0|-0.274,49.242|e d=-8,4
+p|奥克角/Pointe du Hoc|1|-0.988,49.397|e
+p|阿夫朗什/Avranches|3|-1.36,48.685|e
+g|英吉利海峡/English Channel|19|*|-0.55,49.62|dk
+c|eisenhower|U|us48|0|-1.5,49.18|艾森豪威尔/Dwight D. Eisenhower|盟军总司令/Supreme commander
+c|eisenhower|U|us48|1|-1.5,49.2|艾森豪威尔/Dwight D. Eisenhower|盟军总司令/Supreme commander
+c|eisenhower|U|us48|23|-2.05,49.25|艾森豪威尔/Dwight D. Eisenhower|盟军总司令/Supreme commander
+c|montgomery|E|uk|0|0.12,49.5|蒙哥马利/Bernard Montgomery|地面部队总指挥/Land commander
+c|montgomery|E|uk|23|0.45,49.55|蒙哥马利/Bernard Montgomery|地面部队总指挥/Land commander
+c|rommel|D|de|0|0.12,49.13|隆美尔/Erwin Rommel|B 集团军群/Army Group B
+c|rommel|D|de|2|0.45,48.95|隆美尔/Erwin Rommel|B 集团军群/Army Group B
+c|rommel|D|de|1|-0.1,49.1|隆美尔/Erwin Rommel|B 集团军群/Army Group B
+@tags 战役/Battle,二战/WWII
+@res 盟军胜/Allied victory
+@A us48 盟军/Allies;eisenhower|艾森豪威尔/Dwight D. Eisenhower|最高统帅/Supreme commander;montgomery|蒙哥马利/Bernard Montgomery|第21集团军群/21st Army Group;bradley|布莱德利/Omar Bradley|美国第1集团军/US First Army
+@B de 德军/Germans;rundstedt|伦德施泰特/Gerd von Rundstedt|西线总司令/Commander-in-Chief West;rommel|隆美尔/Erwin Rommel|B 集团军群/Army Group B
+@u us_inf|当天约 15.6 万，到 8 月底超过 200 万/156,000 on the day, over 2m by late August|伤亡约 21–23 万/210,000–230,000 casualties|兵力/Troops|当地约 5 万，先后约 64 万/c. 50,000 there on the day, 640,000 in all|伤亡被俘约 29–45 万/290,000–450,000 lost|ger_inf
+@u us_dd|近 7,000 艘/Nearly 7,000|0|舰船/Ships|0|0|0
+@u p47|约 11,600 架/c. 11,600|损失约 4,100 架/c. 4,100 lost|飞机/Aircraft|当天只飞了约 320 架次/Some 320 sorties on the day|约 2,100 架/c. 2,100 lost|fw190
+@unote 6 月 6 日当天，盟军确认死亡 4,414 人。/On 6 June itself 4,414 Allied dead have been confirmed by name.
+@zh
+要骗希特勒，说登陆在加来。肯特郡的田里停满了充气坦克，四个兵抬得动，广播里全是一支不存在的集团军在说话，司令是巴顿，他真的在那儿到处剪彩。还有一位住在伦敦的西班牙人，代号嘉宝，手下有二十七个间谍，全是他编的，工资由德国人发。他一个人拿了英国的勋章，又拿了德国的铁十字。
+
+6 月 4 日刮大风，气象官斯塔格说，6 号大概有一个短短的空档。艾森豪威尔在屋里走了一会儿，说，好吧，我们走。晚上他写了一张条子放进钱包，说登陆失败了，要是有什么错，全是我一个人的，日期写错了，写成 7 月。对面隆美尔看了看天气，回家给太太过生日去了，带了一双巴黎买的鞋。
+
+半夜里两万多伞兵跳下来，散得到处都是，发了一种玩具铁皮蛐蛐，按一下，对方按两下，就是自己人。有个叫约翰·斯蒂尔的，伞挂在圣梅尔埃格利斯教堂的塔尖上，吊了两个钟头装死，后来给抓了，后来又跑了。教堂上现在还吊着个假人，拿他招揽游客。三点钟，嘉宝给德国发电报，提前告诉他们登陆开始了，好让他们更信他。德国那边的报务员睡着了。
+--
+天亮，海上全是船，近七千条。有个德国兵打电话报告，说有一万条船，那边说你喝多了。
+
+犹他那边，水流把船冲偏了一公里多，罗斯福准将，老罗斯福的儿子，拄着拐杖下船看了看，说，那我们就从这儿开始打吧。第 4 师一天伤亡两百来人。奥马哈，炸弹都扔到内陆去了，水陆坦克沉了二十七辆，悬崖上的机关枪好好的。头一个小时，海水是红的。一位上校说，待在这片海滩上的只有两种人，死了的和快死的，现在咱们滚出去吧。到晚上占住了，伤亡两千多人。奥克角的突击队用绳子和伦敦消防队的梯子爬上三十米的峭壁，去炸六门大炮，上去一看，摆的是电线杆子。
+
+剑滩上，洛瓦特勋爵带了一个吹风笛的，叫米林，在水里就吹起来了，沿着沙滩来回走。后来抓到的德国狙击手说，没打他，看着像是疯了。
+
+隆美尔在路上开车往回赶。希特勒在睡觉，没有人敢叫，睡到快中午，他说，好啊，总算来了。两个装甲师就在那儿等着他醒。
+--
+计划里卡昂第一天就拿下，拿了一个多月，把城也炸平了，死了三千来个法国人。美国人这边是树篱，一人多高的土埂子，长满树根，把田地切成一块一块的，每一块后面都有一挺机关枪，坦克爬上去露出肚皮。后来有个叫卡林的军士，拿德国人海滩上的铁障碍焊成几个铁牙，装在坦克前头，一拱就过去了。
+
+德国那边每走一步都有飞机。隆美尔的车挨了扫射，脑袋撞破了。伦德施泰特在电话里被问，那我们该怎么办？他说，讲和吧，你们这些笨蛋，还能怎么办？他第二天就给换了。7 月 20 日有人在希特勒桌子底下放了炸弹，桌子腿太结实。
+--
+7 月 25 日，三千架飞机把圣洛西边一小块地犁了一遍，连自己人也炸死一百多。美国人从那儿冲出去，到了阿夫朗什，巴顿这回是真的来了，一座桥，三天过去七个师。
+
+希特勒命令往回打，等于把脑袋伸进口袋。加拿大人和波兰人从北边压，美国人从南边绕，在法莱斯附近合拢，里头五万人当了俘虏。艾森豪威尔两天后去看，他写道，可以一连走几百米，脚下踩的全是死人。
+
+8 月 25 日，巴黎的钟敲了起来。
+@en
+Hitler had to be made to believe that it would be Calais. The fields of Kent filled up with inflatable tanks that four men could carry. The air was full of radio messages from an army that didn’t exist, and Patton was its commander, and really did go about there opening things. There was also a Spaniard living in London, code-named Garbo. He had twenty-seven agents. He had made up every one of them, and the Germans paid their wages. He is the only man to have been given both the MBE and the Iron Cross.
+
+On 4 June there was a gale. Stagg, the weather man, thought that there might be a short gap on the 6th. Eisenhower walked up and down. “OK,” he said, “let’s go.” Then he wrote a note and put it in his wallet. The landings had failed, it said, and if there was any blame it was his alone. He dated it July by mistake. Rommel looked at the same weather and went home. It was his wife’s birthday, and he had bought her some shoes in Paris.
+
+In the middle of the night more than twenty thousand men jumped out of aeroplanes and came down all over the place. The Americans had tin toys that clicked. You clicked once, and if somebody clicked twice he was a friend. John Steele’s parachute caught on the church tower at Sainte-Mère-Église. He hung there for two hours pretending to be dead, was taken prisoner, and got away. There’s a dummy hanging there now, for the tourists. At three o’clock Garbo sent the Germans a warning that it had begun, so that they’d trust him even more. Their radio operator had gone to bed.
+--
+When it was light the sea was full of ships, nearly seven thousand of them. A German rang up to report ten thousand, and was told that he must be drunk.
+
+At Utah the current had carried them more than a kilometre too far. Brigadier General Roosevelt, the old President’s son, got out with his walking stick and had a look. “We’ll start the war from right here,” he said. That day the 4th Division lost some two hundred men. At Omaha the bombs had fallen too far inland and twenty-seven of the swimming tanks had sunk. The machine guns on the bluff were untouched. For the first hour the water was red. “Two kinds of people are staying on this beach,” shouted a colonel, “the dead and those who are going to die. Now let’s get the hell out of here.” By the evening they had it. It had cost more than two thousand. At the Pointe du Hoc the Rangers went up a thirty-metre cliff on ropes, and on ladders from the London Fire Brigade, to destroy six big guns. When they got to the top they were telegraph poles.
+
+At Sword Lord Lovat had brought his piper, whose name was Millin. He began to play while he was still in the water, and then he walked up and down the beach. The Germans were asked later why they hadn’t shot him. They thought that he had gone mad.
+
+Rommel was driving back as fast as he could. Hitler was asleep, and nobody liked to wake him. It was nearly noon when he heard. So they’d come at last, he said, and seemed very pleased. Two panzer divisions had been waiting for him to get up.
+--
+They were supposed to have Caen on the first day. It took more than a month, and it was flattened, and some three thousand of the people who lived there were killed. The Americans had the hedgerows. These were banks of earth as high as a man, full of roots, round every small field. Behind each of them was a machine gun. When a tank climbed over it showed its belly. In the end a Sergeant Culin took some of the steel from the Germans’ own beach obstacles, had it made into teeth, and put them on the front of a tank. It went straight through.
+
+The Germans couldn’t move without being attacked from the air. Rommel’s car was shot up, and he fractured his skull. Berlin telephoned Rundstedt to ask what they should do. “Make peace, you idiots!” he said. “What else can you do?” He was replaced the next day. On 20 July somebody put a bomb under Hitler’s table. It had a very solid leg.
+--
+On 25 July three thousand aircraft ploughed up a small piece of ground west of Saint-Lô, and killed more than a hundred of their own men there as well. The Americans went out through the hole. At Avranches Patton turned up, and this time he was real. He got seven divisions across one bridge in three days.
+
+Hitler ordered an attack, and in doing so put his head further into the sack. The Canadians and Poles pressed down from the north, the Americans came round from the south, and they met near Falaise. Fifty thousand men were taken. Eisenhower went there two days later. It was possible, he wrote, to walk for hundreds of yards at a time, stepping on nothing but the dead.
+
+On 25 August the bells rang in Paris.
+
+=== bulge
+@meta 1944.96|1944年12月16日–1945年1月25日|16 December 1944 – 25 January 1945|b|突出部战役|Battle of the Bulge|第二次世界大战|Second World War|5.72,50.0|DE US EN
+@zb 德国人叫巴斯托涅投降，美军的代理师长回了一个词，德国人看不懂。
+@eb The Germans called on Bastogne to surrender. The American in command sent back one word, and they had to ask what it meant.
+@key Nazi Germany|1944
+@st 雾里来的/Out of the fog|12月16–18日/16–18 Dec|1944.96|1944年12月17日/17 December 1944
+@st 巴斯托涅/Bastogne|12月19–26日/19–26 Dec|1944.98|1944年12月24日/24 December 1944
+@st 压回去/Pressed flat|1945年1月/January 1945|1945.04|1945年1月16日/16 January 1945
+@col D=#45494e U=#2b478f E=#a83a2c
+w|D|7|0|6.55,50.42 6.25,50.4 5.95,50.38|第6装甲集团军，警卫旗队师/Sixth Panzer Army, 1st SS Panzer|s d=14,-4 k=lssah i=tiger2,72,.4,20,-34,f
+w|D|7|0|6.45,50.2 6.1,50.12 5.85,50.08|第116装甲师/116th Panzer Div.|s d=14,-4 k=pz116 i=panther,66,.6,20,-32,f
+w|D|6|0|6.35,50.03 6.1,50.03 5.9,50.02|第2装甲师/2nd Panzer Div.|s d=14,8 k=pz2
+w|D|5|0|6.45,49.82 6.2,49.85 5.95,49.86|第7集团军/Seventh Army|s d=14,8 k=f:de
+b|U|0|us106|6.32,50.29|10,34|10|第106师/106th Division|m d=10,-26 k=f:us48
+b|U|0|us28|6.1,49.97|10,30|10|第28师/28th Division|e d=-10,12 k=us28
+x|0|6.07,50.41|马尔梅迪/Malmedy
+f|U|1|6.25,50.55 6.1,50.42 5.85,50.38 5.6,50.33 5.3,50.3 5.05,50.25|
+f|D|1|5.0,50.2 5.2,50.05 5.45,49.93 5.7,49.88 6.0,49.85 6.25,49.82|
+b|U|1|bas|5.715,50.0|22,18|0|第101空降师/101st Airborne|m d=0,-22 k=f:us48
+w|D|6.5|1|5.95,50.17 5.5,50.2 5.1,50.22|第2装甲师，迪南方向/2nd Panzer Div., for Dinant|m d=20,-20 k=pz2
+w|U|7|1|5.75,49.65 5.75,49.8 5.72,49.95|巴顿，第4装甲师/Patton, 4th Armored Div.|s d=14,8 k=f:us48 i=sherman76,66,.25,48,-4,n
+w|E|4.5|1|4.75,50.4 4.85,50.32 4.95,50.26|英国第11装甲师一部/Part of 11th Armoured Div.|m d=0,-22 k=uk11
+w|U|6.5|2|5.6,50.4 5.68,50.28 5.76,50.17|第1集团军/First Army|e d=-12,-6 k=f:us48 i=sherman76,64,.2,-44,24,f
+w|U|6.5|2|5.65,49.8 5.7,49.95 5.77,50.08|第3集团军/Third Army|s d=14,10 k=f:us48 i=us_inf,28,.2,40,-6,n
+w|E|5|2|5.0,50.35 5.2,50.25 5.4,50.18|英国第30军/British XXX Corps|e d=-8,-8 k=f:uk
+w|D|6|2|5.95,50.15 6.2,50.2 6.5,50.3|退回齐格菲防线/Back to the Siegfried Line|s d=12,6 k=f:de dash
+i|p47|56|2|6.15,49.95|
+x|2|5.79,50.13|乌法利兹/Houffalize
+p|巴斯托涅/Bastogne|02|5.715,50.0|e
+p|圣维特/Saint-Vith|01|6.127,50.28|e d=-8,4
+p|列日/Liège|*|5.57,50.63|s
+p|迪南/Dinant|*|4.91,50.26|m d=0,18
+p|那慕尔/Namur|*|4.87,50.47|s
+p|卢森堡/Luxembourg|*|6.13,49.61|s
+p|阿尔隆/Arlon|*|5.81,49.68|e d=-10,8
+g|阿登山区/Ardennes|18|*|5.35,49.98|r=-10
+g|默兹河/Meuse|14|*|5.15,50.5|r=-22 dk
+c|model|D|de|*|7.0,49.72|莫德尔/Walter Model|B 集团军群/Army Group B
+c|mcauliffe|U|us48|1|5.15,49.72|麦考利夫/Anthony McAuliffe|第101师代理师长/Acting commander, 101st
+c|bradley|U|us48|02|4.95,49.8|布莱德利/Omar Bradley|第12集团军群/12th Army Group
+@tags 战役/Battle,二战/WWII
+@res 盟军胜/Allied victory
+@A us48 盟军/Allies;bradley|布莱德利/Omar Bradley|第12集团军群/12th Army Group;patton|巴顿/George S. Patton|第3集团军/Third Army;mcauliffe|麦考利夫/Anthony McAuliffe|第101空降师/101st Airborne
+@B de 德军/Germans;model|莫德尔/Walter Model|B 集团军群/Army Group B;manteuffel|曼陀菲尔/Hasso von Manteuffel|第5装甲集团军/Fifth Panzer Army;rundstedt|伦德施泰特/Gerd von Rundstedt|西线总司令/Commander-in-Chief West
+@u us_inf|最初约 23 万，最多约 70 万/c. 230,000 at first, 700,000 at most|美军伤亡约 8.1–8.9 万，其中死 1.9 万/81,000–89,000 US casualties, 19,000 killed|兵力/Troops|最初约 41 万，最多约 45 万/c. 410,000 at first, 450,000 at most|伤亡约 6.3–9.8 万/63,000–98,000 casualties|ger_inf
+@u sherman76|最初约 480 辆，后期约 2,400 辆/c. 480 at first, 2,400 later|约 730 辆/c. 730 lost|坦克/Tanks|约 560 辆，另有强击火炮约 670 辆/c. 560, and 670 assault guns|约 530–560 辆装甲车辆/530–560 armoured vehicles lost|tiger2
+@zh
+1944 年 12 月，盟军都觉得仗打完了，就差过个节。阿登山区一百多公里宽的正面，放了四个师，两个是打残了来休养的，两个是刚到的新兵。那儿安静得叫“鬼前线”，军官的太太都可以来。
+
+希特勒从 9 月就开始攒，把最后的坦克、最后的十七岁的孩子攒了二十来个师，等一个坏天气，好让飞机上不来。他要一口气打到安特卫普，把英国人和美国人劈开。将军们看了计划，伦德施泰特说，能到默兹河，我们就该跪下来感谢上帝。计划上希特勒亲笔写着：不得更改。
+
+12 月 16 日早上五点半，雾里开了炮，探照灯照在云上，照得地上跟月亮夜似的。第 106 师有两个团被围在山上，七千人投降，那里头有个二等兵叫冯内古特。
+
+党卫队的派普上校领头往西冲，坦克没油了，一路找美国人的油库。在马尔梅迪的路口，他的人把八十四个投降的美国兵赶到田里开枪打死了，消息第二天就传遍了全线。
+
+还有一百多个会说英语的德国人，穿美国军装，开吉普车，到处换路牌。抓着几个，美国人就全疯了，见谁都要考。布莱德利将军被拦了三次：伊利诺伊州的首府是哪儿？答对了，那个哨兵非说是芝加哥。橄榄球的护锋站在哪儿？答对了。贝蒂·格拉布尔现在的丈夫是谁？这个他不知道。哨兵说，走吧。
+--
+巴斯托涅是七条公路的路口。第 101 空降师是坐卡车赶来的，好些人没有冬衣，没有钢盔，路上碰见往后撤的部队，伸手跟人家要子弹。21 日围死了。有人说，听说我们给围住了？旁边的说，可怜那帮德国人。
+
+22 日，四个德国人打着白旗送来一封信，叫他们投降，不然就全部消灭。代理师长麦考利夫看完说，哦，胡扯！参谋们问，正式回信怎么写？有个上校说，您刚才那句就挺好。于是打字机打出来：致德国司令官：NUTS！美国司令官。德国军官看了，问，这个是肯定的，还是否定的？送信的上校说，要是您不懂，它的意思跟“见鬼去吧”差不多。
+
+巴顿那边，会上问他几天能动，他说四十八小时，大家以为他吹牛。他早就让参谋准备好了三套方案。把一个集团军拐一个直角，冰天雪地走一百多公里。天老不放晴，他叫随军牧师写一篇祷告，求好天气，牧师说这不大合适，为了多杀人。他说，我是问你神学呢，还是下命令呢？印了二十五万张。23 日天晴了，两千架飞机上了天，他给牧师发了一枚铜星勋章。
+
+26 日傍晚，第 4 装甲师的坦克开进来了。德国人最远的一支走到离默兹河六公里的地方，没有油，停在那儿。
+--
+元旦那天，德国空军把最后八百来架飞机全派出去炸机场，炸毁不少，自己丢了将近三百架，还有好多是被自己的高射炮打的，因为保密，没有告诉炮兵。
+
+1 月，美国人从南北两头往中间压，雪齐腰深，零下二十度，枪冻住了，有人往枪栓上撒尿。16 日两边在乌法利兹见了面，那镇子已经没有了。月底，前线回到了原来的地方。
+
+美国人死了一万九千，是他们在那场战争里最血的一仗。德国人把老本全花在这儿了，三个星期以后苏联人从东边打过来，那边什么都没有了。
+@en
+By December 1944 the Allies thought that it was over, bar Christmas. In the Ardennes they had four divisions on more than a hundred kilometres. Two were resting after being badly mauled, and two had never fought. It was so quiet that they called it the Ghost Front.
+
+Hitler had been saving since September. He had scraped together the last of the tanks, the last of the seventeen-year-olds and more than twenty divisions, and was waiting for some bad weather to keep the planes away. He was going to go right through to Antwerp and split the British from the Americans. The generals looked at the plan. If they got as far as the Meuse, said Rundstedt, they should go down on their knees and thank God. Hitler had written on it in his own hand that it was not to be altered.
+
+At half past five in the morning on 16 December the guns opened up in the fog. Searchlights were pointed at the clouds, and it was like moonlight. Two regiments of the 106th Division were surrounded on a hill, and seven thousand men surrendered. One of the privates was called Kurt Vonnegut.
+
+In front was an SS colonel named Peiper. He was short of petrol, and was looking for American dumps to fill up from. At the crossroads near Malmedy his men put some American prisoners in a field and shot them. Eighty-four were killed. By the next day everybody on the front knew.
+
+There were also a hundred or so Germans who spoke English, in American uniforms and jeeps, going about turning the signposts round. When a few had been caught the whole army went mad. Everyone was asked questions. General Bradley was stopped three times. What was the capital of Illinois? He got it right, but the soldier thought that it was Chicago. Where does the guard stand in football? He got that right too. Who was Betty Grable married to? He had no idea. They let him through.
+--
+Seven roads met at Bastogne. The 101st Airborne had come by lorry. A lot of them had no winter coats, and some had no helmets, and when they met troops going the other way they begged them for ammunition. By the 21st they were cut off. So they were surrounded, somebody said. “The poor bastards.”
+
+On the 22nd four Germans came with a white flag and a letter. They were to surrender or be annihilated. General McAuliffe read it. “Aw, nuts,” he said. His staff wondered what to put in the formal reply. That first remark of his would be hard to beat, one of them thought. So it was typed out: “To the German Commander: NUTS! The American Commander.” The German officers read it, and asked if that was negative or affirmative. The colonel who had brought it explained that in plain English it was the same as “Go to hell”.
+
+Patton had been asked how soon he could attack. In forty-eight hours, he said, and they thought that he was showing off. He had three plans ready before he came into the room. He turned a whole army through ninety degrees and took it more than a hundred kilometres over the ice. The weather wouldn’t clear, and he told the chaplain to write a prayer for it. The chaplain said that it wasn’t usual to pray for fine weather to kill people in. “Are you teaching me theology,” said Patton, “or are you the chaplain of the Third Army?” They printed 250,000. On the 23rd the sun came out, and there were two thousand planes in the sky. Patton gave the chaplain a Bronze Star.
+
+The 4th Armored’s tanks got through on the evening of the 26th. The Germans who had gone furthest were six kilometres from the Meuse, with nothing left in their tanks.
+--
+On New Year’s Day the Luftwaffe sent up everything that it had, eight hundred aircraft or more, to bomb the airfields. They destroyed a good many, and lost nearly three hundred of their own. A lot of them were shot down by German guns. It had been so secret that nobody had told the gunners.
+
+In January the Americans pressed in from both sides. The snow was up to their waists, and it was twenty below. The rifles froze, and the men peed on the bolts. On the 16th the two halves met at Houffalize, which was no longer there. By the end of the month the line was back where it had been.
+
+Nineteen thousand Americans had been killed. They had no bloodier battle in that war. The Germans had spent the last of what they had. The Russians attacked in the east while it was still going on, and there was nothing left to stop them with.
+
+=== budapest
+@meta 1944.98|1944年12月26日–1945年2月13日|26 December 1944 – 13 February 1945|b|布达佩斯围城战|Siege of Budapest|第二次世界大战|Second World War|19.04,47.5|HU DE RU RO
+@zb 平安夜，布达佩斯人在买圣诞树，电车开到终点站，司机看见了苏联坦克。
+@eb On Christmas Eve people in Budapest were out buying trees. A tram got to the end of the line, and there were Soviet tanks.
+@key Hungary|1944
+@st 平安夜/Christmas Eve|1944年12月24–31日/24–31 Dec 1944|1944.985|1944年12月26日/26 December 1944|budapest2
+@st 佩斯/Pest|1945年1月1–18日/1–18 Jan 1945|1945.04|1945年1月15日/15 January 1945
+@st 城堡山/Castle Hill|1月19日–2月13日/19 Jan – 13 Feb|1945.11|1945年2月11日/11 February 1945
+@col R=#b5202a D=#45494e H=#4c7a3f
+w|R|7|0|18.55,47.15 18.6,47.35 18.78,47.47|托尔布欣乌克兰第3方面军/Tolbukhin, 3rd Ukrainian Front|m d=20,28 k=f:su i=t34,64,.35,0,-34,f
+w|R|6|0|18.5,47.35 18.55,47.55 18.7,47.75|往埃斯泰尔戈姆合围/To close the ring|e d=-12,-14
+w|R|7|0|19.95,47.65 19.6,47.6 19.25,47.54|马利诺夫斯基乌克兰第2方面军/Malinovsky, 2nd Ukrainian Front|m d=0,-28 k=f:su
+w|R|6|0|19.3,47.95 19.05,47.92 18.8,47.83||
+w|R|6|0|19.7,47.3 19.45,47.38 19.2,47.44|罗马尼亚第7军/Romanian VII Corps|s d=12,8 k=f:ro
+b|D|0|pe|19.05,47.5|26,34|15|德军与匈军，约 7.9 万人/Germans and Hungarians, c. 79,000|m d=20,34 k=f:hu
+f|R|1|19.06,47.56 19.1,47.53 19.1,47.5 19.09,47.47 19.065,47.45|
+w|R|6.5|1|19.2,47.53 19.14,47.525 19.1,47.52|步兵第18军等/18th Rifle Corps and others|s d=12,-4 k=f:su i=sov_inf,30,.2,44,20,n
+w|R|6|1|19.19,47.46 19.13,47.475 19.09,47.485|近卫第18军/18th Guards Rifle Corps|s d=12,8 k=f:su
+w|D|6|1|19.075,47.5 19.055,47.498 19.04,47.495|退过多瑙河，桥炸了/Over the Danube, and the bridges blown|e d=-70,-18 dash
+b|D|2|bu|19.028,47.503|22,34|15|城堡山/Castle Hill|m d=-46,30 k=f:de
+w|R|6|2|18.93,47.47 18.97,47.485 19.005,47.495|近卫第37军/37th Guards Corps|e d=-10,8 k=f:su i=sov_gun,64,.1,-46,30,f
+w|R|6|2|19.06,47.45 19.045,47.47 19.035,47.485|第23军/23rd Corps|s d=12,6 k=f:su
+w|D|7|2|19.02,47.515 18.96,47.535 18.87,47.57|2月11日夜突围/Breakout, night of 11 Feb|m d=0,-22 dash
+w|D|6|0|18.25,47.72 18.4,47.62 18.52,47.55|党卫队第4装甲军来救（1月）/IV SS Panzer Corps, in January|m d=10,-24 k=f:de dash
+p|佩斯/Pest|12|19.08,47.5|s
+p|布达/Buda|1|19.0,47.51|e
+p|切佩尔岛/Csepel|12|19.07,47.42|s
+p|布达佩斯/Budapest|0|19.04,47.5|m d=0,-22
+p|埃斯泰尔戈姆/Esztergom|0|18.74,47.79|e d=-8,-6
+p|塞克什白堡/Székesfehérvár|0|18.41,47.19|m d=0,18
+p|玛格丽特岛/Margaret Island|1|19.047,47.526|e
+g|多瑙河/Danube|15|12|19.075,47.6|r=80 dk
+g|多瑙河/Danube|15|0|18.93,47.2|r=80 dk
+c|malinovsky|R|su|0|19.95,47.4|马利诺夫斯基/Rodion Malinovsky|乌克兰第2方面军/2nd Ukrainian Front
+c|malinovsky|R|su|12|19.38,47.47|马利诺夫斯基/Rodion Malinovsky|乌克兰第2方面军/2nd Ukrainian Front
+c|pfeffer|D|de|12|18.76,47.44|普费弗-维尔登布鲁赫/Karl Pfeffer-Wildenbruch|守军司令/Garrison commander
+@tags 围城/Siege,二战/WWII
+@res 苏军胜/Soviet victory
+@A su 苏联与罗马尼亚/USSR and Romania;malinovsky|马利诺夫斯基/Rodion Malinovsky|乌克兰第2方面军/2nd Ukrainian Front;tolbukhin|托尔布欣/Fyodor Tolbukhin|乌克兰第3方面军/3rd Ukrainian Front
+@B de 德国与匈牙利/Germany and Hungary;pfeffer|普费弗-维尔登布鲁赫/Karl Pfeffer-Wildenbruch|德军/Germans;hindy|欣迪/Iván Hindy|匈军/Hungarians
+@u sov_inf|围城约 17 万以上/170,000 or more in the siege|死亡失踪约 8 万（整场会战）/c. 80,000 dead or missing (whole offensive)|兵力/Troops|约 7.9 万/c. 79,000|几乎全部，死约 4–5 万/Almost all, 40,000–50,000 of them killed|ger_inf
+@unote 平民死亡约 3.8 万人，其中包括被箭十字党杀害的犹太人。/About 38,000 civilians died, among them Jews murdered by the Arrow Cross.
+@zh
+布达佩斯人没觉得会打到这儿来，剧院照演，咖啡馆照开。匈牙利本来想退出战争，10 月摄政王霍尔蒂在广播里宣布停火，当天就给德国人绑了儿子、抓了起来，换上本地的箭十字党。
+
+12 月 24 日下午，人们提着礼物坐电车回家，有轨电车开到西边山里的终点站，路口停着几辆坦克，涂的是红星。司机又把车开了回来。圣诞节晚上，城里还通电话，有人打到郊区亲戚家问情况，接电话的说俄语。26 日合围了，里面有七万九千守军，还有八十万老百姓，因为没有人叫他们走。希特勒说，要一栋房子一栋房子地守。苏联派了两个军官打着白旗来劝降，两个都没能活着回去。
+--
+先打东岸的佩斯，平地，街道笔直，一个街区一个街区往里挤，从地下室凿墙过去。老百姓都在地下室里，几十个人一间，点蜡烛，冰天雪地出去打水，回来的路上割死马的肉。骑兵师带进来的三万匹马都这么吃完了。赛马场和一块大草坪拿来降落滑翔机，开滑翔机的有好些是十六七岁的孩子。
+
+那几个星期，箭十字党把犹太人从隔离区拉到多瑙河边，叫他们脱下鞋子，朝河里开枪。瑞典来的外交官瓦伦贝里，发了几千张自己设计的护照，花花绿绿，盖满了章，其实没有什么法律效力，把人一个一个从队伍里领出来。1 月 17 日，他坐车去见苏联司令部，跟人说，不知道我是去做客，还是当犯人。以后再没有人见过他。
+
+18 日，退过河去，多瑙河上的桥全炸了，有的桥炸的时候上面还有人。
+--
+西岸的布达是山，德国人守在城堡山底下，那儿有几百年的岩洞，几千伤员躺在里面，没有药。外头来救的装甲军，元旦打了一次，后来又打了两次，最近的一回到了二十来公里外，看得见城里教堂的塔。
+
+2 月 11 日晚上，守军司令普费弗-维尔登布鲁赫下令突围，两万八千人，不分兵种，往西北冲。苏联人早有准备，一夜之间街上堆满了人。走到德国防线的，七百来个。司令自己没走街上，带着参谋钻下水道，从另一头出来，马上给抓了，他派人去跟苏联人说，他要向一位将军投降。
+
+13 日，打完了。五十一天，跟斯大林格勒差不多长。四分之三的房子坏了，桥一座也没有了。据说春天最先冒出来卖东西的，是一个卖吹气球的。
+@en
+Nobody in Budapest thought that it would come to them. The theatres were open, and so were the cafés. Hungary had been trying to get out of the war. In October Admiral Horthy, the Regent, announced a ceasefire on the radio. The Germans had already kidnapped his son, and they arrested him, and handed the country to the local fascists, the Arrow Cross.
+
+On the afternoon of 24 December people were going home on the tram with their parcels. One of the trams got to the terminus, in the hills to the west, and there were some tanks at the crossroads with red stars on them. The driver took it back again. The telephones were still working on Christmas Day. People rang up relations in the suburbs to ask how things were, and somebody answered in Russian. By the 26th the city was surrounded. There were seventy-nine thousand soldiers inside, and eight hundred thousand other people, because nobody had told them to leave. Hitler said that every house was to be defended. The Russians sent two officers with white flags to ask for a surrender, and neither came back alive.
+--
+They began with Pest, on the east bank, where it’s flat and the streets are straight. They worked inwards a block at a time, knocking holes from one cellar to the next. The people were in the cellars as well, dozens to a room, with candles. They went out into the snow for water, and on the way back they cut meat from the dead horses. The cavalry had brought in thousands of these, and they were all eaten. Gliders with supplies landed on the racecourse and on a park. Some of the pilots were sixteen or seventeen.
+
+In those weeks the Arrow Cross took Jews from the ghetto down to the Danube, told them to take off their shoes, and shot them into the river. A Swedish diplomat called Raoul Wallenberg had designed a passport, very colourful, with a great many stamps. It didn’t have much legal force. He gave out thousands of them, and went along the lines of people who were being marched away and took his out. On 17 January he drove off to see the Soviet commander. He didn’t know, he said, whether he was going as a guest or a prisoner. He was never seen again.
+
+On the 18th they went back across the river and blew up all the bridges. There were still people on some of them.
+--
+Buda, on the west bank, is all hills. The Germans were under Castle Hill, where there are caves that go back hundreds of years. Thousands of wounded were lying there without any medicine. A panzer corps had tried to reach them on New Year’s Day, and then twice more. The last time it got to within twenty-odd kilometres, and could see the towers.
+
+On the night of 11 February the commander, whose name was Pfeffer-Wildenbruch, ordered them to break out. Twenty-eight thousand people went, all mixed up together, to the north-west. The Russians were ready for them. By the morning the streets were full of the dead. About seven hundred reached the German lines. The general hadn’t gone by the street. He had gone down a sewer with his staff. They were caught as soon as they came up at the other end, and he sent word that he would only surrender to another general.
+
+It ended on the 13th. It had lasted fifty-one days. Three-quarters of the buildings were damaged, and there wasn’t a bridge left over the Danube.
+
+=== berlin
+@meta 1945.29|1945年4月16日–5月2日|16 April – 2 May 1945|b|柏林战役|Battle of Berlin|第二次世界大战|Second World War|13.376,52.5186|DE RU PL
+@zb 斯大林问两位元帅，谁去拿柏林？然后在地图上画了一条线，画到一半停住了。
+@eb Stalin asked two of his marshals which of them was going to take Berlin. Then he drew a line on the map between them, and stopped halfway.
+@key Nazi Germany|1945
+@st 泽洛高地/The Seelow Heights|4月16–19日/16–19 April|1945.291|1945年4月16日/16 April 1945
+@st 两位元帅/Two marshals|4月20–25日/20–25 April|1945.31|1945年4月25日/25 April 1945
+@st 国会大厦/The Reichstag|4月26日–5月2日/26 April – 2 May|1945.33|1945年4月30日/30 April 1945|berlin2
+@col R=#b5202a D=#45494e U=#2b478f
+w|R|8|0|14.85,52.58 14.65,52.56 14.42,52.54|朱可夫白俄罗斯第1方面军/Zhukov, 1st Belorussian Front|m d=30,-24 k=f:su i=is2,72,.2,40,32,n
+w|R|6|0|14.75,52.8 14.5,52.8 14.2,52.75|波兰第1集团军/Polish First Army|m d=0,-20 k=f:pl
+w|R|7.5|0|14.8,51.6 14.4,51.7 14.0,51.9|科涅夫乌克兰第1方面军/Konev, 1st Ukrainian Front|m d=0,28 k=f:su i=t34,66,.5,0,-32,n
+f|D|0|14.35,52.85 14.4,52.65 14.38,52.5 14.45,52.35 14.6,52.1|
+b|D|0|n9|14.15,52.42|46,16|80|布塞第9集团军/Busse, Ninth Army|e d=-16,8 k=f:de
+x|0|14.4,52.535|泽洛/Seelow
+w|R|7|1|14.1,52.7 13.6,52.78 13.1,52.7 12.9,52.52|朱可夫从北边绕/Zhukov round the north|m d=0,-22 k=f:su i=t34,64,.5,0,-32,n
+w|R|6|1|14.2,52.5 13.9,52.5 13.62,52.5|近卫第8集团军/8th Guards Army|s d=12,-4 k=f:su
+w|R|7|1|13.9,51.85 13.5,52.1 13.1,52.3 12.88,52.43|科涅夫从南边绕/Konev round the south|e d=-14,14 k=f:su i=t34,64,.4,-40,-12,n
+b|D|1|n9|13.85,52.15|44,26|0|第9集团军被围/Ninth Army cut off|s d=30,0 k=f:de
+b|D|1|bz|13.4,52.52|40,30|0|柏林/Berlin|m d=0,-24 k=f:de
+w|D|5|1|12.55,52.1 12.75,52.25 12.88,52.33|温克第12集团军/Wenck, Twelfth Army|e d=-8,14 k=f:de
+w|U|5|1|12.5,51.58 12.75,51.57 12.96,51.56|美国第69师/US 69th Division|m d=-16,-18 k=f:us48
+x|1|13.0,51.56|托尔高/Torgau
+w|R|6.5|2|13.34,52.56 13.355,52.54 13.369,52.524|第3突击集团军/3rd Shock Army|e d=-10,-4 k=f:su i=sov_inf,30,.1,-40,20,f
+w|R|6|2|13.47,52.52 13.44,52.52 13.41,52.518|第5突击集团军/5th Shock Army|s d=10,-6 k=f:su
+w|R|6.5|2|13.41,52.47 13.4,52.485 13.39,52.5|崔可夫近卫第8集团军/Chuikov, 8th Guards Army|s d=12,8 k=f:su i=is2,68,.1,60,-16,n
+w|R|6|2|13.32,52.47 13.33,52.485 13.34,52.5|近卫坦克第3集团军/3rd Guards Tank Army|e d=-12,8 k=f:su
+w|R|5.5|2|13.27,52.535 13.29,52.525 13.31,52.515|近卫坦克第2集团军/2nd Guards Tank Army|m d=0,-20 k=f:su
+x|2|13.376,52.5186|国会大厦/Reichstag
+p|元首地堡/Führerbunker|2|13.381,52.5125|s d=8,10
+p|动物园高射炮塔/Zoo flak tower|2|13.337,52.508|e d=-8,-2
+p|滕珀尔霍夫机场/Tempelhof|2|13.402,52.473|m d=0,20
+p|勃兰登堡门/Brandenburg Gate|2|13.3777,52.5163|s d=10,-1
+p|波茨坦/Potsdam|01|13.06,52.4|e
+p|屈斯特林/Küstrin|01|14.64,52.59|s d=6,16
+p|科特布斯/Cottbus|01|14.33,51.76|s
+g|奥得河/Oder|15|01|14.62,52.35|r=80 dk
+g|易北河/Elbe|15|01|12.45,51.85|dk
+g|施普雷河/Spree|14|2|13.33,52.524|dk
+c|zhukov|R|su|01|15.2,52.9|朱可夫/Georgy Zhukov|白俄罗斯第1方面军/1st Belorussian Front
+c|konev|R|su|01|15.3,51.85|科涅夫/Ivan Konev|乌克兰第1方面军/1st Ukrainian Front
+c|chuikov|R|su|2|13.5,52.485|崔可夫/Vasily Chuikov|近卫第8集团军/8th Guards Army
+c|weidling|D|de|2|13.255,52.49|魏德林/Helmuth Weidling|柏林城防司令/Commander of Berlin
+@tags 战役/Battle,二战/WWII
+@res 苏军胜，欧洲战事结束/Soviet victory; end of the war in Europe
+@A su 苏军与波兰军/Soviets and Poles;zhukov|朱可夫/Georgy Zhukov|白俄罗斯第1方面军/1st Belorussian Front;konev|科涅夫/Ivan Konev|乌克兰第1方面军/1st Ukrainian Front;rokossovsky|罗科索夫斯基/Konstantin Rokossovsky|白俄罗斯第2方面军/2nd Belorussian Front
+@B de 德军/Germans;heinrici|海因里希/Gotthard Heinrici|维斯瓦集团军群/Army Group Vistula;weidling|魏德林/Helmuth Weidling|柏林城防/Berlin garrison
+@u sov_inf|约 250 万人/c. 2.5 million|死亡失踪约 8.1 万，伤 28 万/c. 81,000 dead or missing, 280,000 wounded|兵力/Troops|约 77 万人/c. 770,000|死约 9–10 万，被俘约 48 万/90,000–100,000 dead, c. 480,000 captured|ger_inf
+@u is2|约 6,250 辆/c. 6,250|约 2,000 辆/c. 2,000 lost|坦克与自行火炮/Tanks and SP guns|约 1,500 辆/c. 1,500|几乎全部/Nearly all|stug
+@u bm13|约 41,600 门/c. 41,600|约 2,100 门/c. 2,100 lost|火炮/Guns|约 9,300 门/c. 9,300|0|ger_gun
+@unote 柏林平民死亡约两万两千人以上，另有大量妇女遭到强奸，估计约十万人。/At least 22,000 civilians died in the city. A great many women were raped, perhaps 100,000.
+@zh
+4 月 1 日，斯大林把朱可夫和科涅夫叫到办公室，说，那么，谁去拿柏林，我们还是盟军？科涅夫抢着说，我们。斯大林拿铅笔在地图上画两个人的分界线，画到离柏林六十公里的地方不画了。谁先到，谁就进。
+
+那边的柏林爱乐乐团 4 月 12 日开了最后一场音乐会，压轴的是瓦格纳的《诸神的黄昏》。据说散场的时候，有希特勒青年团的孩子拎着篮子，在门口发氰化物胶囊。
+
+16 日凌晨，朱可夫开炮，几万门，二十五分钟打掉一百多万发，然后打开一百四十三盏探照灯去照德国人的眼睛。灯光照在烟尘上反回来，照花的是自己人。德国人早一夜就退到后头去了。前面是泽洛高地，底下是泡了水的烂泥地，朱可夫把坦克也塞进来，跟步兵挤成一堆，打了三天，死了三万人。斯大林在电话里告诉他，科涅夫那边挺顺利的。
+--
+4 月 20 日，希特勒五十六岁生日，他从地底下上来，在花园里给十几岁的孩子发铁十字勋章，摸了摸他们的脸。那天苏联的炮弹第一次落在城里。
+
+城里的防线主要是老头和小孩。每人发一把“铁拳”，路口用电车装满石头堵着。柏林人说，这路障俄国人要花一个小时零两分钟才能过去，一个小时用来笑，两分钟用来推。参谋部跟前线断了联系，军官就翻电话簿，往郊区人家里打：太太，请问您那儿看见俄国人了吗？有时候接电话的就是俄国人。
+
+25 日，朱可夫的人和科涅夫的人在西边碰了头。同一天，在易北河边的托尔高，几个美国兵用药水和墨水在一条床单上画了面国旗挥，对面的苏联兵爬过断桥来，大家抱在一起。
+--
+打到城里就没有前线了，楼上楼下，地铁隧道，动物园里也打。希特勒在地堡里指挥一些已经没有了的军队，等温克来救。温克来了，走到波茨坦那边，走不动了，只接应出来一些人。29 日凌晨，希特勒结了婚，30 日下午三点多，自杀了，他的人浇上汽油在花园里烧。上面两百米就是苏联人。
+
+国会大厦 1933 年着过火以后就没用过，不过斯大林认得它。4 月 30 日夜里旗子插上去了，天黑，没有拍到。两天后，摄影师哈尔代伊带着一面红旗重新拍，旗是他请一个裁缝叔叔用红桌布做的。照片洗出来，编辑发现扶人的那个兵两只手腕上各有一块表，就用针刮掉了一块。
+
+5 月 2 日早上，城防司令魏德林签了投降书，叫高音喇叭车满街念：元首已经自杀，抛弃了向他宣誓效忠的人。街上忽然安静下来。
+
+苏联的炊事车停在路边，给排队的柏林人盛汤。同样是在那几个星期里，柏林的妇女见了面，问的是，几次？
+
+八号夜里，在城东一所军校的食堂里签了字，莫斯科时间已经是九号了，所以两边的胜利日差一天。
+@en
+On 1 April Stalin had Zhukov and Konev in his office. “Well, now,” he said, “who is going to take Berlin, we or the Allies?” We are, said Konev at once. Stalin took a pencil and drew the boundary between the two of them on the map. About sixty kilometres short of Berlin he stopped. Whoever got there first could have it.
+
+The Berlin Philharmonic gave its last concert on 12 April. It finished with the end of Götterdämmerung. People who were there said that there were boys from the Hitler Youth at the doors, with baskets, giving out cyanide.
+
+In the small hours of the 16th Zhukov fired more than a million shells in twenty-five minutes, and then switched on 143 searchlights to blind the Germans. The light came straight back off the smoke and blinded his own men. The Germans had gone back to their second line the night before. In front of him were the Seelow Heights, and at the foot of them was a bog. He sent in the tanks as well, and they got mixed up with the infantry. It took three days and thirty thousand dead. Konev was getting on very well, Stalin told him on the telephone.
+--
+On 20 April Hitler was fifty-six. He came up from under the ground, gave Iron Crosses to some boys in the garden and patted their cheeks. That day the first Soviet shells fell in the city.
+
+A good many of the defenders were very old or very young. They were given one Panzerfaust each. The roads were blocked with tramcars full of stones. In Berlin they said that it would take the Russians an hour and two minutes to get past. They would laugh for an hour, and push it over in two minutes. The staff had lost touch with the front, and so they looked in the telephone directory and rang up people in the suburbs. “Excuse me, madam, have you seen the Russians?” Sometimes it was a Russian who answered.
+
+On the 25th Zhukov’s men and Konev’s met to the west of the city. The same day, at Torgau on the Elbe, some Americans painted a flag on a bed sheet, with stuff from a chemist’s shop, and waved it. The Russians came crawling over what was left of the bridge, and they all hugged each other.
+--
+Inside the city there wasn’t a front. They fought upstairs and downstairs, in the tunnels of the Underground, and in the Zoo. Hitler was in his bunker, giving orders to armies that didn’t exist, and waiting for General Wenck. Wenck did come, and got as far as Potsdam, and could only help some people out. In the early hours of the 29th Hitler got married. On the 30th, soon after three in the afternoon, he killed himself, and they burned him in the garden with petrol. The Russians were a few hundred metres away.
+
+Nobody had used the Reichstag since the fire in 1933, but Stalin knew what it looked like. They got a flag up on it on the night of 30 April. It was dark, and there was no photograph. Two days later a photographer called Khaldei did it again. He had brought the flag with him. A tailor whom he knew had made it from red tablecloths. When the picture was developed somebody noticed that one of the soldiers was wearing a watch on each wrist, and one of them was scratched out with a needle.
+
+On the morning of 2 May General Weidling signed the surrender, and a loudspeaker van went round the streets with his message. The Führer had killed himself, it said, and had abandoned everyone who had sworn loyalty to him. Suddenly it was very quiet.
+
+There were Soviet field kitchens at the side of the road, giving soup to the people of Berlin, who stood in line for it. In those same weeks, when women in the city met one another, what they asked was: how many times?
+
+It was signed late on 8 May in the dining room of an army school. In Moscow it was already the 9th, and so the two sides have their Victory Day a day apart.
+
+=== airlift
+@key Federal Republic of Germany|1950
+@who clay|克莱/Lucius D. Clay|美占区军事长官/US military governor;halvorsen|哈尔沃森/Gail Halvorsen|扔糖果的飞行员/The candy pilot;truman|杜鲁门/Harry S. Truman|美国总统/US President
+@zh
+战后德国分成四块，柏林在苏联那一块里头，也分成四块。1948 年 6 月，西边三家发了新马克，苏联人不高兴。24 日，通往西柏林的公路说在修，铁路说有技术故障，运河也不通了，电也停了。里面住着两百多万人，粮食够吃三十六天，煤够烧四十五天。
+
+美国的将军克莱想派坦克沿公路开进去，华盛顿说你冷静一下。剩下只有天上：三年前跟苏联签过字，有三条空中走廊，每条三十二公里宽。算了算，光是活着，一天要四千五百吨。当时最大的运输机，一架装十吨。空军的人说，这做不到。克莱打电话给管空军的李梅，你们的飞机能运煤吗？那边愣了一下说，我们什么都能运。
+
+第一天运了八十吨。
+
+后来来了一位滕纳将军，外号“吨位威利”，战时管过喜马拉雅山上那条线。他觉得乱哄哄的不行，飞机要像滴水一样，一滴接一滴，每三分钟一架，错过一次就原样带回去，不许在天上转圈。飞行员不准离开飞机，小吃车开到跟前来，他还专挑漂亮姑娘看车。落地到再起飞，从七十五分钟缩到三十分钟。土豆晒干了运，肉去了骨头运，面粉比面包轻，煤装在军队的旧行李袋里。
+
+跑道不够，在法国区再修一条，一万七千人，差不多一半是女人，穿着裙子和高跟鞋的也有，拿碎砖瓦铺，九十天修好了。旁边有两座苏联人的电台铁塔挡着，法国将军叫他们拆，不拆，有天早上他把美国同事请到办公室，锁上门，说喝一杯，然后外头轰的一声。苏联将军问你怎么做得出来，他说，用炸药。
+
+有个飞行员叫哈尔沃森，在机场铁丝网边上碰见一群孩子，没有一个伸手要东西。他兜里只有两片口香糖，掰成四块，没分到的孩子把糖纸撕开传着闻。他说，明天我给你们扔糖，我晃一晃翅膀你们就知道是我。他和机组用手绢做了小降落伞。后来全美国的小学生都在帮他扎手绢，一共扔了二十来吨糖果。柏林的孩子叫他晃翅膀叔叔。有个小姑娘来信说，您把我家的鸡吓着了，不过要是看见有白鸡的院子，请往那儿扔。
+
+12 月开始天气坏透了，雾，有时候一天只能进来十几架。柏林人把街上的树砍了烧。1949 年复活节那天，滕纳要创一个纪录，二十四小时飞了一千三百九十八架次，将近一万三千吨，全是煤，平均一分钟一架。苏联人看明白了，运得比原来火车还多。
+
+5 月 12 日零点，路障抬起来了。飞机又接着飞了几个月，怕他们反悔。十五个月，二十七万多架次，两百三十万吨，死了一百零一个人，有飞行员，有搬货的。四年前，同样是这些人，往这座城市里扔的是炸弹。
+
+那个月里，西边成了一个国家，秋天东边也成了一个。
+@en
+After the war Germany had been divided into four, and Berlin, which was in the middle of the Soviet part, had been divided into four as well. In June 1948 the three in the west brought in a new currency, and the Russians were annoyed. On the 24th the road to West Berlin was closed for repairs. The railway had technical difficulties. The canals were shut, and the electricity went off. There were more than two million people in there, with food for thirty-six days and coal for forty-five.
+
+General Clay, the American, wanted to send tanks up the road. Washington told him to calm down. That left the air. The Russians had signed a paper three years before that gave them three corridors, each twenty miles wide. Just to stay alive the city needed four and a half thousand tons a day. The largest transport plane held ten. It couldn’t be done, said the air force. Clay rang General LeMay. “Have you any planes that can carry coal?” he asked. There was a pause. “The Air Force can deliver anything,” said LeMay.
+
+On the first day they delivered eighty tons.
+
+Then General Tunner came, whom they called Willie the Whip. He had run the air route over the Himalayas in the war. He didn’t like the excitement. It ought to be like a tap dripping, he thought, one every three minutes. If you missed your landing you took it all home again, and nobody was to circle. The crews weren’t allowed to leave the aircraft. A snack van came to them, and he saw to it that the girls in it were pretty. The time on the ground went down from seventy-five minutes to thirty. Potatoes were dried, and meat was boned. Flour weighs less than bread. The coal came in old army kitbags.
+
+They needed another airport, and built one in the French sector out of rubble. Seventeen thousand people did it in ninety days. Nearly half of them were women, and some of them worked in heels. Two radio masts belonging to the Russians were in the way. The French general asked for them to be moved, and they weren’t. One morning he invited some American colleagues to his office, locked the door and gave them a drink. There was a bang outside. How could you do such a thing? asked the Russian general. “With dynamite,” he said.
+
+A pilot called Halvorsen met some children at the airport fence. They didn’t ask him for anything. All that he had was two sticks of gum. He broke them in half, and the ones who didn’t get any tore up the wrapper and passed it round to smell. He told them that he would drop them some sweets the next day, and that they’d know him because he would waggle his wings. He and his crew made parachutes out of handkerchiefs. Before long schoolchildren all over America were tying up handkerchiefs for him, and they dropped more than twenty tons. The children called him Uncle Wiggly Wings. One girl wrote that he was frightening her chickens, but that if he saw a garden with white chickens he should drop it there all the same.
+
+The winter was terrible, and there were days of fog when hardly anything got in. People cut down the trees in the streets to burn. At Easter 1949 Tunner decided to break the record. In twenty-four hours there were 1,398 flights and nearly thirteen thousand tons of coal. It was one landing a minute. More was coming in by air than used to come by train, and the Russians could see it.
+
+At one minute past midnight on 12 May the barriers went up. The planes went on for some months in case they came down again. In fifteen months there had been more than 277,000 flights and 2.3 million tons. A hundred and one people had died, some of them flying and some of them unloading. Four years earlier the same air forces had been dropping bombs on it.
+
+That same month the western part became a country, and in the autumn the eastern part did too.

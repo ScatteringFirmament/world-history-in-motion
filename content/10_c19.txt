@@ -1,0 +1,728 @@
+=== borodino
+@key Russian Empire|1811
+@st 走进俄国/Into Russia|1812年6–9月/June–Sept 1812|1812.65|1812年8月/August 1812|barbarossa
+@st 绞肉机/The guns|9月7日上午/7 Sept, morning|1812.683|1812年9月7日/7 September 1812|borodino2
+@st 近卫军没有动/The Guard stays put|9月7日下午/7 Sept, afternoon|1812.6835|1812年9月7日/7 September 1812|borodino2
+@st 一座空城/An empty city|9月14日–10月19日/14 Sept – 19 Oct|1812.72|1812年9月16日/16 September 1812|barbarossa
+@col F=#23408a R=#3f7350
+w|F|8|0|23.6,54.7 25.6,54.9 28.4,55.0 31.4,54.8 33.8,55.2 35.6,55.5|大军团/Grande Armée|m d=-20,26 k=f:fr i=line_nap,30,.4,0,-44,n
+w|R|5|0|27.0,55.4 30.0,55.3 32.4,55.1 35.2,55.7|俄军后撤/Russians falling back|m d=0,-22 k=f:ru i=line18,28,.3,0,-30,n
+x|0|35.82,55.51|博罗季诺/Borodino
+b|F|1|f1|35.79,55.527|38,11|75|欧仁/Eugène|e d=-18,-10
+b|F|1|f2|35.785,55.508|40,13|75|达武、奈伊/Davout and Ney|e d=-20,4 k=f:fr
+b|F|1|f3|35.775,55.488|26,10|60|波尼亚托夫斯基/Poniatowski|e d=-18,12
+b|R|1|r1|35.845,55.532|42,12|75|巴克莱/Barclay|s d=18,-14
+b|R|1|r2|35.838,55.507|40,12|75|巴格拉季翁/Bagration|s d=20,8 k=f:ru
+f|R|1|35.823,55.52 35.829,55.5185 35.827,55.515|
+f|R|1|35.818,55.505 35.823,55.5035 35.821,55.4985|
+w|F|5|1|35.797,55.507 35.806,55.505 35.8145,55.502|
+w|F|5|1|35.8,55.524 35.81,55.521 35.82,55.518|
+i|gun18|58|1|35.765,55.518|
+i|cuirass|60|1|35.87,55.52|f
+b|F|2|f1|35.815,55.525|38,11|75|
+b|F|2|f2|35.82,55.506|40,13|75|法军/French|e d=-22,8 k=f:fr
+b|F|2|fg|35.765,55.507|34,14|75|近卫军，一直没动/The Guard, never used|e d=-22,8
+b|R|2|r1|35.862,55.53|42,12|75|
+b|R|2|r2|35.862,55.503|44,12|75|俄军退后一公里/Russians a kilometre back|s d=20,8 k=f:ru
+w|F|6|2|35.815,55.517 35.823,55.5175 35.832,55.5165|骑兵冲进大多面堡/Cavalry take the great redoubt|m d=0,-24 i=cuirass,64,.1,-50,-30,n
+w|F|8|3|35.8,55.5 36.6,55.6 37.5,55.72|进莫斯科/Into Moscow|m d=0,-22 k=f:fr
+w|R|5|3|37.9,55.6 38.2,55.1 37.6,54.6 36.9,55.2|俄军绕到南边/Russians go round to the south|s d=12,6
+w|F|6|3|37.4,55.5 36.4,55.0 34.4,54.9 31.6,54.8 28.4,54.4 25.6,54.7|10月19日起撤退/Retreat from 19 October|m d=0,26 dash i=line_nap,28,.45,0,40,f
+p|莫斯科/Moscow|03|37.62,55.75|s
+p|斯摩棱斯克/Smolensk|03|32.05,54.78|m d=0,-10
+p|维尔纳/Vilna|03|25.28,54.69|m d=0,18
+p|博罗季诺村/Borodino|12|35.82,55.528|m d=0,-10
+p|拉耶夫斯基大多面堡/Raevsky’s redoubt|1|35.829,55.5185|s d=14,-8
+p|巴格拉季翁箭头堡/Bagration’s flèches|1|35.822,55.501|s d=10,14
+g|科洛恰河/Kolocha|13|12|35.805,55.538|r=-20 dk
+c|napoleon|F|fr|03|22.6,57.0|拿破仑/Napoleon|法兰西皇帝/Emperor of the French
+c|napoleon|F|fr|12|35.745,55.493|拿破仑/Napoleon|法兰西皇帝/Emperor of the French
+c|kutuzov|R|ru|03|35.0,58.2|库图佐夫/Mikhail Kutuzov|俄军总司令/Russian commander-in-chief
+c|kutuzov|R|ru|12|35.895,55.545|库图佐夫/Mikhail Kutuzov|俄军总司令/Russian commander-in-chief
+@tags 战役/Battle,拿破仑战争/Napoleonic Wars
+@res 法军惨胜/Costly French victory
+@A fr 法军/French;napoleon|拿破仑/Napoleon|皇帝/Emperor;ney|奈伊/Marshal Ney|第三军/III Corps;davout|达武/Marshal Davout|第一军/I Corps
+@B ru 俄军/Russians;kutuzov|库图佐夫/Mikhail Kutuzov|总司令/Commander-in-chief;bagration|巴格拉季翁/Pyotr Bagration|第二集团军/Second Army;barclay|巴克莱/Barclay de Tolly|第一集团军/First Army
+@u line_nap|约 13 万人/c. 130,000|伤亡约 3.5 万人/c. 35,000 casualties|军队/Army|约 12–15 万人/120,000–150,000|伤亡约 4.4 万人/c. 44,000 casualties|line18
+@u gun18|587 门/587|0|火炮/Guns|约 640 门/c. 640|0|gun18
+@zh
+打俄国，按理由说是因为沙皇偷偷跟英国人做生意。拿破仑带了六十万人过涅曼河，一半不是法国人。过河前一天，他骑马被一只兔子吓惊，摔了下来。身边的人说，罗马人会觉得这不吉利。
+
+他的老办法是快：盯住对方主力，一仗打完，签字回家。这回对方不给他打。俄国人一直退，一边退一边烧，走了八百公里，连个能赢的仗都没有。法国人的面包在后面的大车上，大车陷在路上，六月下暴雨，七月晒得要命，马吃了没熟的草，成千上万地倒。还没打大仗，中路主力已经少了一半。
+
+俄国人自己也受不了一直退。沙皇换了总司令，请出六十七岁的库图佐夫，就是在奥斯特利茨会上睡着的那位。他一只眼睛瞎了，胖得骑不动马。他其实也想接着退，可是再退就是莫斯科了，不打一仗交代不过去。
+--
+9 月 7 日天刚亮，拿破仑出了帐篷说，这是奥斯特利茨的太阳！然后就咳嗽。他感冒了，发着烧，嗓子哑，膀胱也疼。
+
+达武提议夜里绕到南边抄俄国人的后路。拿破仑说太冒险，就从正面打。于是将近两百来门炮先轰，然后一波一波往上冲。俄国人修了几座箭头形的土堡，法国人拿下来，俄国人夺回去，来回六七次，沟里填满了人。巴格拉季翁看见法国掷弹兵顶着霰弹不还枪地走上来，喊了一声：好样的！过了一会儿，一块弹片打碎了他的腿，半个月后死了。
+
+平均每分钟倒下一百多人，打了十几个钟头，很长时间里没有哪一天能比。
+--
+下午，法国骑兵从背后冲进了中间的大多面堡，俄国人的阵线在晃，但是没有断。元帅们派人来求：把近卫军给我们，仗就赢了。拿破仑坐在小山上，拿着望远镜，很少说话。身边有人提醒，陛下，您离巴黎八百里格。他说，要是明天还得再打一仗，我拿什么打？近卫军没动。奈伊听说以后骂道，他要是不想当将军了，就回杜伊勒里宫去当皇帝，让我们来当将军。
+
+到天黑，法国人往前挪了一公里左右。库图佐夫给沙皇写信报捷，说打赢了，得了一堆赏赐，半夜悄悄把军队带走了。两边一天倒下八万人，拿破仑后来说，法国人在这一仗里配得上胜利，俄国人配得上不败。
+
+库图佐夫在一座农舍里开会，说，丢了莫斯科，不等于丢了俄国。那天夜里有人听见他哭。
+--
+9 月 14 日，拿破仑站在山上，看见莫斯科的金顶，等着市长出来献钥匙。等了两个钟头，没人来。派人进去看，城是空的，二十七万人走得只剩一两万。
+
+当天晚上起火了。总督罗斯托普钦放人的时候，把监狱也打开了，把救火的水龙全拉走了。烧了四天，烧掉三分之二。
+
+拿破仑在克里姆林宫住了三十五天，等沙皇来讲和。写了三封信，没有一封回信。天气好得出奇，他说，你们看，比枫丹白露还暖和，人家老拿俄国的冬天吓唬小孩。
+
+10 月 19 日，他带着十万人和四万辆装满画、皮衣和瓷器的车往回走。走到 11 月，雪下来了。六十万人里，12 月过河出来还能拿枪的，有两三万。
+
+柴可夫斯基给这件事写了一首曲子，里面要放十六响真的大炮。
+@en
+The war was supposed to be about the Tsar doing business with the English on the quiet. Napoleon took some six hundred thousand men over the Niemen, and half of them weren’t French. The day before, a hare ran under his horse and he fell off. Somebody remarked that a Roman would have gone home.
+
+He always did it the same way. You went fast, you found the main army, you beat it, somebody signed something, and you were back by the autumn. The Russians wouldn’t play. They went backwards for eight hundred kilometres, burning things, and there wasn’t a battle to win anywhere. The bread was in the wagons and the wagons were stuck. There were cloudbursts in June, and in July it was like an oven, and the horses ate green rye and died in tens of thousands. By the time there was a proper battle half of the main army had gone.
+
+The Russians couldn’t stand it either. The Tsar changed commanders, and sent for Kutuzov, the one who had gone to sleep at Austerlitz. He was sixty-seven, blind in one eye and too fat to ride. He would really have liked to go on retreating. But the next place was Moscow, and nobody would have forgiven him.
+--
+On 7 September Napoleon came out of his tent at dawn and said, “There is the sun of Austerlitz!” Then he coughed. He had a cold and a temperature, he had lost his voice, and his bladder hurt.
+
+Davout suggested going round the southern end in the night and coming up behind them. Napoleon thought that it was too risky, and they went in at the front. First there were the guns, and then one wave after another. The Russians had built some earthworks shaped like arrowheads. The French took them, the Russians took them back, and it went on like that six or seven times until the ditches were full. Bagration saw the French grenadiers coming up through the canister without firing, and shouted “Bravo!” A little later a shell splinter smashed his leg, and it killed him.
+
+On average more than a hundred men fell every minute, for ten hours and more. It was a long time before there was another day like it.
+--
+In the afternoon the French cavalry got into the great redoubt from behind. The Russian line was swaying, and it didn’t break. The marshals sent to beg for the Guard. With the Guard it would be finished. Napoleon was sitting on a hillock with his telescope and hardly spoke. Somebody reminded him that he was eight hundred leagues from Paris. “And if there’s another battle tomorrow,” he said, “what do I fight it with?” The Guard stayed where it was. If he was tired of being a general, said Ney, he had better go back to the Tuileries and be an emperor, and let them be the generals.
+
+By dark the French had gone forward about a kilometre. Kutuzov wrote to the Tsar that he had won, and was handsomely rewarded for it, and in the middle of the night he took his army quietly away. Some eighty thousand men had been killed or wounded in the day. Napoleon said later that the French had shown themselves worthy of victory and the Russians worthy of being invincible.
+
+There was a council in a peasant’s cottage. Kutuzov said that to lose Moscow wasn’t to lose Russia. That night people heard him crying.
+--
+On 14 September Napoleon stood on a hill and looked at the golden domes, and waited for the mayor to bring him the keys. He waited for two hours. When he sent somebody in to see, the city was empty. There had been 270,000 people in it, and there were perhaps fifteen thousand left.
+
+The fires started that evening. When Governor Rostopchin left he had opened the prisons and taken the fire engines with him. It burned for four days, and two-thirds of Moscow went.
+
+Napoleon lived in the Kremlin for thirty-five days, waiting for the Tsar to make peace. He wrote to him three times and had no answer. The weather was beautiful. It was warmer than Fontainebleau, he pointed out, and people used the Russian winter to frighten children.
+
+On 19 October he started back, with a hundred thousand men and thousands of carts full of paintings and furs and china. In November it snowed. Of the six hundred thousand, there were perhaps twenty or thirty thousand who came back over the river in December and could still hold a musket.
+
+Tchaikovsky wrote a piece of music about it. It has sixteen cannon shots in it, for real cannon.
+
+=== waterloo
+@key United Kingdom|1814
+@st 等地干/Waiting for the ground to dry|6月18日上午/18 June, morning|1815.46|1815年6月18日 11时30分/18 June 1815, 11.30 a.m.|waterloo2
+@st 骑兵撞方阵/Cavalry against squares|下午4时/4 p.m.|1815.4602|1815年6月18日 16时/18 June 1815, 4 p.m.|waterloo2
+@st 近卫军退了/The Guard falls back|傍晚7时30分/7.30 p.m.|1815.4604|1815年6月18日 19时30分/18 June 1815, 7.30 p.m.|waterloo2
+@col F=#23408a E=#b3262e P=#3a3f45
+b|E|0|e1|4.413,50.6815|110,10|4|威灵顿，躲在山脊后面/Wellington, behind the ridge|m d=20,-26 k=f:uk
+b|F|0|f1|4.409,50.668|120,12|4|拿破仑/Napoleon|m d=60,24 k=f:fr
+b|F|0|f2|4.41,50.6605|40,12|4|近卫军/Imperial Guard|e d=-28,8
+w|F|5|0|4.394,50.668 4.393,50.671 4.3935,50.674|打乌古蒙/Attack on Hougoumont|e d=-14,-2
+w|F|5.5|0|4.423,50.67 4.424,50.675 4.4235,50.679|德尔隆军/D’Erlon’s corps|s d=16,4 i=line_nap,34,.2,44,4,f
+i|gun18|56|0|4.443,50.6715|f
+w|P|4|0|4.479,50.692 4.468,50.688 4.458,50.684|普军还在泥里走/The Prussians, still in the mud|m d=0,-20 dash
+b|E|1|q1|4.397,50.6828|10,10|45|
+b|E|1|q2|4.402,50.6822|10,10|45|
+b|E|1|q3|4.407,50.6826|10,10|45|英军方阵/British squares|m d=0,-22 k=f:uk
+b|E|1|q4|4.4,50.6845|10,10|45|
+b|E|1|q5|4.405,50.6845|10,10|45|
+b|E|1|e1|4.426,50.6825|60,9|4|
+b|F|1|f1|4.412,50.668|100,12|4|
+b|F|1|f2|4.41,50.6605|40,12|4|近卫军/Imperial Guard|e d=-28,8
+w|F|7|1|4.402,50.6705 4.4015,50.675 4.401,50.6795|奈伊，近一万骑兵/Ney, almost 10,000 horsemen|e d=-16,-2 k=f:fr i=cuirass,70,.3,-60,20,n
+w|P|5.5|1|4.476,50.677 4.462,50.672 4.445,50.667|比洛的普军到了/Bülow’s Prussians arrive|s d=6,-16 k=f:pru
+b|E|2|e1|4.413,50.6815|120,10|4|威灵顿/Wellington|m d=-40,-26 k=f:uk
+b|F|2|f1|4.415,50.669|80,12|4|
+w|F|7|2|4.409,50.664 4.406,50.671 4.404,50.678|近卫军最后一冲/The Guard’s last attack|e d=-16,10 k=f:fr i=grenadier,38,.2,-52,30,n
+w|P|6|2|4.47,50.688 4.45,50.684 4.435,50.679|齐滕/Zieten|m d=0,-20 k=f:pru
+w|P|6|2|4.47,50.668 4.45,50.663 4.43,50.66|普朗斯努瓦村/Plancenoit|m d=0,24
+w|F|4.5|2|4.407,50.659 4.402,50.65 4.4,50.644|溃退/Rout|e d=-12,0 dash
+p|乌古蒙/Hougoumont|*|4.3948,50.6707|e d=-10,14
+p|拉艾圣/La Haye Sainte|*|4.4122,50.6783|s d=8,12
+p|佳盟客栈/La Belle Alliance|*|4.4137,50.6677|s d=8,-6
+p|圣约翰山/Mont-Saint-Jean|*|4.412,50.6925|m d=0,-10
+p|普朗斯努瓦/Plancenoit|*|4.4295,50.6603|s d=8,14
+c|wellington|E|uk|*|4.372,50.705|威灵顿/Duke of Wellington|联军统帅/Allied commander
+c|napoleon|F|fr|*|4.372,50.655|拿破仑/Napoleon|法兰西皇帝/Emperor of the French
+c|blucher|P|pru|12|4.46,50.7|布吕歇尔/Marshal Blücher|普军统帅/Prussian commander
+@tags 战役/Battle,拿破仑战争/Napoleonic Wars
+@res 反法联军胜/Allied victory
+@A fr 法军/French;napoleon|拿破仑/Napoleon|皇帝/Emperor;ney|奈伊/Marshal Ney|战场指挥/In command on the field;grouchy|格鲁希/Marshal Grouchy|右翼，未到场/Right wing, elsewhere
+@B uk 英荷联军与普军/British, Dutch and Prussians;wellington|威灵顿/Duke of Wellington|统帅/Commander;blucher|布吕歇尔/Marshal Blücher|普军/Prussians
+@u line_nap|约 7.3 万人/c. 73,000|死伤约 2.5 万，被俘约 8,000/c. 25,000 casualties, c. 8,000 taken|军队/Army|英荷 6.8 万，普军陆续约 5 万/68,000, and c. 50,000 Prussians|死伤约 2.4 万人/c. 24,000 casualties|line18
+@u gun18|约 250 门/c. 250|0|火炮/Guns|约 156 门，另有普军/c. 156, and the Prussians|0|gun18
+@zh
+拿破仑败了，被送到地中海的厄尔巴岛上当岛主。十个月以后他带着一千人偷偷上船，回了法国。派去抓他的军队在路上碰见他，他一个人走到跟前，解开外套说，士兵们，谁想杀自己的皇帝，来吧。大家喊起万岁来。奈伊元帅跟国王保证，要把他装在铁笼子里带回来，见了面也倒了过去。二十天，一枪没放，他又住进了杜伊勒里宫。
+
+全欧洲正在维也纳开会跳舞，一听都不跳了。拿破仑想趁他们没凑齐先打散两家：英国的威灵顿和普鲁士的布吕歇尔，都在比利时。6 月 16 日他先打败布吕歇尔，派格鲁希带三万多人去追，自己转身来找威灵顿。
+
+18 日，头天夜里下了一夜暴雨。早饭时苏尔特劝他把格鲁希叫回来，他说，你们都被威灵顿打怕了，我告诉你，他是个差劲的将军，今天跟吃顿早饭一样。炮兵说地太软，炮拉不动，等等吧。他们就等到了十一点半。
+
+威灵顿等的是另一样东西。布吕歇尔答应他：我一定来。
+--
+第一批人去打乌古蒙农庄，本来只是虚晃一枪，结果打了一整天，填进去一万多人。接着德尔隆的两万步兵走上山坡，被英国骑兵冲了下来，骑兵冲过了头，自己也没回来几个。
+
+一点左右，拿破仑看见东边远处有一团黑影。是格鲁希吗？抓来一个俘虏，说是普鲁士人。七十二岁的布吕歇尔两天前从马上摔下来，被骑兵踩过，用大蒜和杜松子酒擦了身子，又爬上了马。路上炮陷在烂泥里，士兵说走不动，他说，孩子们，我答应了我的兄弟威灵顿，你们总不能让我说话不算数吧？
+
+格鲁希那边，他正在一户人家的花园里吃草莓，听见远处炮声隆隆。部下说，该往炮声那儿走。他说，皇帝的命令是追普鲁士人。
+
+四点，奈伊看见英国人在往后挪，以为要跑，带着骑兵冲了上去，也不等步兵，也不等炮。山坡后面是二十来个方阵，刺刀朝外，马不肯往刺刀上撞，只能围着绕圈，让人家打。退下来，再冲，冲了十来回，近一万匹马。奈伊换了四五匹马。
+--
+六点多，法国人总算拿下了大路边的农庄，威灵顿的中间快要空了。他说，要么夜晚来，要么普鲁士人来。奈伊派人去要步兵，拿破仑说，步兵？你要我上哪儿弄去，我自己造吗？他手里还剩近卫军，可是普鲁士人已经从东边打到他眼皮底下了。
+
+七点半，他把近卫军交了出去。戴着高皮帽的老兵一声不吭往坡上走。快到顶了，山脊后面的麦地里忽然站起来一千多个英国近卫兵，隔着四五十步开枪。
+
+“近卫军退了！”这句话十几年来没有人听过。法军从这头到那头都传开了，与此同时普鲁士人从东边冲了出来，后面有人喊，各自逃命吧。
+
+据说近卫军将军康布罗纳被围住劝降，回答说，近卫军宁死不降。也有人说他只说了一个字，那个字法国的书上印成一个 M 和五个点。
+
+威灵顿骑马走过战场，后来说，除了打败仗，最惨的就是打胜仗。拿破仑四天后又退了一次位，这回英国人把他送到了南大西洋中间一座小岛上，离最近的陆地一千九百公里，他在那儿待了六年，写回忆录，说都怪格鲁希。
+@en
+Napoleon had been beaten, and they had given him the island of Elba to rule. Ten months later he got into a boat with a thousand men and came back. When the soldiers who had been sent to arrest him blocked the road he walked up to them by himself and opened his coat. If any man wanted to kill his Emperor, here he was. They cheered. Marshal Ney had promised the King to bring him back in an iron cage, and when they met he changed sides too. In twenty days, without a shot, Napoleon was in the Tuileries again.
+
+All Europe was dancing at the Congress of Vienna, and stopped. He wanted to knock out the two nearest armies before the others arrived. They were in Belgium, the English under Wellington and the Prussians under Blücher. On 16 June he beat Blücher, sent Grouchy with more than thirty thousand men to chase him, and turned round for Wellington.
+
+It poured all through the night before the 18th. At breakfast Soult suggested calling Grouchy back. “You think he’s a great general because he has beaten you,” said Napoleon. Wellington was a bad general, the English were bad troops, and it would be no worse than eating one’s breakfast. The gunners said that the ground was too soft to move the guns, and could they wait? They waited until half past eleven.
+
+Wellington was waiting for something else. Blücher had promised to come.
+--
+They began with the farm of Hougoumont. It was only meant to distract people, and it went on all day and used up more than ten thousand men. Then d’Erlon’s infantry went up the slope, and the British cavalry charged them down again, and went too far, and not many of them came back.
+
+At about one o’clock Napoleon saw something dark a long way off to the east. Was it Grouchy? A prisoner told them that it was Prussians. Blücher was seventy-two. Two days before, his horse had fallen on him and cavalry had ridden over him. He had been rubbed with gin and garlic and had got back on. The guns kept sinking in the mud, and the men said that they couldn’t do it. “Children, I have promised my brother Wellington,” he said. “You wouldn’t want me to break my word?”
+
+Grouchy was eating strawberries in somebody’s garden when he heard the guns. His officers said that they should march towards them. He said that his orders were to follow the Prussians.
+
+At four Ney saw some of the English moving back, thought that they were leaving, and charged with the cavalry, without infantry and without guns. On the other side of the ridge there were about twenty squares with bayonets all round them. Horses won’t run on to bayonets. They could only ride round and round and be shot at. They went back down and came up again, about a dozen times, nearly ten thousand horsemen. Ney went through four or five horses.
+--
+A little after six the French at last took the farmhouse on the main road, and there was hardly anything left in Wellington’s centre. He is supposed to have said, “Give me night, or give me Blücher.” Ney sent for more infantry. “Where does he expect me to get them?” said Napoleon. “Does he want me to make them?” He did have the Guard. But the Prussians were nearly on top of him by now, from the east.
+
+At half past seven he let the Guard go. The old soldiers in their tall bearskins went up the hill without a sound. They were almost at the top when more than a thousand British guardsmen, who had been lying down in the corn, stood up and fired at fifty paces.
+
+“The Guard is falling back!” Nobody had ever heard that before. It ran down the French line from one end to the other, and at that moment the Prussians broke through on the right. Then somebody shouted that it was every man for himself.
+
+General Cambronne of the Guard was surrounded and asked to surrender. In one version he said, “The Guard dies and does not surrender.” In the other he said one word, which French books print as an M and some dots.
+
+Wellington rode back across the field. Next to a battle lost, he wrote, the greatest misery is a battle gained. Four days later Napoleon abdicated again. This time the English put him on an island in the middle of the South Atlantic, 1,900 kilometres from anywhere. He had six years there to dictate his memoirs. It was Grouchy’s fault, he said.
+
+=== chapultepec
+@key Mexico|1846
+@st 从海边走到首都/From the coast to the capital|1847年3–8月/Mar–Aug 1847|1847.64|1847年8月/August 1847|chapultepec
+@st 攻占城堡/Storming the castle|9月12–13日/12–13 Sept|1847.7|1847年9月13日/13 September 1847|chapul2
+@st 半个国家/Half a country|1847年9月–1848年2月/Sept 1847 – Feb 1848|1848.09|1848年2月2日/2 February 1848|chapultepec
+@col U=#2b478f M=#2f7a4c
+w|U|6.5|0|-98.95,19.27 -99.08,19.26 -99.18,19.3 -99.19,19.34|斯科特绕湖南行/Scott, round the lakes to the south|m d=10,24 k=f:us45 i=line_nap,30,.4,0,40,f
+b|M|0|m1|-99.13,19.42|24,24|0|墨西哥城/Mexico City|s d=22,-6 k=f:mx23
+w|M|4.5|0|-99.13,19.4 -99.14,19.37 -99.15,19.35|桑塔·安纳/Santa Anna|s d=12,0
+x|0|-99.15,19.355|丘鲁武斯科/Churubusco
+b|M|1|mc|-99.1815,19.4205|18,18|0|查普尔特佩克城堡/Chapultepec Castle|m d=0,-26 k=f:mx23
+w|U|5.5|1|-99.203,19.4205 -99.195,19.421 -99.1855,19.4207|皮洛/Pillow|e d=-10,-4 k=f:us45 i=line_nap,34,.1,-50,30,n
+w|U|5.5|1|-99.19,19.402 -99.183,19.41 -99.1805,19.417|奎特曼/Quitman|m d=0,24
+w|U|5|1|-99.1785,19.4215 -99.165,19.4275 -99.148,19.4335|沿水渠进城/Along the causeways|m d=30,-20
+w|U|5|1|-99.1775,19.4185 -99.165,19.423 -99.152,19.4265|
+i|gun18|56|1|-99.204,19.4115|
+i|line18|32|1|-99.163,19.4115|f
+b|U|2|u|-99.13,19.43|24,24|0|美军占领首都/Americans in the capital|s d=22,-6 k=f:us45
+w|M|5|2|-99.12,19.45 -99.12,19.49 -99.1,19.53|桑塔·安纳撤走/Santa Anna withdraws|s d=12,-4 dash
+p|查普尔特佩克/Chapultepec|02|-99.1815,19.4205|e
+p|墨西哥城/Mexico City|1|-99.133,19.4326|s d=8,-8
+p|莫利诺德尔雷伊/Molino del Rey|1|-99.194,19.418|m d=0,18
+g|特斯科科湖/Lake Texcoco|15|02|-99.03,19.46|dk
+c|scott|U|us45|*|-99.33,19.35|斯科特/Winfield Scott|美军统帅/American commander
+c|santaanna|M|mx23|02|-98.99,19.4|桑塔·安纳/Santa Anna|墨西哥总统/President of Mexico
+c|bravo|M|mx23|1|-99.168,19.402|布拉沃/Nicolás Bravo|城堡守将/Commander of the castle
+@tags 战役/Battle,美墨战争/Mexican–American War
+@res 美军胜/American victory
+@A us45 美军/Americans;scott|斯科特/Winfield Scott|统帅/Commander;grant|格兰特/Ulysses S. Grant|中尉/Lieutenant;lee|李/Robert E. Lee|工兵上尉/Captain of engineers
+@B mx23 墨西哥军/Mexicans;santaanna|桑塔·安纳/Santa Anna|总统/President;bravo|布拉沃/Nicolás Bravo|城堡守将/In the castle
+@u line_nap|约 7,200 人/c. 7,200|伤亡约 860 人/c. 860 casualties|军队/Army|城堡约 900，全城约 1.5 万/c. 900 in the castle, c. 15,000 in the city|伤亡约 1,800 人/c. 1,800 casualties|line18
+@zh
+美国刚把得克萨斯收了进来，总统波尔克还想要加利福尼亚，出两千五百万，墨西哥不卖。他就把军队派到一条有争议的河边去站着，站到有人开了枪，然后跟国会说，美国人的血流在了美国的土地上。有个新来的瘦高个议员老站起来问，请问是哪一块地？这人叫林肯，后来没选上连任。
+
+墨西哥那边，桑塔·安纳将军正流亡在古巴，跟美国人说，你们放我回去，我就讲和。美国人让他过了封锁线，他回去当了总统，带兵来打美国人。他在以前的战争里丢过一条腿，还给那条腿办了隆重的葬礼。
+
+1847 年 3 月斯科特在海边登陆，照着三百年前科尔特斯的路，一路打上高原，8 月到了首都外面。
+--
+城外有座小山，六十米高，顶上原来是总督的夏宫，现在是军校。9 月 12 日，美国人的炮轰了一天，十四个钟头，屋顶塌了。守将布拉沃有八百来个兵，还有几十个没有走的学员，最小的十三岁。
+
+第二天早上八点，美国人从两边往上冲，到了城墙底下发现梯子没到，蹲在沟里等了十五分钟。梯子一来，城堡一个多钟头就丢了。学员们有命令可以撤，六个人没有撤。传说里，最后一个胡安·埃斯库蒂亚用国旗裹住身子，从墙上跳了下去。墨西哥人叫他们“小英雄”。名字对不对，旗子的事有没有，史家说不太准，山脚下的六根柱子是真的。
+
+同一天早上，在看得见城堡的一座小山上，三十个被抓回来的逃兵站在大车上，脖子套着绳子。他们是爱尔兰移民，在美国军队里老被人骂天主教徒，跑过去替墨西哥打仗，叫圣帕特里克营。军官让他们看着，等城堡上升起美国旗，大车就赶走。
+--
+第二天美国人进了城。那天打仗的年轻军官里，有个叫格兰特的中尉把一门小炮拆开，抬上教堂的钟楼，对着城门打；有个叫李的上尉，找路、架炮，累得晕了过去；还有朗斯特里特、皮克特，皮克特从受伤的朗斯特里特手里接过旗子，插上了城堡。这些人互相都认识，借过钱，喝过酒。十四年后，他们分成两边，打了四年。
+
+1848 年 2 月签了和约，墨西哥少了一半多的国土：加利福尼亚、内华达、犹他、亚利桑那、新墨西哥，美国付一千五百万。签字前九天，加利福尼亚一条水渠里有人捡到了一粒金子，消息还没传到。
+
+格兰特晚年写回忆录，说这是强国对弱国打过的最不正义的战争之一。美国海军陆战队的军歌，第一句唱的就是这座城堡：从蒙特祖马的厅堂。
+@en
+The United States had just taken in Texas, and President Polk wanted California as well. He offered twenty-five million dollars and Mexico wouldn’t sell. So he sent an army to stand beside a river that both countries claimed, and when somebody shot at it he told Congress that American blood had been shed on American soil. A tall, thin new Congressman kept asking which piece of soil, exactly. His name was Lincoln, and he didn’t get a second term.
+
+General Santa Anna was in exile in Cuba. He let the Americans know that if they helped him to get home he would make peace. They let him through the blockade, and he became president and led an army against them. He had lost a leg in an earlier war, and had given it a state funeral.
+
+In March 1847 Winfield Scott landed on the coast and followed the road that Cortés had taken, up on to the plateau. By August he was outside the capital.
+--
+There was a hill in front of the city, sixty metres high, with an old viceroy’s palace on top that was now a military academy. On 12 September the Americans bombarded it for fourteen hours, and the roof came down. The commander, Bravo, had about eight hundred soldiers, and a few dozen cadets who hadn’t left. The youngest was thirteen.
+
+At eight the next morning the Americans came up from two sides, got to the bottom of the wall, and found that the ladders weren’t there. They sat in the ditch for a quarter of an hour. When the ladders came, it was over in little more than an hour. The cadets had been told that they could go. Six of them didn’t. The story says that the last, Juan Escutia, wrapped himself in the flag and jumped off the wall. In Mexico they are called the Boy Heroes. Historians aren’t sure about the names, or about the flag. The six columns at the bottom of the hill are real.
+
+On another hill that morning, in sight of the castle, thirty men were standing on carts with ropes round their necks. They were Irish immigrants who had been tired of being sworn at for Catholics in the American army, and had gone over and fought for Mexico, in what was called St Patrick’s Battalion. They were made to watch. When the American flag went up on the castle, the carts were driven away.
+--
+The Americans were in the city the next day. Among the young officers there was a Lieutenant Grant, who had taken a small gun to pieces, carried it up a church tower and fired it over the city gate. A Captain Lee had found the routes and placed the guns until he fainted from exhaustion. Longstreet was wounded carrying the flag, and Pickett took it from him and got it to the top. They all knew each other. They had lent each other money and drunk together. Fourteen years later they divided into two sides and fought for four years.
+
+By the treaty of February 1848 Mexico lost more than half of its territory: California, Nevada, Utah, Arizona and New Mexico. The United States paid fifteen million dollars. Nine days before it was signed somebody had picked a bit of gold out of a ditch in California. The news hadn’t arrived.
+
+When he was old, Grant wrote that it was one of the most unjust wars ever waged by a stronger against a weaker nation. The hymn of the US Marines begins with this castle: “From the halls of Montezuma”.
+
+=== crystal
+@meta 1851.33|1851年5月1日|1 May 1851|e|水晶宫博览会|The Great Exhibition|||-0.17,51.503|EN
+@zb 一个园丁在会议记录的吸墨纸上画了个大玻璃房子，九个月后它就立在了海德公园里。六百万人来看，最长的队是去上厕所的。
+@eb A gardener drew a big glass house on a piece of blotting paper, and nine months later it was standing in Hyde Park. Six million people came, and one of the great attractions was the lavatories.
+@key United Kingdom
+@who albert|阿尔伯特亲王/Prince Albert|发起人/Its champion;paxton|帕克斯顿/Joseph Paxton|设计者/Designer;victoria|维多利亚/Queen Victoria|女王/Queen
+@zh
+阿尔伯特亲王是德国来的，女王很爱他，英国人不太爱他，嫌他太认真。他想办一个前所未有的展览，把全世界的机器和产品摆在一起，让大家看看，和平做生意比打仗强。
+
+反对的人很多。《泰晤士报》说海德公园会变成流浪汉营地。有位上校议员在议会里说，外国人一来，偷东西，传染病，带坏妇女，英国人要看好自己的银勺子和女儿。医生担心瘟疫，警察担心革命，三年前欧洲刚闹过一轮。
+
+最头疼的是房子。征集来二百四十五个设计，委员会一个也没看上，自己凑了一个：一千五百万块砖，顶上扣个大圆顶。离开幕只剩十个月，砖都烧不出来。
+
+帕克斯顿是德文郡公爵家的园丁头子，修过几座大温室，还种活过一种亚马孙睡莲，叶子大得能站小孩，他从叶子背面的筋看出来，细骨架能撑住很大一片。他在开一个铁路公司的会，开着开着在吸墨纸上画了起来。一个星期出了图纸，直接登在报上，老百姓一看都说好。
+
+整座房子五百六十多米长，三十万块玻璃，全是一样的尺寸，在工厂里做好，运来拼上，跟搭积木似的。公园里几棵大榆树不许砍，就把房顶拱起来，把树罩在里面。罩进去才发现，树上还有好几百只麻雀，在展品头上拉屎，又不能在玻璃房子里开枪。女王去问老威灵顿公爵，公爵说，陛下，用老鹰。
+
+1851 年 5 月 1 日开幕，女王在日记里写，这是我们历史上最伟大的一天。一万三千多个展商，有蒸汽锤、收割机、印刷机、光之山钻石，还有一张能把人掀下来的闹钟床、一把八十个刀片的折刀。美国馆占的地方大，东西少，大家笑话它，后来发现柯尔特的左轮枪和收割机，不笑了。中国的展品多半是英国商人替着凑的，开幕那天有个穿官服的中国人走上前给女王鞠躬，大家以为是使节，请他跟大使们站在一起。他是一条停在泰晤士河上卖票参观的中国帆船的人。
+
+五个半月来了六百万人次，票价降到一先令以后，工人们坐着火车从全国来，托马斯·库克一个人就组织了十几万。警察准备对付革命，最后收拾的都是些小事：一共抓了二十来个小偷。园子里有公共冲水厕所，一个便士一次，八十多万人用过，英国人到现在说去上厕所，还有人说“花一个便士”。没有酒，喝的是一位史威士先生的汽水，一百多万瓶。
+
+赚了十八万六千镑，拿去买了南边一大块地，盖了自然博物馆、科学博物馆、维多利亚与阿尔伯特博物馆，现在还在。那座玻璃房子拆下来搬到了伦敦南边，立到 1936 年，一把火烧掉了。
+@en
+Prince Albert came from Germany. The Queen adored him, and the English didn’t, much. They found him too serious. He wanted to hold an exhibition of the kind there had never been, with the machines and the products of the whole world in one place, so that everybody could see how much better it was to trade than to fight.
+
+There were many objections. The Times said that Hyde Park would become a camp for vagabonds. A colonel in Parliament warned people that the foreigners would rob them and give them diseases, and advised them to look after their silver spoons and their daughters. Doctors were afraid of plague. The police were afraid of revolution, since Europe had been full of it three years before.
+
+The worst problem was the building. They had 245 designs sent in and didn’t like any of them, so the committee produced its own, with fifteen million bricks and an enormous dome. It was ten months to the opening, and nobody could even have made the bricks.
+
+Joseph Paxton was head gardener to the Duke of Devonshire. He had built some big greenhouses, and he had got an Amazonian water lily to flower, whose leaves were so large that you could stand a child on one. He had looked at the ribs on the underside and seen how much a thin framework would carry. He was sitting in a meeting about a railway, and began to draw on the blotting paper. A week later he had the plans. He put them straight into the newspaper, and the public said that that was the one.
+
+It was more than five hundred and sixty metres long. It had three hundred thousand panes of glass, all the same size, made in a factory and put together on the spot like a child’s bricks. Some large elms in the park couldn’t be cut down, so the roof was raised over them and they stood inside. Then it turned out that there were hundreds of sparrows in the elms, and that they were ruining the exhibits, and one can’t shoot in a glass house. The Queen asked the old Duke of Wellington. “Sparrowhawks, Ma’am,” said the Duke.
+
+It opened on 1 May 1851, and the Queen wrote in her diary that it was the greatest day in our history. There were over thirteen thousand exhibitors. There were steam hammers and reaping machines and printing presses and the Koh-i-Noor. There was a bed that tipped you out when it was time to get up, and a penknife with eighty blades. The Americans had asked for a great deal of space and hadn’t enough to put in it, and people laughed at them, until they saw Colt’s revolvers and the reaper. The Chinese things had mostly been lent by English merchants. At the opening a Chinese gentleman in mandarin’s robes stepped forward and bowed very low to the Queen, and was taken for the ambassador and placed among the diplomats. He was from a junk on the Thames that one could go over for a shilling.
+
+There were six million visits in five and a half months. When the price came down to a shilling, working people came by train from all over the country. Thomas Cook alone brought more than a hundred thousand of them. The police had been ready for a revolution, and in the end they arrested a couple of dozen pickpockets. There were public lavatories that flushed, at a penny a time, and more than eight hundred thousand people tried them. The English still talk of spending a penny. No alcohol was sold. They drank over a million bottles of something fizzy made by a Mr Schweppe.
+
+It made a profit of £186,000. They bought a large piece of land to the south with it, and put the Natural History Museum there, and the Science Museum, and the Victoria and Albert. The glass house was taken down and put up again in south London. It stood until 1936, when it burned down in a night.
+
+=== perry
+@meta 1853.52|1853年7月8日|8 July 1853|e|幕府黑船|Perry’s black ships|||139.71,35.24|JP US
+@zb 四条冒黑烟的船开进江户湾，要求日本开门。日本人说，请去长崎。对方说，不去。
+@eb Four ships, two of them smoking, came into the bay of Edo and asked Japan to open the door. The Japanese said that foreigners should go to Nagasaki. They said no.
+@key Tokugawa Shogunate
+@who perry|佩里/Matthew C. Perry|美国海军准将/American commodore;abe|阿部正弘/Abe Masahiro|幕府首席老中/Chief councillor of the shogunate
+@zh
+日本把门关了两百多年。外国船只许去长崎，只许荷兰人和中国人，荷兰人住在一个人工岛上，一百二十步长，不许出来。日本人出海，抓回来是死罪。
+
+美国人这时候刚有了加利福尼亚，想从那儿开船去中国做买卖，路上得有地方加煤。还有捕鲸船，全太平洋追鲸鱼，美国人家里点灯全靠鲸油，船在日本近海沉了，水手上了岸就给关起来。总统派了佩里去，带一封装在金盒子里的信。
+
+佩里五十九岁，做事讲究。来之前他把能找到的日本书全看了，得出结论，以前的人失败，是因为太客气。
+
+1853 年 7 月 8 日下午，浦贺的渔民看见海上来了四条大船，有两条没挂帆，逆着风，冒着黑烟走，以为是着火了，又以为是海里的龙。炮口开着，一共六十来门。小船围上来，举着一张用法语写的大牌子：请离开，不许停在这里。水手拿着长矛站在船舷上，谁爬就捅谁。
+
+一位小官上船，说我是副奉行，那个，请你们去长崎。佩里躲在舱里不见，让人传话说，准将大人只跟最高级的官谈。去长崎？不去。信不收，我们就带兵上岸送。又给了几面白旗，附了一句说明，意思是，等打起来，你们用得着。
+
+江户一百万人炸了锅，有钱人搬东西出城，旧铠甲涨了好几倍的价钱。满城传一首打油诗，拿名茶“上喜撰”和“蒸汽船”谐音开玩笑：太平的觉睡醒了，只要四杯，一夜就睡不着。
+
+幕府收下了信。佩里说，那我明年春天带更多的船来听回话，走的时候还特意往江户方向又开了一段。将军本来就病着，十天以后死了。
+
+老中阿部正弘做了件两百年没人做过的事，把信翻译出来，发给全国的大名，问，你们看怎么办？回信来了七百多封，多数说，打不过，可是不能答应，最好拖着。连妓院老板都写了主意，说派渔船去跟他们喝酒，趁他们喝醉动手。大家忽然发现，原来国家大事是可以问我们的。
+
+第二年 2 月，佩里带了九条船来，比说好的早。3 月 31 日在横滨签了条约，开两个港口，给煤给水，照顾落水的人。双方送礼：日本送了漆器、绸缎、三百只鸡，还请来几十个相扑力士，一人扛两袋米。美国送了电报机、一百加仑威士忌，还有一列四分之一大的小火车，铺了一圈铁轨，车厢太小，坐不进去，一位幕府官员就骑在车顶上，袍子飘着，一圈一圈地转，乐得直笑。
+
+门开了一条缝，别的国家跟着全挤进来了。十五年以后，幕府没了。又过了五十年，日本把俄国的舰队打沉在对马海峡。
+@en
+Japan had kept its door shut for more than two hundred years. Foreign ships could go to Nagasaki, but only Dutch and Chinese ones, and the Dutch lived on an artificial island a hundred and twenty paces long and weren’t allowed off it. A Japanese who went abroad and came back could be put to death.
+
+The United States had just got California and wanted to trade with China from there, and steamers needed somewhere to buy coal on the way. There were also the whalers. American lamps burned whale oil, whaling ships were wrecked off Japan, and their crews were locked up when they got ashore. The President sent Commodore Perry with a letter in a gold box.
+
+Perry was fifty-nine and very thorough. He had read every book on Japan that he could get hold of, and had come to the conclusion that the people who had tried before had been too polite.
+
+On the afternoon of 8 July 1853 some fishermen at Uraga saw four great ships coming in, and two of them had no sails up. They were going against the wind with black smoke coming out of them. The fishermen thought that they were on fire, or else that they were dragons. There were about sixty guns, with the ports open. Small boats gathered round, and somebody held up a large notice in French telling them to go away and not anchor there at their peril. Sailors stood along the rail with pikes and pushed off anybody who tried to climb up.
+
+A minor official was allowed on board and said that he was the vice-governor and that they would have to go to Nagasaki. Perry stayed in his cabin, and sent word that the Commodore would deal only with someone of the highest rank. They weren’t going to Nagasaki. If nobody took the letter he would land with troops and deliver it. He seems to have sent them some white flags too, and explained that they would need them if it came to a war.
+
+Edo had a million people in it, and it was in an uproar. The rich moved their belongings out. Second-hand armour went to several times the price. There was a comic poem that everybody was repeating, with a pun on the word for steamships and a brand of strong tea: just four cups, and one couldn’t sleep all night.
+
+The government accepted the letter. In that case, said Perry, he would come back for the answer in the spring, with more ships. On his way out he went a bit further up towards Edo, to make sure. The Shogun was ill already, and was dead in a few days.
+
+Abe Masahiro, who was running the government, did something that nobody had done for two centuries. He had the letter translated and sent it round to all the lords in the country to ask what they thought. He got some seven hundred answers. Most of them said that Japan couldn’t win, that it mustn’t give in, and that it would be best to play for time. A brothel keeper wrote in to suggest sending fishing boats out to get the Americans drunk. It had dawned on people that one could be asked.
+
+Perry was back in February, earlier than he had said, with nine ships in the end. The treaty was signed at Yokohama on 31 March 1854. Two ports would be opened, and there would be coal and water and kind treatment for the shipwrecked. They exchanged presents. The Japanese gave lacquer and silk and three hundred chickens, and had several dozen sumo wrestlers carry in the rice, two bales to a man. The Americans gave a telegraph, a hundred gallons of whiskey, and a quarter-size railway with a circle of track. The carriages were too small to get into. An official sat on the roof of one with his robes flying, and went round and round laughing.
+
+The door was open a crack, and all the other countries pushed in after them. Fifteen years later there was no shogun. In another forty or so a Japanese fleet sent the Russian one to the bottom at Tsushima.
+
+=== gettysburg
+@key United States of America|1862
+@st 南军北上/Lee goes north|1861–1863年6月/1861 – June 1863|1863.49|1863年6月30日/30 June 1863|gettysburg
+@st 撞上了/They bump into each other|7月1日/1 July|1863.5|1863年7月1日/1 July 1863|gburg2
+@st 小圆顶/Little Round Top|7月2日/2 July|1863.503|1863年7月2日/2 July 1863|gburg2
+@st 皮克特冲锋/Pickett’s Charge|7月3–4日/3–4 July|1863.506|1863年7月3日/3 July 1863|gburg2
+@col U=#2b478f C=#7d6f52
+w|C|6|0|-77.42,39.93 -77.36,39.88 -77.28,39.84|李将军的北弗吉尼亚军团/Lee’s Army of Northern Virginia|s d=8,-14 k=f:csa2 i=kepi,30,.4,-40,10,n
+w|U|6|0|-77.18,39.7 -77.21,39.75 -77.23,39.8|米德的波托马克军团/Meade’s Army of the Potomac|s d=10,6 k=f:us61 i=kepi,30,.4,40,0,f
+x|0|-77.231,39.83|葛底斯堡/Gettysburg
+b|U|1|u1|-77.25,39.8375|30,9|80|布福德的骑兵/Buford’s cavalry|e cav d=-18,14
+w|C|6|1|-77.285,39.848 -77.27,39.843 -77.256,39.839|希思师，据说来找鞋/Heth’s division, after shoes|m d=0,-20 k=f:csa2
+w|C|6|1|-77.225,39.86 -77.228,39.852 -77.23,39.843|尤厄尔/Ewell|s d=12,-4
+w|U|5|1|-77.236,39.833 -77.232,39.826 -77.229,39.82|退到墓园岭/Back to Cemetery Hill|s d=14,4 k=f:us61
+i|kepi|36|1|-77.262,39.827|
+i|gun70|56|1|-77.205,39.825|f
+b|U|23|u1|-77.234,39.812|96,10|84|北军，鱼钩形防线/Union line, shaped like a fish-hook|s d=24,-14 k=f:us61
+b|U|23|u2|-77.22,39.8205|34,10|-30|
+b|C|23|c1|-77.253,39.812|110,10|84|南军/Confederates|e d=-20,-20 k=f:csa2
+w|C|6|2|-77.252,39.795 -77.245,39.7925 -77.239,39.7918|朗斯特里特/Longstreet|e d=-14,8 i=kepi,36,.2,-10,40,n
+w|C|5|2|-77.21,39.835 -77.214,39.828 -77.217,39.824|尤厄尔/Ewell|s d=12,-4
+w|U|4.5|2|-77.2355,39.7905 -77.24,39.7893 -77.244,39.788|缅因第20团刺刀反冲锋/20th Maine, with bayonets|s d=20,22
+w|C|8|3|-77.251,39.814 -77.244,39.8135 -77.2375,39.8128|皮克特冲锋，约 12,500 人/Pickett’s Charge, c. 12,500 men|e d=-20,30 k=f:csa2 i=kepi,38,.1,-10,-40,n
+i|gun70|58|3|-77.215,39.803|f
+p|葛底斯堡/Gettysburg|123|-77.231,39.831|m d=0,-10
+p|小圆顶/Little Round Top|23|-77.2365,39.7915|s d=10,-6
+p|魔鬼穴/Devil’s Den|2|-77.2425,39.7918|m d=0,-10
+p|墓园岭/Cemetery Hill|23|-77.229,39.8215|s d=8,2
+p|卡尔普山/Culp’s Hill|23|-77.219,39.8195|s d=10,10
+c|lee|C|csa2|0|-77.42,39.76|罗伯特·李/Robert E. Lee|南军统帅/Confederate commander
+c|lee|C|csa2|123|-77.28,39.808|罗伯特·李/Robert E. Lee|南军统帅/Confederate commander
+c|meade|U|us61|0|-77.06,39.78|米德/George Meade|北军统帅/Union commander
+c|meade|U|us61|123|-77.19,39.795|米德/George Meade|北军统帅/Union commander
+@tags 战役/Battle,美国南北战争/American Civil War
+@res 北军胜/Union victory
+@A us61 北军/Union;meade|米德/George Meade|统帅/Commander;lincoln|林肯/Abraham Lincoln|总统/President;chamberlain|张伯伦/Joshua Chamberlain|缅因第20团/20th Maine
+@B csa2 南军/Confederates;lee|罗伯特·李/Robert E. Lee|统帅/Commander;longstreet|朗斯特里特/James Longstreet|第一军/First Corps;pickett|皮克特/George Pickett|师长/Division commander
+@u kepi|约 9.4 万人/c. 94,000|伤亡失踪约 2.3 万人/c. 23,000 casualties|军队/Army|约 7.2 万人/c. 72,000|伤亡失踪约 2.3–2.8 万人/23,000–28,000 casualties|kepi
+@u gun70|约 370 门/c. 370|0|火炮/Guns|约 270 门/c. 270|0|gun70
+@zh
+南方靠黑奴种棉花，北方不要奴隶。吵了几十年，每多一个新州就吵一回，这个州算哪边的？1860 年林肯当选，他只是说不许奴隶制再往外扩，南方七个州没等他上任就走了，自己成立了一个国家，后来凑到十一个。副总统说得很明白，新国家的基石，就是黑人跟白人不平等这个伟大真理。
+
+开头大家以为三个月就完。第一仗在布尔河，华盛顿的议员们带着野餐篮子坐马车去看，后来跟败兵一起挤在路上往回跑。两年打下来，北方人多、工厂多、铁路多，就是没有好将军，林肯换了一个又一个。南方有一个李，一直以少打多，一直赢，赢得自己也觉得能一直赢。
+
+1863 年 6 月他决定打到北方去，抢点粮食，顺便让英国和法国看看，承认南方。
+--
+两军都不太清楚对方在哪儿。7 月 1 日早上，南军一支部队走到葛底斯堡，带队的后来说，是听说镇上有一批鞋，他的兵好多光着脚。鞋没有找到，碰到了北军的骑兵。
+
+布福德一看周围的地形，这么好的山头，谁占了谁赢。他带两千多人下了马，趴在篱笆后面，顶了一上午。两边听见枪声，都往这儿赶。到下午南军来得更多，把北军赶过镇子，赶到南边的墓园岭上。那座墓园门口挂着告示：在此开枪者，罚款五美元。
+
+李叫尤厄尔去把那座山头拿下来，说的是，“如果可行的话”。尤厄尔想了想，觉得不太可行。天黑了，北军连夜修好了工事。
+--
+第二天，南军的朗斯特里特要去打北军的左边。他不赞成在这儿打，磨蹭到下午四点。左边尽头有座石头山，叫小圆顶，本来该有人守，结果没有人，一个工兵将军爬上去一看，树林里全是刺刀在反光，赶紧抓路过的部队顶上去。
+
+最边上的是缅因州第二十团，团长张伯伦原来是教修辞学的大学教授，请假的时候跟学校说自己去欧洲进修。上司跟他说，你就是全军的最左边，一步也不能退。打了一个半小时，对面冲了五回，三百多人倒了一小半，子弹打光了。
+
+他想，退不能退，站着等也是死。他下令上刺刀，往山下冲。对面也累垮了，没想到没子弹的人会冲下来，投降了一大片。
+--
+两边都打过了，李想，那中间一定空了。朗斯特里特说，将军，我当了一辈子兵，从来没有哪一万五千人能拿下那个地方。李指着说，敌人就在那儿，我就要打那儿。
+
+7 月 3 日下午一点，南军一百五十来门炮轰了将近两个钟头，烟太大，多数打过了头。北军的炮慢慢停下来，好像打哑了，其实是省着炮弹。皮克特来问，我可以上了吗？朗斯特里特说不出话，点了点头。
+
+一万两千五百人排得整整齐齐，走过一公里多的开阔地。中间有道栅栏，得翻过去。北军等他们翻到一半，炮换了霰弹。有个阿米斯特德将军把帽子挑在剑尖上，带着百来个人翻过石墙，摸到了一门炮，倒在那里。五十分钟，一半的人没有回来。李骑马迎上去说，都是我的错。他叫皮克特整好师准备防守，皮克特说，将军，我没有师了。
+
+第二天是独立日，下着大雨，李退了。同一天，西边的格兰特拿下了维克斯堡。林肯收到信，嫌米德没有追，写了一封责备他的信，写完没寄。
+
+11 月给阵亡的人修好了墓地，请了当时最有名的演说家来讲话，讲了两个钟头。林肯是顺便请的，讲了两分多钟，二百七十来个词，摄影师还没调好镜头，他已经坐下了。他说，世界不会注意，也不会长久记得我们今天在这里说了什么。这一句他说错了。
+
+仗又打了将近两年，死了六十多万人。四百万奴隶自由了。
+@en
+In the South, slaves grew cotton. In the North there were no slaves. They had quarrelled about it for decades, and every time there was a new state they quarrelled about which side it was going to be on. In 1860 Lincoln was elected. He had only said that slavery mustn’t spread any further, but seven southern states left before he had even taken office, and set up a country of their own, and in the end there were eleven of them. Their vice-president was quite plain about it. The cornerstone, he said, was the great truth that the Negro is not equal to the white man.
+
+At first everybody thought that it would take three months. When the first battle was fought, at Bull Run, Congressmen drove out from Washington with picnic baskets to watch, and came home in a crowd of running soldiers. After two years the North had more men, more factories and more railways, and couldn’t find a general. Lincoln went through one after another. The South had Lee, who was always outnumbered and always won, until he began to think that he always would.
+
+In June 1863 he decided to take the war to the North. There would be food there, and the English and the French might be impressed.
+--
+Neither army knew exactly where the other one was. On the morning of 1 July some Confederates marched towards Gettysburg. Their commander said afterwards that he had heard there were shoes there, and a lot of his men were barefoot. They didn’t find any shoes. They found Union cavalry.
+
+General Buford had looked at the hills round the town and seen that whoever had them was going to win. He got two and a half thousand men off their horses and behind fences, and held on all morning. Both armies heard the shooting and hurried towards it. By the afternoon there were more Confederates than anyone else, and they chased the northerners through the town and up on to Cemetery Hill on the other side. There was a notice at the gate, saying that anybody using firearms in the cemetery would be fined five dollars.
+
+Lee told Ewell to take that hill, “if practicable”. Ewell thought about it and didn’t think it was very practicable. Then it got dark, and the Union army dug all night.
+--
+On the second day Longstreet was to attack the Union left. He didn’t believe in fighting there at all, and it was four in the afternoon before he started. At the far end was a stony hill called Little Round Top. There should have been somebody on it, and there wasn’t. An engineer general climbed up, saw the sun shining on a great many bayonets in the woods below, and grabbed whatever troops were going past.
+
+The very last regiment in the line was the 20th Maine. Its colonel, Chamberlain, was a professor of rhetoric. He had told his college that he wanted leave to study in Europe. He was informed that he was now the left end of the whole army, and that he couldn’t go back one step. In an hour and a half they were attacked five times. A third of his three hundred and eighty-odd men were down, and there was no ammunition left.
+
+He couldn’t retreat, and if they stayed there they would be killed. He told them to fix bayonets, and they charged down the hill. The Confederates were worn out too, and hadn’t expected it from people with no bullets, and surrendered in crowds.
+--
+He had tried both ends, so Lee thought that the middle must be weak. Longstreet said that he had been a soldier all his life, and that no fifteen thousand men ever arrayed for battle could take that position. Lee pointed. The enemy was there, he said, and he was going to strike him.
+
+At one o’clock on 3 July about a hundred and fifty Confederate guns opened fire and went on for nearly two hours. There was so much smoke that most of it went over. The Union guns slowed down and stopped, as if they had been knocked out. They were saving their ammunition. Pickett came to ask whether he should go forward. Longstreet couldn’t speak, and nodded.
+
+Twelve and a half thousand men came out of the trees in straight lines and walked across more than a kilometre of open ground. Halfway there was a fence that they had to climb. The gunners waited until they were on it. General Armistead put his hat on the point of his sword, got over the stone wall with a hundred men or so, and laid his hand on a cannon. That was as far as anybody got. It had taken fifty minutes, and half of them didn’t come back. Lee rode out to meet them, saying that it was all his fault. He told Pickett to get his division ready in case they were attacked. “General Lee,” said Pickett, “I have no division.”
+
+The next day was the Fourth of July, and it poured, and Lee went home. On the same day, in the west, Grant took Vicksburg. Lincoln was upset with Meade for not going after Lee, and wrote him a letter to say so, and never sent it.
+
+In November there was a cemetery for the dead, and the most famous speaker in the country came to open it and spoke for two hours. Lincoln had been invited as well. He spoke for a little over two minutes. The photographer hadn’t finished setting up his camera when he sat down. The world, he had said, would little note nor long remember what they said there. He was wrong about that.
+
+It went on for almost two more years. More than six hundred thousand people died. Four million slaves were free.
+
+=== koniggratz
+@meta 1866.5|1866年7月3日|3 July 1866|b|普奥战争：克尼格雷茨|Austro-Prussian War: Königgrätz|德意志统一|German unification|15.74,50.28|PR AT SX
+@zb 七个星期打完一场大战，德意志归谁管的问题就此解决。普鲁士人的枪能趴着装弹，奥地利人的得站起来。
+@eb It took seven weeks to decide who was going to run Germany. The Prussians had a rifle that you could load lying down. The Austrians had to stand up to load theirs.
+@key Kingdom of Prussia|1865
+@st 三路大军/Three armies|6月/June|1866.48|1866年6月下旬/Late June 1866|frederick
+@st 王储在哪儿/Where is the Crown Prince?|7月3日上午/3 July, morning|1866.503|1866年7月3日/3 July 1866
+@st 背后来了人/From behind|7月3日下午/3 July, afternoon|1866.5035|1866年7月3日/3 July 1866
+@col P=#3a3f45 A=#c08a1e
+w|P|6|0|13.2,51.6 13.9,50.95 14.9,50.6 15.5,50.4|易北河军团/Army of the Elbe|e d=-10,0 i=pickel,28,.3,-36,6,n
+w|P|6|0|14.6,51.4 14.9,50.95 15.25,50.6 15.6,50.4|第一军团/First Army|m d=0,-20 k=f:pru
+w|P|6|0|16.9,50.75 16.4,50.65 15.95,50.45|王储的第二军团/Crown Prince’s Second Army|s d=10,-6
+w|A|6|0|17.2,49.5 16.4,49.9 15.85,50.2|贝内德克/Benedek|s d=10,8 k=f:hab i=line18,28,.4,-10,-40,f
+b|A|1|a1|15.735,50.285|46,16|84|奥军/Austrians|s d=22,24 k=f:hab
+b|A|1|a2|15.75,50.315|34,12|10|
+b|P|1|p1|15.665,50.3|46,12|80|第一军团/First Army|e d=-18,-8 k=f:pru
+b|P|1|p2|15.655,50.245|34,10|60|易北河军团/Army of the Elbe|e d=-18,12
+w|P|5|1|15.675,50.295 15.695,50.293 15.712,50.29|
+i|pickel|38|1|15.64,50.335|
+i|gun70|58|1|15.785,50.285|f
+b|A|2|a1|15.74,50.28|46,16|84|奥军/Austrians|e d=-20,20 k=f:hab
+b|P|2|p1|15.69,50.292|46,12|80|第一军团/First Army|e d=-18,-8 k=f:pru
+b|P|2|p2|15.695,50.242|34,10|40|易北河军团/Army of the Elbe|e d=-18,12
+w|P|7|2|15.84,50.4 15.8,50.36 15.765,50.32|王储到了/The Crown Prince arrives|s d=12,-4 k=f:pru i=pickel,38,.1,50,10,f
+w|A|5|2|15.755,50.27 15.79,50.24 15.825,50.215|退向易北河/Back to the Elbe|s d=14,10 dash
+p|克尼格雷茨/Königgrätz|*|15.833,50.21|s
+p|萨多瓦/Sadowa|12|15.695,50.303|m d=0,-10
+p|赫卢姆/Chlum|12|15.742,50.292|s d=22,-6
+p|布拉格/Prague|0|14.42,50.09|s d=8,12
+p|柏林/Berlin|0|13.4,52.52|s
+g|易北河/Elbe|14|12|15.845,50.29|r=-75 dk
+g|比斯特里采河/Bistritz|13|12|15.69,50.27|r=70 dk
+c|moltke|P|pru|0|12.0,52.3|毛奇/Helmuth von Moltke|普军总参谋长/Prussian chief of staff
+c|moltke|P|pru|12|15.56,50.4|毛奇/Helmuth von Moltke|普军总参谋长/Prussian chief of staff
+c|benedek|A|hab|0|17.0,50.1|贝内德克/Ludwig von Benedek|奥军统帅/Austrian commander
+c|benedek|A|hab|12|15.9,50.17|贝内德克/Ludwig von Benedek|奥军统帅/Austrian commander
+@tags 战役/Battle,普奥战争/Austro-Prussian War
+@res 普军胜/Prussian victory
+@A pru 普鲁士军/Prussians;moltke|毛奇/Helmuth von Moltke|总参谋长/Chief of staff;bismarck|俾斯麦/Otto von Bismarck|首相/Minister-president;wilhelm1|威廉一世/Wilhelm I|国王/King
+@B hab 奥地利与萨克森军/Austrians and Saxons;benedek|贝内德克/Ludwig von Benedek|统帅/Commander
+@u pickel|约 22.1 万人/c. 221,000|伤亡约 9,200 人/c. 9,200 casualties|军队/Army|约 20.6–21.5 万人/206,000–215,000|损失约 4.4 万人，半数被俘/c. 44,000 lost, half as prisoners|line18
+@u gun70|约 700 门/c. 700|0|火炮/Guns|约 650 门/c. 650|0|gun70
+@zh
+德意志那时候有三十九个邦，名义上的老大是奥地利。普鲁士想当老大。首相俾斯麦说过，当代的大问题，靠演说和投票是解决不了的，得靠铁和血。说完大家都觉得这人太粗。
+
+他先拉上奥地利，两家一起打了丹麦，分了两块地，一家管一块，然后就为怎么管吵了起来，吵架正是他要的。他跟意大利订约，让意大利从南边打；去法国海边散步，让拿破仑三世觉得有好处；他自己的国王反倒最难办，威廉一世老想着，那是亲戚呀，不能打。俾斯麦说服他用了好几个月，气得摔门把手。
+
+奥地利人多，名气大，全欧洲都押它赢。普鲁士有个参谋长叫毛奇，六十五岁，不爱说话，人家说他会用七种语言沉默。他研究的是火车时刻表：普鲁士有五条铁路通到边境，奥地利只有一条。他把二十多万人分三路运过去，中间隔着几百公里的山，靠电报指挥。教科书说这是大忌，分开了会被一个一个吃掉。他说，分开走，合起来打。
+
+奥军统帅贝内德克原来在意大利打仗，那边的山他都认识。皇帝非让他来北边，他说，我去北边就是头驴。来了没几天，给皇帝发电报：请陛下无论如何讲和，大祸不可避免。皇帝回电：不可能，打过了没有？
+--
+7 月 3 日，下着雨，两支普军在萨多瓦找到了奥军，早上就打了起来，王储带的第三支还在二十多公里外。头天夜里电报线断了，派了两个军官分头骑马去送信。
+
+奥地利人的炮比普鲁士的好，摆在山坡上，打得很准。普鲁士人冲进一片林子，十九个营进去，被压在里面出不来，树都炸成了渣。国王急了，问毛奇，要不要准备退？毛奇说，这儿不退，这关系到普鲁士的命。俾斯麦看他还稳不稳，把雪茄盒递过去，毛奇仔细挑了挑，拿走了最好的一根。俾斯麦想，那没事了。
+
+普军手里有一样东西，撞针枪，从后面装弹，一分钟打五发，还能趴着打。奥地利人的枪从枪口装，得站起来，一分钟两发，而且他们学的是上刺刀冲。奥军有两个军在林子里来回冲，冲没了一大半。
+--
+中午，俾斯麦从望远镜里看见远处有一排东西，像树。看了一会儿说，树怎么在走？是王储来了。
+
+奥军右边那两个军本来该防着他，跑去打林子了，留了个大口子。普鲁士近卫军沿着高高的麦地，顶着雾走到了赫卢姆村，这是奥军正中间的高地，也没碰上什么人。有个参谋来报告贝内德克，说赫卢姆丢了。贝内德克说，胡说八道！骑马过去看，一排枪打过来，身边的亲王倒了一个。
+
+奥地利骑兵和炮兵拼命顶着，炮兵一直打到被人冲到炮口上，大部分步兵才逃过了易北河。损失四万多人。
+
+毛奇对国王说，陛下赢的不是一场仗，是整个战争。国王这下来劲了，要打进维也纳。俾斯麦反过来拦他，拦得哭了，说想从四楼窗户跳下去：不要地，不要进城，以后还得跟人家做朋友呢。奥地利一寸没割，只是从此不许再管德意志的事。
+
+一共七个星期。罗马的枢机主教听到消息说，世界塌了。维也纳人回过头去跳舞，第二年施特劳斯写了《蓝色多瑙河》，本来的词，是叫大家别难过。
+@en
+There were thirty-nine states in Germany, and Austria was supposed to be the head of them. Prussia wanted to be. Bismarck, its new minister, had said that the great questions of the day weren’t settled by speeches and majorities but by iron and blood. People thought it rather coarse.
+
+He began by taking Austria along to fight Denmark. They got two provinces out of it, one each to look after, and then he picked a quarrel about how they were being looked after, which was what he had wanted them for. He signed a treaty with Italy, so that the Italians would attack from the south. He went for walks by the sea with Napoleon III and let him imagine that there would be something in it for France. The hardest person was his own king. William I kept saying that the Austrians were family. It took Bismarck months, and at one point he broke off a door handle.
+
+Austria was bigger and more famous, and all Europe was betting on it. The Prussian chief of staff was called Moltke. He was sixty-five and hardly ever spoke. It was said of him that he could be silent in seven languages. What he studied was railway timetables. Prussia had five lines to the frontier and Austria had one. He sent more than two hundred thousand men in three armies, with hundreds of kilometres of hills between them, and commanded them by telegraph. The textbooks said that you must never do that, because they would be eaten up one at a time. March separately, said Moltke, and strike together.
+
+The Austrian commander, Benedek, had made his name in Italy, where he knew every tree. He had begged not to be sent. In the north he would be a donkey, he said. After a few days there he telegraphed the Emperor that he must make peace at any price, because a catastrophe was unavoidable. The Emperor wired back that it was impossible, and had there been a battle yet?
+--
+On 3 July, in the rain, two of the Prussian armies found the Austrians at Sadowa and started. The third, under the Crown Prince, was more than twenty kilometres away. The telegraph had broken down, and two officers had been sent off in the night, on different roads, to tell him.
+
+The Austrian guns were better than the Prussian ones and were beautifully placed on the hills. The Prussians got into a wood and couldn’t get out again, and the trees were blown to splinters over their heads. The King grew anxious. Oughtn’t they to be thinking about a retreat? “Here there will be no retreat,” said Moltke. “Here it is a matter of Prussia’s life.” Bismarck wanted to know how sure he really was. He held out his cigar case. Moltke looked through it carefully and took the best one, and Bismarck felt better.
+
+The Prussians had something called the needle gun. It loaded at the back, fired five times a minute, and you could do it all lying down. The Austrian rifle loaded at the muzzle, twice a minute, and you had to stand up. Besides, they had been taught to charge with the bayonet. Two whole corps went into that wood, again and again, and were shot to pieces.
+--
+Around noon Bismarck saw a row of something in the distance through his telescope, and took it for trees. After a while he remarked that the trees were moving. It was the Crown Prince.
+
+The two Austrian corps that should have been facing him had gone off to fight in the wood, and there was a great hole. The Prussian Guard walked through the tall corn, in the mist, and into the village of Chlum, which was on the hill in the very middle of the Austrian position. A staff officer reported to Benedek that Chlum was lost. “Don’t talk such nonsense!” said Benedek. He rode over to look and was met by a volley.
+
+The Austrian gunners went on firing until there were Prussians at the muzzles, and thanks to them most of the infantry got away across the Elbe. They had lost more than forty thousand men.
+
+“Your Majesty has won not only the battle but the war,” said Moltke. This quite went to the King’s head, and he wanted to march into Vienna. Now it was Bismarck who had to stop him. He cried, and thought about throwing himself out of the window. They wouldn’t take any land and they wouldn’t have a parade, because they would be needing the Austrians as friends. So Austria didn’t lose a metre. It just wasn’t to have anything more to do with Germany.
+
+It had taken seven weeks. In Rome a cardinal said that the world was collapsing. In Vienna they went back to dancing. The next winter Johann Strauss brought out The Blue Danube, and the original words told people to cheer up.
+
+=== meiji
+@meta 1868.01|1868年1月3日|3 January 1868|e|明治维新|The Meiji Restoration|||135.762,35.025|JP
+@zb 几个下级武士抬出一位十五岁的天皇，把将军赶下了台。口号是赶走洋人，赢了以后，他们第一件事是去学洋人。
+@eb A few minor samurai got rid of the Shogun in the name of a fifteen-year-old emperor. Their slogan was “expel the barbarians”. When they had won, the first thing they did was go and learn from them.
+@key Empire of Japan
+@who meiji|明治天皇/Emperor Meiji|天皇/Emperor;yoshinobu|德川庆喜/Tokugawa Yoshinobu|末代将军/The last shogun;saigo|西乡隆盛/Saigō Takamori|萨摩武士/Samurai of Satsuma
+@zh
+天皇在京都住了一千年，两百多年来真正管事的是江户的将军。天皇写诗，过节，缺钱的时候也没什么办法，出一趟宫门都要将军点头。
+
+黑船来了以后，将军签了约，开了港，没有问过天皇同不同意。这下不满的人有了话说：尊王，攘夷，意思是听天皇的，把洋人打出去。喊得最响的是西边两个藩，萨摩和长州，两百六十年前跟德川家打过仗，输了，一直记着。
+
+他们也真的攘过。1863 年，萨摩人因为一个英国商人没下马，砍死了他，英国军舰开来，把鹿儿岛轰了。长州朝过路的外国船开炮，四国联军来把炮台拆了。打完他们想明白了：打不过。于是萨摩去跟英国人买军舰，长州派了几个年轻人偷渡到伦敦留学，其中有个叫伊藤博文，前一年还去烧过英国公使馆。
+
+萨摩和长州本来是仇家，有个脱藩的武士坂本龙马，在中间跑来跑去，让他们联了手。第二年他在京都一家酱油店楼上被人砍死了，三十一岁，凶手是谁到现在还有人争。
+
+1867 年 11 月，将军德川庆喜看出苗头，抢先一步，把权力还给了天皇。他算得很精：天皇十五岁，朝廷里谁会管国家？到头来还得请我。对方也看出来了，1868 年 1 月 3 日，派兵守住皇宫的九个门，把公卿们叫来，当着天皇的面念了一道诏书：废掉将军，王政复古，德川家把地交出来。那天夜里吵得很凶，西乡隆盛在外面听说谈不拢，说，一把短刀就解决了。话传进去，里面就谈拢了。
+
+打仗打了一年多。在鸟羽伏见，西边的军队举出一面锦旗，是天皇的旗，几百年没人见过，是照着书上的记载偷偷做的。将军的兵一看，自己成了朝廷的敌人，腿就软了。庆喜半夜坐船跑回了江户。眼看要打江户，一百万人的城，西乡和对方的胜海舟在一间屋子里谈了两回，说好不打，城交了出来。
+
+将军后来活到七十六岁，迷上了拍照，骑自行车，打猎，据说有人问他从前的事，他一句也不说。
+
+然后就停不下来了。江户改名叫东京。大名交出领地，武士的俸禄停发，不许带刀，剪掉发髻，谁都可以有姓，谁家孩子都要上学。宣布可以吃牛肉，天皇带头吃。1871 年，半个政府坐船出国，去美国和欧洲看了将近两年，看工厂，看议会，看监狱，听俾斯麦讲道理。日历也换了，1872 年 12 月 2 日的第二天是 1873 年 1 月 1 日，据说还顺便省了两个月的工资。
+
+有些武士觉得，我们流血不是为了这个。领头造反的，是西乡隆盛。1877 年他带着萨摩的旧武士跟新政府的农民兵打了一仗，新兵穿洋装，用洋枪。他输了，在山坡上切了腹。
+
+攘夷这件事，从此没人再提。大约三十年以后，外国人发现，他们又变成要跟日本商量着办事了。
+@en
+The emperors had lived in Kyoto for a thousand years, and for more than two hundred of those the country had been run by the Shogun in Edo. The Emperor wrote poems and performed ceremonies. He needed the Shogun’s permission to go out.
+
+After the black ships came the Shogun signed treaties and opened ports, and he hadn’t asked the Emperor. So everybody with a grievance now had a slogan: revere the Emperor, expel the barbarians. The loudest were two domains in the west, Satsuma and Chōshū. They had lost a war against the Shogun’s family two hundred and sixty years before, and hadn’t forgotten.
+
+They did try expelling them. In 1863 a Satsuma guard had killed an English merchant for not getting off his horse, and the Royal Navy came and bombarded Kagoshima. Chōshū fired at passing ships, and the ships of four nations came and took its guns away. After that they reached the conclusion that it couldn’t be done. Satsuma started buying warships from the English. Chōshū smuggled some young men out to London to study. One of these, Itō Hirobumi, had been helping to burn down the British legation the year before.
+
+Satsuma and Chōshū hated each other. A samurai called Sakamoto Ryōma, who had walked out on his own lord, went backwards and forwards between them until they made an alliance. The next year he was cut down in an upstairs room over a soy sauce shop in Kyoto. He was thirty-one, and people still argue about who did it.
+
+In November 1867 the Shogun, Yoshinobu, saw what was coming and got in first by handing his powers back to the Emperor. It was clever. The Emperor was fifteen, nobody at court had the least idea how to run a country, and they would have to ask him to come back and do it. The others had thought of that too. On 3 January 1868 their soldiers took over the nine gates of the palace, the nobles were sent for, and a decree was read out in front of the boy. There was no more Shogun, the Emperor would rule as in ancient times, and the Tokugawa were to give up their land. There was a furious argument that night. Saigō Takamori, waiting outside, was told that they couldn’t agree. “One dagger would settle it,” he said. This was passed on, and they agreed.
+
+The war went on for more than a year. In the first battle the western army unrolled a banner of brocade. It was the Emperor’s own, and nobody had seen one for centuries. They had had it made in secret out of descriptions in old books. When the Shogun’s soldiers saw it they realised that they were rebels, and went weak at the knees. Yoshinobu took ship for Edo in the middle of the night. Edo had a million people in it, and it was going to be attacked. Saigō and a man named Katsu Kaishū sat in a room and talked, twice, and it was handed over without a fight.
+
+The last Shogun lived to be seventy-six. He took up photography, and cycling, and shooting, and if anyone asked him about the old days he didn’t answer.
+
+After that nothing would stop them. Edo became Tokyo. The lords gave up their domains. The samurai lost their stipends, their swords and their topknots. Everybody could have a surname, and all the children had to go to school. It was announced that one might eat beef, and the Emperor ate some to show how. In 1871 half of the government got on a ship and went round America and Europe for nearly two years, looking at factories and parliaments and prisons, and being given advice by Bismarck. They changed the calendar, so that 2 December 1872 was followed by 1 January 1873. It is said to have saved nearly two months’ salaries.
+
+Some of the samurai felt that this wasn’t what they had bled for. Their leader was Saigō. In 1877 he and his old Satsuma men fought the new army of peasants in foreign uniforms with foreign guns. He lost, and died on a hillside.
+
+Nobody said anything more about expelling the barbarians. Thirty years later the barbarians found that they were having to ask Japan what it thought.
+
+=== sedan
+@key Second French Empire|1869
+@st 一封电报/A telegram|1870年7–8月/July–Aug 1870|1870.63|1870年8月/August 1870|gallia
+@st 钻进盆底/Into the bowl|8月31日–9月1日凌晨/31 Aug – 1 Sept|1870.664|1870年9月1日凌晨/1 September 1870, before dawn|sedan2
+@st 山头上的炮/Guns on the hills|9月1日/1 Sept|1870.665|1870年9月1日/1 September 1870|sedan2
+@st 镜厅/The Hall of Mirrors|1870年9月–1871年1月/Sept 1870 – Jan 1871|1871.05|1871年1月18日/18 January 1871|gallia
+@col D=#3a3f45 F=#23408a
+w|D|7|0|7.6,49.4 7.0,49.1 6.2,49.1 5.4,49.0|德军/Germans|s d=10,-8 k=f:gem i=pickel,30,.4,0,40,f
+w|F|5|0|6.8,48.9 5.6,48.8 4.4,48.95 4.6,49.4 4.95,49.7|麦克马洪去救梅斯/MacMahon, going to relieve Metz|e d=-20,22 k=f:fr i=kepi,28,.5,-50,0,n
+b|D|0|mz|6.17,49.12|16,16|0|巴赞困在梅斯/Bazaine shut up in Metz|s d=16,14
+b|F|1|f1|4.955,49.715|44,14|20|法军 12 万人/120,000 French|m d=0,-26 k=f:fr
+w|D|6|1|5.05,49.645 5.03,49.665 5.0,49.68|萨克森与普鲁士近卫军/Saxons and the Guard|s d=10,8 k=f:gem
+w|D|6|1|4.85,49.645 4.865,49.665 4.88,49.69|第三军团/Third Army|e d=-10,8
+i|pickel|36|1|4.83,49.7|
+w|D|7|2|4.83,49.695 4.84,49.735 4.885,49.76 4.935,49.765|从西北合拢/Closing from the north-west|e d=-14,-6 k=f:gem i=pickel,36,.2,-50,4,n
+w|D|7|2|5.03,49.69 5.02,49.735 4.985,49.76 4.945,49.768|从东北合拢/Closing from the north-east|s d=14,0
+b|F|2|f1|4.945,49.715|34,18|0|法军/French|m d=0,24 k=f:fr
+i|gun70|58|2|4.915,49.665|
+i|gun70|58|2|5.03,49.66|f
+i|gun70|58|2|4.985,49.785|f
+w|F|4.5|2|4.92,49.722 4.905,49.735 4.895,49.745|骑兵冲锋/Cavalry charge|m d=30,-20 i=cuirass,56,.2,56,10,f
+w|D|7|3|4.95,49.7 4.0,49.2 2.9,48.8 2.35,48.85|围巴黎/To Paris|m d=0,-22 k=f:gem i=pickel,30,.5,0,40,f
+x|3|2.35,48.87|巴黎/Paris
+p|色当/Sedan|0123|4.94,49.702|s d=8,4
+p|巴泽耶/Bazeilles|12|4.985,49.677|s d=8,14
+p|弗卢万/Floing|2|4.925,49.727|e d=-8,-6
+p|巴黎/Paris|0|2.35,48.86|e
+p|埃姆斯/Ems|0|7.71,50.33|m d=0,-10
+p|梅斯/Metz|3|6.17,49.12|s
+g|默兹河/Meuse|15|12|4.875,49.685|r=-30 dk
+c|napoleon3|F|fr|0|3.1,47.2|拿破仑三世/Napoleon III|法兰西皇帝/Emperor of the French
+c|napoleon3|F|fr|12|5.05,49.775|拿破仑三世/Napoleon III|法兰西皇帝/Emperor of the French
+c|moltke|D|pru|12|4.82,49.635|毛奇/Helmuth von Moltke|普军总参谋长/Prussian chief of staff
+c|bismarck|D|pru|03|7.0,47.0|俾斯麦/Otto von Bismarck|普鲁士首相/Prussian minister-president
+@tags 战役/Battle,普法战争/Franco-Prussian War
+@res 德军胜/German victory
+@A gem 德军/Germans;moltke|毛奇/Helmuth von Moltke|总参谋长/Chief of staff;bismarck|俾斯麦/Otto von Bismarck|首相/Minister-president;wilhelm1|威廉一世/Wilhelm I|国王/King
+@B fr 法军/French;napoleon3|拿破仑三世/Napoleon III|皇帝/Emperor;macmahon|麦克马洪/Marshal MacMahon|统帅/Commander;wimpffen|温普芬/General Wimpffen|接任统帅/Took over
+@u pickel|约 20 万人/c. 200,000|伤亡约 9,000 人/c. 9,000 casualties|军队/Army|约 12 万人/c. 120,000|伤亡约 1.7 万，被俘约 10.4 万/c. 17,000 casualties, c. 104,000 taken|kepi
+@u gun70|约 770 门/c. 770|0|火炮/Guns|约 560 门/c. 560|0|gun70
+@zh
+西班牙缺一个国王，找上了普鲁士国王的远房亲戚。法国急了，两边都是普鲁士人，那我不成了夹心？闹了一阵，那位亲戚不当了。法国本来已经赢了，大使又追到温泉小镇埃姆斯，拦住散步的威廉国王，要他保证以后永远也不许。国王觉得过分，不过说话还算客气，抬了抬帽子走了，叫人发电报告诉俾斯麦一声。
+
+俾斯麦正在跟毛奇吃饭，两个人听说不打了，难过得吃不下。电报来了，他拿起铅笔，一个字也没加，只删掉一些，删完念了一遍，听起来就像国王把大使轰了出去。毛奇说，刚才像是要谈，现在像是冲锋号。三个人的胃口马上好了。第二天登了报，两国都觉得受了侮辱，法国先宣了战。
+
+法国的陆军大臣说，准备好了，连最后一颗护腿扣子都齐了。火车站里士兵找不到军官，军官找不到地图，发下来的是德国地图，因为没想过会在自己家里打。普鲁士这边，毛奇还是那几张火车时刻表，十八天，运到边境四十多万人。一个月，法国两支大军，一支被围在了梅斯，另一支去救它。
+--
+去救人的是麦克马洪元帅，皇帝拿破仑三世也跟着。他是大拿破仑的侄子，肾里有一颗鸽子蛋大的石头，疼得骑不上马，脸上抹了胭脂，怕士兵看见他脸色太难看。他本来想退回巴黎，皇后来电报说，你要是这时候回来，就是革命。他就在自己的军队里跟着走，谁也不听他的，也没人问他。
+
+8 月 31 日，十二万人走进了色当，一座在盆地底部的旧要塞，四面都是山。迪克罗将军在篝火边看着地图说了一句话，后来很有名：我们在夜壶里，马上就要被人拉一头。
+
+毛奇看了一眼地图，搓着手说，这回套住了。
+--
+9 月 1 日天没亮就打起来了，雾很大。麦克马洪早上六点屁股上中了一块弹片，把指挥权交给迪克罗。迪克罗说，往西突围，快。刚动起来，来了个温普芬，口袋里装着巴黎给的任命信，说现在归我管，不许退，往东打。等他们争明白，西边的口子没有了。
+
+德国人的炮五百来门，摆在四周的山头上，不用冲，就是往盆子里打。普鲁士国王带着一群亲王、记者和外国武官，坐在山坡上拿望远镜看，像看戏。法国骑兵在弗卢万冲了三次，整队整队地倒下去。老国王说了一句，啊，真是好样的。
+
+拿破仑三世那天骑着马在炮火底下转了好几个钟头，哪儿打得狠往哪儿去，大家觉得他是想死。没死成。下午他叫人升了白旗，写了一封信：我的兄长，既然没能死在我的军队当中，我只有把剑交到陛下手里。
+--
+十万人连同皇帝一起当了俘虏。消息传到巴黎，两天后就没有皇帝了。大家以为这下总该讲和了吧，新政府说，一寸土地也不给。
+
+巴黎被围了四个多月。内政部长坐着热气球飞出去募兵，信用鸽子送。城里人吃马，吃老鼠，圣诞节有家餐馆的菜单上写着大象汤、烤骆驼、袋鼠，动物园里的都上了桌。
+
+1871 年 1 月 18 日，德意志的诸侯们聚在凡尔赛宫的镜厅里，喊威廉当德意志皇帝。威廉不太高兴，他要叫“德国的皇帝”，俾斯麦说只能叫“德意志皇帝”，为这个字吵了一夜，出来的时候从俾斯麦面前走过去，没有握手。
+
+法国割了阿尔萨斯和大半个洛林，赔五十亿法郎。有人把协和广场上代表斯特拉斯堡的雕像蒙了黑纱，一直蒙了四十七年。摘下来那一年，签字的地方又是镜厅，不过换了一边坐。
+@en
+Spain needed a king and had asked a distant relation of the King of Prussia. The French were alarmed. They would have had Prussians on both sides. There was a great fuss, and the relation withdrew. France had really won. But then the ambassador went after old King William to the spa at Ems, stopped him on his morning walk, and asked him to promise that it would never happen again. The King thought that this was too much. He was perfectly polite about it, raised his hat, walked on, and had somebody telegraph Bismarck to let him know.
+
+Bismarck was at dinner with Moltke and the Minister of War. They had heard that there wasn’t going to be a war, and were too depressed to eat. Then the telegram came. Bismarck took a pencil. He didn’t add a word. He only crossed some out, and when he read them what was left, it sounded as if the King had had the ambassador thrown out. Before, said Moltke, it had been a parley, and now it was a trumpet call. They all got their appetites back. It was in the papers the next day. Both countries were insulted, and France declared war.
+
+The French Minister of War announced that they were ready down to the last gaiter button. At the railway stations soldiers couldn’t find their officers. The officers couldn’t find any maps, except of Germany, because nobody had thought that it might be fought at home. Moltke had his timetables, and in eighteen days he had more than four hundred thousand men on the frontier. In a month one of the two French armies was shut up in Metz, and the other was on its way to get it out.
+--
+Marshal MacMahon was in command of that one, and the Emperor went with him. Napoleon III was the nephew of the great one. He had a stone in his bladder the size of a pigeon’s egg and could hardly sit on a horse, and he wore rouge so that the soldiers shouldn’t see what he looked like. He had wanted to go back to Paris. The Empress wired that if he did there would be a revolution. So he travelled along with his own army, and nobody asked him anything.
+
+On 31 August a hundred and twenty thousand men marched into Sedan, an old fortress at the bottom of a bowl with hills all round it. General Ducrot looked at the map beside a camp fire and made a remark that became famous. “We are in a chamber pot,” he said, “and they are going to do it on our heads.”
+
+Moltke looked at his own map, and rubbed his hands. “Now we have them in the mousetrap.”
+--
+It started before dawn on 1 September, in a fog. At six MacMahon was hit in the backside by a splinter, and handed over to Ducrot. Ducrot said that they must break out to the west, and quickly. They had begun to move when a General Wimpffen turned up with a letter from Paris in his pocket. He was in command now, and there would be no retreat, and they were to attack to the east. By the time they had got that sorted out there wasn’t a way out to the west any more.
+
+The Germans had about five hundred guns on the hilltops. They didn’t need to charge. They just fired into the bowl. The King of Prussia sat on a hillside with a party of princes, journalists and foreign officers and watched through a telescope, as if from a box. At Floing the French cavalry charged three times, and whole squadrons went down. “Ah, the brave fellows,” said the old King.
+
+Napoleon rode about under the shellfire for hours, wherever it was worst, and people thought that he was trying to be killed. He didn’t manage it. In the afternoon he had a white flag put up, and wrote a letter. “My brother, since I could not die among my troops, it only remains for me to place my sword in Your Majesty’s hands.”
+--
+A hundred thousand men were prisoners, and so was the Emperor. When Paris heard of it there was no empire two days later. One might have thought that that would be the end. The new government said that it wouldn’t give up an inch of its soil.
+
+Paris was besieged for more than four months. The Minister of the Interior went out in a balloon to raise new armies, and letters came in by pigeon. People ate horses, and then rats. At Christmas one restaurant had elephant soup, roast camel and kangaroo on the menu. They had got to the zoo.
+
+On 18 January 1871 the princes of Germany gathered in the Hall of Mirrors at Versailles and cheered for the German Emperor. William was in a bad mood. He wanted to be Emperor of Germany, and Bismarck had told him that it could only be German Emperor, and they had been up half the night over it. On his way out he walked straight past Bismarck and didn’t shake hands.
+
+France lost Alsace and a good part of Lorraine, and paid five thousand million francs. In the Place de la Concorde the statue that stood for Strasbourg was draped in black, and it stayed like that for forty-seven years. When they took it off there was another treaty to be signed, and they used the same hall, with the other side sitting down.
+
+=== commune
+@key French Third Republic
+@who thiers|梯也尔/Adolphe Thiers|政府首脑/Head of the government;michel|路易丝·米歇尔/Louise Michel|公社社员/Communard
+@zh
+普鲁士人围城的四个多月里，巴黎的穷人扛起枪当了国民自卫军，一天领一个半法郎，那是全家的饭钱。城里的几百门炮，有不少是大家一个苏一个苏捐钱铸的，上面刻着街区的名字。结果投降了，还让德国兵在香榭丽舍大街走了一圈。自卫军把炮拖上蒙马特高地，免得落到人家手里。
+
+外省选出来一个议会，大半想要国王，一上来就停发自卫军的饷，又宣布围城期间欠的房租和借款马上得还。政府头头是七十三岁的梯也尔。
+
+1871 年 3 月 18 日凌晨三点，他派兵上山拖炮。看守没费事就制住了，炮到手了，可是忘了带够拉炮的马。等马的工夫，天亮了，送牛奶的女人看见，喊起来，满山的人都出来了，女人围着士兵递面包递酒。将军勒孔特下令开枪，下了三次。士兵把枪托朝了上。那天下午，他和另一位将军被人拖到院子里打死了。
+
+梯也尔带着政府、警察和所有听话的部队，逃到了凡尔赛，一直跑到不敢停车解手。巴黎忽然没有人管了。26 日选举，28 日在市政厅前面宣布公社成立，二十万人唱着《马赛曲》。
+
+公社一共七十二天。九十来个委员，有工人，有记者，有医生，天天开会，也天天吵架。他们废了面包房的夜班，免了房租，当铺里的工具白还给工人，教会跟国家分开，当官的工资不许超过熟练工人。他们也关报纸，抓人质，把大主教关了起来，想换一个被捕的老革命布朗基，梯也尔不换。他们没有动法兰西银行里的二十几亿，派了个人守着门，规规矩矩打借条。旺多姆广场上拿破仑的铜柱子，他们推倒了。
+
+5 月 21 日是星期天，杜伊勒里花园里有音乐会，募捐给寡妇孤儿。那天下午，凡尔赛的军队从西边一座没人守的城门进来了。
+
+后面七天叫流血周。一条街一条街地打。市政厅、杜伊勒里宫、大半条里沃利街都着了火，有人说是女人提着煤油桶放的，凡尔赛的兵见到拿瓶子的女人就抓。公社枪毙了大主教和六十来个人质。凡尔赛那边，抓住的人看一眼手，手上有火药黑的，肩膀上有枪托印的，推到墙边。先用步枪，后来用机关枪。
+
+5 月 28 日，最后一百四十七个人在拉雪兹公墓的墙下被打死，埋在旁边的沟里。
+
+死了多少人，有人说七千，有人说两万。比整个大革命的断头台杀的还多，用了一个星期。又抓了四万多，审了四年，送了四千多人去南太平洋的新喀里多尼亚。女教师路易丝·米歇尔在法庭上说，你们要是不枪毙我，我就不停地喊报仇。他们没有枪毙她。她在岛上教当地人认字。
+
+塞纳河桥下的水据说红了一阵。法国还了五十亿赔款，办了博览会，在蒙马特拖炮的地方盖起了一座白色的大教堂。
+@en
+During the four months of the siege the poor of Paris had taken up rifles and joined the National Guard, at a franc and a half a day, and whole families lived on that. The city had several hundred cannon. Many of them had been paid for with people’s small change, and had the name of the neighbourhood on them. Then the government surrendered, and German soldiers marched down the Champs-Élysées. The Guard dragged the cannon up to Montmartre so that nobody should get them.
+
+The rest of France had elected an assembly in which most of the members wanted a king. It stopped the National Guard’s pay, and it announced that all the rents and debts that had been put off during the siege were to be paid now. The head of the government was Adolphe Thiers, who was seventy-three.
+
+At three in the morning on 18 March 1871 he sent troops up the hill for the cannon. It was no trouble. They had them. But they hadn’t brought enough horses to pull them, and while they waited it grew light. Some women out for milk saw them and raised the alarm, and the whole hill turned out. Women went in among the soldiers with bread and wine. General Lecomte ordered his men to fire, three times, and they turned their rifles upside down. That afternoon he and another general were shot in a back garden.
+
+Thiers fled to Versailles with the government, the police, and every regiment that would still obey, and is said not to have stopped once on the way. All at once nobody was in charge of Paris. There were elections on the 26th, and on the 28th the Commune was proclaimed in front of the town hall, and two hundred thousand people sang the Marseillaise.
+
+It lasted seventy-two days. There were about ninety members, workmen and journalists and doctors, who had meetings every day and quarrelled at all of them. They ended night work in the bakeries. They let people off their rent, and gave workmen back the tools that they had pawned. They separated Church and State, and nobody in office was to earn more than a skilled workman. They also closed newspapers and took hostages. One of these was the Archbishop, whom they offered to exchange for an old revolutionary called Blanqui. Thiers refused. There were more than two thousand million francs in the Bank of France. They put a man on the door and gave receipts for what they borrowed. They pulled down Napoleon’s column in the Place Vendôme.
+
+On Sunday 21 May there was a concert in the Tuileries gardens in aid of the widows and orphans. That afternoon the army from Versailles came in through a gate in the west that nobody was guarding.
+
+The next seven days are called the Bloody Week. It was fought street by street. The town hall burned, and the Tuileries palace, and much of the rue de Rivoli. There was a story that women were doing it with cans of paraffin, and after that a woman with a bottle was enough. The Commune shot the Archbishop and some sixty other hostages. On the other side they looked at people’s hands. If there was powder on them, or the mark of a rifle butt on the shoulder, they were put against a wall. At first it was done with rifles, and later with machine guns.
+
+On 28 May the last hundred and forty-seven were shot against the wall of Père Lachaise cemetery and buried in a ditch beside it.
+
+Some people say that seven thousand were killed and some say twenty thousand. In either case it was more than went to the guillotine in Paris in the whole of the Revolution, and it took a week. More than forty thousand were arrested. The trials went on for years, and over four thousand people were sent to New Caledonia, in the Pacific. A schoolteacher called Louise Michel told the court that if they let her live she would never stop crying for vengeance. They let her live. On the island she taught the local people to read.
+
+It’s said that for a while the Seine ran red under the bridges. France paid off the five thousand million, and held an exhibition, and built a large white church on the hill where the cannon had been.

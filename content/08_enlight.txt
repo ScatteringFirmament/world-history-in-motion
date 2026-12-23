@@ -1,0 +1,589 @@
+=== vienna
+@key Habsburg Monarchy|1682
+@st 大维齐尔围城/The siege|7月14日–9月初/14 July – early Sept|1683.62|1683年8月/August 1683|vienna2
+@st 援军翻过山来/Over the hills|9月12日上午/12 Sept, morning|1683.7|1683年9月12日/12 September 1683|vienna2
+@st 骑兵冲锋/The charge|9月12日傍晚/12 Sept, evening|1683.7005|1683年9月12日/12 September 1683|vienna2
+@col O=#a5303c H=#b38a1f P=#b3202a G=#3f569b
+f|H|*|16.3665,48.2145 16.375,48.216 16.381,48.21 16.3805,48.204 16.3725,48.2005 16.363,48.2025 16.3605,48.2085 16.3665,48.2145|wall
+b|O|0|o1|16.345,48.203|40,16|70|奥斯曼大营/Ottoman camp|e d=-24,-18 k=f:ott
+w|O|6|0|16.348,48.2035 16.354,48.2045 16.36,48.2055|壕沟逼近堡垒/Trenches towards the bastions|m d=-30,24 i=ot_inf,34,0,-24,34,n
+i|ot_gun|64|0|16.336,48.193|
+i|gun_siege|48|0|16.372,48.2085|f
+w|G|6|1|16.33,48.29 16.342,48.272 16.352,48.253|洛林公爵、萨克森军/Lorraine and the Saxons|s d=12,-8 k=f:hab i=musk17,34,.3,46,0,f
+w|G|5|1|16.29,48.283 16.305,48.262 16.318,48.246|巴伐利亚与法兰肯军/Bavarians and Franconians|m d=-10,-22
+w|P|6.5|1|16.24,48.27 16.255,48.25 16.27,48.236|索别斯基波兰军/Sobieski’s Poles|e d=-12,-6 k=f:plc i=hussar_w,64,.5,-54,24,n
+b|O|1|o1|16.348,48.2035|34,12|70|留下攻城的部队/Still besieging|e d=-22,16
+b|O|1|o2|16.34,48.24|60,11|35|奥斯曼右翼/Ottoman right|s d=24,-16
+b|O|1|o3|16.305,48.222|60,11|35|奥斯曼左翼/Ottoman left|m d=0,28
+w|P|8|2|16.265,48.243 16.29,48.226 16.32,48.212 16.343,48.205|三千翼骑兵打头/3,000 winged hussars in front|m d=-20,-26 k=f:plc i=hussar_w,74,.35,-30,40,n
+w|P|5|2|16.255,48.232 16.285,48.215 16.32,48.2|
+w|G|6|2|16.35,48.252 16.355,48.235 16.36,48.22|洛林公爵/Lorraine|s d=12,-4 k=f:hab
+w|H|4.5|2|16.363,48.2035 16.355,48.2005 16.348,48.1975|守军出击/The garrison comes out|s d=20,16
+w|O|5|2|16.35,48.193 16.38,48.183 16.42,48.174|奥斯曼军东逃/Ottomans flee east|m d=0,24
+p|维也纳/Vienna|*|16.3727,48.2085|s d=8,-2
+g|卡伦山/Kahlenberg|15|*|16.335,48.278|
+g|维也纳森林/Vienna Woods|16|*|16.24,48.215|
+g|多瑙河/Danube|15|*|16.415,48.235|r=40 dk
+c|karamustafa|O|ott|*|16.305,48.182|卡拉·穆斯塔法/Kara Mustafa|奥斯曼大维齐尔/Grand Vizier
+c|sobieski|P|plc|12|16.205,48.29|索别斯基/John III Sobieski|波兰国王/King of Poland
+c|starhemberg|H|hab|0|16.41,48.215|施塔勒姆贝格/Starhemberg|维也纳守将/Commander in Vienna
+@tags 战役/Battle,奥斯曼扩张/Ottoman expansion
+@res 联军胜/Allied victory
+@A ott 奥斯曼军/Ottomans;karamustafa|卡拉·穆斯塔法/Kara Mustafa|大维齐尔/Grand Vizier
+@B hab 联军与守军/The relief army;sobieski|索别斯基/John III Sobieski|波兰国王/King of Poland;lorraine|洛林公爵查理/Charles of Lorraine|帝国军统帅/Imperial commander;starhemberg|施塔勒姆贝格/Starhemberg|守将/In the city
+@u ot_inf|约 12–15 万人/120,000–150,000|战场损失约 1.5 万人/c. 15,000 lost in the battle|军队/Army|援军约 7 万，守军约 1.5 万/c. 70,000 and c. 15,000 in the city|战场损失约 4,500 人/c. 4,500 lost in the battle|musk17
+@u ot_gun|约 130 门，缺重炮/c. 130, few heavy|全部丢失/All lost|火炮/Guns|守军约 312 门/c. 312 in the city|0|gun_siege
+@u mamluk|含克里米亚骑兵/With Crimean horsemen|0|骑兵/Cavalry|傍晚冲锋约 1.8 万骑/c. 18,000 in the charge|0|hussar_w
+@zh
+一百五十四年以后，奥斯曼人又来了。苏丹本来只批准打两座边境小城，走到半路，大维齐尔卡拉·穆斯塔法开会说，我想去维也纳。他管着十几万人，谁也没好意思说不。皇帝利奥波德听说以后，带着全家连夜出了城。走的时候老百姓在路边骂。
+
+守将施塔勒姆贝格手下只有一万五千人。这回城墙是新式的，厚棱堡，宽壕沟，大炮比对面还多。卡拉·穆斯塔法没带够重炮，还是老办法，挖。两个月里挖了几十条坑道，双方在地底下打，在地底下炸。城里先吃完了牛，又吃驴，然后猫也不好找了，市场上管它叫“房顶上的兔子”。施塔勒姆贝格得了痢疾，让人用椅子抬着他上城墙，规定站岗睡觉的枪毙。
+
+破城眼看就是几天的事，卡拉·穆斯塔法反倒不急了。按规矩，攻进去的城，东西归士兵抢；自己投降的城，东西归大维齐尔。他想等它投降。
+
+每天夜里，城里从圣斯蒂芬大教堂的塔顶放火箭，意思是：快点。
+--
+来救的人是凑起来的。波兰国王索别斯基前几个月刚跟皇帝签了盟约，说谁的都城被围，另一个就得来，他真来了。还有巴伐利亚人、萨克森人、法兰肯人，谁指挥大家让了一圈，因为只有索别斯基是个国王，就让他来。他胖得得让人扶着上马，出门前绕到教堂里祈祷了好半天。
+
+维也纳西边是一片山林，卡拉·穆斯塔法觉得大军不可能从那儿过来，所以没设防，有人提醒他也没听。联军花了三天，把大炮用人拉上了卡伦山，路上啃干面包，马吃树叶。
+
+9 月 12 日早上，他们从山顶上往下看，城在冒烟，平地上全是帐篷，望不到头。先动手的是左边的洛林公爵，一个葡萄园一个葡萄园地往下打。卡拉·穆斯塔法两头都不肯放，分了一部分人迎敌，最好的耶尼切里还留在壕沟里，当天要炸最后一条坑道。城里有个军官爬进去，把引信掐灭了。
+--
+下午四点，波兰人也从树林里钻了出来，三万人在山坡上排开。索别斯基先派了一百来个骑兵冲下去试试地面，看有没有坑，回来的人说能跑。
+
+五点多，他亲自带着大约一万八千骑兵往下冲，打头的是三千翼骑兵，长矛五米多，背上插着两排羽毛。常有人说这是历史上最大的一次骑兵冲锋。一条直线，从山坡冲到卡拉·穆斯塔法的帐篷门口，三个小时，仗就完了。
+
+索别斯基当晚睡在大维齐尔的帐篷里，给老婆写信，说他当了我的继承人，又说你可不能像鞑靼女人对空手回家的丈夫那样说，你不是好汉。东西多得列不完：帐篷占地有华沙那么大，还有一只鸵鸟，说是宫里抢来的，卡拉·穆斯塔法走之前砍了它的头，免得落到别人手里。给教宗报信，他改了恺撒那句名言：我来，我见，上帝征服。
+
+据说奥斯曼人留下好多袋黑豆子，大家以为是骆驼饲料，有个在伊斯坦布尔待过的波兰人要了去，开了维也纳第一家咖啡馆。又说面包师为庆祝胜利，照着旗上的新月烤了羊角面包。这两个故事都查无实据，但是维也纳人现在每天早上还在庆祝。
+
+皇帝两天后回城，嫌索别斯基抢了风头，见面时坐在马上没有脱帽。卡拉·穆斯塔法圣诞节那天在贝尔格莱德接到苏丹的旨意，跪下来，自己把胡子撩起来，让人套上了绳子。往后奥斯曼的边界，就只往回走了。
+@en
+A hundred and fifty-four years later the Ottomans came back. The Sultan had agreed to a campaign against a couple of border towns. When they were halfway there the Grand Vizier, Kara Mustafa, told a council that he had been thinking of Vienna. He was in charge of well over a hundred thousand men, and nobody liked to say no. The Emperor Leopold heard about it and left the same evening with his whole family. People stood by the road and swore at him.
+
+Starhemberg, who was in command, had fifteen thousand men. But this time the walls were modern, with thick bastions and a wide ditch, and there were more guns inside than outside. Kara Mustafa hadn’t brought enough heavy ones, so he did what they had done before, and dug. For two months they fought underground and blew each other up underground. The city ate its cattle, and then its donkeys, and after that cats were hard to find, and were sold as roof rabbits. Starhemberg had dysentery and had himself carried round the walls in a chair. Sentries who fell asleep were shot.
+
+It could only be a matter of days, and at this point Kara Mustafa stopped hurrying. If a city was stormed, by custom the soldiers had what was in it. If it surrendered, the Grand Vizier did. He was hoping that it would surrender.
+
+Every night they sent up rockets from the tower of St Stephen’s. They meant, please be quick.
+--
+The army that came was put together from pieces. King John Sobieski of Poland had signed a treaty with the Emperor that spring: if either capital was besieged, the other would come. He came. There were Bavarians, Saxons and Franconians too. They were all very polite about who should command, and since Sobieski was the only king he was given it. He was so fat that he had to be helped on to his horse. Before he set out he went round the churches and prayed for a long time.
+
+West of Vienna there are wooded hills. Kara Mustafa didn’t believe that an army could get over them, and had nobody there, although it had been mentioned to him. It took three days. They pulled the guns up by hand, and the men ate dry bread and the horses ate leaves.
+
+On the morning of 12 September they looked down from the top. The city was smoking, and there were tents as far as they could see. Lorraine started, on the left, and fought his way down one vineyard at a time. Kara Mustafa wouldn’t give up either end of it. He sent some of the army to meet them and kept the best of the Janissaries in the trenches, where the last mine was due to go off that day. Somebody in the city crawled in and put out the fuse.
+--
+At four in the afternoon the Poles came out of the trees as well, and formed up all along the slope. Sobieski sent a hundred or so horsemen down first to see if there were any holes. They came back and said that one could gallop.
+
+A little after five he led about eighteen thousand cavalry down the hill. In front were three thousand winged hussars, with lances more than five metres long and feathers on their backs. It’s often said to be the biggest cavalry charge in history. It went in a straight line to the door of Kara Mustafa’s tent. In three hours it was all over.
+
+Sobieski slept in the tent that night, and wrote to his wife. The Grand Vizier had made him his heir, he said, and she wouldn’t be able to say what Tatar women say to husbands who come home with nothing. There was too much to list. The tents covered as much ground as Warsaw. There had been an ostrich, out of the Emperor’s zoo, but the Vizier had cut off its head so that nobody else should have it. To the Pope he sent an improved version of Caesar: “I came, I saw, God conquered.”
+
+The Ottomans are supposed to have left a lot of sacks of black beans, which everybody took for camel food until a Pole who had lived in Istanbul asked if he could have them, and opened the first coffee house in Vienna. And the bakers are supposed to have baked rolls in the shape of the crescent on the flags. There is no evidence for either story. Vienna goes on celebrating every morning all the same.
+
+The Emperor came back two days later. He felt that Sobieski had taken all the glory, and when they met, on horseback, he didn’t raise his hat. On Christmas Day in Belgrade Kara Mustafa received the Sultan’s orders. He knelt down, and lifted his own beard out of the way of the cord. After that the Ottoman frontier only went one way, and it was back.
+
+=== torbay
+@key Kingdom of England
+@who william3|奥兰治的威廉/William of Orange|荷兰执政/Dutch stadholder;james2|詹姆斯二世/James II|英格兰国王/King of England;mary2|玛丽/Mary|詹姆斯之女，威廉之妻/James’s daughter, William’s wife
+@zh
+詹姆斯二世是天主教徒，英格兰是新教国家，大家本来说好忍一忍：他五十多了，两个女儿都是新教徒，都嫁了新教徒，等他死了就好了。1688 年 6 月，王后生了个儿子。
+
+这下忍不了了。全国都在传，孩子是假的，是装在暖床用的长柄铜锅里偷偷送进产房的。詹姆斯气得把当时在屋里的四十多个人叫来作证。没人在乎。七个有头有脸的人写了一封信，用密码签名，寄给荷兰执政威廉，说您要是带兵来，二十个人里有十九个欢迎您。
+
+威廉是詹姆斯的女婿，也是他外甥。他对英格兰国王的位子兴趣一般，他一辈子只有一件事，就是对付法国的路易十四，而英格兰有海军，有钱。荷兰人凑了四百多条船，比一百年前的无敌舰队还大三倍，装了一万五千来人，好几千匹马，一台印刷机，还有一座拆开的桥。
+
+风也帮忙。英格兰的舰队堵在泰晤士河口，出不来，眼看着荷兰人顺风从多佛尔外面开过去，船上奏着乐，两边岸上都站满了人看热闹。英格兰人后来管那叫“新教的风”。本来要在托贝登陆，领航员开过了头，再往前就是普利茅斯，有詹姆斯的驻军，正着急，风转了个向，把他们又送了回来。
+
+11 月 5 日上了岸。当地人不太清楚该怎么办，给士兵拿来了苹果酒。威廉有个随军主教问，陛下现在信命了吧？他是加尔文派，本来就信。
+
+詹姆斯的军队比他大一倍。詹姆斯赶到索尔兹伯里，鼻子开始流血，流了好几天，止不住。军官们一个一个换了边，带头的丘吉尔是他一手提拔起来的。女婿乔治亲王每次听说有人跑了，就说一句：怎么可能？有一天乔治也跑了，詹姆斯说，怎么可能走了？连小女儿安妮也半夜从后楼梯溜走了，国王哭着说，上帝帮帮我，我自己的孩子都不要我了。
+
+他逃了，把国玺扔进了泰晤士河，想让没有它谁也办不成事。到海边被几个渔民认成了神父，搜了身，扣下，又送回了伦敦。威廉很头疼，他最不想要的就是一个俘虏。于是把他安排在河边一座宅子里，后门没有派人守。詹姆斯这回跑成了。
+
+议会商量了半天该怎么说，国王是被废的，是退位的，还是跑了？最后写成“离弃了政府，王位因此空缺”。王位给了威廉和玛丽两个人，给的时候先念了一份单子：国王不经议会不得停用法律，不得收税，不得养常备军，议会里说的话外面不许追究。两个人听完，说好。
+
+在英格兰几乎没有打仗，所以叫光荣革命。爱尔兰和苏格兰就不这么叫，那边打了三年。
+@en
+James II was a Catholic and England was a Protestant country, and people had more or less agreed to put up with it. He was past fifty. His two daughters were Protestants and had married Protestants, and when he died it would all come right. Then in June 1688 the Queen had a son.
+
+That was too much. The whole country knew that the baby was a fraud, and had been smuggled into the room in a warming pan. James was so angry that he called in more than forty people who had been there to swear to it, and nobody cared. Seven important gentlemen wrote a letter to William of Orange in Holland, and signed it in code. If he came with an army, they said, nineteen people out of twenty would be glad to see him.
+
+William was James’s son-in-law, and his nephew too. He wasn’t particularly keen on being King of England. He had one interest in life, which was stopping Louis XIV, and England had money and a navy. The Dutch got together more than four hundred ships, three or four times as many as the Armada, with some fifteen thousand men, thousands of horses, a printing press, and a bridge in pieces.
+
+He was lucky with the wind. It kept the English fleet shut up in the Thames, and the Dutch sailed past Dover with their bands playing while people stood on the cliffs on both sides to look. They called it the Protestant wind. The plan was to land at Torbay. The pilot missed it, and the next place was Plymouth, which had a garrison. While they were wondering what to do the wind turned round and took them back.
+
+They landed on 5 November. The local people weren’t sure what one did, and brought out cider. William asked his chaplain what he thought of predestination now.
+
+James’s army was twice as big. James got as far as Salisbury, where his nose began to bleed, and it bled for days. His officers went over one after another, beginning with John Churchill, whom he had made. Every time he heard of another one his son-in-law Prince George would say, “Est-il possible?” Then one night Prince George went. “What, is Est-il-possible gone too?” said James. Then his younger daughter, Anne, went down the back stairs in the middle of the night. “God help me,” said the King. “My own children have forsaken me.”
+
+So he ran away. He dropped the Great Seal into the Thames, on the theory that nobody could govern without it. At the coast some fishermen took him for a priest, searched him, and sent him back to London. This was very awkward, because the last thing William wanted was to have him. James was put in a house by the river, and nobody was posted at the back door. The second time he managed it.
+
+Parliament spent a long time on how to put it. Had the King been deposed? Had he resigned? In the end they wrote that he had abdicated the government and that the throne was thereby vacant. It was offered to William and Mary together, and first a list was read out to them. The King couldn’t suspend laws, raise taxes or keep an army without Parliament, and nobody could be prosecuted for what he said there. They listened to the end and said yes.
+
+Hardly anyone was killed in England, and so it is called the Glorious Revolution. They don’t call it that in Ireland or in Scotland, where it went on for three years.
+
+=== union
+@key Kingdom of Scotland
+@who paterson|佩特森/William Paterson|达连计划发起人/Author of the Darien scheme;anne|安妮女王/Queen Anne|两国共同的君主/Queen of both kingdoms;hamilton|汉密尔顿公爵/Duke of Hamilton|反对派首领/Leader of the opposition
+@zh
+1603 年起，苏格兰和英格兰就共用一个国王，但还是两个国家，各有各的议会，各打各的算盘，做生意互相不让。苏格兰穷，眼看英格兰靠殖民地发了财，也想要一个。
+
+佩特森是创办过英格兰银行的苏格兰人，他在地图上看中了一个好地方：巴拿马的达连，两个大洋之间最窄的那一段，占住它，全世界的货都得从你门口过。全国都疯了，从公爵到寡妇，把家底拿出来入股，凑了四十万镑，据说占了全国现钱的一大块。
+
+1698 年，五条船载着一千二百人出发。带了四千顶假发，一大批羊毛袜子，两万五千双鞋，还有许多本圣经。到了才知道，那是一片热带雨林，一年到头下雨。印第安人看了看梳子和假发，不太想要。人一天死十个。西班牙人说这块地是他们的。英格兰国王，也就是他们自己的国王，命令附近殖民地谁也不许卖给他们吃的。七个月后剩下的人上船走了。第二批一千三百人还没听到消息，已经在路上。前后去了两千五六百人，回家的几百个。钱全没了。
+
+1705 年两边开始认真谈合并。英格兰这边是怕：安妮女王生过十几个孩子，一个也没活下来，万一她死后苏格兰另选一个国王，把詹姆斯的儿子从法国接回来，后门就开了。苏格兰这边是穷。条件里有一笔钱，三十九万八千零八十五镑十先令，叫“等价物”，大部分用来赔达连的股东，外加一成利息。
+
+爱丁堡满街都在反对。投票那几个月，议员们的马车被石头砸，合约据说是分几处签的，有一处是花园里的凉亭，后来躲进了一个地下室。领头反对的汉密尔顿公爵到了关键的日子，说牙疼，没有来。伦敦派了一个探子到爱丁堡打听风声，这人对外说自己来考察办玻璃厂和盐厂，他叫丹尼尔·笛福，十几年后写了《鲁滨逊漂流记》。
+
+1707 年 1 月，一百一十票对六十七票，通过。大臣西菲尔德签完字说，唉，一首老歌就这么唱完了。5 月 1 日，两个国家没有了，多了一个大不列颠。那天早上，圣吉尔斯教堂的钟楼奏了一支曲子，叫《我为什么要在大喜的日子发愁》。
+
+钱在 8 月用十二辆大车拉到爱丁堡，城里人朝押车的兵扔石头。八十年后彭斯写诗骂那些议员，说我们被英格兰的金子买了卖了，一窝无赖。
+
+没有想到的是后来。苏格兰人进了帝国以后，当总督的，造船的，修铁路的，教书的，多得不成比例，有人抱怨说，到底是谁合并了谁。
+@en
+Since 1603 Scotland and England had had the same king, but they were still two countries, with two parliaments, and each did what it could to spoil the other’s trade. Scotland was poor. It saw how well England was doing out of its colonies, and wanted one.
+
+William Paterson was a Scot who had started the Bank of England. He had found a wonderful place on the map. It was Darien, in Panama, the narrowest part between the two oceans, and whoever held it would have the trade of the whole world going past his door. The country lost its head. Everyone from dukes to widows brought out their savings, and they raised £400,000, which was a very large part of all the money there was in Scotland.
+
+In 1698 five ships sailed with twelve hundred people. They took four thousand wigs, a great many woollen stockings, twenty-five thousand pairs of shoes, and Bibles. When they arrived it turned out to be a rain forest. The Indians looked at the combs and the wigs and didn’t really want them. Ten people a day were dying. The Spaniards said that the place was theirs. The King of England, who was also their own king, forbade his colonies nearby to sell them any food. After seven months those who were left sailed away. Another thirteen hundred hadn’t heard, and were already on the way. About two and a half thousand went out altogether, and a few hundred came back. The money was gone.
+
+In 1705 there began to be serious talk of a union. In England it was because they were frightened. Queen Anne had had seventeen pregnancies and hadn’t one child living. When she died the Scots might pick a king of their own, and fetch James’s son over from France, and there would be the back door standing open. In Scotland it was because they were broke. The terms included a sum of £398,085 and ten shillings, called the Equivalent. Most of it was to go to the shareholders of Darien, with interest.
+
+In Edinburgh everybody seemed to be against it. Members of parliament had stones thrown at their coaches. They are said to have signed it in several places, one of them a summer house and one of them a cellar. On the day that mattered the leader of the opposition, the Duke of Hamilton, had toothache and stayed at home. London had a spy there, to report on the mood, who told people that he was thinking of setting up a glassworks. His name was Daniel Defoe, and twelve years later he wrote Robinson Crusoe.
+
+In January 1707 it was passed by 110 votes to 67. “Now there’s an end of an old song,” said the Chancellor, when he had signed it. On 1 May the two countries stopped existing and there was Great Britain. That morning the bells of St Giles’ played a tune called “Why should I be so sad on my wedding day?”
+
+The money came to Edinburgh in August in twelve wagons, and people threw stones at the escort. Eighty years later Burns wrote that they had been bought and sold for English gold, such a parcel of rogues in a nation.
+
+What nobody had expected was the next part. Once the Scots were in, there were so many of them governing the empire, building its ships, laying its railways and teaching in its schools that the English began to wonder who had taken over whom.
+
+=== poltava
+@meta 1709.51|1709年7月8日|8 July 1709|b|波尔塔瓦战役|Battle of Poltava|大北方战争|Great Northern War|34.55,49.63|SE RU
+@zb 瑞典国王十八岁起就没打过败仗。这一仗他是躺在担架上指挥的，因为几天前去看热闹，脚上中了一枪。
+@eb The King of Sweden had never lost a battle. He commanded this one from a stretcher, because a few days before he had gone to have a look at something and been shot in the foot.
+@key Tsardom of Russia|1708
+@st 俄国的冬天/A Russian winter|1708–1709年/1708–1709|1709.45|1709年6月/June 1709
+@st 黎明穿过堡垒线/Through the redoubts|7月8日凌晨/8 July, before dawn|1709.518|1709年7月8日/8 July 1709
+@st 两小时/Two hours|7月8日上午/8 July, morning|1709.5185|1709年7月8日/8 July 1709
+@col S=#2f6ea5 R=#3f7350
+b|S|0|s1|34.535,49.585|46,10|0|瑞典军/Swedes|m d=0,24 k=f:se
+i|musk17|34|0|34.505,49.588|
+b|R|0|r1|34.553,49.645|44,16|0|俄军营地/Russian camp|s d=28,-6 k=f:mosc
+w|S|5|0|34.54,49.59 34.545,49.588 34.553,49.587|围攻波尔塔瓦/Besieging Poltava|s d=14,16
+f|R|1|34.515,49.609 34.522,49.611 34.529,49.612 34.536,49.6125|
+f|R|1|34.525,49.6115 34.5245,49.607 34.524,49.603|
+b|S|1|s1|34.516,49.603|46,9|-20|瑞典步兵/Swedish infantry|m d=-10,26 k=f:se
+b|S|1|s2|34.532,49.6|16,9|-20|鲁斯，被隔断/Roos, cut off|s d=14,10
+w|S|6|1|34.512,49.606 34.514,49.615 34.519,49.624|穿过堡垒线/Through the redoubts|e d=-12,-4
+b|R|1|r1|34.553,49.645|44,16|0|俄军营地/Russian camp|s d=28,-6 k=f:mosc
+b|R|1|r2|34.53,49.62|34,8|-20|缅什科夫骑兵/Menshikov’s cavalry|s cav d=22,-6
+i|dragoon|58|1|34.565,49.622|f
+b|R|2|r1|34.539,49.637|78,14|-58|俄军，两线/Russians, two lines|s d=40,-14 k=f:mosc
+b|S|2|s1|34.527,49.633|58,7|-58|瑞典军，一线/Swedes, one line|e d=-26,16 k=f:se
+b|S|2|s3|34.519,49.641|24,8|-58|
+w|S|5|2|34.528,49.6315 34.5305,49.6325 34.533,49.634|
+w|R|5.5|2|34.541,49.6425 34.533,49.647 34.523,49.6475|
+w|R|5.5|2|34.545,49.63 34.538,49.623 34.529,49.6225|
+w|S|4|2|34.519,49.625 34.512,49.606 34.52,49.585|向南溃退/Rout to the south|e d=-14,0 dash
+i|line18|34|2|34.56,49.632|f
+i|gun18|50|2|34.565,49.643|f
+p|波尔塔瓦/Poltava|*|34.555,49.588|s
+g|沃尔斯克拉河/Vorskla|15|*|34.585,49.612|r=70 dk
+g|布迪谢森林/Budyshche Wood|14|*|34.495,49.63|r=-60
+c|charles12|S|se|*|34.45,49.61|查理十二世/Charles XII|瑞典国王/King of Sweden
+c|peter1|R|mosc|*|34.62,49.655|彼得一世/Peter I|俄国沙皇/Tsar of Russia
+c|mazepa|S|b:马:#4a5b2f:#f3e6c4|0|34.47,49.65|马泽帕/Ivan Mazepa|哥萨克盖特曼/Cossack hetman
+@tags 战役/Battle,大北方战争/Great Northern War
+@res 俄军胜/Russian victory
+@A se 瑞典军/Swedes;charles12|查理十二世/Charles XII|国王/King;rehnskiold|雷恩舍尔德/Rehnskiöld|元帅/Field marshal
+@B mosc 俄军/Russians;peter1|彼得一世/Peter I|沙皇/Tsar;menshikov|缅什科夫/Alexander Menshikov|骑兵/Cavalry
+@u musk17|投入战斗约 1.7–2 万人/17,000–20,000 engaged|死伤约 9,000，后全部投降/c. 9,000 lost; the rest surrendered|军队/Army|约 4.2 万人/c. 42,000|死伤约 4,600 人/c. 4,600 lost|line18
+@u gun18|只带 4 门/4 used|0|火炮/Guns|约 100 门/c. 100|0|gun18
+@zh
+1700 年，丹麦、萨克森兼波兰、俄国三家合伙，想趁瑞典的新国王只有十七八岁，把他家分了。查理十二世先跳上船去打丹麦，两个星期，丹麦退出。接着去纳尔瓦，八千人顶着暴风雪打垮了将近四万俄国人，彼得沙皇头一天自己先走了。然后他花了六年收拾波兰，换了个听话的国王。他不喝酒，不结婚，睡在地上，听见子弹声说，这就是我以后的音乐。
+
+彼得也没闲着。他说，瑞典人会打败我们很多次，直到教会我们怎么打败他们。他把教堂的钟熔了铸炮，从头练兵，顺手在瑞典的一片沼泽地里盖起了圣彼得堡。
+
+1708 年查理带着四万多人去莫斯科。俄国人不打，一边退一边烧。运粮的后续部队被截了，八千辆大车丢了一大半。他掉头去乌克兰，哥萨克首领马泽帕答应反水帮他，可是来的时候只带来几千人，存粮的城被俄国人先一步烧光了。那年冬天是欧洲五百年里最冷的一个，鸟在天上飞着冻死，士兵的手指头装满了一车一车。到春天，剩下一半人，火药是湿的。
+
+他在波尔塔瓦围了一座小城，想弄点补给。6 月 17 日，他生日那天，骑马到河边看俄国人的动静，一颗子弹从脚跟打进，从脚趾打出。他一声不吭，骑着马又转了三个钟头，直到靴子里的血往外滴。
+--
+彼得听说查理受伤，来了，带了四万人，扎了营，前面修了一排堡垒，又竖着加了几座，像个 T 字。
+
+瑞典人决定偷袭：半夜悄悄穿过堡垒，天亮打他个措手不及。查理躺在两匹马抬的担架上，仗交给元帅指挥。可惜骑兵在黑地里走岔了路，耽误了一个多小时，天亮了，对面还在叮叮当当修堡垒，那就打吧。
+
+计划是绕过去别恋战，但是没有人告诉鲁斯将军。他带着六个营，看见堡垒就打，打一座，再打一座，打到第三座回头一看，大部队不见了。他手下死了一千多人，后来投降了。剩下的瑞典人冲了过去，在一块洼地里等他，等了两个钟头。
+--
+上午九点，俄国人从营地里走出来了，四万人，两道长线，一百门炮。瑞典这边能打的步兵只剩四千来个，排成薄薄一条，带了四门炮，因为他们习惯用刺刀。
+
+他们还是冲了。彼得的帽子上打穿一个洞，马鞍上中了一枪，胸前挂的十字架挡了一枪。瑞典右翼真的冲破了第一线，可是左翼没跟上，中间裂了口子，俄国人从口子里和两边一齐包过来。元帅对查理说，陛下，我们的步兵完了。担架被炮弹打碎，查理又被扶上马。前后不到两个小时。
+
+彼得在帐篷里摆酒，把俘虏的瑞典将军们请上座，举杯说，敬我的老师。有人问老师是谁，他说，就是你们，瑞典人。元帅说，那您谢老师谢得可真周到。
+
+查理逃到了奥斯曼那边，一住五年，催苏丹替他打俄国，催到苏丹派兵去请他走，他带四十个人守着房子跟人家打了一仗。剩下一万四千人在第聂伯河边投了降，多数没有回家，修了圣彼得堡。瑞典从此是个中等国家，俄国第一次坐上了欧洲的桌子，再也没有下来。
+@en
+In 1700 Denmark, Saxony-Poland and Russia joined forces. The new King of Sweden was only seventeen, and it seemed a good moment to share out his property. Charles XII jumped on a ship and went to Denmark, and in a fortnight Denmark was out. Then he went to Narva, and with some eight thousand men, in a snowstorm, beat nearly forty thousand Russians. Tsar Peter had left the day before. After that he spent six years dealing with Poland and gave it a different king. He didn’t drink, he didn’t marry, and he slept on the ground. When he first heard bullets he said that that would be his music from now on.
+
+Peter wasn’t idle. The Swedes would beat them many times, he said, until they had taught them how to win. He melted down church bells to make guns, started a new army from the beginning, and in the meantime built St Petersburg on a piece of Swedish swamp.
+
+In 1708 Charles set off for Moscow with more than forty thousand men. The Russians wouldn’t fight. They went backwards and burned things. His supply column was caught on the way, and most of its wagons were lost. He turned south to Ukraine, where the Cossack leader Mazepa had promised to join him. Mazepa did, with a few thousand men, but the Russians had already burned the town where he kept his stores. That was the coldest winter in Europe for five hundred years. Birds froze in the air. By the spring he had half his army, and the powder was damp.
+
+He besieged a little place called Poltava for the sake of what was in it. On 17 June, which was his birthday, he rode down to the river to see what the Russians were up to, and a bullet went in at his heel and came out by his toes. He didn’t mention it, and rode about for another three hours, until people noticed the blood coming out of his boot.
+--
+When Peter heard that Charles was wounded, he came. He had forty-two thousand men. He built a camp, with a row of redoubts in front of it, and then some more at right angles to that, like a T.
+
+The Swedes decided on a surprise. They would slip past the redoubts at night and attack at first light. Charles lay on a stretcher between two horses, and his field marshal was in command. But the cavalry got lost in the dark and was an hour late, and by that time the sun was coming up, and the Russians could be heard hammering away at the last redoubts.
+
+The idea was to go past them and not stop. Nobody had told General Roos. He had six battalions, and when he saw a redoubt he took it, and then he took the next one, and at the third he looked round and couldn’t see the rest of the army. He lost more than a thousand men there, and in the end he surrendered. The others had got through, and were waiting for him in a hollow. They waited for two hours.
+--
+At nine o’clock the Russians came out of their camp in two long lines with a hundred guns. The Swedes had about four thousand infantry left to put in one thin one. They had brought four guns. They relied on the bayonet.
+
+They attacked anyway. Peter had a bullet through his hat and one in his saddle, and the cross on his chest stopped a third. The Swedish right did break the first line. The left couldn’t keep up, a gap opened in the middle, and the Russians came through it and round both ends. “Sire,” said the field marshal, “our infantry is lost.” A cannonball smashed the stretcher, and they lifted Charles on to a horse. It had taken less than two hours.
+
+Peter gave a dinner in his tent, put the captured Swedish generals in the best seats, and drank to his teachers. Who were they, somebody asked? “You are, gentlemen,” said Peter. “Then Your Majesty has thanked his teachers very handsomely,” said the field marshal.
+
+Charles got away to the Ottomans and stayed for five years, urging the Sultan to attack Russia, until the Sultan sent troops to ask him to leave. He barricaded himself in his house with forty men and fought them. What was left of his army, fourteen thousand men, had surrendered on the Dnieper. Most of them never got home. They built St Petersburg. Sweden was a middle-sized country after that. Russia had sat down at the European table, and hasn’t got up since.
+
+=== frederick
+@meta 1757.93|1740–1763年|1740–1763|b|腓特烈二世：罗斯巴赫与洛伊滕|Frederick II: Rossbach and Leuthen|七年战争|Seven Years’ War|15.0,51.3|PR AT FR RU HR SX
+@zb 他爹是个军队迷，他只想吹笛子。他爹死后他当了国王，笛子照吹，然后把全欧洲都打了一遍。
+@eb His father was mad about soldiers. He only wanted to play the flute. Then he became king, went on playing the flute, and fought the whole of Europe.
+@key Kingdom of Prussia|1756
+@st 抢西里西亚/Taking Silesia|1740–1748年/1740–1748|1740.96|1740年12月/December 1740
+@st 罗斯巴赫/Rossbach|1757年11月5日/5 November 1757|1757.845|1757年11月5日/5 November 1757|rossbach
+@st 洛伊滕/Leuthen|1757年12月5日/5 December 1757|1757.927|1757年12月5日/5 December 1757|leuthen
+@st 奇迹/The miracle|1759–1763年/1759–1763|1762.05|1762年1月/January 1762
+@col P=#2f4a63 A=#c08a1e F=#7a8fc0 R=#3f7350 S=#2f6ea5
+w|P|7|0|13.6,52.45 14.6,52.0 15.6,51.5 16.9,51.15|腓特烈，27,000 人/Frederick, 27,000 men|m d=0,-22 k=f:pru i=grenadier,30,.4,10,44,n
+w|A|4.5|0|15.6,49.6 16.6,50.0 17.0,50.55|奥地利援军/Austrians|e d=-10,4 k=f:hab i=line18,28,.3,-44,4,n
+b|F|1|f1|11.86,51.255|60,14|0|法军与帝国军/French and Imperials|e d=-34,10 k=f:frw
+b|P|1|p1|11.9,51.29|44,11|0|普军营地/Prussian camp|m d=0,-22 k=f:pru
+w|F|6|1|11.86,51.248 11.9,51.243 11.945,51.247 11.965,51.258|绕过去抄后路/Marching round to cut him off|m d=0,24
+w|P|6.5|1|11.905,51.288 11.95,51.292 11.985,51.28 11.975,51.265|赛德利茨骑兵/Seydlitz’s cavalry|s d=12,-10 i=dragoon,62,.6,46,0,f
+b|P|1|p2|11.955,51.278|44,9|25|普军步兵/Prussian infantry|e d=-28,-8
+i|gun18|52|1|11.935,51.294|
+i|line18|32|1|11.83,51.238|
+b|A|2|a1|16.76,51.155|100,12|-88|奥军，八公里长/Austrians, a front of 8 km|s d=18,-30 k=f:hab
+b|A|2|a2|16.75,51.13|26,12|10|
+b|P|2|p1|16.68,51.15|30,9|0|正面佯动/A feint in front|e cav d=-20,-8
+w|P|7|2|16.68,51.142 16.685,51.125 16.705,51.113 16.735,51.112|山后面向右转/Behind the hills to the right|e d=-14,16 i=grenadier,36,.3,-50,-4,n
+b|P|2|p2|16.755,51.118|44,10|-24|斜线攻击/The oblique attack|s d=26,14 k=f:pru
+w|P|5.5|2|16.757,51.121 16.7585,51.129 16.76,51.137|
+w|A|4.5|2|16.758,51.175 16.768,51.165 16.768,51.152|北翼回援/The north end hurries back|s d=14,-10
+w|R|6|3|17.6,52.6 16.0,52.55 14.8,52.4 13.7,52.5|俄军/Russians|m d=0,-20 k=f:ru i=cossack,56,.4,0,40,f
+w|A|6|3|15.4,50.2 14.6,51.0 13.9,51.7 13.5,52.3|奥军/Austrians|s d=12,8 k=f:hab
+w|S|4.5|3|13.0,53.3 13.1,53.0 13.2,52.8|瑞典军/Swedes|e d=-12,-4 k=f:se
+x|3|14.61,52.35|库勒斯道夫/Kunersdorf
+p|柏林/Berlin|03|13.4,52.52|e
+p|布雷斯劳/Breslau|0|17.03,51.11|s
+p|布雷斯劳/Breslau|3|17.03,51.11|s
+p|德累斯顿/Dresden|03|13.74,51.05|e
+p|布拉格/Prague|03|14.42,50.09|s
+p|罗斯巴赫/Rossbach|1|11.905,51.262|e d=-8,-4
+p|洛伊滕/Leuthen|2|16.768,51.143|s d=10,6
+p|赖夏茨韦尔本/Reichardtswerben|1|11.965,51.247|s d=8,14
+g|西里西亚/Silesia|18|03|16.6,51.5|
+g|萨克森/Saxony|16|03|12.9,51.2|
+g|波希米亚/Bohemia|16|03|14.8,49.85|
+c|frederick2|P|pru|0|11.8,52.2|腓特烈二世/Frederick II|普鲁士国王/King of Prussia
+c|frederick2|P|pru|1|11.8,51.3|腓特烈二世/Frederick II|普鲁士国王/King of Prussia
+c|frederick2|P|pru|2|16.6,51.1|腓特烈二世/Frederick II|普鲁士国王/King of Prussia
+c|frederick2|P|pru|3|11.8,52.2|腓特烈二世/Frederick II|普鲁士国王/King of Prussia
+c|mariatheresa|A|hab|03|16.9,49.9|玛丽亚·特蕾莎/Maria Theresa|奥地利女大公/Archduchess of Austria
+c|soubise|F|frw|1|12.02,51.235|苏比斯/Prince de Soubise|法军统帅/French commander
+@tags 战争/War,七年战争/Seven Years’ War
+@res 普鲁士保住西里西亚/Prussia keeps Silesia
+@A pru 普鲁士/Prussia;frederick2|腓特烈二世/Frederick II|国王/King;seydlitz|赛德利茨/Seydlitz|骑兵/Cavalry
+@B hab 奥地利、法国、俄国/Austria, France, Russia;mariatheresa|玛丽亚·特蕾莎/Maria Theresa|女大公/Archduchess;soubise|苏比斯/Prince de Soubise|法军统帅/French commander;elizabethr|伊丽莎白/Elizabeth|俄国女皇/Empress of Russia
+@u grenadier|罗斯巴赫 2.2 万人/22,000 at Rossbach|损失约 550 人/c. 550 lost|1757年11月5日/5 Nov 1757|4.1 万人/41,000|损失约 1 万人/c. 10,000 lost|line18
+@u grenadier|洛伊滕约 3.5 万人/c. 35,000 at Leuthen|损失约 6,300 人/c. 6,300 lost|1757年12月5日/5 Dec 1757|约 6.5 万人/c. 65,000|损失约 2.2 万人/c. 22,000 lost|line18
+@zh
+他爹腓特烈·威廉一世一辈子只喜欢两样东西，省钱和高个子士兵，专门派人到各国去买两米高的男人，买不到就抢。儿子却喜欢写法语诗，吹长笛，打扮得像个法国人。爹拿拐杖打他，当着客人的面打。十八岁那年他跟好朋友卡特约好逃到英国去，被抓住了，爹让人在他窗户外头砍了卡特的头，叫士兵按住他，让他看着。
+
+1740 年爹死了。大家想，这下来了一位哲学家国王，他刚写完一本书，骂马基雅维利不讲道德。五个月以后，奥地利的皇帝也死了，留下二十三岁的女儿玛丽亚·特蕾莎。她爹花了二十年求各国签字，保证不欺负她，普鲁士也签了。
+
+12 月，腓特烈没有宣战就进了西里西亚，理由是几份一百年前的旧文件。他给大臣写信说，法律上的理由你去找，军队我已经派出去了。第一次打大仗，在莫尔维茨，他看着要输，骑马跑出去几十里，第二天早上才有人告诉他，赢了。以后他再也没有先跑过。
+
+打了八年，西里西亚归了他。这地方有铁有煤有布，抵得上半个普鲁士。
+--
+特蕾莎不肯算完。她练兵，还放下脸来跟法国结盟，哈布斯堡和法国已经互相恨了两百五十年。俄国女皇也讨厌腓特烈，他嘴太坏，编排过她喝酒和她的情人。他还给自己的狗起名叫蓬巴杜夫人，法国国王的情妇听说了。于是三个女人和一整个欧洲都来了，加起来八九千万人，普鲁士四五百万。
+
+1757 年秋天，法军带着帝国各邦的军队来找他，人是他的两倍，随军的有理发师、演员、几百个仆人。11 月 5 日在罗斯巴赫，联军看他人少，决定绕到后面去截他，别让他跑了，军乐队奏着乐，队伍拉得很长。腓特烈正在吃午饭，看了看，让人把帐篷收起来，两分钟，全军不见了。联军高兴坏了：他跑了！
+
+他没跑，在小山后面平行着走。三十六岁的赛德利茨带着三十八个骑兵中队，把烟斗往空中一扔，这是冲锋的信号，从山顶上冲下来，联军还排着行军的长队。一个半小时，抓了五千多，普鲁士损失五百来人。士兵们说，从来没见过这么轻松的。
+--
+没时间高兴，奥地利人趁这工夫在另一头拿下了西里西亚。腓特烈十二天走了将近三百公里，凑起来三万五千人，对面六万五千。他跟军官们说，按兵书，我不该打，可我还是要打，谁不想去，现在就可以走，我不怪他。没有人走。
+
+12 月 5 日，雪地，雾散了。奥军在洛伊滕前面一字排开，足足八公里。腓特烈每年秋天都在这一带搞演习，哪儿有个坡他都认识。他在北边佯攻了一下，奥军赶紧把预备队调过去。然后全军在几个小山包后面向右转，走了两个小时，奥军只看见他们不见了，查理亲王说，这帮好人要走了，让他们走吧。
+
+下午一点，整支普军从南边斜着压了上来，正对着奥军最左边的一个头。奥军只好把八公里长的队伍掉个个儿，一截一截往南赶，赶来一截打垮一截，在洛伊滕村的教堂墓地里打成了几十层人挤人。天黑前，两万多奥军没了。
+
+夜里行军，雪地里有个老兵开口唱起一首赞美诗，《现在大家感谢上帝》，全军都跟着唱起来。腓特烈自己不信教，他说，信仰的力量真了不起。拿破仑后来说，单凭这一仗，就够他不朽了。
+--
+后来运气就差了。1759 年在库勒斯道夫，他四万八千人剩下三千还在队里，两匹马死在身子底下，口袋里的金鼻烟壶挡了一颗子弹。他写信说，一切都完了，我不会活着看到祖国灭亡，永别了。他身上一直带着毒药。可是俄国人和奥地利人没有往柏林走，两家互相等对方先走，等着等着，散了。他管这叫勃兰登堡的奇迹。
+
+到 1761 年底，真的没有兵了，也没有钱了，牙掉了一半，三年前母亲和最喜欢的姐姐也都没了。他给朋友写信，说自己像个被一群人围着打的人。
+
+1762 年 1 月 5 日，俄国女皇伊丽莎白死了。接班的外甥彼得三世从小崇拜腓特烈，戒指里都镶着他的像，上台第一件事就是把打下来的地全还给他，还要派兵来帮他。半年后彼得被自己的老婆赶下了台，死了，老婆就是叶卡捷琳娜。她也不想打了。
+
+1763 年签了和约，七年，死了将近一百万人，边界一寸也没有动，西里西亚还是他的。他回到柏林，才五十一岁，已经是个驼背的老头，大家叫他老弗里茨。他没有去看给他准备的凯旋门，从后街绕回了宫里。后来他又当了二十三年国王，教农民种土豆，每天还吹笛子，直到牙齿掉光吹不了。最后遗嘱说，把我埋在狗的旁边。这件事，过了两百零五年才照办。
+@en
+His father, Frederick William I, cared for two things, saving money and tall soldiers. He sent agents all over Europe to buy men two metres high, and if they weren’t for sale he had them kidnapped. The son wrote French verses, played the flute and did his hair like a Frenchman. His father beat him with a stick in front of the guests. When he was eighteen he tried to run away to England with his best friend, Katte. They were caught, and his father had Katte’s head cut off outside the boy’s window, and had soldiers hold him there to see it.
+
+In 1740 the father died, and everybody thought that they were getting a philosopher. He had just written a book to say how immoral Machiavelli was. Five months later the Emperor died too, in Vienna, and left everything to his daughter Maria Theresa, who was twenty-three. He had spent twenty years getting all the powers to sign a promise not to rob her. Prussia had signed it.
+
+In December Frederick marched into Silesia without declaring war. His reasons were some documents a hundred years old. Legal arguments were a matter for the ministers, he wrote, and they had better get on with it, because the troops had their orders. In his first big battle, at Mollwitz, it looked bad, and he rode away for miles. The next morning somebody found him and told him that he had won. He never left early again.
+
+After eight years of it Silesia was his. It had iron, coal and linen, and was worth half as much as all the rest of Prussia.
+--
+Maria Theresa didn’t consider the matter closed. She rebuilt her army, and swallowed her pride and made friends with France, after two hundred and fifty years of hating it. The Empress of Russia couldn’t stand Frederick either, because of the jokes that he made about her drinking and her lovers. And he was said to have a dog called Madame de Pompadour, and the King of France’s mistress had heard about it. So three women and most of Europe came for him, eighty or ninety million people against four or five.
+
+In the autumn of 1757 a French army, together with one from the little states of the Empire, came looking for him. There were twice as many of them, and they had hairdressers and actors and hundreds of servants. At Rossbach on 5 November they saw how few men he had and decided to march round behind him in case he got away. They went in long columns with the bands playing. Frederick was having lunch. He had a look, and gave an order, and in two minutes the whole Prussian camp was gone. The allies were delighted. He was running!
+
+He wasn’t. He was going the same way that they were, behind a low hill. Seydlitz, who was thirty-six, threw his pipe in the air, which was the signal, and came over the top with thirty-eight squadrons, and there was the enemy still in marching order. It took an hour and a half. The Prussians lost about five hundred and fifty men and took more than five thousand prisoners.
+--
+He had no time to enjoy it, because the Austrians had meanwhile taken Silesia. He marched nearly three hundred kilometres in twelve days and got together thirty-five thousand men, and there were sixty-five thousand in front of him. He told his officers that by all the rules he ought not to attack, and that he was going to. If anyone would rather not, he could go now, and nothing would be said. Nobody went.
+
+On 5 December there was snow, and a mist that cleared. The Austrians were drawn up at Leuthen in one line eight kilometres long. Frederick held his manoeuvres there every autumn and knew every bump in the ground. He made a show in the north, and the Austrians sent their reserves there. Then he turned the whole army to the right behind a row of little hills, and for two hours it marched along out of sight. The Austrians saw it disappear. “The good people are leaving,” said Prince Charles. “Let them go.”
+
+At one o’clock the whole Prussian army came in at a slant from the south against the very end of the line. The Austrians had to swing eight kilometres of men round to face it, and they arrived a piece at a time and were beaten a piece at a time. In the churchyard at Leuthen they were standing dozens deep. By dark they had lost more than twenty thousand men.
+
+That night, as they marched on through the snow, an old soldier began to sing a hymn, “Now thank we all our God”, and the whole army took it up. Frederick wasn’t religious. “What power there is in it,” he said. Napoleon thought that this battle would have been enough to make him immortal if he had never fought another.
+--
+After that his luck ran out. In 1759, at Kunersdorf, he started with forty-eight thousand men, and at the end had three thousand still in the ranks. Two horses were killed under him, and a gold snuffbox in his pocket stopped a bullet. “All is lost,” he wrote. “I shall not survive the ruin of my country. Farewell for ever.” He always carried poison. But the Russians and the Austrians didn’t go on to Berlin. Each was waiting for the other to go first, and after a while they both went away. He called it the miracle of the House of Brandenburg.
+
+By the end of 1761 there really were no more men and no more money. He had lost half his teeth. His mother and his favourite sister were dead.
+
+On 5 January 1762 the Empress of Russia died. Her nephew, Peter III, had worshipped Frederick all his life and wore his portrait in a ring. The first thing he did was to give back everything that the Russians had taken, and he offered to send some troops to help. Six months later Peter was overthrown by his wife, and died. She was Catherine, and she didn’t want to go on with it either.
+
+Peace was signed in 1763. It had been seven years, and nearly a million people were dead. Not one frontier had moved. Silesia was still his. He was fifty-one, and came home a bent old man, whom people called Old Fritz. There was a triumphal arch waiting for him, and he went round by the back streets. He was king for another twenty-three years. He made the peasants grow potatoes, and played the flute every day until he had no teeth to play it with. In his will he asked to be buried beside his dogs. It was two hundred and five years before anybody saw to it.
+
+=== watt
+@meta 1769.01|1769年1月5日|5 January 1769|e|瓦特改良蒸汽机|Watt’s steam engine|||-4.25,55.86|EN SC
+@zb 他没有发明蒸汽机，他是去修一台模型的，修着修着发现，这东西烧的煤有四分之三白烧了。
+@eb He didn’t invent the steam engine. He was given a model of one to mend, and noticed that three-quarters of the coal was being wasted.
+@key Kingdom of Great Britain
+@who watt|瓦特/James Watt|仪器匠/Instrument maker;boulton|博尔顿/Matthew Boulton|合伙人/Business partner
+@zh
+看见水壶盖子跳起来就发明了蒸汽机，这个故事是后来编的。瓦特二十来岁的时候，英国的煤矿里已经有上百台蒸汽机了，是一个叫纽科门的铁匠造的，用来从矿井里抽水。它有三层楼高，个头惊人，胃口也惊人，只有守着煤矿才用得起。
+
+瓦特是苏格兰人，在格拉斯哥大学里开了个修仪器的小铺子。1763 年，学校有台纽科门机器的教学模型不转，拿来给他修。他修好了，可它转几下又停。他想不通，就开始量：烧了多少水，出来多少汽。量完发现，每转一下，都要先用热汽把气缸烧热，再浇冷水让汽凝结，把气缸又弄凉了，下一下再从头烧热。四分之三的力气，花在给一块铁反复加热上。
+
+知道毛病在哪儿，想了两年没想出办法。1765 年 5 月的一个星期天下午，他在格拉斯哥草地公园散步。按规矩星期天不许干活，连想着活儿都不太合适。他走到高尔夫俱乐部的房子那儿，忽然明白了：汽是会自己往空的地方跑的，那就另外接一个冷的罐子，让它跑到那边去凝结，气缸不就一直是热的了？他说，还没走到前面那座屋子，整件事在脑子里就排好了。
+
+想明白用了一分钟，做出来用了十一年。那时候的铁匠做不出一个圆的气缸，活塞和缸壁之间能塞进手指头，拿布、拿纸、拿马粪堵，还是漏。他欠了一屁股债，出资人破了产，妻子死了，他跑去给运河测量地形养家，写信说，世上再没有比发明更傻的事了。
+
+1769 年 1 月 5 日，专利批了下来，名字很长，叫“减少火力机器中蒸汽和燃料消耗的新方法”。1775 年他碰上了博尔顿，伯明翰的一个工厂主，有钱，胆大。旁边有个叫威尔金森的造炮的，刚发明一台能把炮筒镗得滚圆的机器，拿来镗气缸，一试，只差一个硬币的厚度。
+
+1776 年，第一批机器转起来了。他们不卖机器，算账的办法很聪明：省下来的煤钱，分我三分之一。矿主们觉得很划算，过几年又觉得很不划算。有人问博尔顿这里做什么生意，他说，先生，我卖的是全世界都想要的东西，力量。
+
+后来又让它能带着轮子转，纺纱厂从此不用非得盖在河边了。为了让人明白一台机器抵几匹马，瓦特找了几匹拉磨的马来量，定了一个数，还故意往高里定，免得有人说吃亏。我们现在买车看的马力，就是这么来的。
+
+他自己有个毛病，胆子小，老头疼，讨厌跟人做生意，说宁可面对装了弹的大炮，也不愿意结一笔账。他死的时候八十三岁，很有钱，全英国的天空都已经是灰的了。
+@en
+The kettle isn’t true. When Watt was a young man there were already a hundred or so steam engines in the British coalfields, pumping water out of the pits. They had been invented by a man named Newcomen, who sold ironwork. They were three storeys high, and ate so much coal that you could only afford to run one if you were sitting on a mine.
+
+Watt was a Scot with a little shop inside Glasgow University, where he mended instruments. In 1763 they brought him the model of a Newcomen engine that was used for teaching and didn’t work. He mended it, and it did a few strokes and stopped. That puzzled him, so he measured things, how much water went in, how much steam came out. At every stroke hot steam filled the cylinder, cold water was squirted in to condense it, and the cylinder got cold, and next time it all had to be heated up again. Three-quarters of the coal was going on warming the same lump of iron over and over.
+
+So he knew what was wrong, and for two years he couldn’t see what to do about it. One Sunday afternoon in May 1765 he went for a walk on Glasgow Green. One wasn’t supposed to work on a Sunday, or even to think about it much. He had got as far as the golf house when it came to him. Steam will rush into an empty space. Give it one, a separate vessel, and keep that cold, and the cylinder could stay hot all the time. He hadn’t walked any further than the golf house, he said, before the whole thing was arranged in his mind.
+
+That took a minute. Making it took eleven years. Nobody could bore a round cylinder. You could get your finger in beside the piston. He tried packing it with cloth, with paper, with horse dung, and it still leaked. He got into debt. His backer went bankrupt. His wife died. He supported his children by surveying canals, and wrote that of all things in life there was nothing more foolish than inventing.
+
+The patent was granted on 5 January 1769, for “a new method of lessening the consumption of steam and fuel in fire engines”. In 1775 he joined up with Matthew Boulton of Birmingham, who had a factory and money and wasn’t afraid of anything. And there was an ironmaster called Wilkinson who had just built a machine for boring cannon really straight. They tried it on a cylinder, and it was out by no more than the thickness of a thin sixpence.
+
+The first engines ran in 1776. They didn’t sell them. They charged a third of whatever you saved in coal. The mine owners thought that this was a wonderful bargain, and some years later they thought that it was robbery. “I sell here, sir,” Boulton told a visitor, “what all the world desires to have: power.”
+
+Then they got it to turn a wheel, and a cotton mill didn’t have to be beside a river any more. People wanted to know how many horses an engine was worth, so Watt measured some mill horses and fixed on a figure, a rather generous one, so that nobody could complain. That is the horsepower that cars are still sold by.
+
+He was a timid man who had headaches and hated business. He would rather face a loaded cannon, he said, than settle an account. When he died, at eighty-three, he was rich, and the sky over a good deal of England had gone grey.
+
+=== teaparty
+@meta 1773.96|1773年12月16日|16 December 1773|e|波士顿倾茶|The Boston Tea Party|美国独立|American Revolution|-71.052,42.353|US EN
+@zb 茶叶其实降价了。他们扔它，正是因为它太便宜。
+@eb The price of tea had actually gone down. That was why they threw it in the harbour.
+@key United States of America
+@who samadams|塞缪尔·亚当斯/Samuel Adams|组织者/Organiser;hutchinson|哈钦森/Thomas Hutchinson|马萨诸塞总督/Governor of Massachusetts
+@zh
+七年战争打完，英国欠了一大笔债。伦敦想，有一部分是替美洲殖民地打的，让他们也出点。殖民地说，我们在议会里没有代表，你们就不能收我们的税。伦敦收印花税，他们闹，取消了；收玻璃、纸、颜料、茶叶的税，他们又闹，又取消了，只留下茶叶一样，也不多，一磅三个便士，就是表示一下，我们有权收。
+
+殖民地的人喝茶很凶，一百来万人天天喝，喝的多半是荷兰走私来的。这时候东印度公司快破产了，仓库里堆着一千七百万磅茶叶。1773 年议会想了个一举两得的办法：让公司直接把茶运到美洲去卖，不经过中间商，税照收，可就算加上税，也比走私的便宜。
+
+伦敦觉得，便宜一半的茶，谁会不要呢？他们忘了两种人。一种是走私的和卖茶的，这下全得失业，波士顿最体面的商人里有不少就是干这个的。另一种是认死理的，说这是拿便宜货骗我们承认他们有权收税。
+
+11 月底，三条运茶船进了波士顿。按规定二十天内不卸货交税，海关就要没收，没收了也等于上岸了。别的港口都让船回去了，波士顿的总督哈钦森偏不放行，他有两个儿子就是指定的茶叶代销商。
+
+12 月 16 日是第二十天的前一天，下着雨，五千多人挤在老南会堂，城里一共才一万六千人。船主被派去找总督，求他放船走。天黑以后他回来了，说总督不肯。塞缪尔·亚当斯站起来说，这个会再也没有什么办法拯救国家了。
+
+门口响起一声印第安人的呼哨。据说这句话是暗号。几十个脸上抹着煤灰、裹着毯子的人往码头走，谁都看得出他们不是印第安人。一路上又跟来不少人，一百多个，分成三队上了船，客客气气地问大副要了钥匙和蜡烛。
+
+他们干了三个钟头，把三百四十二箱茶叶一箱一箱劈开，倒进海里，九万多磅。正赶上退潮，水浅，茶叶在船边堆得像干草垛，还得派小伙子下去踩散。旁边停着英国军舰，看着，没有动。别的东西一样没碰，有人往衣服里塞茶叶，被剥了衣服赶走，有一把锁弄坏了，第二天派人送来一把新的。干完，甲板扫干净，排好队走了。
+
+第二天早上，约翰·亚当斯在日记里写，这次行动有一种庄严，我很佩服。海边从多切斯特到查尔斯顿漂着一长条茶叶。
+
+消息传到伦敦用了一个多月。富兰克林表示愿意自己掏钱赔。议会说不行，得给个教训，封了波士顿港，撤了自治，派军队来住到老百姓家里。别的殖民地本来觉得波士顿这回有点过分，这下全站到他们一边去了。十六个月以后，枪响了。
+
+美国人从此改喝咖啡。
+@en
+After the Seven Years’ War Britain was deep in debt. Some of the war had been fought to protect the American colonies, and London thought that they might contribute. The colonists said that since they had nobody in Parliament, Parliament couldn’t tax them. There was a stamp tax, and riots, and it was taken off. There was a tax on glass, paper, paint and tea, and more trouble, and that was taken off too, except on the tea. It was only threepence a pound. It was just to show that they could.
+
+The colonists drank a tremendous amount of tea, most of it smuggled from the Dutch. Now the East India Company was about to go bankrupt, with seventeen million pounds of tea in its warehouses, and in 1773 Parliament had an idea that would solve everything. The Company could ship its tea straight to America, without any middlemen. The tax would stay, and even with the tax it would be cheaper than the smuggled kind.
+
+In London they couldn’t imagine anybody refusing cheap tea. They had forgotten two sorts of people. One was the smugglers and the tea merchants, who would be ruined, and who included some of the most respected men in Boston. The other was the people who stood on principle, and who said that they were being bribed with cheap tea to admit that they could be taxed.
+
+At the end of November three ships of it came into Boston. If the duty wasn’t paid in twenty days, the customs would seize the cargo, and then it would be ashore in any case. Other ports had simply sent the ships home. Governor Hutchinson of Massachusetts wouldn’t let them go. Two of his sons were among the agents who were going to sell it.
+
+On 16 December there was one day left. It was raining, and more than five thousand people were packed into the Old South Meeting House, out of a town of sixteen thousand. A shipowner had been sent to ask the Governor once more. After dark he came back and said that the answer was no. Samuel Adams stood up and said, “This meeting can do nothing more to save the country.”
+
+There was a war whoop from the door. People say that it was the signal. Some dozens of men with soot on their faces and blankets round them walked down to the wharf. Nobody could possibly have thought that they were Indians. Others joined in on the way. There were more than a hundred in the end, in three parties, one to each ship. They asked the mate politely for the keys and some candles.
+
+It took them three hours. They broke open 342 chests and tipped the tea into the harbour, more than ninety thousand pounds of it. The tide was out and the water was shallow, and it piled up against the ships like hay, and some boys had to get down and kick it about. There were British warships close by, which watched. They touched nothing else. A man who was stuffing tea into his coat had it taken off him and was sent home without it. They had broken one padlock, and the next day somebody brought a new one. When they had finished they swept the decks, lined up and marched away.
+
+In the morning John Adams wrote in his diary that there was a dignity, a majesty, a sublimity in it that he greatly admired. A long line of tea was floating along the shore from Boston to Dorchester.
+
+It took more than a month for London to hear. Benjamin Franklin offered to pay for it himself. Parliament preferred to teach them a lesson. It closed the port, cancelled the charter of Massachusetts and sent soldiers. The other colonies had been thinking that Boston had gone rather too far this time. Now they were all on its side, and sixteen months later the shooting started.
+
+Americans have drunk coffee ever since.
+
+=== declaration
+@key United States of America
+@who jefferson|杰斐逊/Thomas Jefferson|执笔/Author;franklin|富兰克林/Benjamin Franklin|起草委员/On the committee;johnadams|约翰·亚当斯/John Adams|起草委员/On the committee
+@zh
+仗已经打了一年多，可是大陆会议的人嘴上还在说，我们忠于国王，是他手下的坏人不好。1776 年初有个刚从英国来的失业的人，叫托马斯·潘恩，写了本小册子《常识》，说一座岛管着一个大陆，这是违反常识的，国王就是个戴王冠的强盗。几个月卖了十来万本，大家读完都说，对啊。
+
+6 月，弗吉尼亚提议独立。会议先放一放，叫五个人去准备一份说明。富兰克林痛风发作。据亚当斯后来讲，杰斐逊请他写，他说你写，你是弗吉尼亚人，我这人讨厌，不招人喜欢，再说你写得比我好十倍。杰斐逊三十三岁，在会上几乎不说话，就在租来的二楼小客厅里，坐着自己设计的转椅，写了两个多星期。
+
+写完给大会讨论，删改了两天。杰斐逊坐在旁边，像看人给自己动手术。最长的一段骂国王贩卖黑奴，整段划掉了，因为南方几个州在买，北方几个州在卖。他自己家里也有两百来个。一共删掉大约四分之一。
+
+富兰克林凑过来，小声给他讲了个故事。有个做帽子的要开张，写了块招牌：约翰·汤普森，帽匠，制作并出售帽子，现钱交易，下面画了顶帽子。他请朋友们看看。一个说，“帽匠”多余，后面说了做帽子。一个说，“制作”可以不要，谁管是谁做的。一个说，“现钱交易”没用，这儿没人赊账。又一个说，“出售帽子”？难道还白送吗？最后招牌上剩下一个名字，和一顶帽子。
+
+7 月 2 日，会议投票赞成独立。亚当斯兴奋地给妻子写信，说 7 月 2 日将来会是最伟大的节日，要放焰火，要游行。他就差了两天：7 月 4 日通过了这份文字，印出来上面写的是 4 日，大家就记住了 4 日。
+
+那天的重头句子是这么说的：我们认为这些真理是不言而喻的，人人生而平等，造物主给了他们某些不可转让的权利，其中有生命、自由和追求幸福。后面是一长串国王的罪状，二十七条，写给全世界看，主要是写给法国看，要请人家借钱。
+
+签字大多是 8 月签的。会议主席汉考克签得特别大，据说讲这样乔治国王不戴眼镜也能看见。这是叛国罪，抓住要吊死。胖子哈里森对瘦小的格里说，绞的时候我比你舒服，我重，一下就断气，你得在上头蹬半天。
+
+同一天，在伦敦，据说乔治三世在日记里写，今日无要事。这不是真的，他不写日记。
+
+五十年以后的 7 月 4 日，全国都在庆祝，九十岁的亚当斯在家里去世，最后一句话是，杰斐逊还活着。他不知道，杰斐逊在几个小时以前也死了。
+@en
+They had been fighting for more than a year, and the gentlemen in Congress still said that they were loyal to the King and that it was his ministers who were wicked. Then in January 1776 an unemployed Englishman called Thomas Paine, who had only just arrived, brought out a pamphlet named Common Sense. It was against common sense, he said, for a continent to be governed by an island, and a king was a robber with a crown on. It sold a hundred thousand copies in a few months, and people read it and thought, well, yes.
+
+In June Virginia moved for independence. Congress put it off for a few weeks and told five men to get an explanation ready. Franklin had gout. According to John Adams, Jefferson asked him to write it, and he said that Jefferson must. He was a Virginian, whereas Adams was obnoxious, suspected and unpopular, and besides he could write ten times better. Jefferson was thirty-three and hardly ever spoke in Congress. He sat in a rented parlour on the second floor, in a swivel chair of his own design, and wrote for two weeks or so.
+
+Then Congress spent two days altering it, and Jefferson sat there as if he were having an operation. The longest passage attacked the King for the slave trade. It was cut altogether, because some of the southern states were buying and some of the northern ones were selling. Jefferson had about two hundred slaves himself. About a quarter of what he had written was taken out.
+
+Franklin leaned over and told him a story. A hatter was opening a shop, and wrote a sign: “John Thompson, Hatter, makes and sells hats for ready money”, with a picture of a hat. He showed it to his friends. One thought that he could do without “Hatter”, because it said that he made hats. One thought “makes” could go, because nobody cared who made them. One said that “for ready money” was no use, since nobody there gave credit. “Sells hats?” said another. “Did anybody think that you’d give them away?” In the end there was his name, and the hat.
+
+Congress voted for independence on 2 July. Adams wrote to his wife in great excitement that the second of July would be celebrated for ever, with parades and bonfires and illuminations. He was two days out. The wording was approved on the 4th, and since that was the date printed at the top, that was the one people remembered.
+
+The sentence that mattered said that they held these truths to be self-evident, that all men are created equal, and that they are endowed by their Creator with certain unalienable rights, among them life, liberty and the pursuit of happiness. After it comes a list of twenty-seven things that the King had done. It was addressed to the whole world, and in particular to France, which they were hoping would lend them some money.
+
+Most of them signed it in August. John Hancock’s signature is enormous, so that King George could read it without his spectacles, he is supposed to have said. It was treason, and you hanged for it. Harrison, who was very fat, told Gerry, who was very thin, that he would have the better of it, because he would go quickly and Gerry would be kicking in the air for half an hour.
+
+That same day, people say, George III wrote in his diary, “Nothing of importance happened today.” He didn’t. He didn’t keep a diary.
+
+Fifty years later to the day, with the whole country celebrating, John Adams died at the age of ninety. His last words were, “Thomas Jefferson survives.” He couldn’t have known. Jefferson had died a few hours before.
+
+=== yorktown
+@key United States of America|1780
+@st 选错的港口/The wrong harbour|8月/August|1781.65|1781年8月/August 1781
+@st 海上关门/The sea closed|9月5日/5 Sept|1781.68|1781年9月5日/5 September 1781
+@st 壕沟与棱堡/Trenches and redoubts|10月6–16日/6–16 Oct|1781.785|1781年10月14日/14 October 1781|yorktown2
+@st 天翻地覆/The world turned upside down|10月19日/19 Oct|1781.8|1781年10月19日/19 October 1781|yorktown2
+@col E=#b3262e U=#2b478f F=#7a8fc0
+w|E|6|0|-77.2,37.0 -76.9,37.15 -76.52,37.23|康沃利斯/Cornwallis|m d=0,24 k=f:uk1 i=line18,30,.4,0,-36,n
+w|U|5|0|-76.95,37.55 -76.8,37.4 -76.7,37.3|拉法耶特盯着他/Lafayette, keeping an eye on him|s d=10,-8 k=f:us77
+w|F|7|1|-75.95,36.86 -75.9,36.98 -75.75,37.02|德格拉斯法国舰队/De Grasse’s French fleet|e d=-12,6 k=f:frw i=sol3,66,.2,-40,36,f
+w|E|6|1|-75.55,37.25 -75.7,37.18 -75.8,37.1|英国舰队/British fleet|e d=-10,-10 k=f:uk1 i=sol2,60,0,30,-34,f
+w|U|6|1|-76.98,37.6 -76.85,37.42 -76.72,37.28|华盛顿、罗尚博南下/Washington and Rochambeau|s d=12,-4 k=f:us77 i=line18,30,.4,-34,0,n
+x|1|-75.85,37.05|切萨皮克湾口/The Capes
+f|E|23|-76.519,37.241 -76.514,37.2355 -76.507,37.232 -76.499,37.231 -76.493,37.2335|
+b|E|2|r9|-76.4965,37.2285|9,9|45|第9棱堡/Redoubt 9|m d=-26,24
+b|E|2|r10|-76.4915,37.231|9,9|45|第10棱堡/Redoubt 10|s d=12,-8
+f|U|2|-76.507,37.2235 -76.5,37.223 -76.493,37.2245 -76.488,37.228|
+w|U|5|2|-76.4865,37.2255 -76.4885,37.228 -76.4905,37.2302|汉密尔顿/Hamilton|s d=12,6 k=f:us77
+w|F|5|2|-76.502,37.2205 -76.4995,37.2245 -76.4972,37.2275|法军/French|m d=-6,24 k=f:frw
+i|gun_siege|56|2|-76.52,37.221|
+i|gun_siege|56|2|-76.48,37.22|f
+w|E|6|3|-76.508,37.2335 -76.516,37.2255 -76.524,37.215|英军出城缴械/The British march out|e d=-14,-6 k=f:uk1 i=line18,32,.4,-36,10,f
+b|F|3|f|-76.528,37.224|46,8|60|法军/French|e d=-22,-10 k=f:frw
+b|U|3|u|-76.509,37.2155|46,8|60|美军/Americans|s d=20,14 k=f:us77
+i|sol2|64|23|-76.45,37.265|f
+p|约克镇/Yorktown|0123|-76.508,37.2375|s d=8,-10
+p|格洛斯特角/Gloucester Point|23|-76.502,37.249|m d=0,-10
+p|威廉斯堡/Williamsburg|01|-76.707,37.271|e
+g|约克河/York River|15|23|-76.48,37.243|r=-10 dk
+g|切萨皮克湾/Chesapeake Bay|17|01|-76.15,37.4|r=80 dk
+c|washington|U|us77|1|-77.1,37.3|华盛顿/George Washington|大陆军总司令/Commander-in-chief
+c|washington|U|us77|23|-76.55,37.2|华盛顿/George Washington|大陆军总司令/Commander-in-chief
+c|cornwallis|E|uk1|0|-76.2,37.05|康沃利斯/Lord Cornwallis|英军统帅/British commander
+c|cornwallis|E|uk1|23|-76.475,37.215|康沃利斯/Lord Cornwallis|英军统帅/British commander
+c|degrasse|F|frw|1|-76.3,36.78|德格拉斯/Comte de Grasse|法国舰队司令/French admiral
+@tags 围城/Siege,美国独立/American Revolution
+@res 美法联军胜/Franco-American victory
+@A us77 美法联军/Americans and French;washington|华盛顿/George Washington|总司令/Commander-in-chief;rochambeau|罗尚博/Comte de Rochambeau|法军统帅/French commander;degrasse|德格拉斯/Comte de Grasse|舰队司令/Admiral
+@B uk1 英军/British;cornwallis|康沃利斯/Lord Cornwallis|统帅/Commander;ohara|奥哈拉/Charles O’Hara|副将/Second in command
+@u line18|约 1.9 万人/c. 19,000|伤亡约 390 人/c. 390 casualties|军队/Army|约 9,000 人/c. 9,000|约 7,200–8,000 人投降/7,200–8,000 surrendered|line18
+@u sol3|36 艘战列舰/36 of the line|0|海军/Navy|19 艘战列舰/19 of the line|0|sol2
+@zh
+独立战争打到第七年，美国人已经快没钱了，士兵穿着破布，有的部队闹兵变。英国人占着纽约，华盛顿在城外守了三年，进不去。南边是康沃利斯，英国最能打的将军，在两个卡罗来纳赢了一场又一场，越赢人越少。他想，毛病出在弗吉尼亚，物资都从那儿来，就自己决定往北打过去了。
+
+纽约的上司亨利·克林顿一会儿叫他把兵送回来，一会儿叫他留着，一会儿叫他找个能停大军舰的港口。信在路上走一两个星期，到的时候意思已经变了。康沃利斯只好先照最后一条办，挑了约克镇，一个烟草小港口，背靠大河，修起工事来。背后是水也不要紧，海是英国人的。
+
+二十三岁的拉法耶特带着几千人在旁边盯着他，给华盛顿写信说，要是这时候来一支法国舰队就好了。
+--
+真的来了一支。8 月中旬，华盛顿正在琢磨怎么打纽约，接到德格拉斯的信：我带二十九条战列舰去切萨皮克湾，待到 10 月 15 日就得走。华盛顿平时很稳重，那天他改了主意，带着自己的人和罗尚博的法军，悄悄往南走七百多公里。为了骗克林顿，他在纽约对面搭了很大的面包炉，好像要长住。半路听说舰队已经到了，他站在码头上挥着帽子和手绢，见谁抱谁，大家都没见过他这样。
+
+9 月 5 日，英国舰队赶到湾口。法国船正乱哄哄地往外开，有的连水手都没凑齐。英国人本来可以一条一条收拾，可是司令格雷夫斯按规矩先排队，排好了才开打，打了两个半小时，谁也没沉，自己伤得重些，在海上漂了几天，回纽约修船去了。
+
+这大概是美国独立战争里最要紧的一仗，战场上一个美国人也没有。海上的门关了。
+--
+联军一万九，城里九千。法国人是挖壕沟的行家，按教科书来：先在六百米外挖一条，架上炮，再往前挖。华盛顿自己刨了几镐头，又点了第一炮，据说打穿了好几间房子，正落在英国军官的饭桌上。
+
+一百门炮日夜不停，康沃利斯搬进了河边的地洞里。马没草吃，英国人把几百匹马杀了推进河里，涨潮又漂了回来。
+
+第二条壕沟要挖到河边，中间挡着两个小棱堡。10 月 14 日夜里，法国人打一个，美国人打一个。美国这边是汉密尔顿争来的差事，他嫌自己这些年净给华盛顿写信了。枪里不装弹，免得走火，全靠刺刀，十分钟拿下。
+
+16 日夜里，康沃利斯想坐小船渡河逃到对面去，刚过去第一批，来了一场暴风雨，船全吹散了。
+--
+17 日早上，一个小鼓手爬上土墙敲鼓，炮声太响，没人听见，后来才有人看见他，和旁边一个军官手里的白手绢。
+
+19 日投降。城里的兵走出来，法国人站一边，美国人站一边。康沃利斯说自己病了，派副手奥哈拉来。奥哈拉先骑到罗尚博跟前，要把剑交给他，法国人往对面指了指。他只好转过去找华盛顿。华盛顿说，既然你是副手，那交给我的副手。
+
+英国兵扭着头只看法国人，不看美国人，拉法耶特叫乐队奏起了《扬基歌》，他们才转过脸来，好些人把枪往地上使劲摔。英国军乐队那天奏的，据说叫《天翻地覆》。
+
+康沃利斯本来想在投降书里写明，不追究跟着英军的美国人，华盛顿不同意，但是答应让一条小船开去纽约，不检查。大家心里都明白船上坐的是谁。那些逃到英军里来换自由的黑奴，没有船，很多被送回给了主人，其中也有华盛顿家的。
+
+克林顿的援军就在投降那天从纽约出发，晚了一个星期。消息传到伦敦，首相诺斯在屋里来回走，像胸口中了一枪，说，上帝啊，都完了。又拖了两年才签字。康沃利斯没受什么影响，后来去印度当了总督。
+@en
+In the seventh year of the war the Americans had almost run out of money. Their soldiers were in rags, and some of them had mutinied. The British were in New York, and Washington had been sitting outside it for three years and couldn’t get in. In the south there was Lord Cornwallis, the best general the British had, who had won one battle after another in the Carolinas and had fewer men after each of them. He decided that the trouble was Virginia, where the supplies came from, and set off for it on his own authority.
+
+His superior in New York, Sir Henry Clinton, told him to send his troops back, and then to keep them, and then to find a harbour for big ships. Letters took a week or two, and by the time they came they were out of date. Cornwallis did what the latest one said. He picked Yorktown, a little tobacco port with a wide river behind it, and dug himself in. It didn’t matter about the river. The British had the sea.
+
+The Marquis de Lafayette, who was twenty-three, was watching him with a few thousand men. He wrote to Washington that this would be a very good time for a French fleet to come.
+--
+One came. In the middle of August Washington was still thinking about New York when he had a letter from Admiral de Grasse, who was bringing twenty-nine ships of the line to Chesapeake Bay and would have to leave again on 15 October. Washington changed his mind on the spot. He took his own men and Rochambeau’s Frenchmen and went south, more than seven hundred kilometres, very quietly. To mislead Clinton he had large bread ovens built opposite New York, as if he meant to stay. On the way he heard that the fleet had arrived. He stood on the landing stage waving his hat and his handkerchief and hugged people. Nobody had ever seen him do that.
+
+On 5 September a British fleet reached the mouth of the bay. The French were coming out in no sort of order, some of them without half their crews, and they could have been dealt with one at a time. Admiral Graves first got his ships into a proper line. Then he fought for two and a half hours. Nobody was sunk, but the British had the worst of it, and after drifting about for some days they went back to New York for repairs.
+
+It was probably the most important battle of the American Revolution, and there wasn’t one American in it. The sea was shut.
+--
+There were nineteen thousand outside and nine thousand inside. The French were professionals at this and did it by the book. You dug a trench six hundred yards off, put your guns in it, and then dug another one closer. Washington swung a pick a few times, and fired the first shot himself. It is said to have gone through several houses and landed on a table where some British officers were having dinner.
+
+A hundred guns went on day and night. Cornwallis moved into a cave by the river. There was no fodder, so the British killed several hundred of their horses and pushed them into the water, and the tide brought them back.
+
+The second trench had to go down to the river, and there were two small redoubts in the way. On the night of 14 October the French took one and the Americans took the other. The American party was led by Alexander Hamilton, who had insisted on it. He was tired of writing Washington’s letters. They went in with their muskets unloaded, so that nobody would fire by mistake, and had it in ten minutes.
+
+On the night of the 16th Cornwallis tried to get his army across the river in small boats. The first lot were over when a storm came up and blew the boats away.
+--
+On the morning of the 17th a drummer boy climbed up on the earthwork and began to beat for a parley. The guns were so loud that nobody could hear him. Then somebody saw him, and an officer beside him with a white handkerchief.
+
+They surrendered on the 19th, marching out between the French on one side and the Americans on the other. Cornwallis said that he was ill and sent his deputy, O’Hara. O’Hara rode up to Rochambeau to give him the sword, and the French pointed across the road. So he had to go to Washington. Washington said that if it was a deputy he had better give it to his.
+
+The British looked only at the French until Lafayette told the band to play “Yankee Doodle”. Then they turned their heads. Some of them threw down their muskets as hard as they could, to break them. Their own band is supposed to have played a tune called “The World Turned Upside Down”.
+
+Cornwallis wanted it in writing that Americans who had fought for him wouldn’t be punished. Washington refused, but he agreed that one small ship could sail for New York without being searched, and everybody understood who would be on it. The slaves who had run to the British to be free had no ship. Many were sent back to their owners, and some of those were Washington’s own.
+
+Clinton’s relief force had left New York on the day of the surrender. When the news got to London the Prime Minister, Lord North, walked up and down as if he had been shot in the chest, saying, “Oh God, it’s all over.” It was another two years before anything was signed. It did Cornwallis no harm. He went to India as Governor-General.

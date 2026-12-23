@@ -1,0 +1,275 @@
+=== bastille
+@key Kingdom of France
+@who louis16|路易十六/Louis XVI|法兰西国王/King of France;launay|德洛内/Marquis de Launay|巴士底狱司令/Governor of the Bastille
+@zh
+法国帮美国人打赢了独立战争，自己破产了。国库一半的收入拿去还利息，贵族和教会又不用交税。路易十六没办法，召开三级会议，这个会一百七十五年没开过，连座位怎么排都要去翻旧档案。第三等级，就是除了贵族和教士以外的所有人，开着开着自己宣布，我们才是国民议会。国王表面答应，暗地里从边境往巴黎调兵。
+
+1789 年 7 月，一个面包的价钱要工人大半天的工钱，几十年里最贵。7 月 11 日，国王撤了大家喜欢的财政大臣内克尔。第二天是星期天，一个说话结巴的年轻律师德穆兰跳上咖啡馆的桌子，忽然不结巴了，喊大家拿起武器。
+
+14 日早上，人们去荣军院拿了三万支枪，看守没有拦。枪有了，没有火药。火药在哪儿？前几天刚搬到东边那座老城堡里去，二百五十桶。
+
+巴士底狱有八座塔楼，墙厚两米多，大家传说里面关着几百个不见天日的人。司令德洛内手下有八十来个残废老兵，三十来个瑞士兵。他请代表进去吃了顿早午饭，把炮口从墙边往后挪了挪，说我不会先开火。外面的人越聚越多，看见炮往后缩，以为是在装弹。
+
+有两个人爬上旁边香水铺的屋顶，跳进院子，砍断了吊桥的链子，桥砸下来，砸死了一个。人群涌进外院，里面开了枪。德洛内到底有没有下令，后来谁也说不清。打了三个多钟头，死了九十八个，守军死了一个。然后来了一队倒戈的正规兵，带着五门炮，对准了大门。德洛内从门缝里递出一张纸条，说不答应条件，我就把火药点着，大家一起完。他自己的老兵不让他点。
+
+门开了。他们答应过不杀他，走到市政厅门口，还是杀了，头插在长矛上。
+
+牢里的犯人一共七个：四个伪造文书的，两个疯子，一个是家里人送来管教的贵族。其中一个疯子长着长长的白胡子，大家把他抬着游街，他以为自己是恺撒。本来还有一位，萨德侯爵，十天前因为对着窗外大喊“他们在杀犯人”，刚被转走。
+
+路易那天去打猎，没打着什么，日记里写：14 日，无。夜里有位公爵把他叫醒，告诉他巴士底狱被攻占了。国王问，这么说，是一场叛乱？公爵说，不，陛下，是一场革命。
+
+城堡没几天就拆了，有个包工头很会做生意，把石头刻成一座座小巴士底狱，每个省送一个。钥匙送给了华盛顿，今天还挂在他家里。
+@en
+France had helped the Americans to win their war and had gone bankrupt doing it. Half of what came in went out again in interest, and the nobles and the Church didn’t pay tax. Louis XVI couldn’t think of anything else, so he called the Estates-General, which hadn’t met for 175 years, and they had to look in the archives to see where everybody sat. After a few weeks the Third Estate, which was everyone who wasn’t a nobleman or a priest, announced that it was the National Assembly. The King appeared to agree. Quietly, he was bringing in troops from the frontiers.
+
+In July 1789 bread was dearer than it had been for decades, and a loaf cost a labourer most of a day’s pay. On the 11th the King dismissed Necker, the finance minister, whom people liked. The next day was a Sunday. A young lawyer called Camille Desmoulins, who had a stammer, got up on a café table, lost the stammer, and told the crowd to arm itself.
+
+On the morning of the 14th they went to the Invalides and took thirty thousand muskets, and nobody stopped them. Now they had muskets and no powder. The powder had been moved a few days before, 250 barrels of it, to the old castle at the other end of town.
+
+The Bastille had eight towers and very thick walls, and everybody knew that there were hundreds of people in its dungeons who never saw daylight. The governor, de Launay, had about eighty old soldiers and thirty Swiss. He invited some delegates in to lunch. He had the guns pulled back from the walls, and promised not to fire first. Outside the crowd was growing. It saw the guns go back and thought that they were being loaded.
+
+Two men got on to the roof of a perfume shop, jumped down into the yard and cut the chains of the drawbridge. It came down on somebody and killed him. The crowd ran in, and there was shooting. Nobody has ever been able to say whether de Launay ordered it. It went on for more than three hours. Ninety-eight of the attackers were killed and one of the garrison. Then some regular soldiers who had changed sides came up with five cannon and pointed them at the gate. De Launay pushed a note out through a crack. If they didn’t accept his terms he would set light to the powder and blow up everything. His own old soldiers wouldn’t let him.
+
+So the gate was opened. He had been promised his life. They killed him outside the town hall, and put his head on a pike.
+
+There were seven prisoners: four forgers, two lunatics, and a nobleman whose family had had him put away. One of the lunatics had a long white beard, and they carried him in triumph through the streets. He was under the impression that he was Julius Caesar. There had been an eighth until ten days before, the Marquis de Sade. He had been shouting out of the window that they were murdering the prisoners, and was moved.
+
+Louis had been hunting that day and hadn’t caught anything, so for the 14th his diary says “Nothing”. That night a duke woke him up to tell him. “Is it a revolt, then?” asked the King. “No, sire,” said the Duke. “It is a revolution.”
+
+They started pulling the place down at once. The contractor was a clever man. He had the stones carved into little Bastilles and sent one to every department in France. The key went to George Washington, and it is still hanging in his house.
+
+=== brumaire
+@meta 1799.86|1799年11月9–10日|9–10 November 1799|e|雾月政变|Coup of 18 Brumaire|法国大革命|French Revolution|2.21,48.843|FR
+@zb 拿破仑把军队丢在埃及，自己跑回来当英雄。政变那天他一开口就搞砸了，是他弟弟救的场。
+@eb Napoleon left his army in Egypt and came home to be a hero. On the day of the coup he opened his mouth and nearly ruined it, and his brother had to save him.
+@key French First Republic
+@who napoleon|拿破仑/Napoleon Bonaparte|将军/General;lucien|吕西安·波拿巴/Lucien Bonaparte|五百人院议长/President of the Five Hundred;sieyes|西哀士/Abbé Sieyès|督政官/Director;josephine|约瑟芬/Joséphine|拿破仑之妻/Napoleon’s wife
+@zh
+1798 年拿破仑带着三万多人去了埃及，说是要断英国人去印度的路。金字塔底下打了胜仗，还没高兴几天，舰队被纳尔逊在海边烧光了，人回不来。他在那里修运河、开学院、发现石碑，又去叙利亚打了一趟，没打下来。第二年夏天英国人给他送来一批报纸，他一夜看完：意大利丢了，督政府一塌糊涂。他说，那帮笨蛋。然后挑了几个最好的将军，坐上小船走了，留了封信给副手克莱贝尔，说军队归你了。克莱贝尔气得说，这小子把他的裤子丢给我们，里头全是屎。
+
+按说这是临阵脱逃。可是船一靠岸，港口的人不管检疫隔离，直接划船围上来欢呼，一路放焰火放到巴黎。他说的那些金字塔的事，大家都爱听。
+
+家里也不太平。他在埃及就听说约瑟芬有了情人，信还被英国人截了，登在报上。回来他把她的箱子全搬到门外，自己锁在屋里。约瑟芬在门口哭了一夜，后来叫两个孩子来一起哭，门开了。
+
+督政府有五个人，谁也不服谁。其中的西哀士写了一辈子宪法，正在找一把剑，他想找个将军替他把别人赶走，用完就收起来。他找了好几个，最后找到了拿破仑。这是他看走眼最厉害的一次。
+
+办法是：说有人要搞恐怖阴谋，把两个议会请到城外圣克卢宫去开会，那边安静，兵也多。雾月十八日这一步顺利办成，给议员们发通知的时候，有几位估计会反对的没有收到，据说是漏了。
+
+第二天在圣克卢，会场的椅子还没摆好，议员们在院子里走来走去，越聊越觉得不对。拿破仑等得不耐烦，先闯进元老院讲话。他打仗行，演讲不行，讲得前言不搭后语，说到自己是有战神和幸运之神陪着的，秘书在旁边拽他袖子：将军，出来吧，您不知道自己在说什么。
+
+他又去五百人院。一进门，几百个穿红袍子的议员站起来，喊打倒独裁者，宣布他不受法律保护！几年前这句话把罗伯斯庇尔送上了断头台。有人揪他的领子，他脸都白了，被几个掷弹兵架了出来，脸上还有血，是他自己紧张，把脸上的疙瘩抠破了。
+
+议长正好是他弟弟吕西安，二十四岁，比他机灵。他拖住了表决，把袍子一脱，跑到院子里骑上马，对士兵说，里头有一小撮拿匕首的人，要刺杀你们的将军！看，血！接着拔出剑来指着哥哥的胸口，说他要是敢侵犯法国人的自由，我亲手捅死他。
+
+士兵们信了。缪拉带着人打着鼓进了大厅，喊，把这些人给我扔出去！议员们跳窗跑了，红袍子挂在树丛里到处都是。
+
+到晚上要表决，才想起来得有议员，又派人去酒馆和花园里抓回来几十个，点着蜡烛举手，通过了：三位临时执政，拿破仑、西哀士，还有一个。第一次开会，西哀士问谁坐主席的位子，迪科说，还用问吗，将军已经坐下了。
+
+革命开始十年，结束了。那年他三十岁。
+@en
+In 1798 Napoleon took more than thirty thousand men to Egypt, to cut the English off from India. He won a battle in sight of the Pyramids, and a few days later Nelson burned his fleet, and nobody could go home. He opened an academy, planned a canal and dug up the Rosetta Stone, and went to Syria and failed to take it. The next summer the English sent him a bundle of newspapers, and he sat up all night with them. Italy was lost, and the Directory was making a mess of everything. “The fools,” he said. He picked out his best generals and sailed away in a small ship. He left a letter for his second in command, Kléber, to say that the army was his now. Kléber’s comment was that he had left them with his breeches full of it.
+
+Strictly speaking this was desertion. But when he landed, people took no notice of the quarantine and rowed out to cheer him, and there were fireworks all the way to Paris. They had loved hearing about the Pyramids.
+
+At home things weren’t good either. In Egypt he had heard that Joséphine had a lover, and the English had captured his letter about it and printed it. He put all her trunks outside the door and locked himself in. She cried on the stairs all night. Then she fetched her two children and they cried too, and he opened the door.
+
+The Directory was five men who couldn’t stand each other. One of them, Sieyès, had been writing constitutions all his life, and he was looking for a sword. He wanted a general who would clear out the others and then go back in the scabbard. He had tried several before he settled on Napoleon. It was the worst misjudgement of his career.
+
+The plan was to announce that there was a terrible plot, and that for their own safety the two houses of parliament should meet outside Paris, in the palace of Saint-Cloud, where it was quiet and there were plenty of soldiers. This part was done on the 18th of Brumaire and went very well. A few members who might have objected didn’t receive the notice. It was an oversight.
+
+The next day at Saint-Cloud the chairs weren’t ready. The deputies walked about the courtyard and talked, and the more they talked the less they liked it. Napoleon got tired of waiting and burst in on the Elders to make a speech. He was good at battles. He wasn’t good at speeches. He got to the point of saying that he was accompanied by the god of war and the god of fortune, and his secretary pulled at his coat and said, “Come away, General. You don’t know what you’re saying.”
+
+Then he went to the Five Hundred. As he came through the door several hundred men in red robes got up and shouted, “Down with the dictator! Outlaw him!” It was the word that had sent Robespierre to the guillotine. Somebody took him by the collar. He went white, and some grenadiers got hold of him and carried him out. There was blood on his face. He had been picking at his spots.
+
+The president of the Five Hundred happened to be his brother Lucien, who was twenty-four and a good deal quicker. He held up the vote, took off his robe, went outside, got on a horse, and told the troops that there was a handful of men in there with daggers who had tried to murder their general. They could see the blood! Then he drew a sword, held it to his brother’s chest, and swore to run him through himself if he ever threatened the liberty of the French.
+
+The soldiers believed it. Murat marched them into the hall with the drums beating and told them to throw that lot out. The deputies went out of the windows. There were red robes hanging in the bushes all over the park.
+
+That evening it had to be voted on, and it was noticed that there was nobody to vote. They went round the taverns and the gardens and found several dozen. By candlelight these put up their hands for three provisional consuls: Napoleon, Sieyès and one more. When they first met Sieyès asked who should take the chair. “Can’t you see?” said the other one. “The General’s sitting in it.”
+
+The Revolution had lasted for ten years and it was over. He was thirty.
+
+=== trafalgar
+@meta 1805.805|1805年10月21日|21 October 1805|b|特拉法加海战|Battle of Trafalgar|拿破仑战争|Napoleonic Wars|-6.26,36.29|EN FR SP
+@zb 拿破仑说，只要让他控制海峡六个钟头，世界就是他的。他的舰队司令怎么也凑不出这六个钟头。
+@eb Napoleon said that if he could have the Channel for six hours he would be master of the world. His admiral could never manage to get him the six hours.
+@key First French Empire|1804
+@note 航向与队形据战史示意。/Courses and formation are schematic.
+@st 出港/Leaving Cádiz|10月19–20日/19–20 Oct|1805.803|1805年10月20日/20 October 1805
+@st 两列纵队/Two columns|10月21日上午/21 Oct, morning|1805.805|1805年10月21日/21 October 1805
+@st 混战/The pell-mell|10月21日下午/21 Oct, afternoon|1805.8055|1805年10月21日/21 October 1805
+@col E=#b3262e F=#23408a S=#b8860b
+w|F|6.5|0|-6.35,36.53 -6.42,36.4 -6.3,36.2 -6.05,36.02|维尔纳夫联合舰队/Villeneuve’s combined fleet|s d=14,-6 k=f:fr i=sol2,66,.45,-50,0,n
+w|E|5|0|-6.85,36.25 -6.75,36.2 -6.6,36.12|纳尔逊在远处等着/Nelson, waiting out of sight|m d=30,26 k=f:uk i=sol3,62,0,0,-40,n
+b|F|1|f1|-6.235,36.32|10,56|14|法西联合舰队，33 艘/French and Spanish, 33 ships|s d=18,-30 k=f:fr
+b|F|1|f2|-6.215,36.255|10,56|-2|
+w|E|6|1|-6.48,36.335 -6.4,36.325 -6.3,36.305|纳尔逊“胜利”号/Nelson in Victory|m d=-20,-22 k=f:uk i=sol3,72,.2,-10,-52,n
+w|E|6|1|-6.46,36.255 -6.38,36.25 -6.28,36.245|科林伍德“王权”号/Collingwood in Royal Sovereign|m d=-20,26 i=sol3,66,.2,-20,48,n
+b|F|2|f0|-6.27,36.365|10,30|40|前卫越走越远/The van sails on|e d=-16,-8
+b|F|2|f1|-6.235,36.3|10,28|10|
+b|F|2|f2|-6.21,36.25|10,44|-8|
+b|E|2|e1|-6.25,36.302|10,30|24|“胜利”号对“敬畏”号/Victory and Redoutable|e d=-18,0 k=f:uk
+b|E|2|e2|-6.225,36.25|10,40|4|
+b|E|2|e3|-6.197,36.25|10,36|-4|
+x|2|-6.232,36.29|
+i|sol2|70|2|-6.13,36.3|f
+i|sol3|76|2|-6.36,36.22|
+p|加的斯/Cádiz|*|-6.29,36.53|s
+p|特拉法加角/Cape Trafalgar|*|-6.035,36.182|s d=8,14
+p|直布罗陀/Gibraltar|0|-5.35,36.13|e d=-8,0
+g|大西洋/Atlantic Ocean|18|*|-6.6,36.5|dk
+g|直布罗陀海峡/Strait of Gibraltar|13|0|-5.75,35.98|dk
+c|nelson|E|uk|*|-6.62,36.42|纳尔逊/Horatio Nelson|英国舰队司令/British admiral
+c|villeneuve|F|fr|*|-5.95,36.42|维尔纳夫/Pierre de Villeneuve|联合舰队司令/Combined fleet
+@tags 海战/Naval battle,拿破仑战争/Napoleonic Wars
+@res 英军胜/British victory
+@A uk 英国舰队/Royal Navy;nelson|纳尔逊/Horatio Nelson|司令/Admiral;collingwood|科林伍德/Cuthbert Collingwood|副司令/Second in command
+@B fr 法西联合舰队/French and Spanish;villeneuve|维尔纳夫/Pierre de Villeneuve|司令/Commander;gravina|格拉维纳/Federico Gravina|西班牙舰队/Spanish squadron
+@u sol3|27 艘/27|无损失/None lost|战列舰/Ships of the line|33 艘/33|损失 22 艘/22 lost|sol2
+@u line18|约 1.7 万人/c. 17,000|阵亡 458 人/458 killed|人员/Men|约 3 万人/c. 30,000|阵亡约 4,400，被俘约 8,000/c. 4,400 killed, c. 8,000 taken|line_nap
+@zh
+拿破仑在布洛涅海边练了两年兵，十几万人，几千条平底船，就等着过海去英国。唯一的麻烦是英国海军。他给舰队司令维尔纳夫下令，先去加勒比海绕一圈，把英国人引过去，再赶紧回来，海峡就空了。维尔纳夫去了，纳尔逊真的追过去了，维尔纳夫又回来了，在西班牙外海碰上另一支英国舰队打了一场，心里一慌，没去海峡，躲进了加的斯港。
+
+拿破仑在沙滩上等到 8 月，骂了一早上，然后掉头带兵打奥地利去了。他给加的斯写信，说维尔纳夫是个胆小鬼，换人。
+
+维尔纳夫七年前在埃及被纳尔逊打过，是少数逃出来的，知道对面是什么人。他本来不想出去。可是听说接替他的人已经到了马德里，不想背着胆小鬼的名声下台，10 月 19 日，出海了。
+--
+海军打仗向来是两边各排一条长线，并排开炮，打一天，谁也沉不了几条。纳尔逊请舰长们吃饭，在桌上讲了他的想法：分两队，竖着直插过去，把对方的线切成三段，前面那段等它掉过头来，后面的已经打完了。他说大家听了像触了电，有几个人哭了。他还补了一句，要是看不清信号，把船靠到敌人旁边，总不会错。
+
+这办法有个毛病：靠过去的四十分钟里，对方侧舷的炮全能打你，你只有船头对着人家，还不了手。那天又偏偏没有风，船走得跟人散步一样快。
+
+中午前他叫人挂信号旗，本来要说“英格兰确信”人人都会尽责，信号官说，“确信”旗语里没有，得一个字母一个字母拼，换成“期望”行不行？行。科林伍德在另一条船上嘟囔，纳尔逊别再发信号了，我们都知道该干什么。
+--
+“胜利”号插进去，从法国旗舰的船尾扫过去，一轮炮打穿了整条船，倒下两百来人。然后它和法国的“敬畏”号撞在一起，桅杆缠住了。英国人炮打得快，法国船长吕卡斯专练枪法，桅杆上全是射手。
+
+纳尔逊穿着将军的外套，胸前四颗大勋章，亮闪闪的，有人劝他遮一遮，他说现在换衣服也来不及了。一点多，一颗子弹从左肩打进去，穿过肺，卡在脊梁骨里。他说，他们到底把我打中了。抬下去的时候，他拿手帕盖住脸，免得水兵看见。
+
+法国的前卫一直往北开，开了两个钟头才掉头回来，已经没什么可救的了。下午四点半，哈代舰长下去告诉他，拿了十四五条船。他说，我跟人打赌是二十条。又说，照顾好可怜的汉密尔顿夫人，吻我，哈代。哈代吻了他的脸。最后他说，感谢上帝，我尽了职责。英国人一条船也没丢。
+
+当晚起了大风暴，俘虏来的船沉掉一大半。他们把纳尔逊泡在一大桶白兰地里运回家，路上还派了个哨兵守着。英国人听到消息，不知道该高兴还是该哭。
+
+维尔纳夫后来放了回去，在雷恩的旅馆里被发现身上有六处刀伤，官方说是自杀。拿破仑再也没有去过海边等船，不过那时候他也没空，那几天他正在乌尔姆，抓了一整支奥地利军队。
+@en
+Napoleon had been training on the beach at Boulogne for two years with more than a hundred thousand men and a couple of thousand flat-bottomed boats, waiting to cross to England. The only difficulty was the Royal Navy. He told Admiral Villeneuve to sail to the Caribbean, so that the English would go after him, and then hurry back while the Channel was empty. Villeneuve went. Nelson did go after him. Villeneuve came back, ran into another English squadron off Spain, lost his nerve, and instead of going to the Channel went into Cádiz.
+
+Napoleon waited until August. Then he swore for a whole morning, turned round, and marched his army off to fight Austria. He wrote that Villeneuve was a coward and was to be replaced.
+
+Seven years earlier Villeneuve had been in Egypt when Nelson burned the fleet there. He was one of the few who had got away, and he knew exactly whom he was dealing with. He didn’t want to go out. But when he heard that the new man had already got to Madrid, he couldn’t bear to be sent home as a coward. On 19 October he sailed.
+--
+In a proper naval battle each side formed a long line, and they sailed along side by side and fired at each other all day, and hardly anybody was sunk. Nelson had his captains to dinner and told them what he meant to do. He would go straight in, in two columns, and cut the enemy’s line in three, and by the time the front part had managed to turn round the rest would be finished. It was like an electric shock, he wrote, and some of them shed tears. He added that if they couldn’t see any signals, no captain could do very wrong if he laid his ship alongside an enemy.
+
+It had one drawback. For forty minutes on the way in every gun in the enemy’s broadside could hit you, and you couldn’t hit back. And there was hardly any wind that day. They went in at about walking pace.
+
+A little before noon he wanted to make a signal: “Nelson confides that every man will do his duty.” Somebody suggested England instead of Nelson. Then the signal officer said that there wasn’t a flag for “confides” and he would have to spell it. Would “expects” do? It would do. In the other column Collingwood grumbled that he wished Nelson would stop signalling. They all knew what to do.
+--
+Victory went through behind the French flagship and fired a broadside into her stern that went the whole length of the ship. Two hundred men or so went down. Then she ran into the Redoutable, and their rigging tangled. The English were faster with the guns. The French captain, Lucas, had trained his crew in musketry, and his masts were full of marksmen.
+
+Nelson had his admiral’s coat on, with four big stars on the chest. People had hinted at it, and he had said that there wasn’t time now to be shifting a coat. A little after one a bullet came down through his left shoulder and lung and stuck in his spine. “They have done for me at last,” he said. While they carried him below he put a handkerchief over his face, so that the men shouldn’t see who it was.
+
+The leading French ships had sailed on to the north, and took two hours to turn round, and there was nothing left to save. At half past four Captain Hardy came down and told him that they had got fourteen or fifteen. “I bargained for twenty,” said Nelson. He asked them to take care of poor Lady Hamilton. “Kiss me, Hardy,” he said, and Hardy kissed his cheek. The last thing he said was, “Thank God, I have done my duty.” The English hadn’t lost a ship.
+
+That night there was a great storm, and most of the prizes sank. They sent Nelson home in a barrel of brandy with a sentry beside it. In England nobody knew whether to celebrate or to cry.
+
+Villeneuve was released later on, and was found in a hotel in Rennes with six stab wounds. It was officially suicide. Napoleon never went back to the beach. He was busy, in any case. That week he was at Ulm, capturing an entire Austrian army.
+
+=== austerlitz
+@meta 1805.92|1805年12月2日|2 December 1805|b|奥斯特利茨战役|Battle of Austerlitz|拿破仑战争|Napoleonic Wars|16.76,49.14|FR AT RU
+@zb 拿破仑把最好的一块高地让了出去，还装出一副想跑的样子。两位皇帝高高兴兴地上了当。
+@eb Napoleon gave up the best piece of high ground and tried to look as if he wanted to run away. Two emperors were delighted to believe him.
+@key First French Empire|1804
+@st 从海边到维也纳/From the beach to Vienna|8–11月/Aug–Nov|1805.8|1805年10月20日/20 October 1805|ulm
+@st 让出高地/Giving up the heights|11月28日–12月2日凌晨/28 Nov – 2 Dec|1805.918|1805年12月2日凌晨/2 December 1805, before dawn
+@st 太阳出来了/The sun of Austerlitz|12月2日上午9时/2 Dec, 9 a.m.|1805.92|1805年12月2日/2 December 1805
+@st 冰湖/The frozen ponds|12月2日下午/2 Dec, afternoon|1805.921|1805年12月2日/2 December 1805
+@col F=#23408a R=#3f7350 A=#c08a1e
+w|F|7|0|5.0,50.6 7.4,49.4 9.6,49.3 10.8,48.75 10.4,48.4|大军团/Grande Armée|m d=0,-22 k=f:fr i=line_nap,30,.4,0,-44,n
+w|F|6|0|10.6,48.35 12.6,48.3 14.6,48.2 16.2,48.25 16.6,49.05|占维也纳，追俄军/To Vienna and after the Russians|m d=0,24 i=cuirass,56,.45,0,-36,n
+x|0|9.99,48.4|乌尔姆/Ulm
+w|R|6|0|18.4,50.1 17.6,49.7 17.0,49.4|俄军/Russians|s d=8,-8 k=f:ru
+b|F|1|f1|16.72,49.18|30,11|80|拉纳、缪拉/Lannes and Murat|e d=-18,-14
+b|F|1|f2|16.715,49.15|34,12|80|苏尔特，藏在雾里/Soult, hidden in the mist|e d=-18,0
+b|F|1|f3|16.735,49.108|26,7|80|达武，故意摆得很薄/Davout, thin on purpose|e d=-16,10
+b|A|1|a1|16.765,49.14|58,16|84|联军占普拉岑高地/Allies on the Pratzen|s d=22,-6 k=f:ru
+w|R|6|1|16.772,49.125 16.765,49.11 16.752,49.103|主力下山往南/The main force goes south|s d=14,10 i=line18,32,.2,44,0,f
+b|F|2|f1|16.735,49.18|30,11|80|
+b|F|2|f3|16.735,49.105|26,8|80|达武死守/Davout holds|e d=-16,10
+b|A|2|a1|16.765,49.108|30,16|80|联军左翼/Allied left|s d=20,10 k=f:ru
+b|A|2|a2|16.79,49.175|34,12|80|巴格拉季翁/Bagration|s d=20,-6
+w|F|7|2|16.715,49.15 16.738,49.145 16.763,49.139|苏尔特冲上普拉岑/Soult storms the heights|m d=-20,-24 k=f:fr i=line_nap,36,.1,-20,40,n
+w|R|5|2|16.815,49.145 16.795,49.145 16.775,49.143|俄国近卫军/Russian Guard|s d=12,-8 i=cuirass,56,0,40,24,f
+b|F|3|f2|16.765,49.135|34,12|0|苏尔特/Soult|s d=24,-14 k=f:fr
+b|F|3|f3|16.738,49.11|26,8|80|
+b|A|3|a1|16.757,49.098|34,14|10|联军左翼被围/Allied left trapped|e d=-24,12 k=f:ru
+w|F|6|3|16.768,49.13 16.765,49.118 16.76,49.106|
+w|R|4.5|3|16.76,49.093 16.762,49.085 16.764,49.076|踩着冰逃命/Across the ice|s d=14,8 dash
+i|gun18|56|3|16.79,49.125|f
+p|普拉岑/Pratzen|123|16.765,49.145|s d=16,-10
+p|特尔尼茨/Telnitz|123|16.725,49.098|e d=-8,14
+p|维也纳/Vienna|0|16.37,48.21|s d=8,12
+p|布洛涅方向/From Boulogne|0|5.3,50.8|s
+p|布尔诺/Brünn|0|16.61,49.2|m d=0,-10
+g|普拉岑高地/Pratzen Heights|15|13|16.785,49.155|
+g|扎钱池塘/Satschan Pond|13|123|16.765,49.075|dk
+g|多瑙河/Danube|14|0|13.6,48.5|r=8 dk
+c|napoleon|F|fr|0|7.2,47.6|拿破仑/Napoleon|法兰西皇帝/Emperor of the French
+c|napoleon|F|fr|123|16.655,49.165|拿破仑/Napoleon|法兰西皇帝/Emperor of the French
+c|alexander1|R|ru|123|16.88,49.16|亚历山大一世/Alexander I|俄国沙皇/Tsar of Russia
+c|kutuzov|R|ru|123|16.88,49.095|库图佐夫/Mikhail Kutuzov|联军统帅/Allied commander
+@tags 战役/Battle,拿破仑战争/Napoleonic Wars
+@res 法军胜/French victory
+@A fr 法军/French;napoleon|拿破仑/Napoleon|皇帝/Emperor;soult|苏尔特/Marshal Soult|第四军/IV Corps;davout|达武/Marshal Davout|第三军/III Corps
+@B ru 俄奥联军/Russians and Austrians;alexander1|亚历山大一世/Alexander I|沙皇/Tsar;francis2|弗朗茨二世/Francis II|奥地利皇帝/Emperor of Austria;kutuzov|库图佐夫/Mikhail Kutuzov|统帅/Commander
+@u line_nap|约 7.3 万人/c. 73,000|伤亡约 9,000 人/c. 9,000 casualties|军队/Army|约 8.5 万人/c. 85,000|损失约 2.7 万人/c. 27,000 lost|line18
+@u gun18|139 门/139|0|火炮/Guns|278 门/278|被缴 180 门/180 captured|gun18
+@zh
+维尔纳夫的舰队没有来，拿破仑的大军在海边白晒了两年太阳。正好奥地利和俄国拿了英国的钱要动手，他就掉头往东。二十万人从英吉利海峡走到多瑙河，一个月多一点，士兵说，皇帝打仗用的是我们的腿。
+
+奥地利的将军马克守在乌尔姆，等俄国人来会合。俄国人还没来，据说有个原因是两家日历不一样，俄国用旧历，差十二天，这笔账没人对过。马克的眼睛盯着西边的黑森林，法国人已经从北边绕到他背后。有个双料间谍告诉他，巴黎造反了，法国人是在往家跑。他信了，还准备追。然后两万多人举着枪从城里走了出来，走了五个钟头。马克报名字的时候说，不幸的马克。
+--
+法国人进了维也纳，可是麻烦也来了：天冷，离家远，对面奥地利和俄国的两位皇帝合到了一块儿，普鲁士也快要加入。拿破仑必须马上打一仗，可是对面要是聪明，根本不用打，拖着就行。库图佐夫就是这个意思。
+
+那就得让他们想打。拿破仑占着普拉岑高地，那一带最好的地方，忽然撤了下来。他派人去讲和，见俄国使者的时候脸色发愁，说话吞吞吐吐，把使者带着看乱糟糟的营地。二十七岁的亚历山大沙皇身边一群年轻人高兴坏了，说波拿巴怕了，别让他跑了。库图佐夫说再等等，没人理他，他就在作战会议上睡着了。
+
+计划是一位奥地利参谋长念的，念德文，念了一个多小时：主力从高地上下来，去打法国人的右翼，切断他回维也纳的路。那右翼为什么那么薄，没有人问。拿破仑知道以后，拍着手说，他们自己钻进套子里来了，明天晚上这支军队就是我的。
+
+那天夜里他在营地里走，是他加冕一周年，士兵们点起草把给他照路，对面看见火光，以为法国人在烧营房逃跑。
+--
+12 月 2 日早上，雾很大。联军的队伍一队接一队从高地上走下来，去打南边的达武。达武的人连夜走了一百多公里，刚到，累得要死，守着几座村子，丢了又夺，夺了又丢。
+
+拿破仑站在小山上问苏尔特，你的人上普拉岑要多久？二十分钟。那再等一刻钟。
+
+九点，太阳从雾里出来了，后来他总跟人提起奥斯特利茨的太阳。苏尔特的两个师一直藏在底下的雾里，这时候往上走。库图佐夫在高地上还没走，沙皇骑马过来催他：米哈伊尔·伊拉里奥诺维奇，怎么还不走？又不是在阅兵场上等人到齐。库图佐夫说，陛下，正因为不是在阅兵场上。说完，雾里就走出来了法国人。
+
+高地中间已经空了。两个小时，联军的阵线从中间断成两截。沙皇把近卫骑兵都派上去，全是最好人家的子弟，拿破仑也派了自己的近卫，对着冲。冲完他说，明天有好多彼得堡的漂亮太太要哭了。
+--
+高地到手，苏尔特往右一转，从背后压下来，去打达武的那几万人就被夹在山坡和几个结冰的池塘中间，挤着往冰上跑。拿破仑叫大炮往冰上打，冰裂了，大炮和马掉了下去。他的战报里说淹死两万人，后来把池塘的水抽干，找到几具尸体和一百多匹马。他的战报一向是这个水平，当时法国人有句话：撒谎撒得像战报。
+
+沙皇坐在树底下哭。奥地利皇帝第三天来见拿破仑，在露天一堆火旁边，讲了和。神圣罗马帝国第二年就关了门。对面盟国里有个叫皮特的英国首相，看见墙上的欧洲地图，说，卷起来吧，十年之内用不着了。他算得差不多，正好十年。
+
+拿破仑收养了所有阵亡士兵的孩子，准他们在名字里加上“拿破仑”。他对军队说，以后你们只要说一句，我在奥斯特利茨打过仗，人家就会说，这是条好汉。这一仗他后来想再打出一次，一直没有打出来。
+@en
+Villeneuve’s fleet hadn’t come, and Napoleon’s army had spent two years on the beach for nothing. But Austria and Russia had taken English money and were getting ready, so he turned round and went east. Two hundred thousand men walked from the Channel to the Danube in a little over a month. The Emperor, said the soldiers, had found a new way of making war. He used their legs.
+
+General Mack, for Austria, was in Ulm, waiting for the Russians. They were late. It has been said that one reason was the calendar, because Russia was twelve days behind everybody else and nobody had thought of it. Mack was watching the Black Forest, to the west. The French had gone round to the north and were behind him. A double agent told him that there was a revolution in Paris and that the French were running home. He believed it, and made plans to chase them. Then more than twenty thousand men marched out and laid down their arms, and it took five hours. When he was asked who he was, he said, “the unfortunate Mack”.
+--
+So the French were in Vienna, but it was getting awkward. It was winter, and they were a long way from home. Two emperors had now joined up in front of them, and Prussia was about to come in. Napoleon had to have a battle at once. If the other side had any sense they wouldn’t give him one. They would just wait. That was Kutuzov’s opinion.
+
+So they had to be made to want it. Napoleon was holding the Pratzen Heights, the best ground for miles, and suddenly he gave them up. He asked for an armistice. When a Russian envoy came he looked worried, and mumbled, and let the man see how untidy the camp was. Tsar Alexander was twenty-seven and had a lot of young friends round him, and they were overjoyed. Bonaparte was frightened, and he mustn’t be allowed to escape! Kutuzov said that they should wait. Nobody listened to him, and at the council of war he went to sleep.
+
+The plan was read out by an Austrian chief of staff, in German, for more than an hour. They would come down from the heights with the main force, crush the French right and cut the road to Vienna. Nobody asked why the French right was so thin. When Napoleon heard what they were doing he clapped his hands. “They’re walking into the trap,” he said. “By tomorrow evening that army will be mine.”
+
+That night he walked round the camp. It was a year since his coronation, and the soldiers twisted up their straw bedding and lit it to light his way. On the other side they saw the fires and thought that the French were burning their huts and running.
+--
+On the morning of 2 December there was thick fog. The Allies came down off the heights, one column after another, to attack Davout in the south. His men had marched more than a hundred kilometres in two days and had only just got there. They lost the villages and took them back and lost them again.
+
+Napoleon was on a hill with Soult. How long would he need to get his men on to the Pratzen? “Twenty minutes, sire.” “Then we’ll wait another quarter of an hour.”
+
+At nine o’clock the sun came through. For the rest of his life he talked about the sun of Austerlitz. Two of Soult’s divisions had been lying in the mist at the bottom, and now they went up. Kutuzov was still there. The Tsar had just ridden over to ask him why he hadn’t started. They weren’t on the parade ground, he said, where one waited for everybody to arrive. “Sire,” said Kutuzov, “that is exactly why I am waiting.” Then the French walked out of the fog.
+
+There was hardly anybody left in the middle. In two hours the Allied line had been broken in two. The Tsar sent in the Guard cavalry, the sons of all the best families, and Napoleon sent in his, and they rode at each other. “There will be many fine ladies crying in St Petersburg tomorrow,” said Napoleon.
+--
+With the heights in his hands, Soult turned right and came down behind the troops who had gone to fight Davout. They were caught between the hill and some frozen ponds, and ran out on the ice. Napoleon had the guns fire at the ice, and guns and horses went through it. His bulletin said that twenty thousand men were drowned. When the ponds were drained they found a few bodies and a hundred or so horses. His bulletins were generally like that. There was an expression in France, to lie like a bulletin.
+
+The Tsar sat under a tree and wept. Two days later the Emperor of Austria came to see Napoleon beside a bonfire in the open air and asked for peace. The next year the Holy Roman Empire was closed down. In England the Prime Minister, Pitt, looked at a map of Europe on the wall. “Roll up that map,” he said. “It will not be wanted these ten years.” He was very nearly right.
+
+Napoleon adopted all the children of the men who had been killed, and let them put Napoleon into their names. To the army he said that from now on they would only have to say, “I was at Austerlitz,” and people would answer, “There goes a brave man.” He spent the rest of his career trying to do it again.

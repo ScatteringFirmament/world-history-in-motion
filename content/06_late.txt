@@ -1,0 +1,593 @@
+=== peipus
+@meta 1242.27|1242年4月5日|5 April 1242|b|楚德湖冰上之战|Battle on the Ice|条顿骑士团|Teutonic Order|27.48,58.2|Teutonic Order,Livonian Brothers of the Sword,Novgorod Republic KR RU
+@zb 条顿骑士团在四月的湖面上冲锋。电影里他们最后掉进了冰窟窿，那一段是导演加的。
+@eb The Teutonic Knights charged across a frozen lake in April. In the film they fall through the ice at the end. That part was the director’s idea.
+@key Novgorod Republic|1241
+@note 战场确切位置有争议，图上取湖中窄处的通说。/The exact site is disputed; the usual one, at the narrows, is shown.
+@st 骑士团东进/The Order moves east|1240–1242年/1240–1242|1240.8|1240年9月/September 1240
+@st 冰上决战/On the ice|4月5日/5 April|1242.262|1242年4月5日/5 April 1242
+@col T=#2b2f33 N=#a8322d
+w|T|6|0|26.72,58.38 27.0,58.1 27.5,57.92 28.2,57.83|利沃尼亚骑士团/Livonian Knights|m d=-10,-20 k=f:teu i=knight,60,.45,-40,20,n
+w|N|6|0|28.4,58.75 28.25,58.4 28.28,58.0|涅夫斯基收复普斯科夫/Nevsky retakes Pskov|s d=12,-8 k=f:fnov i=cossack,56,.4,50,4,f
+b|T|1|t1|27.4,58.235|26,40|0|骑士楔形阵/The knights’ wedge|e d=-22,-22 k=f:teu
+b|N|1|n1|27.53,58.235|12,56|0|诺夫哥罗德步兵/Novgorod militia|s d=16,-30 k=f:fnov
+b|N|1|n2|27.5,58.31|40,10|-25|王公亲兵/The Prince’s horsemen|m cav d=0,-22
+b|N|1|n3|27.5,58.16|40,10|25|弓骑兵/Horse archers|m cav d=0,24
+w|T|6|1|27.2,58.235 27.32,58.235 27.45,58.235|
+w|N|5|1|27.47,58.33 27.42,58.3 27.39,58.265|
+w|N|5|1|27.47,58.14 27.42,58.17 27.39,58.205|
+i|knight|62|1|27.18,58.275|
+i|sax|36|1|27.62,58.2|f
+p|普斯科夫/Pskov|*|28.33,57.82|s
+p|多尔帕特/Dorpat|*|26.72,58.38|e
+g|楚德湖/Lake Peipus|18|*|27.42,58.72|dk
+g|普斯科夫湖/Lake Pskov|14|*|27.95,58.02|dk
+c|nevsky|N|fnov|*|28.35,58.55|亚历山大·涅夫斯基/Alexander Nevsky|诺夫哥罗德王公/Prince of Novgorod
+c|hermann|T|teu|*|26.9,57.85|赫尔曼/Bishop Hermann|多尔帕特主教/Bishop of Dorpat
+@tags 战役/Battle,北方十字军/Northern Crusades
+@res 诺夫哥罗德军胜/Novgorodian victory
+@A teu 利沃尼亚骑士团/Livonian Order;hermann|赫尔曼/Bishop Hermann|主教/Bishop
+@B fnov 诺夫哥罗德军/Novgorod;nevsky|涅夫斯基/Alexander Nevsky|王公/Prince
+@u knight|约 2,000 人（骑士数十名）/c. 2,000 (some dozens of knights)|阵亡骑士 20、被俘 6（骑士团记载）/20 knights killed, 6 taken (the Order’s figures)|军队/Army|约 4,000–5,000 人/4,000–5,000|损失不明/Unknown|sax
+@unote 诺夫哥罗德编年史说杀死德意志人四百、俘虏五十，“爱沙尼亚人无数”。/The Novgorod chronicle says 400 Germans killed, 50 taken, and Estonians beyond counting.
+@zh
+条顿骑士团是 1190 年在巴勒斯坦的阿克城外起家的，当时不来梅和吕贝克的几个商人把船帆拆下来搭帐篷，照顾生病的德意志士兵。照顾着照顾着，护士也披上了铠甲。圣地那边圣殿骑士和医院骑士早占满了，波兰有位公爵被不信教的普鲁士人打得头疼，请他们过来帮忙，说地可以给你们。骑士团来了，地拿了，就再也没有走。
+
+波罗的海东岸到处是还没受洗的人，这是做十字军又不用去沙漠的好地方。当地原来有个宝剑骑士团，被立陶宛人打得只剩一半，就并了进来。再往东是诺夫哥罗德，人家已经是基督徒了，不过是希腊那一派的，骑士们觉得也算没受完洗。
+
+1240 年他们拿下普斯科夫，据说是城里有人开的门。诺夫哥罗德人着急了，去请年轻的王公亚历山大。这人刚在涅瓦河边打赢了瑞典人，得了个外号叫涅夫斯基，然后因为跟商人们处不好，被赶出了城。现在又得把他请回来。他来了，先收回普斯科夫，再打进爱沙尼亚。
+--
+对面的援兵由多尔帕特的主教带着追上来，涅夫斯基退到楚德湖的冰面上，摆好阵等着。四月初了，冰还冻着，至少够站人。
+
+骑士们排成楔子，编年史叫它“猪嘴”，最重的铠甲在最前头，照着正中间冲。中间的民兵被冲开了，可是退不远，两边的骑兵合了上来。骑士只有几十个，剩下的多是爱沙尼亚步兵，本来也不太清楚自己为什么在这儿，先跑了。编年史说，一直追出去七俄里，杀到湖的那一边。
+
+1938 年，爱森斯坦拍了一部电影，请普罗科菲耶夫配乐，德国人戴着铁桶一样的头盔，最后冰裂了，整队沉进水里，唱诗班一起高唱。拍的时候是夏天，冰是沥青、玻璃和白沙子做的。编年史里没有冰裂这回事，说的是死人“倒在草上”，看来仗打到了岸边。
+
+这一仗其实不大，骑士团自己记的是死了二十个骑士。可是边界真的就停在了这个湖上，西边写拉丁字母，东边写基里尔字母，一直到今天。
+@en
+The Teutonic Order began in 1190 outside Acre in Palestine, when some merchants from Bremen and Lübeck took down their sails, made a tent of them, and looked after sick German soldiers. In time the nurses put on armour. But the Holy Land already had Templars and Hospitallers in it, and there wasn’t much room. Then a Polish duke who was having trouble with the pagan Prussians asked them to come and help, and mentioned land. They came, they took the land, and they didn’t go home again.
+
+The Baltic was full of people who hadn’t been baptised, so you could be a crusader there without having to go to the desert. The local order, the Sword Brothers, had been cut in half by the Lithuanians, and the Teutonic Knights absorbed the rest. Further east was Novgorod. The people there were already Christians, but they had got it from the Greeks, and the knights didn’t think that quite counted.
+
+In 1240 they took Pskov. Somebody inside is supposed to have opened the gate. Novgorod became alarmed and thought of young Prince Alexander, who had just beaten the Swedes on the Neva and was called Nevsky because of it. He had then quarrelled with the merchants, and they had thrown him out. Now they had to ask him to come back. He came, recovered Pskov and marched into Estonia.
+--
+The Bishop of Dorpat came after him with an army. Nevsky pulled back on to the ice of Lake Peipus and waited there. It was early April, and the ice was still good, or good enough to stand on.
+
+The knights formed a wedge, which the chronicle calls a pig, with the heaviest armour at the snout, and charged the middle of the line. The militia in the middle gave way, but not very far, and then the horsemen came in from the two sides. There were only a few dozen real knights. Most of the others were Estonian foot soldiers who had never been very clear what they were doing there, and they ran first. The chronicle says that they were chased for seven versts, to the far shore.
+
+In 1938 Eisenstein made a film of it, with music by Prokofiev. The Germans wear buckets on their heads, and at the end the ice cracks and the whole lot go down while the choir sings. It was shot in summer, and the ice was asphalt, glass and white sand. There is nothing about cracking ice in the chronicles. One of them says that the dead fell on the grass, so it must have ended on the shore.
+
+It wasn’t really a big battle. The Order’s own chronicle counts twenty knights killed. But the frontier did stop at the lake. On one side of it they write in Latin letters and on the other in Cyrillic, and they still do.
+
+=== grunwald
+@meta 1410.54|1410年7月15日|15 July 1410|b|坦能堡战役（格伦瓦尔德）|Battle of Grunwald (Tannenberg)|条顿骑士团|Teutonic Order|20.12,53.485|Teutonic Order,House of Jagiellon PL LT
+@zb 骑士团长派人给波兰国王送去两把剑，说要是您缺剑才不敢打，这两把送您。国王收下了。
+@eb The Grand Master sent the King of Poland two swords, in case it was a lack of swords that was keeping him from fighting. The King kept them.
+@key Kingdom of Poland|1409
+@note 阵形为示意，据多数史家的复原。/Formations are schematic, after the usual reconstruction.
+@st 两把剑/Two swords|7月15日上午/15 July, morning|1410.538|1410年7月15日/15 July 1410
+@st 立陶宛人“败退”/The Lithuanian flight|7月15日中午/15 July, midday|1410.5385|1410年7月15日/15 July 1410
+@st 团长之死/The Grand Master falls|7月15日傍晚/15 July, evening|1410.539|1410年7月15日/15 July 1410
+@col P=#b3202a L=#7a7f35 T=#2b2f33
+b|T|0|t1|20.085,53.4905|70,10|-38|条顿骑士团/Teutonic Order|e cav d=-34,-20 k=f:teu
+b|T|0|tr|20.055,53.501|40,9|-38|团长的十六面旗/The Grand Master’s 16 banners|e cav d=-24,-16
+b|P|0|p1|20.12,53.468|46,11|-38|波兰军/Poles|s cav d=20,20 k=f:polk
+b|L|0|l1|20.152,53.4875|42,10|-38|立陶宛军/Lithuanians|s cav d=26,6 k=f:lit
+b|T|1|t1|20.098,53.476|46,10|-38|
+b|T|1|t2|20.155,53.497|34,9|-10|追击立陶宛人/Chasing the Lithuanians|m cav d=0,-22
+b|T|1|tr|20.055,53.501|40,9|-38|
+b|P|1|p1|20.113,53.471|50,12|-38|波兰军苦战/Poles hold on|s cav d=24,20 k=f:polk
+b|L|1|l1|20.19,53.488|34,9|-60|立陶宛军退走/Lithuanians fall back|s cav d=20,10 k=f:lit
+w|L|5|1|20.155,53.489 20.18,53.49 20.21,53.487|
+b|T|2|t1|20.099,53.4765|40,10|-38|
+b|T|2|tr|20.11,53.489|36,10|10|团长冲锋/The Grand Master charges|m cav d=-10,-24 k=f:teu
+b|P|2|p1|20.115,53.471|56,12|-38|波兰军/Poles|s cav d=26,22 k=f:polk
+b|L|2|l1|20.142,53.4925|36,10|48|立陶宛人回来了/The Lithuanians come back|s cav d=18,-6 k=f:lit
+w|T|5|2|20.075,53.505 20.095,53.5 20.11,53.492|
+w|L|5|2|20.175,53.499 20.158,53.4965 20.145,53.494|
+w|P|4.5|2|20.095,53.462 20.082,53.47 20.086,53.482|
+i|knight15|60|0|20.05,53.482|
+i|knight|60|0|20.15,53.459|f
+i|horse_arch|56|1|20.205,53.476|f
+i|manarms|32|2|20.135,53.47|f
+p|坦能堡/Tannenberg|*|20.125,53.499|m d=0,-10
+p|格伦瓦尔德/Grunwald|*|20.045,53.4865|e d=-6,14
+c|jagiello|P|polk|*|20.185,53.445|雅盖沃/Władysław Jagiełło|波兰国王/King of Poland
+c|vytautas|L|lit|*|20.235,53.515|维陶塔斯/Vytautas|立陶宛大公/Grand Duke of Lithuania
+c|jungingen|T|teu|*|20.0,53.52|容金根/Ulrich von Jungingen|骑士团大团长/Grand Master
+@tags 战役/Battle,条顿骑士团/Teutonic Order
+@res 波兰与立陶宛军胜/Polish-Lithuanian victory
+@A polk 波兰与立陶宛/Poland and Lithuania;jagiello|雅盖沃/Władysław Jagiełło|国王/King;vytautas|维陶塔斯/Vytautas|大公/Grand Duke
+@B teu 条顿骑士团/Teutonic Order;jungingen|容金根/Ulrich von Jungingen|大团长/Grand Master
+@u knight|约 2.7–3 万人/27,000–30,000|阵亡约 4,000–5,000 人/4,000–5,000 killed|军队/Army|约 2–2.5 万人/20,000–25,000|阵亡约 8,000，被俘约 1.4 万/c. 8,000 killed, c. 14,000 taken|knight15
+@unote 各家估计相差很大，被俘人数出自当时的书信。/Estimates vary widely; the number of prisoners comes from letters of the time.
+@zh
+条顿骑士团到普鲁士来，是为了让异教徒信基督的。干了一百五十年，砖砌的大城堡盖了一百多座，马林堡是全欧洲最大的一座，粮食和琥珀生意也做得很好。附近最后一大群异教徒是立陶宛人，骑士团年年去打，欧洲各国的贵族也年年来参加，像现在去打猎一样，打完还有宴会，给表现好的人发奖。
+
+结果 1386 年立陶宛大公雅盖沃自己受洗了，娶了十二岁的波兰女王，成了波兰国王，还把全国的人排成队，一批一批领到河里，一批人起一个教名。骑士团很尴尬，异教徒没有了，那他们还在这儿干什么？他们对外说，那是假信。
+
+1410 年夏天，雅盖沃和堂弟维陶塔斯合兵一处，朝马林堡走来。7 月 15 日早上，两军在坦能堡碰上了。那天很热，骑士团早早在太阳底下排好队，穿着全套铠甲，还挖了些坑。对面迟迟不来，因为雅盖沃在做弥撒。做完一场，他又要了一场。
+
+大团长容金根等得冒火，派两个传令官送去两把出鞘的剑，说，借给您壮壮胆，要是嫌地方窄，我们可以往后退一点。雅盖沃说，剑我们有的是，不过这两把我收下。
+--
+维陶塔斯的立陶宛人先冲了上去，跟着一起冲的还有鞑靼骑兵和几个从斯摩棱斯克来的团。打了大约一个小时，立陶宛人掉头跑了。
+
+是真跑还是装跑，波兰人和立陶宛人吵了六百年。草原上的人是很会装跑的。反正骑士团左翼唱着歌追了出去，追得很远，看见对方的行李车就停下来捡东西。
+
+中间的波兰人这时候最难受，克拉科夫的大旗都倒了一回，又被抢着扶起来。有个德意志骑士认出了雅盖沃，端着长矛直冲过来，国王身边的文书奥莱希尼茨基手里没有像样的家伙，抓起半截断矛，把他从马上捅了下来。这位文书后来当了红衣主教。
+--
+快到傍晚，容金根亲自带着还没动过的十六面旗，从侧面冲下来，要一次解决。偏偏在这个时候，立陶宛人回来了，出现在他背后。
+
+有些骑士劝大团长走。他说，这么多好人死在我身边，我不能骑着马离开。他死在阵前，几乎所有的高级骑士也死在那里。剩下的退回车阵。史书上记着，波兰人在车里发现了成捆的镣铐，是准备抓了波兰俘虏用的，这下拿来正好；还有好多桶葡萄酒，雅盖沃怕自己人喝倒，下令全砸了，酒和血混在一起流到坡下去。
+
+雅盖沃走到马林堡用了十天，太慢了，里面已经有人关上了门，围了两个月，没拿下来。骑士团活了下来，可是赎俘虏赔款，借遍了债，后来发不出军饷，只好把马林堡抵给自己雇来的兵，这帮兵转手把它卖给了波兰国王。
+
+1914 年德国人在这附近打赢了俄国人，战场其实离得有三十公里，他们特意给取名叫坦能堡战役，说是报了五百年前的仇。
+@en
+The Teutonic Knights had come to Prussia to turn pagans into Christians. After a hundred and fifty years they had more than a hundred brick castles, including the largest in Europe at Marienburg, and a very good business in grain and amber. The last big supply of pagans was in Lithuania. They went and fought them every year, and gentlemen from all over Europe came along, as one might go somewhere for the shooting. There was a banquet afterwards, with prizes.
+
+Then in 1386 the Grand Duke of Lithuania, Jogaila, went and got baptised. He married the Queen of Poland, who was twelve, became King of Poland, and had his people led down to the river in batches, one Christian name to each batch. It put the Order in an awkward position. If there were no pagans, what were they there for? They told everyone that he didn’t mean it.
+
+In the summer of 1410 the King, whom the Poles called Jagiełło, joined up with his cousin Vytautas and marched on Marienburg. On the morning of 15 July they met the Order near Tannenberg. It was a very hot day. The knights had been drawn up in the sun since early morning in full armour, and had dug some pits. The other side didn’t appear. Jagiełło was hearing Mass. When it was over he asked for another one.
+
+The Grand Master, Ulrich von Jungingen, lost patience and sent two heralds with two naked swords, to give the King some courage, and to say that if he hadn’t enough room the Order would be glad to move back. Jagiełło said that he had plenty of swords, but that he would take these.
+--
+Vytautas’s Lithuanians charged first, with some Tatars, and some regiments from Smolensk. After about an hour they turned round and fled.
+
+Whether they were really fleeing is something that Poles and Lithuanians have been arguing about for six hundred years. On the steppe people were very good at pretending. At any rate the Order’s left wing went after them, singing, and went a long way, and when it came to the baggage it stopped to look through it.
+
+This was the worst part for the Poles in the middle. The great banner of Kraków went down and had to be fought for and put up again. A German knight recognised the King and came at him with his lance. Jagiełło’s secretary, Oleśnicki, hadn’t a proper weapon, so he picked up half a broken lance and knocked the man off his horse with it. He later became a cardinal.
+--
+Towards evening the Grand Master led out his last sixteen banners, which hadn’t fought yet, and came round to hit the Poles from the side and finish it. That was the moment when the Lithuanians came back, and they came back behind him.
+
+Some of the knights begged him to get away. He said that so many brave men had fallen beside him that he wasn’t going to ride off this field. He was killed, and so was nearly every senior officer of the Order. The rest ran for the wagons. The Poles are said to have found bundles of chains in them, brought along for Polish prisoners, which came in useful. There was also a great deal of wine. Jagiełło was afraid that his men would drink themselves unconscious and had the barrels broken, and it ran down the hill with the blood.
+
+He took ten days to get to Marienburg, which was too long. Somebody had shut the gates by then, and after two months he gave up. So the Order survived. But it had ransoms and an indemnity to pay, and it borrowed from everybody. In the end it couldn’t pay its own mercenaries and gave them Marienburg as security, and the mercenaries sold it to the King of Poland.
+
+In 1914 the Germans beat a Russian army not far away. The fighting was really some thirty kilometres off, but they made a point of calling it the Battle of Tannenberg, and said that it made up for the last one.
+
+=== hundred
+@meta 1337.4|1337–1453年|1337–1453|b|百年战争|Hundred Years’ War|||2.0,48.5|EN FR,Duchy of Burgundy
+@zb 英格兰国王说法国王位该归他。这场官司打了一百一十六年，换了十个国王，最后英格兰人只剩下加来。
+@eb The King of England said that he ought to be King of France as well. It took 116 years and ten kings to settle it, and at the end England had Calais.
+@key Kingdom of France|1336
+@st 克雷西的长弓/Longbows at Crécy|1337–1347年/1337–1347|1346.65|1346年8月26日/26 August 1346|france1415
+@st 国王被俘/A king captured|1355–1360年/1355–1360|1356.72|1356年9月19日/19 September 1356|france1415
+@st 英王坐进巴黎/An English king in Paris|1415–1429年/1415–1429|1420.4|1420年5月/May 1420|france1415
+@st 大炮收场/Cannon end it|1429–1453年/1429–1453|1453.54|1453年7月17日/17 July 1453|france1415
+@col E=#b3262e F=#2b4f9e B=#7a4f86
+w|E|6|0|-1.3,49.65 -0.35,49.2 1.2,48.95 2.0,49.4 1.85,50.2|爱德华三世/Edward III|m d=0,-20 i=longbow,26,.4,0,40,n
+w|F|5.5|0|2.35,48.9 2.2,49.5 1.98,50.15|腓力六世/Philip VI|s d=12,0 i=knight15,58,.5,56,10,f
+x|0|1.89,50.24|克雷西/Crécy
+w|E|6|1|-0.55,44.85 0.6,45.9 1.2,47.2 0.5,46.6|黑太子/The Black Prince|m d=0,24 i=longbow,26,.3,-34,-10,n
+w|F|5.5|1|1.7,47.9 1.0,47.2 0.5,46.75|约翰二世/John II|s d=10,-10 i=knight15,58,.3,60,-10,f
+x|1|0.38,46.53|普瓦捷/Poitiers
+w|E|6|2|0.1,49.55 1.3,50.0 2.1,50.45|亨利五世/Henry V|m d=-10,24 i=longbow,26,.2,-34,-10,n
+w|E|5.5|2|-0.2,49.2 1.0,49.1 2.2,48.9|亨利五世再来/Henry V again|m d=0,24
+w|B|5|2|4.9,47.4 3.8,48.0 2.6,48.75|勃艮第倒向英格兰/Burgundy sides with England|s d=8,14 i=manarms,28,.4,50,-10,f
+x|2|2.14,50.46|阿金库尔/Agincourt
+w|F|6|3|1.7,47.6 2.6,48.5 3.8,49.2|贞德与查理七世/Joan and Charles VII|s d=14,4 i=knight15,56,.5,60,14,n
+w|F|5.5|3|1.6,47.9 0.2,48.7 -0.6,49.2|比罗的大炮/Bureau’s cannon|e d=-14,-10 i=gun_siege,56,.5,-50,16,f
+w|F|5.5|3|1.0,47.2 0.4,46.0 0.0,44.95|
+x|3|-0.02,44.86|卡斯蒂永/Castillon
+p|巴黎/Paris|*|2.35,48.86|s
+p|加来/Calais|*|1.86,50.95|m d=0,-10
+p|波尔多/Bordeaux|*|-0.58,44.84|e
+p|奥尔良/Orléans|23|1.91,47.9|s d=8,14
+p|鲁昂/Rouen|23|1.1,49.44|e
+p|兰斯/Reims|3|4.03,49.25|s
+p|特鲁瓦/Troyes|2|4.07,48.3|s
+g|英吉利海峡/English Channel|16|*|-1.0,50.15|r=8 dk
+g|比斯开湾/Bay of Biscay|16|*|-2.6,46.0|dk
+c|edward3|E|en|0|-1.9,48.2|爱德华三世/Edward III|英格兰国王/King of England
+c|blackprince|E|en|1|-1.9,47.6|黑太子爱德华/The Black Prince|威尔士亲王/Prince of Wales
+c|john2|F|fra0|1|4.6,46.6|约翰二世/John II|法兰西国王/King of France
+c|henry5|E|en|2|-1.9,48.2|亨利五世/Henry V|英格兰国王/King of England
+c|charles7|F|fra|3|4.2,46.6|查理七世/Charles VII|法兰西国王/King of France
+@tags 战争/War,英法/England and France
+@res 法兰西胜/French victory
+@A en 英格兰/England;edward3|爱德华三世/Edward III|国王/King;blackprince|黑太子/The Black Prince|亲王/Prince;henry5|亨利五世/Henry V|国王/King
+@B fra 法兰西/France;john2|约翰二世/John II|国王/King;charles7|查理七世/Charles VII|国王/King;joan|贞德/Joan of Arc|统帅/Commander
+@u longbow|每次出征约 1–1.5 万人/10,000–15,000 a campaign|弓箭手占一半以上/More than half of them archers|军队/Army|每次出征约 1.5–3 万人/15,000–30,000 a campaign|骑士为主，后来靠火炮/First knights, later guns|knight15
+@zh
+法国的老国王一连死了三个儿子，直系男丁没了。外孙是英格兰国王爱德华三世，按血缘最近。法国人开会研究，得出结论：王位不能从女人那边传。这条规矩很古老，是刚刚想起来的。王位给了堂弟腓力六世。
+
+爱德华起先认了，后来为了波尔多那边的地跟腓力闹翻，就把法国的百合花也缝到自己的旗子上，说我才是法国国王。
+
+1346 年他在诺曼底上岸，一路烧过去，在克雷西被腓力的大军追上。英格兰人带的是长弓，农民从小练，一分钟能射十来箭。法国人先派热那亚弩手上，弩手刚淋了雨，弦是湿的，走了一整天，盾还在后面车上。他们往回退，法国骑士嫌挡路，从他们身上踩了过去。然后骑士们冲了十五六回，一直冲到天黑。同一边还有瞎了眼的波希米亚国王约翰，请人把他的马跟自己的马拴在一起，领他到前面去砍一剑。第二天，人们在一堆马中间找到了他们，缰绳还系着。
+
+第二年加来饿了十一个月，开了城。
+--
+接着黑死病来了，两边都没心思打，歇了几年。
+
+1356 年，爱德华的儿子黑太子从波尔多出来，一路抢，抢得走不动了，在普瓦捷被约翰二世截住。法国人多一倍。约翰吸取了克雷西的教训：长弓专射马，那我们下马走过去。于是骑士们把靴子尖和马刺去掉，穿着几十斤的铠甲，走了将近一公里的上坡。
+
+约翰二世自己打到最后，十四岁的小儿子站在旁边喊，父亲，看右边！父亲，看左边！他还是被围住了，好几个人抢着要当俘虏他的人，差点把他扯碎。晚上黑太子亲自给他端菜，夸他是今天打得最好的一个。
+
+赎金三百万金币，法国拿不出来。约翰被放回去筹钱，留个儿子在伦敦当人质。儿子跑了。约翰觉得丢人，自己又回到伦敦去坐牢，在那儿一直住到死，据说过得不错，伦敦人很喜欢他。
+--
+后来法国出了个聪明的国王，几乎不打大仗，一点一点把地方收了回来。再后来的查理六世发了疯，有时候不认识自己老婆，有时候觉得自己是玻璃做的，叫人在衣服里缝铁条，怕碰碎。叔叔和堂兄弟抢着替他当家，抢成了内战。
+
+英格兰的亨利五世看准机会过来，1415 年在阿金库尔打赢了一仗，两年以后又来，一座城一座城地拿诺曼底。法国两派坐下来谈和，谈着谈着，太子的人一斧头把勃艮第公爵砍死在桥上。勃艮第人一怒投了英格兰。一百年以后，有个修士把公爵的头骨拿给法国国王看，指着上面的洞说，陛下，英格兰人就是从这个洞里进来的。
+
+1420 年签了特鲁瓦条约：亨利娶公主，疯国王一死，他就当法国国王。眼看成了，亨利比疯国王早死了两个月，三十五岁，痢疾。英法两个王位，落在了一个九个月大的婴儿头上。
+--
+太子缩在卢瓦尔河南边，没钱，没信心，连自己是不是亲生的都不太确定，因为他亲妈在条约里暗示过。1429 年来了个乡下姑娘，叫贞德，解了奥尔良的围，领着他去兰斯加了冕。他当上国王以后，她被抓去烧死，他没有出一个子儿去赎。
+
+不过查理七世办了一件实在事，他有一对姓比罗的兄弟，不是贵族，懂算术，专管大炮。英格兰人占着的那些城堡，以前围一座要半年，现在几天轰开一座。一年收回了诺曼底。
+
+1453 年 7 月，英格兰老将塔尔博特去救卡斯蒂永，听说法国人撤了，其实看见的烟尘是他们把马赶出营地。他冲到跟前才发现，面前是一道壕沟，后面摆着三百门炮。他七十来岁，以前当过俘虏，发誓不再对法国国王穿铠甲，那天真的没穿。
+
+一百年前，长弓从坡上把骑士射倒；这回轮到长弓手往炮口上冲。仗就这么停了，也没签和约。英格兰人只剩加来一座城，可是他们的国王一直自称法国国王，一直称到 1801 年，那时候法国连国王都没有了。
+@en
+Three brothers were kings of France one after another, and none of them left a son. The nearest male relation was their sister’s boy, Edward III of England. The French held a meeting and concluded that the crown couldn’t come down through a woman. It was a very ancient rule that they had just remembered. They gave it to a cousin, Philip VI.
+
+At first Edward accepted this. Then the two of them fell out over the country round Bordeaux, and Edward put the French lilies on his flag and said that he was King of France.
+
+In 1346 he landed in Normandy and burned his way across it, and Philip caught up with him at Crécy. The English had longbows. A man had to start on one as a child, and could then shoot ten or more arrows a minute. The French sent forward some Genoese crossbowmen, who had been marching all day, had wet strings, and had left their big shields in the wagons. When they fell back they got in the knights’ way, and the knights rode over them. Then the knights charged, some fifteen times, until it was dark. The King of Bohemia was there on the French side. He was blind. He had his horse tied to his knights’ horses so that they could lead him far enough forward to strike one blow. They were found the next day, all together, with the reins still tied.
+
+The year after that, Calais opened its gates. It had been starved for eleven months.
+--
+Then the plague came, and for some years nobody felt like fighting.
+
+In 1356 Edward’s son, the Black Prince, came out of Bordeaux and collected so much loot that he couldn’t get away with it, and John II cut him off near Poitiers with twice as many men. John had thought about Crécy. The archers shot the horses; very well, they would walk. So the knights took off their spurs and went most of a kilometre uphill on foot in full armour.
+
+King John fought to the end, with his youngest son beside him, who was fourteen, calling out, “Father, look right! Father, look left!” He was taken all the same, and very nearly pulled to pieces by the people who wanted to be the one who had captured him. That evening the Black Prince waited on him at supper, and told him that nobody had fought better that day.
+
+The ransom was three million gold crowns, which France hadn’t got. John was let out to raise it, and left one of his sons in London as security. The son ran away. John was so ashamed that he went back to London and gave himself up. He lived there until he died, quite comfortably, and Londoners were fond of him.
+--
+After him France had a clever king, who fought almost no battles and quietly got nearly everything back. The next one, Charles VI, went mad. Some days he didn’t know his wife. Some days he believed that he was made of glass, and had iron rods sewn into his clothes in case somebody bumped into him. His uncles and cousins competed to run the country for him, and it turned into a civil war.
+
+Henry V of England saw his chance. In 1415 he won at Agincourt, and two years later he came back and took Normandy one town at a time. The two French parties met to make peace, on a bridge, and one of the Dauphin’s men put an axe into the Duke of Burgundy’s head. The Burgundians went over to the English. A hundred years later a monk showed the Duke’s skull to a king of France. “Sire,” he said, “that is the hole by which the English came into France.”
+
+By the treaty of Troyes, in 1420, Henry married the mad king’s daughter, and was to be King of France as soon as the old man died. But Henry died first, by two months, of dysentery, at thirty-five. Both crowns went to a baby of nine months.
+--
+The Dauphin was south of the Loire with no money and no confidence. He wasn’t even sure that he was his father’s son, since his mother had more or less said in the treaty that he wasn’t. In 1429 a village girl called Joan turned up, drove the English away from Orléans and took him to Reims to be crowned. When she was caught and burned he didn’t offer a penny for her.
+
+He did do one very useful thing. He had two brothers named Bureau, who weren’t noblemen but were good at arithmetic, and he gave them the guns. A castle used to take six months. They could knock one open in a few days, and had Normandy back within a year.
+
+In July 1453 old Talbot marched to relieve Castillon. Somebody told him that the French were leaving, because there was a cloud of dust. They were only moving their horses. He charged, and found himself in front of a ditch with three hundred guns behind it. He was about seventy. He had been a prisoner once, and had sworn never to wear armour against the King of France again, and that day he wasn’t wearing any.
+
+A century before, it had been knights riding at archers. Now it was archers running at cannon. After that it just stopped. Nobody signed anything. The English had Calais, and nothing else. Their kings went on calling themselves kings of France until 1801, by which time the French had stopped having kings themselves.
+
+=== messina
+@key Kingdom of Sicily
+@zh
+瘟疫大概是从中亚草原沿着商路过来的。1346 年，它到了黑海北岸的卡法，那是热那亚人的一座商城，正被蒙古军队围着。蒙古人自己先病倒了一大片。一个意大利公证人写道，他们把尸体用投石机抛进了城里。
+
+1347 年 10 月，十二条热那亚船开进西西里的墨西拿港。码头上的人走上船，发现水手大多已经死了，剩下的人腋下和大腿根长着鸡蛋大的肿块，流着血和脓，身上有黑斑。几天以后，城里人把船赶了出去。病已经留在岸上了。
+
+第二年 1 月它到了马赛，春天到佛罗伦萨，夏天到巴黎，秋天到伦敦，走得差不多和人一样快。得了病的人，多数三五天就死。没有人知道是怎么传上的。巴黎大学的医生回答国王说，是 1345 年三颗行星在宝瓶宫相会，弄坏了空气。真正的原因在跳蚤身上，跳蚤在老鼠身上，这件事要再过五百五十年才弄清楚。
+
+佛罗伦萨死了一半以上的人。薄伽丘写道，兄弟丢下兄弟，妻子丢下丈夫，还有更难相信的，父母不肯去看自己的孩子。锡耶纳有个鞋匠，后来也管税，他在账本里记着：我用自己的手，把五个孩子埋了。没有人为死人哭，因为每个人都在等着自己死。
+
+人们想知道是谁的错。有人说是自己的罪，成群结队光着背走过城市，用带铁刺的鞭子抽自己。有人说是犹太人往井里下了毒。教宗发了两次诏书，说犹太人也一样在死，这种话没有道理。许多城市不听。1349 年情人节那天，斯特拉斯堡把犹太人赶到墓地里的一座木台上烧了，大约有两千人。那时候瘟疫还没有到斯特拉斯堡。
+
+四年以后，它走遍了欧洲，停了下来。三个人里死了一个，有的地方是两个人里死一个，总数大概在两千五百万到五千万之间。整座整座的村子空了，牛在没人收的麦田里走。
+
+活下来的人发现，干活的人少了，工钱涨了。国王下令工钱不许涨，没有什么用。很多地方的农奴就这样走开了，再也没有回来。
+
+以后每隔十来年，它还会再来一次，一直来了三百多年。爱尔兰有位修士叫约翰·克林，他一条一条地记下死的人，最后写，我留下几张空白的羊皮纸，万一将来还有人活着，可以把这件事接着写下去。后面是另一个人的笔迹，写的是：看来作者就死在了这里。
+@en
+It probably came out of the grasslands of Central Asia along the trade roads. In 1346 it reached Caffa, a Genoese trading city on the Black Sea that a Mongol army was besieging. It was the Mongols who fell ill first. An Italian notary wrote that they put their dead on the catapults and threw them over the walls.
+
+In October 1347 twelve Genoese ships came into the harbour of Messina in Sicily. The people who went on board found most of the sailors dead. The others had swellings the size of eggs under their arms and in the groin, which ran with blood and pus, and black marks on their skin. After a few days the city drove the ships out. By then it was ashore.
+
+It was in Marseilles by January, in Florence by the spring, in Paris by the summer and in London by the autumn. It went at about the pace of a man walking. Most of those who caught it were dead in three to five days, and no one knew how they had caught it. The doctors of the University of Paris told the King that three planets had met in Aquarius in 1345 and corrupted the air. The cause was in fleas, and the fleas were on rats. It would take another five hundred and fifty years to find that out.
+
+In Florence more than half the people died. Boccaccio wrote that brother left brother, and wife left husband, and, what was harder to believe, that fathers and mothers would not go to their own children. In Siena there was a shoemaker who also kept accounts for the city. He wrote in his chronicle that he had buried his five children with his own hands. No one wept for the dead, he said, because everyone was waiting to die.
+
+People wanted to know whose fault it was. Some thought that it was their own, and went in crowds from town to town, bare to the waist, beating themselves with whips that had iron points in them. Others said that the Jews had poisoned the wells. The Pope issued two bulls pointing out that Jews were dying like everyone else. Many towns took no notice. On St Valentine’s Day 1349 the people of Strasbourg burned their Jews on a wooden platform in the cemetery, perhaps two thousand of them. The plague had not yet come to Strasbourg.
+
+After four years it had been everywhere in Europe, and it stopped. One person in three had died, and in some places one in two. It may have been twenty-five million people, and it may have been fifty. Whole villages were empty. Cattle walked about in corn that no one had come to cut.
+
+Those who were left found that there were few people to do the work and that wages had gone up. Kings ordered them to go down again, and it made little difference. In many places the serfs simply walked away and did not come back.
+
+It returned every ten years or so for more than three centuries. In Ireland a friar named John Clyn wrote down the names of the dead one after another. At the end he said that he was leaving some blank parchment, in case anyone should still be alive to go on with the work. After that there is a line in a different hand. It says that here, it seems, the author died.
+
+=== agincourt
+@key Kingdom of England|1414
+@note 阵形据现代考证，两侧树林按当时记载示意。/Formations after modern research; the woods on either side are sketched from contemporary accounts.
+@st 走不动的英军/An army that wanted to go home|10月8–24日/8–24 Oct|1415.81|1415年10月24日/24 October 1415|agin3
+@st 泥地冲锋/Across the mud|10月25日上午/25 Oct, morning|1415.815|1415年10月25日/25 October 1415|agincourt2
+@st 挤死人的胜仗/Crushed|10月25日中午/25 Oct, midday|1415.8155|1415年10月25日/25 October 1415|agincourt2
+@col E=#b3262e F=#2b4f9e K=#4b6b3f
+w|E|6|0|0.1,49.52 1.0,49.95 1.75,50.1 2.4,49.95 2.9,49.85 2.75,50.15 2.4,50.4 2.16,50.46|亨利五世，17 天走 400 公里/Henry V, 400 km in 17 days|e d=-10,10 i=longbow,26,.35,0,-40,n
+w|E|3.5|0|2.12,50.5 2.0,50.7 1.88,50.92|想去加来/Meaning to get to Calais|e d=-12,-8 dash
+w|F|6|0|1.1,49.42 2.0,49.75 2.7,50.0 2.5,50.35 2.2,50.5|法军拦路/The French get in front|s d=8,20 i=knight15,58,.4,40,30,n
+x|0|2.14,50.47|阿金库尔/Agincourt
+a|K|12|2.107,50.469 2.121,50.4685 2.126,50.461 2.124,50.452 2.112,50.449
+a|K|12|2.150,50.47 2.165,50.4685 2.166,50.452 2.153,50.4505 2.147,50.46
+b|E|1|e1|2.137,50.4535|58,9|0|亨利五世/Henry V|m d=0,24 k=f:en
+b|E|1|e2|2.1285,50.4555|22,9|-35|长弓手/Longbowmen|e d=-18,8
+b|E|1|e3|2.1455,50.4555|22,9|35|长弓手/Longbowmen|s d=18,8
+b|F|1|f1|2.137,50.4615|74,14|0|下马的骑士/Knights on foot|s d=48,-6 k=f:fra
+b|F|1|f2|2.137,50.4665|80,14|0|第二线/Second line|s d=50,-6
+b|F|1|f3|2.137,50.4715|84,12|0|骑兵后卫/Mounted rearguard|m cav d=0,-22
+w|F|5|1|2.137,50.4602 2.137,50.458 2.137,50.4558|
+w|F|4|1|2.129,50.463 2.1275,50.4605 2.128,50.4578|骑兵/Cavalry|e d=-14,-6
+i|longbow|28|1|2.121,50.4515|
+i|knight15|60|1|2.156,50.4745|f
+b|E|2|e1|2.137,50.4537|58,9|0|
+b|E|2|e2|2.1305,50.4575|20,10|75|弓箭手拿起斧头/Archers with axes and mallets|e d=-14,0
+b|E|2|e3|2.1435,50.4575|20,10|105|
+b|F|2|f1|2.137,50.4565|46,20|0|挤成一堆/Jammed together|s d=34,-14
+b|F|2|f2|2.137,50.4605|60,14|0|
+b|F|2|f3|2.137,50.474|80,10|0|不肯再上/Not going in|m cav d=0,-22
+w|F|4.5|2|2.137,50.4642 2.137,50.463 2.137,50.4615|
+i|manarms|32|2|2.122,50.4535|
+p|阿金库尔/Agincourt|12|2.1417,50.4636|s d=70,10 nd
+p|特拉默库尔/Tramecourt|12|2.1535,50.4615|s d=10,0
+p|梅松塞勒/Maisoncelle|12|2.139,50.4465|m d=0,18
+p|阿夫勒尔/Harfleur|0|0.2,49.51|m d=0,-10
+p|加来/Calais|0|1.86,50.95|s
+p|索姆河/Somme|0|2.3,49.9|m d=0,20 nd dk
+c|henry5|E|en|0|0.3,50.75|亨利五世/Henry V|英格兰国王/King of England
+c|henry5|E|en|12|2.105,50.4545|亨利五世/Henry V|英格兰国王/King of England
+c|albret|F|fra|0|3.0,49.35|达尔布雷/Charles d’Albret|法兰西大元帅/Constable of France
+c|albret|F|fra|12|2.172,50.472|达尔布雷/Charles d’Albret|法兰西大元帅/Constable of France
+@tags 战役/Battle,百年战争/Hundred Years’ War
+@res 英军胜/English victory
+@A en 英军/English;henry5|亨利五世/Henry V|国王/King;york|约克公爵/Duke of York|右翼/Right wing
+@B fra 法军/French;albret|达尔布雷/Charles d’Albret|大元帅/Constable;boucicaut|布锡考特/Boucicaut|元帅/Marshal
+@u longbow|约 6,000–9,000 人/6,000–9,000|阵亡约 400–600 人/400–600 killed|军队/Army|约 1.2–2.5 万人/12,000–25,000|阵亡约 6,000 人/c. 6,000 killed|knight15
+@unote 法军人数争议很大。英军约五分之四是弓箭手。/The size of the French army is much disputed. About four in five of the English were archers.
+@zh
+亨利五世 1415 年 8 月过了海，打算先拿下港口阿夫勒尔，再去巴黎看看。围城围了五个星期，城倒是拿下了，军队也拉了五个星期的肚子，死的死，送回国的送回国。大家劝他坐船回家。他嫌丢人，决定带着剩下的几千人沿着海岸走到加来，二百公里，八天的干粮，算是示个威。
+
+走到索姆河，渡口全有人守着。他只好往上游走，越走离加来越远，走了好些天才找到一个没人看的地方过了河。干粮早吃完了，大家啃胡桃，下着雨，许多弓箭手因为拉肚子，索性把裤子割开了走路。
+
+10 月 24 日，翻过一道坡，前面整个山谷都是法国人。那天夜里亨利下令谁也不许出声，出声的贵族没收马匹，出声的士兵割耳朵。法国人那边热闹得很，据说在掷骰子，赌明天抓住的俘虏归谁。
+--
+两片树林中间夹着一块刚翻过、种上麦子的地，雨下了一整夜。两边一早排好队，谁也不动。法国人不急，反正英格兰人饿着。
+
+亨利只好自己先动。他让全军往前挪了几百米，弓箭手每人扛着一根两头削尖的木桩，走到射程以内，把木桩往地上一插，开始射箭。
+
+法国人这下动了。先来的是骑兵，马撞上木桩，掉头就跑，把后面的自己人踩了一通。然后是下了马的骑士，几千人，从头到脚包着铁，二三十公斤，低着头不敢抬脸，怕箭从面罩缝里钻进来，一步一步走过三百米刚翻过的烂泥，每一脚都陷到小腿。前面的走不动，后面的还在往前挤，两边的树林越收越窄。
+--
+走到跟前的人已经累得举不起胳膊了，又挤得没地方抡家伙。摔倒的人爬不起来，后面的人倒在他上面，好些人根本没受伤，是闷死在泥里的。
+
+箭射完了，英格兰弓箭手扔下弓，拿起敲木桩的锤子和斧头，光着腿跑了过去。他们没穿铠甲，在泥里灵活得很，三个人围一个。约克公爵也死在这种人堆里，身上据说没有伤口。
+
+半个小时就差不多了，剩下的是从人堆里往外扒俘虏，按规矩有钱人可以换赎金。这时有人喊，后面的行李被抢了，法国人又要上来了！亨利手边的俘虏比自己的兵还多，下令除了最贵的那些，全部杀掉。骑士们不肯动手，一来不体面，二来那都是钱。他派了两百个弓箭手去办。后来发现，抢行李的只是附近的村民。
+
+法国死了六千来人，三位公爵，好几位伯爵，大元帅也在里面，许多家族一天死光了男人。英格兰死了几百个。11 月伦敦人在桥上搭了巨人像迎接亨利，喷泉里流的是葡萄酒。
+
+五年以后，他娶了法国公主。
+@en
+Henry V crossed the Channel in August 1415, meaning to take the port of Harfleur and then have a look at Paris. The siege took five weeks. He got the town, but the army had had dysentery the whole time, and a great many of them had died or been shipped home. He was advised to go home too. He thought that would look bad, and decided instead to walk to Calais with what he had left, two hundred kilometres along the coast, with eight days’ food, just to show that he could.
+
+When he got to the Somme there were Frenchmen at every crossing. So he had to go upstream, which was away from Calais, for days and days, before he found a ford that nobody was guarding. The food had run out. They were eating nuts. It was raining, and a good many of the archers had such trouble with their insides that they had cut away their breeches and were marching without them.
+
+On 24 October they came over a rise, and the whole valley in front was full of the French. That night Henry ordered complete silence. A gentleman who made a noise would lose his horse, and a common soldier would lose an ear. It was livelier on the other side, where they are said to have been playing dice for the prisoners they were going to take.
+--
+There was a field between two woods, newly ploughed and sown with wheat, and it had rained all night. In the morning both sides lined up, and then nothing happened. The French were in no hurry. It was the English who were hungry.
+
+So Henry had to start. He moved the whole army forward a few hundred yards. Every archer was carrying a stake sharpened at both ends. When they were in range they hammered the stakes into the ground and began to shoot.
+
+That got the French moving. First came some cavalry. The horses met the stakes, turned round, and galloped back through their own men. Then came the knights on foot, thousands of them, in steel from head to toe. They kept their heads down, because of arrows coming in at the eyeholes, and walked three hundred yards through fresh plough, up to the shins at every step. The ones in front were hardly moving and the ones behind kept pushing, and the woods came in on both sides.
+--
+When they got there they were too tired to lift their arms, and too tightly packed to swing them. A man who fell couldn’t get up, and somebody fell on top of him. Many of the dead weren’t wounded at all. They had suffocated in the mud.
+
+The archers ran out of arrows, dropped their bows, picked up the mallets they had used for the stakes, and ran out with their bare legs. They had no armour, so the mud didn’t bother them, and they went three to a knight. The Duke of York was found dead in one of the heaps. It’s said that there wasn’t a mark on him.
+
+It had taken about half an hour. The English were pulling prisoners out of the piles, because a rich one was worth a ransom, when somebody shouted that the baggage was being robbed and the French were coming again. Henry had more prisoners by then than soldiers. He gave orders to kill all but the most expensive ones. The knights refused. It wasn’t honourable, and it was also a great deal of money. He sent two hundred archers to do it. It turned out that the people robbing the baggage were from the village.
+
+The French had lost some six thousand men, among them three dukes, several counts and the Constable of France, and there were families that lost every man they had. The English dead were in the hundreds. In November London put up giants on the bridge to welcome Henry home, and the fountains ran with wine.
+
+Five years later he married the French king’s daughter.
+
+=== orleans
+@key Kingdom of France|1428
+@st 见太子/Meeting the Dauphin|1429年2–4月/Feb–Apr 1429|1429.2|1429年3月/March 1429|orleans3
+@st 图雷勒要塞/Les Tourelles|5月4–8日/4–8 May|1429.35|1429年5月7日/7 May 1429|orleans2
+@st 去兰斯加冕/To Reims|1429年7月17日/17 July 1429|1429.54|1429年7月17日/17 July 1429|orleans3
+@st 鲁昂/Rouen|1430–1431年/1430–1431|1431.41|1431年5月30日/30 May 1431|orleans3
+@col F=#2b4f9e E=#b3262e B=#7a4f86
+w|F|5|0|5.65,48.3 4.0,47.7 2.0,47.2 0.35,47.15|贞德去希农/Joan rides to Chinon|m d=0,24 i=knight15,54,.5,0,-32,f
+w|F|5|0|0.7,47.38 1.3,47.6 1.8,47.82|运粮军/The relief convoy|m d=0,-20
+f|F|1|1.898,47.9035 1.902,47.9055 1.910,47.9055 1.917,47.904 1.9175,47.9005 1.912,47.8975 1.904,47.8965 1.898,47.8985 1.898,47.9035|wall
+f|F|1|1.904,47.8965 1.9035,47.894 1.903,47.8915|way
+b|E|1|t|1.903,47.8905|13,13|0|图雷勒/Les Tourelles|e d=-14,4
+b|E|1|s1|1.888,47.901|10,10|0|英军堡垒/English forts|e d=-14,-6
+b|E|1|s2|1.892,47.907|10,10|0|
+b|E|1|s3|1.905,47.911|10,10|0|
+b|E|1|s4|1.938,47.9|10,10|0|圣卢堡/Saint-Loup|s d=14,-4
+b|E|1|s5|1.909,47.8895|11,11|0|奥古斯丁修院/Les Augustins|s d=14,12
+w|F|5|1|1.918,47.9025 1.926,47.902 1.934,47.9008|5月4日/4 May|m d=0,-18
+w|F|5|1|1.9165,47.8985 1.917,47.894 1.912,47.8905|5月6日/6 May|s d=12,6
+w|F|5.5|1|1.9085,47.8885 1.9055,47.8885 1.9037,47.8895|5月7日/7 May|m d=20,34 i=manarms,30,0,46,6,f
+i|knight15|60|1|1.93,47.892|f
+i|longbow|28|1|1.878,47.8955|
+w|F|6|2|2.2,47.7 3.2,47.85 3.9,48.25 4.3,48.9 4.05,49.22|贞德领太子北上/Joan takes the Dauphin north|m d=0,24 i=knight15,58,.4,30,30,n
+x|2|4.03,49.25|兰斯/Reims
+w|B|5|3|2.83,49.42 2.6,49.9 1.8,50.15 1.15,49.5|勃艮第人把她卖给英格兰/Sold by the Burgundians to the English|s d=14,-4
+x|3|1.09,49.44|鲁昂/Rouen
+p|栋雷米/Domrémy|02|5.67,48.44|m d=0,-10
+p|希农/Chinon|02|0.24,47.17|e
+p|奥尔良/Orléans|023|1.91,47.9|s d=8,-4
+p|巴黎/Paris|023|2.35,48.86|s
+p|贡比涅/Compiègne|3|2.83,49.42|s
+p|特鲁瓦/Troyes|2|4.07,48.3|s d=8,12
+p|圣十字大教堂/Cathedral|1|1.9103,47.9018|m d=0,-8
+g|卢瓦尔河/Loire|16|1|1.93,47.8945|r=-10 dk
+c|joan|F|fra|0|3.6,46.6|贞德/Joan of Arc|“圣女”/“The Maid”
+c|joan|F|fra|1|1.95,47.885|贞德/Joan of Arc|“圣女”/“The Maid”
+c|joan|F|fra|23|3.6,46.7|贞德/Joan of Arc|“圣女”/“The Maid”
+c|charles7|F|fra|02|-0.6,46.7|查理七世/Charles VII|王太子，后为国王/Dauphin, then King
+c|bedford|E|en|3|-0.4,48.4|贝德福德公爵/Duke of Bedford|英格兰摄政/English regent
+@tags 围城/Siege,百年战争/Hundred Years’ War
+@res 法军胜/French victory
+@A fra 法军/French;joan|贞德/Joan of Arc|“圣女”/“The Maid”;dunois|迪努瓦/Dunois|守将/Commander;charles7|查理七世/Charles VII|王太子/Dauphin
+@B en 英军/English;bedford|贝德福德/Duke of Bedford|摄政/Regent;talbot|塔尔博特/John Talbot|将领/Commander
+@u knight15|约 6,400 名士兵及市民/c. 6,400 soldiers and townsmen|损失约 2,000 人/c. 2,000 lost|军队/Army|约 5,000 人/c. 5,000|损失约 4,000 人/c. 4,000 lost|longbow
+@zh
+栋雷米村的贞德十三岁起听见有人跟她说话。她说是天使长米迦勒，还有两位女圣徒。他们一开始只叫她做个好姑娘，后来叫她去把英格兰人赶走，带太子去加冕。她说我不会骑马也不会打仗。他们说，去。
+
+她去找附近的守备队长。队长让她亲戚给她两巴掌，送回家去。她又去，又去。第三回，队长给了她一匹马，一把剑，说，去吧，会怎么样就怎么样吧。她剪短头发，换上男装，十一天穿过敌人的地盘，到了希农。
+
+太子查理想试试她，自己混在几百个人里，叫别人坐他的位置。她走过去，直接在他面前跪下了。两个人单独谈了一会儿，说了什么谁也不知道，反正他出来的时候脸上有光。然后神学家们审了她三个星期。有位教授问，你听见的声音说什么方言？教授自己口音很重。她说，比您说得好。
+
+奥尔良已经被围了半年，再丢掉，太子就只剩南边一块了。横竖没有别的办法，他给了她一套盔甲。
+--
+英格兰人修了一圈堡垒围着奥尔良，人手不够，圈没有合拢。贞德跟着运粮队从东边进了城，全城的人举着火把来摸她的马。她给英格兰人写信，说我是上帝派来把你们一个一个打出去的。英格兰人回信骂她是放牛的，抓住了要烧。她听了哭了一场。
+
+守将们开会老是不叫她，说等援兵。她自己带人冲了出去。4 日拿下东边的圣卢堡，6 日过河拿下修道院。7 日打桥头的图雷勒要塞，她扛着梯子冲在前面，中午一支箭射进了肩膀，扎进去半掌深。她又哭了，自己把箭拔出来，抹了点油。打到傍晚，将军说收兵吧。她说再等等，去葡萄园里祷告了一刻钟，回来拿起旗子，插到了墙根底下。
+
+士兵们一看旗到了，全拥了上去。英格兰守军往后退，脚下的桥被火船烧断了，指挥官穿着全副铠甲掉进了卢瓦尔河。
+
+第二天是星期天，英格兰人排开队伍想打一场，她说主日不打仗，他们要走就让他们走。他们就走了。围了七个月，她来了九天。
+--
+下一步，将军们想去打诺曼底，她说去兰斯。兰斯在敌人地盘中间，但是一千年来法国国王都在那儿加冕，不去就不算数。一路上的城一个接一个开了门。到特鲁瓦的时候没粮了，正好地里有一大片豆子，是一个修士去年冬天一直劝大家种的，说会有人来吃。
+
+7 月 17 日，查理在兰斯大教堂戴上王冠，贞德举着旗站在旁边。后来审她的人问，凭什么是你的旗子进教堂？她说，它吃过苦，也该享点荣光。
+
+她说完成了，想回家放羊。没有让她走。
+--
+后来就不顺了。打巴黎没有打下来，腿上中了一箭，查理忙着跟勃艮第人谈判，把军队解散了。1430 年 5 月，她在贡比涅城外断后，吊桥拉起来的时候她还在外面，勃艮第人把她从马上扯了下来。一万金币，卖给了英格兰人。查理没有出价。
+
+在鲁昂，一位主教带着六十来个教士审她，要证明她是女巫，那么查理的王冠就是巫术弄来的。有一天他们问，你知不知道自己是否蒙受上帝的恩典？这是个圈套，说知道，是狂妄，说不知道，就是认罪。她说，如果没有，愿上帝赐给我；如果有，愿上帝让我留在其中。记录的书记官写道，审问的人都愣住了。她不识字。
+
+1431 年 5 月 30 日，他们在旧市场上把她烧死了。她要了一个十字架，一个英格兰士兵用木棍给她绑了一个。她喊了好几遍耶稣。烧完以后，他们把骨灰扔进了塞纳河，怕有人捡。她十九岁左右。
+
+二十五年后，查理七世已经收回了鲁昂，他不太喜欢自己的王冠是靠一个女巫戴上的，于是重新开庭，判她无罪。那位审她的主教理发时死在了椅子上，没赶上。1920 年，教会封她为圣徒。
+@en
+From the age of about thirteen, Joan, from the village of Domrémy, heard people speaking to her. They were the archangel Michael, she said, and two saints. At first they only told her to be a good girl. Later they told her to drive out the English and take the Dauphin to be crowned. She said that she couldn’t ride and didn’t know how to fight. They said, go.
+
+She went to the captain of the nearest garrison. He told her cousin to slap her and take her home. She came back. She came back again, and the third time he gave her a horse and a sword. “Go,” he said, “and let come what may.” She cut her hair short and put on men’s clothes, and rode for eleven days through enemy country to Chinon.
+
+The Dauphin thought he would test her. He stood in the crowd, some hundreds of people, and let somebody else be him. She went straight over and knelt down in front of him. They talked by themselves for a while. Nobody knows what she told him, but he came out looking quite different. Then the theologians examined her for three weeks. One of them, who had a strong Limousin accent, asked what sort of French her voices spoke. “Better than yours,” said Joan.
+
+Orléans had been under siege for half a year, and if it fell there would be very little left for him to be king of. He had no other ideas. He had a suit of armour made for her.
+--
+The English had built a ring of forts round Orléans, but hadn’t enough men to close it. Joan came in from the east with a food convoy, and the whole town turned out with torches to touch her horse. She wrote to the English that God had sent her to push them out of France, every one. They wrote back that she was a cowgirl and that they would burn her when they caught her. She cried about that.
+
+The commanders kept having meetings without telling her, at which they decided to wait for reinforcements. She went out and attacked. On the 4th she took the fort of Saint-Loup, and on the 6th the one in the monastery across the river. On the 7th they went for the towers at the end of the bridge, and she was at the front with a ladder. At midday an arrow went into her shoulder, a hand’s breadth deep. She cried again, pulled it out and had some oil put on it. By evening the general wanted to call it off. She asked him to wait, went and prayed in a vineyard for a quarter of an hour, came back, took her banner, and carried it up to the foot of the wall.
+
+When the soldiers saw it there they all went at once. The English fell back across a wooden bridge, which had been set alight from a boat underneath, and it broke, and their commander went into the Loire in full armour.
+
+The next day was Sunday. The English drew up in the open and offered battle. She said that one didn’t fight on a Sunday, and that if they wanted to leave they should be allowed to. They left. The siege had lasted seven months, and she had been there for nine days.
+--
+The generals wanted to go to Normandy next. She said Reims. It was in the middle of enemy country, but French kings had been crowned there for a very long time, and it didn’t count anywhere else. One town after another opened its gates. Outside Troyes they had nothing to eat, except that the fields were full of beans. A friar had been going about all winter telling people to plant them, because somebody would be coming.
+
+On 17 July Charles was crowned in Reims cathedral, and Joan stood beside him with her banner. At her trial they asked why it should have been hers, out of all of them. “It had shared the hardship,” she said. “It was right that it should share the honour.”
+
+She said that she had finished now, and would like to go home and look after the sheep. They didn’t let her.
+--
+After that it went wrong. They attacked Paris and failed, and she was hit in the leg. Charles was busy negotiating with the Burgundians, and disbanded the army. In May 1430 she was covering a retreat outside Compiègne, and when the drawbridge went up she was on the wrong side of it. A Burgundian pulled her off her horse. They sold her to the English for ten thousand francs. Charles made no offer.
+
+At Rouen a bishop and some sixty clergymen tried her. If she was a witch, then Charles owed his crown to witchcraft. One day they asked her whether she knew herself to be in God’s grace. It was a trap. To say yes was presumption, and to say no was a confession. “If I am not,” she said, “may God put me there, and if I am, may God keep me there.” The notary wrote that those who were questioning her were stupefied. She couldn’t read.
+
+On 30 May 1431 they burned her in the Old Market. She asked for a cross, and an English soldier tied two sticks together and gave it to her. She called on Jesus several times. Afterwards they threw the ashes into the Seine, so that nobody could collect them. She was about nineteen.
+
+Twenty-five years later Charles had Rouen back, and didn’t care to have been crowned by a witch. There was a new trial, and she was found innocent. The bishop who had condemned her had died some time before, while he was being shaved. In 1920 she was made a saint.
+
+=== bosworth
+@key Kingdom of England|1484
+@note 战场按 2009 年考古发现定位。/The site follows the finds of 2009.
+@st 谁的那一边/Whose side are you on?|8月22日早晨/22 Aug, morning|1485.64|1485年8月22日/22 August 1485|bosworth2
+@st 一匹马的冲锋/The charge|8月22日上午/22 Aug, late morning|1485.6405|1485年8月22日/22 August 1485|bosworth2
+@col Y=#8f2a3a T=#2f7a4c S=#7a5a2f
+b|Y|0|y1|-1.402,52.5925|50,11|60|诺福克公爵/Duke of Norfolk|m d=0,-32
+b|Y|0|y2|-1.392,52.5965|34,11|60|理查三世/Richard III|s d=24,-10
+b|Y|0|y3|-1.383,52.6|40,11|60|诺森伯兰伯爵/Earl of Northumberland|s d=20,4
+b|T|0|t1|-1.425,52.5865|44,11|60|牛津伯爵/Earl of Oxford|e d=-22,-14
+b|T|0|t2|-1.434,52.581|14,9|60|亨利·都铎/Henry Tudor|e d=-14,12
+b|S|0|s1|-1.408,52.578|40,11|10|斯坦利兄弟，观望/The Stanleys, watching|m d=0,26
+w|T|5|0|-1.421,52.588 -1.414,52.59 -1.408,52.5915|
+i|manarms|32|0|-1.443,52.5895|
+i|gun_siege|56|0|-1.394,52.5865|f
+b|Y|1|y1|-1.408,52.591|44,10|60|
+b|T|1|t1|-1.415,52.589|44,11|60|
+b|Y|1|y3|-1.383,52.6|40,11|60|一动不动/Never moved|s d=20,4
+b|T|1|t2|-1.429,52.5815|14,9|60|亨利·都铎/Henry Tudor|e d=-14,-12
+b|S|1|s1|-1.421,52.578|36,11|-40|威廉·斯坦利出手/Sir William Stanley moves|m d=10,28
+w|Y|6|1|-1.394,52.5965 -1.404,52.5985 -1.421,52.593 -1.426,52.584|理查亲自冲锋/Richard charges|m d=10,-22 i=knight15,62,.35,-10,-40,f
+w|S|5|1|-1.419,52.5785 -1.422,52.5795 -1.425,52.581|
+g|安比恩山/Ambion Hill|14|*|-1.408,52.6035|
+g|沼泽/Marsh|13|*|-1.4165,52.5845|dk
+c|richard3|Y|en|*|-1.369,52.6075|理查三世/Richard III|英格兰国王/King of England
+c|henry7|T|en|*|-1.452,52.573|亨利·都铎/Henry Tudor|里士满伯爵/Earl of Richmond
+c|stanley|S|en|*|-1.392,52.568|斯坦利勋爵/Lord Stanley|亨利的继父/Henry’s stepfather
+@tags 战役/Battle,玫瑰战争/Wars of the Roses
+@res 都铎军胜/Tudor victory
+@A en 国王军/Royal army;richard3|理查三世/Richard III|国王/King;norfolk|诺福克/Duke of Norfolk|前锋/Vanguard
+@B en 都铎军/Tudor army;henry7|亨利·都铎/Henry Tudor|伯爵/Earl;oxford|牛津/Earl of Oxford|前锋/Vanguard;stanley|斯坦利/Lord Stanley|中途加入/Joined halfway
+@u manarms|约 1–1.2 万人/10,000–12,000|阵亡约 1,000 人/c. 1,000 killed|军队/Army|约 5,000 人/c. 5,000|阵亡约 100 人/c. 100 killed|longbow
+@u 0|斯坦利兄弟约 4,000–6,000 人/The Stanleys: 4,000–6,000|0|观望者/Onlookers|最后倒向都铎/Joined Tudor at the end|0|0
+@zh
+百年战争打完，英格兰的贵族带着一大帮打惯了仗的人回了家，没过两年，自己人就打了起来。一边是兰开斯特家，一边是约克家，都是爱德华三世的后代，都有一朵玫瑰。打了三十年，王位来回换了好几次。
+
+1483 年约克家的国王死了，太子十二岁，叔叔理查负责照顾他。叔叔把他和弟弟安排进了伦敦塔，说等着加冕。然后议会发现，他们父母的婚姻原来不作数，于是叔叔自己加了冕。有一阵子还有人看见两个孩子在塔里射箭玩，后来就没有人看见了。
+
+兰开斯特那边已经快死绝了，剩下一个亨利·都铎，躲在法国，他的继承权要从曾外祖母的一段地下恋情说起。1485 年 8 月他带着几千人，多半是法国雇来的，在威尔士上了岸。
+
+两军在博斯沃思碰面。旁边还站着第三支军队，五六千人，是斯坦利兄弟的。斯坦利勋爵娶了亨利的母亲，所以是亨利的继父；他儿子在理查手里当人质。理查派人去说，再不过来帮我，我就砍你儿子的头。斯坦利说，我还有别的儿子。
+--
+诺福克公爵带着国王的前锋打输了，自己也死了。诺森伯兰伯爵带着后军，国王叫他上，他说他要在这儿看着斯坦利。
+
+理查明白了，没有几个人会替他打。这时他看见亨利·都铎的旗子离开了大队，身边只有一小撮人，大概是去求斯坦利帮忙。理查戴着王冠，领着近卫骑兵绕过战场直冲过去。那是英格兰国王最后一次这样冲锋。
+
+他一枪捅死了亨利的旗手，又把一个有名的大个子打下马来，离亨利只差几步了。威廉·斯坦利看到这里，终于拿定了主意，带着三千人冲下来，冲的是理查。
+
+理查的马陷进了泥里。有人叫他快跑，他说，今天我要么当着国王活，要么当着国王死。连骂他的史书也承认，他一个人打到了最后。莎士比亚让他喊“用我的王国换一匹马”，那是一百年后编的。
+
+王冠据说挂在一丛山楂树上，斯坦利捡起来，扣在了亨利头上。亨利七世娶了约克家的女儿，两朵玫瑰并成一朵，仗算是打完了。他把自己的登基日期往前写了一天，这样博斯沃思那天跟着理查打仗的人，就都成了叛国的，可以没收财产。
+
+理查被扒光了横在马背上，驮到莱斯特，随便埋在一座修道院里，后来修道院也拆了。2012 年有人在莱斯特一个社会服务局的停车场里挖沟，挖第一天就碰到两条腿骨。背是弯的，头上有八处伤。DNA 对上了，对的是他姐姐的后代，一个在伦敦做家具的加拿大人。停车场那块地上，早就有人用油漆刷过一个字母 R，意思是预留车位。
+@en
+When the Hundred Years’ War was over, a great many Englishmen came home with nothing to do and plenty of practice at it, and within two years they were fighting each other. On one side was the house of Lancaster and on the other the house of York. Both were descended from Edward III, and both had a rose. It had been going on for thirty years, and the crown had changed hands several times.
+
+In 1483 the Yorkist king died. His heir was twelve, and his uncle Richard was to look after him. Richard put him and his little brother in the Tower of London, to wait for the coronation. Then it was discovered that their parents hadn’t been properly married, and Richard was crowned instead. For a while people used to see the two boys shooting arrows in the garden. After that nobody saw them.
+
+On the Lancastrian side there was hardly anyone left but Henry Tudor, who was hiding in France, and whose claim to the throne went back to a great-grandfather’s love affair. In August 1485 he landed in Wales with a few thousand men, most of them hired from the French.
+
+They met at Bosworth. There was a third army there too, of five or six thousand men, standing to one side. It belonged to the Stanley brothers. Lord Stanley was married to Henry’s mother, which made him Henry’s stepfather. Richard, on the other hand, had his son as a hostage, and sent to say that if Stanley didn’t come over at once he would cut off the boy’s head. Stanley replied that he had other sons.
+--
+The Duke of Norfolk, with the King’s front line, was beaten and killed. The Earl of Northumberland had the rear. When the King told him to advance he said that he thought he had better stay and keep an eye on the Stanleys.
+
+Richard could see how it was. Then he noticed Henry Tudor’s banner moving off by itself with only a few men round it. Henry was probably on his way to beg the Stanleys for help. Richard had his crown on. He took his household knights round the edge of the battle and rode straight at him, and that was the last time a king of England ever charged like that.
+
+He killed the standard-bearer with his lance, and knocked down a man who was famous for being enormous, and got within a few feet of Henry. At this point Sir William Stanley made up his mind. He came down with three thousand men, on Richard.
+
+Richard’s horse was stuck in the mud. Somebody told him to get away, and he said that he would live or die that day as King of England. Even the people who hated him wrote that he fought on by himself to the very end. “My kingdom for a horse” is Shakespeare, a hundred years later.
+
+The crown is supposed to have been found in a hawthorn bush, and Stanley put it on Henry’s head. Henry VII married the daughter of York, the two roses were made into one, and that was more or less that. He dated his reign from the day before the battle. In this way everyone who had fought for Richard turned out to have been a traitor, and could have his property confiscated.
+
+Richard was slung naked over a horse, taken to Leicester and put in a hole in a friary. Later the friary was pulled down. In 2012 some people dug a trench in the car park of the Leicester social services, and on the first day they found two leg bones. The spine was curved, and there were eight wounds in the skull. The DNA matched a descendant of his sister, a Canadian who made furniture in London. On the tarmac nearby somebody had long ago painted a letter R. It meant that the space was reserved.
+
+=== granada
+@key Emirate of Granada
+@who boabdil|布阿卜迪勒/Boabdil|格拉纳达末代埃米尔/Last emir of Granada;isabella|伊莎贝拉/Isabella I|卡斯蒂利亚女王/Queen of Castile;ferdinand|费尔南多/Ferdinand II|阿拉贡国王/King of Aragon
+@zh
+从那个躲在山洞里吃蜂蜜的年代算起，西班牙的基督徒往南打了七百七十年。到十五世纪，穆斯林只剩南边一个格拉纳达，两百多年来靠每年给卡斯蒂利亚交黄金过日子。有一年老埃米尔说，我们铸币厂现在只造刀剑了。这句话很有气势。
+
+北边的情况也变了。卡斯蒂利亚的伊莎贝拉和阿拉贡的费尔南多结了婚，是私奔的，费尔南多化装成赶骡子的跑来成亲。两个王国合成一家，正想找点大家能一起干的事。
+
+格拉纳达自己也没闲着。老埃米尔迷上了一个改信伊斯兰教的基督徒姑娘，正妻一气之下带着儿子布阿卜迪勒造反，把老头赶下了台。布阿卜迪勒想打个胜仗服众，第一次出门就被基督徒活捉了。费尔南多看了看他，觉得放回去比关着有用，就放了。果然，父子、叔侄接着打，格拉纳达城里巷子对着巷子打，基督徒在外面一座城一座城地拿。
+
+1491 年，只剩一座孤城。伊莎贝拉的帐篷半夜失火，烧了整个营地，守军正高兴，她下令在原地用石头盖一座城，八十天盖好，取名叫圣菲，意思是神圣的信仰。这就表示她不走了。
+
+布阿卜迪勒谈了条件：保住清真寺，保住财产，保住自己的法律和语言，想走的给船。1492 年 1 月 2 日，他骑马出来，把钥匙交给费尔南多，说，这是天堂的钥匙。阿尔罕布拉宫的塔上竖起了一个银十字架，据说伊莎贝拉跪下来哭了。人群里有个来拉赞助的热那亚人，叫哥伦布，他等这场仗打完已经等了好几年。
+
+往海边去的路上有个山口，是最后一个能看见阿尔罕布拉的地方。布阿卜迪勒停下来回头看，叹了口气，掉了泪。他母亲在旁边说，你像女人一样哭吧，你没有像男人一样守住它。山口现在叫“摩尔人的叹息”。这句话多半是后来的一位主教编的，为了让皇帝高兴。
+
+三个月后，还在阿尔罕布拉宫里，国王夫妇签了一道令：全国的犹太人，四个月内受洗，或者离开，金银不许带走。走的人少说有几万，奥斯曼苏丹派船去接，据说他讲，都说费尔南多聪明，把自己的国家弄穷，送来富我的国家。
+
+跟布阿卜迪勒签的那些条件，十年以后也作废了。
+@en
+Counting from the days when they were living in a cave on honey, the Christians of Spain had been working their way south for 770 years. By the fifteenth century the only Muslim state left was Granada, which had got by for two centuries on paying gold to Castile every year. One year the old emir sent word that his mint now struck nothing but swords. It was a magnificent thing to say.
+
+But things had changed in the north. Isabella of Castile had married Ferdinand of Aragon. She did it without permission, and he had to travel to the wedding dressed as a mule driver. So now the two kingdoms were one household, and looking for something to do together.
+
+Granada was busy as well. The old emir had fallen in love with a Christian girl who had become a Muslim. His first wife was furious, and got their son, Boabdil, to rebel and throw his father out. Boabdil needed a victory to show people, and the first time he went out to get one he was captured. Ferdinand had a look at him, decided that he would be more useful at home, and let him go. He was quite right. Father, son and uncle went on fighting, street against street, while outside the Christians took one town after another.
+
+By 1491 there was only the city. One night a fire started in Isabella’s tent and burned the whole camp down. The garrison was delighted. Isabella had a town built on the spot, in stone, in eighty days, and called it Santa Fe, the holy faith. She was letting them know that she wasn’t leaving.
+
+Boabdil made terms. They would keep their mosques, their property, their laws and their language, and anyone who wanted to go would be given a ship. On 2 January 1492 he rode out and handed Ferdinand the keys. “These are the keys of paradise,” he said. A silver cross went up on the tower of the Alhambra, and Isabella is supposed to have knelt down and wept. In the crowd there was a Genoese who was looking for a sponsor. He was called Columbus, and he had been waiting for years for this war to be over.
+
+On the road to the coast there is a pass, the last place from which you can see the Alhambra. Boabdil stopped there and looked back, and sighed, and began to cry. “You do well to weep like a woman,” said his mother, “for what you couldn’t defend like a man.” The pass is still called the Moor’s Sigh. She probably never said it. It seems to have been made up by a bishop to amuse the Emperor.
+
+Three months later, in the Alhambra, the King and Queen signed a decree. All the Jews in the country had four months to be baptised or to leave, and they couldn’t take gold or silver with them. Tens of thousands left. The Ottoman sultan sent ships for them. People call Ferdinand a clever king, he is said to have remarked, and he makes his own country poor to make mine rich.
+
+What had been promised to Boabdil lasted about ten years.

@@ -1,0 +1,230 @@
+=== wright
+@meta 1903.96|1903年12月17日|17 December 1903|e|莱特兄弟首飞|The Wright brothers fly|||-75.668,36.02|US
+@zb 两个修自行车的，用自己造的风洞和发动机飞了十二秒，三十六米，还没有后来的客机机翼长。当地报纸不肯登，说五十七秒算什么新闻。
+@eb Two bicycle mechanics, with their own wind tunnel and their own engine, flew for twelve seconds and 120 feet. The local paper didn’t think that it was news.
+@key United States of America
+@who orville|奥维尔·莱特/Orville Wright|首飞者/The first to fly;wilbur|威尔伯·莱特/Wilbur Wright|哥哥/His brother
+@zh
+那时候想飞的人很多，有钱有名的也不少。史密森学会的兰利教授拿了陆军部五万美元，造了一架大飞机，用弹射器从船顶上往外发射。1903 年 10 月第一次，一头栽进波托马克河。12 月 8 日第二次，又栽进去了，这回还碎了。《纽约时报》说，人要飞上天，大概还得等数学家和机械师们干上一百万到一千万年。
+
+离这话登出来两个多月，真的飞了。
+
+莱特兄弟在俄亥俄的代顿开自行车店，两个人都没念完高中，一辈子没结婚，住在爹家里。他们想的跟别人不一样。别人想的是怎么让它有力气上去，他们想的是，上去以后怎么不翻。骑自行车的都知道，车本来就是要倒的东西，靠骑的人一直在调。他们看老鹰拐弯时翅膀尖会拧，有天威尔伯跟顾客说话，手里捏着一个装内胎的纸盒子，拧来拧去，忽然明白了。
+
+他们到处写信问哪儿风大又没人，气象局推荐了北卡罗来纳的基蒂霍克，全是沙丘，摔下来不疼。蚊子厉害得能把人抬走。头两年的滑翔机升力不对，总比算出来的小，他们怀疑大家都在用的那套数据是错的，就拿木箱子做了一个风洞，试了两百来种小翅膀，自己重算了一遍。没有发动机厂肯做他们要的发动机，店里的伙计查理·泰勒六个星期给做了一台。
+
+12 月 14 日抛硬币，威尔伯赢了，上去三秒半，栽下来，坏了点东西。17 日早上，零下的天气，风很大，水坑都结了冰。他们把一面红布挂出去，请救生站的人来看，来了五个，其中一个是路过的半大小子。奥维尔把照相机架好，跟一个叫丹尼尔斯的救生员说，它一离开铁轨，你就捏这个球。丹尼尔斯从来没拍过照。
+
+十点三十五分，轮到奥维尔，他趴在下面那层翅膀上，威尔伯扶着翅膀尖跟着跑，跑着跑着它离开了轨道，歪歪扭扭，往上一窜，往下一沉，十二秒以后落了地，三十六米半。丹尼尔斯捏了那个球，拍下来的那张照片，大概是有史以来最值钱的第一次。
+
+那天飞了四回，最长的五十九秒，二百六十米。然后一阵风把飞机掀了几个跟头，丹尼尔斯抓着不放，跟着一起滚，后来他老说自己是第一个飞机失事的幸存者。
+
+兄弟俩吃了午饭，洗了碗，走到气象站给爹发电报：星期四早上飞了四次，成功，平地起飞，全靠发动机，最长五十七秒，通知报社，圣诞节回家。电报员把五十九打成了五十七。哥哥洛林拿着去找代顿报社，编辑说，五十七秒？要是五十七分钟，也许还算条新闻。
+
+往后两年他们在家门口的牧场接着飞，铁路从旁边过，天天有人看见，报社收到好些来信问，那真的是飞机吗？报社也没去看。头一篇像样的目击报道，登在一份讲养蜜蜂的杂志上。
+
+第二次世界大战结束的时候，奥维尔还活着。
+@en
+A good many people were trying to fly, and some of them were famous and had money. Professor Langley of the Smithsonian had fifty thousand dollars from the War Department, and built a large machine to be fired off the roof of a houseboat with a catapult. In October 1903 it went straight into the Potomac. On 8 December it went into the Potomac again, and this time it was in pieces. The New York Times had worked out that a flying machine might really be expected in from one million to ten million years.
+
+It was a little over two months after that when somebody did it.
+
+The Wright brothers had a bicycle shop in Dayton, Ohio. Neither of them had finished high school, and neither ever married. They lived at home with their father. Other people were thinking about how to get enough power to go up. They thought about how to stay the right way up once you were there. If you know bicycles, you know that the thing is always about to fall over, and that the rider is always putting it right. They had watched buzzards twist the tips of their wings to turn. One day Wilbur was talking to a customer, and twisting an empty box for an inner tube in his fingers, and he saw how to do it.
+
+They wrote round to ask where there was a lot of wind and nobody looking, and the Weather Bureau suggested Kitty Hawk, in North Carolina. It was all sand, which is nice to land on. The mosquitoes were unbelievable. For two years their gliders didn’t lift as much as they ought to. They began to suspect that the figures that everybody used were wrong. So they made a wind tunnel out of a wooden box, tried two hundred or so little wings in it, and did the figures again. No firm would make the engine that they wanted. Charlie Taylor, who worked in the shop, made one in six weeks.
+
+On 14 December they tossed a coin and Wilbur won. He was up for three and a half seconds and broke something. On the 17th it was freezing, with a strong wind and ice on the puddles. They hung out a red flag for the men at the lifesaving station, and five people came, one of them a boy who was passing. Orville set up his camera and told a lifesaver called Daniels to squeeze the bulb when the machine got to the end of the rail. Daniels had never taken a photograph.
+
+At 10.35 it was Orville’s turn. He lay down on the lower wing. Wilbur ran along holding the tip. It left the rail, shot up, dipped, wobbled, and came down twelve seconds later, a hundred and twenty feet away. Daniels had squeezed the bulb. For a first attempt, it’s one of the best photographs ever taken.
+
+They made four flights that day. The longest was fifty-nine seconds and 852 feet. Then a gust got under the machine and rolled it over and over. Daniels wouldn’t let go and went with it, and used to say that he had survived the first aeroplane crash.
+
+The brothers had lunch and washed up. Then they walked to the weather station and sent their father a telegram: success, four flights Thursday morning, started from level with engine power alone, longest 57 seconds, inform press, home Christmas. The operator had got it wrong by two seconds. Their brother took it to the Dayton paper. “Fifty-seven seconds, hey?” said the editor. “If it had been fifty-seven minutes, then it might have been a news item.”
+
+For the next two years they flew in a cow pasture outside Dayton, beside a railway line. People saw them from the train and wrote in to ask if it was true. The paper didn’t send anyone. The first proper eyewitness account was in a magazine about beekeeping.
+
+Orville lived to see the end of the Second World War.
+
+=== rjwar
+@meta 1905.4|1904–1905年|1904–1905|b|日俄战争|Russo-Japanese War|||129.9,34.6|JP RU QN KO
+@zb 俄国把一整支舰队从波罗的海派到日本，走了七个月、三万公里，到了以后一个下午就没了。
+@eb Russia sent a whole fleet from the Baltic to Japan. It took seven months and went 33,000 kilometres, and when it got there it lasted an afternoon.
+@key Empire of Japan|1903
+@st 旅顺夜袭/A night attack|1904年2月8日/8 February 1904|1904.105|1904年2月8日/8 February 1904
+@st 二〇三高地/203 Metre Hill|1904年8–12月/Aug–Dec 1904|1904.93|1904年12月5日/5 December 1904
+@st 奉天/Mukden|1905年2–3月/Feb–Mar 1905|1905.19|1905年3月10日/10 March 1905
+@st 对马/Tsushima|1905年5月27–28日/27–28 May 1905|1905.4|1905年5月27日/27 May 1905
+@col J=#a80f24 R=#3f7350
+w|J|7|0|129.7,33.3 127.5,34.0 125.2,34.6 123.0,37.2 121.5,38.6|东乡平八郎联合舰队/Tōgō’s Combined Fleet|m d=10,26 k=f:ij i=bb05,72,.4,20,28,f
+w|J|5|0|129.6,34.0 127.6,34.4 126.3,36.2 126.6,37.4|第一军在仁川登陆/First Army lands at Inchon|s d=14,-14
+b|R|01|pa|121.24,38.8|15,15|0|旅顺，俄国太平洋舰队/Port Arthur, Russian Pacific Fleet|e d=-16,4 k=f:ru
+w|J|6|1|125.8,39.6 124.4,40.2 123.2,40.8 122.8,41.1|黑木第一军/Kuroki, First Army|s d=12,8 i=jp_inf,28,.4,16,40,f
+w|J|6|1|122.6,39.4 121.8,39.2 121.35,38.95|乃木第三军/Nogi, Third Army|s d=14,-6 k=f:ija
+x|1|121.1,38.72|二〇三高地/203 Metre Hill
+w|J|7|2|122.6,41.0 122.2,41.6 122.6,42.1 123.2,42.1|乃木绕到西北/Nogi round the north-west|e d=-12,4 k=f:ija i=jp_inf,30,.3,-46,-6,n
+w|J|6|2|123.2,41.0 123.3,41.35 123.4,41.65|
+w|J|6|2|124.6,41.0 124.3,41.4 123.95,41.75|鸭绿江军/Army of the Yalu|s d=12,8
+b|R|2|mk|123.45,41.8|40,12|0|俄军，战线 150 公里/Russians, a 150 km front|s d=26,-14 k=f:ru
+w|R|5|2|123.6,41.95 124.1,42.6 124.6,43.3|撤往四平/Back to Siping|s d=12,-6 dash
+w|R|7|3|121.5,31.6 124.4,32.0 127.6,33.0 129.4,34.1|第二太平洋舰队/Second Pacific Squadron|e d=-10,14 k=f:ru i=bb05,66,.35,0,-36,n
+w|J|7|3|128.7,35.15 129.6,34.95 130.1,34.6|东乡掉头/Tōgō turns|m d=-14,-24 k=f:ij i=bb05,66,0,-60,20,n
+w|R|4|3|130.4,34.9 131.4,36.5 132.2,38.0|少数逃往海参崴/A few make for Vladivostok|s d=12,-4 dash
+x|3|129.95,34.45|对马海峡/Tsushima Strait
+p|旅顺/Port Arthur|23|121.24,38.8|s
+p|奉天/Mukden|01|123.43,41.8|s
+p|仁川/Inchon|0|126.6,37.45|s d=8,14
+p|海参崴/Vladivostok|3|131.9,43.1|e
+p|大连/Dalny|1|121.62,38.92|s d=8,14
+g|黄海/Yellow Sea|18|*|123.3,35.6|dk
+g|日本海/Sea of Japan|18|*|132.2,39.8|dk
+g|满洲/Manchuria|16|013|125.6,42.6|
+g|朝鲜/Korea|16|*|127.3,38.6|
+c|togo|J|jp|03|131.6,32.6|东乡平八郎/Tōgō Heihachirō|联合舰队司令/Commander, Combined Fleet
+c|nogi|J|jp|12|119.6,40.3|乃木希典/Nogi Maresuke|第三军司令/Commander, Third Army
+c|rozhestvensky|R|ru|3|119.6,33.6|罗日杰斯特文斯基/Zinovy Rozhestvensky|俄国舰队司令/Russian admiral
+c|kuropatkin|R|ru|12|126.2,43.0|库罗帕特金/Aleksey Kuropatkin|俄军统帅/Russian commander
+@tags 战争/War,日俄/Russia and Japan
+@res 日本胜/Japanese victory
+@A jp 日本/Japan;togo|东乡平八郎/Tōgō Heihachirō|联合舰队/Combined Fleet;nogi|乃木希典/Nogi Maresuke|第三军/Third Army;oyama|大山岩/Ōyama Iwao|总司令/Commander-in-chief
+@B ru 俄国/Russia;kuropatkin|库罗帕特金/Aleksey Kuropatkin|陆军/Army;rozhestvensky|罗日杰斯特文斯基/Zinovy Rozhestvensky|舰队/Fleet;nicholas2|尼古拉二世/Nicholas II|沙皇/Tsar
+@u jp_inf|先后动员约 100 万人/c. 1,000,000 mobilised|死亡约 8.5 万人/c. 85,000 dead|陆军/Army|在远东约 100 万人/c. 1,000,000 in the Far East|死亡约 4–7 万人/40,000–70,000 dead|sov_inf
+@u bb05|对马：主力舰 12 艘/Tsushima: 12 capital ships|仅损失鱼雷艇 3 艘/3 torpedo boats lost|海军/Navy|对马：主力舰 11 艘/Tsushima: 11 capital ships|全部沉没或被俘/All sunk or captured|bb05
+@unote 战场大多在中国东北，清政府宣布中立，当地平民死伤和财产损失没有完整统计。/Most of the land war was fought on Chinese soil, though China was neutral. Civilian losses were never fully counted.
+@zh
+俄国的铁路快修到太平洋了，路过中国东北，顺便就住下了，还租了旅顺，因为那个港口冬天不结冰。日本想要朝鲜，说咱们换吧，东北归你，朝鲜归我。俄国拖着不回话。内政大臣据说跟人讲，要对付革命，我们需要一场小小的、能打赢的战争。
+
+1904 年 2 月 8 日夜里，日本驱逐舰摸进旅顺港外，朝俄国军舰放了十六条鱼雷，中了三条。两天以后才宣战。外国报纸夸它打得漂亮，三十七年以后，同样的办法在夏威夷又用了一次，就没有人夸了。
+--
+旅顺要塞修得很结实，壕沟、铁丝网、混凝土、机关枪。乃木希典十年前花一天就拿下过这里，那时候守的是清军。这回他让大家排着队往机关枪上冲，8 月冲一次，死伤一万六千，10 月又冲，11 月又冲。后来才想起西边有座小山，高二百零三米，站上去能看见整个港口。
+
+为了这座山，两边来回抢了十来天。乃木的大儿子早就死在南山了，这回二儿子也死了。山拿下来，架上望远镜，指挥从日本拆来的大榴弹炮往港里打，一条一条把舰队打沉了。第二年元旦，旅顺投降。日本死伤将近六万人。
+
+七年后明治天皇去世，出殡那天，乃木和妻子在家里自杀了。
+--
+陆军主力在奉天决战，两边加起来六十万人，前线拉了一百多公里，在那之前世上还没有过这么大的仗。乃木的第三军绕到西北去抄后路，库罗帕特金把预备队调来调去，东边西边都不放心，最后决定撤。他每次都是没有输光就撤，撤得很有条理。
+
+日本赢了，追不动了，兵和炮弹都用完了，借来的钱也快花光了。参谋长儿玉赶回东京，说点了火，就得会灭火。
+
+打仗的地方是中国的土地，房子烧的是中国人的，粮食抢的也是中国人的。朝廷划了一块地方给他们打，自己说保持中立。有个在仙台学医的中国学生，在课堂的幻灯片里看见一个同胞被当成俄国侦探砍头，旁边围着一圈中国人在看。他后来不学医了，改了名字写东西，叫鲁迅。
+--
+剩下一招，把波罗的海舰队派过来。四十来条船，十月出发，领头的罗日杰斯特文斯基脾气坏得把望远镜一副一副往海里扔，出门时带了好几十副。走到北海，把英国渔船当成日本鱼雷艇，轰了一夜，打死两个渔民，还把自己人打中了几炮。英国差点宣战，不许他们用苏伊士运河，大船只好绕过好望角。在马达加斯加停了两个月，水手买了一堆猴子鹦鹉，还有鳄鱼。走到那儿听说旅顺已经没了，也没有人叫他们回来。
+
+1905 年 5 月 27 日，对马海峡有雾，医院船没关灯，被日本船看见了。东乡在旗舰上挂出一面信号旗：皇国兴废，在此一战，各员一层奋励努力。然后他在敌人面前来了个大转弯，一条一条在同一个地方掉头，十来分钟里等于排队挨打，俄国人打中了几发，不够多。转完，他的船横在俄国人前头，整排炮对着人家的头。
+
+俄国船长途跋涉，船底长满海草，甲板上堆着煤，跑得慢，着得快。到第二天早上，十一条主力舰全没了，死了五千人。日本丢了三条鱼雷艇。罗日杰斯特文斯基昏迷着当了俘虏。
+
+美国总统罗斯福出来调停，拿了诺贝尔和平奖。俄国交出旅顺和半个库页岛，一分钱也没赔。日本老百姓听说没有赔款，把东京的警察岗亭烧掉了三分之二。那一年俄国真的闹了革命，小小的胜仗没有打成。
+@en
+Russia was building a railway to the Pacific. It went through Manchuria, and while they were there they stayed. They also leased Port Arthur, because the harbour didn’t freeze. Japan wanted Korea, and proposed a swap: you have Manchuria, we have Korea. The Russians kept not answering. Their Minister of the Interior is supposed to have said that to hold back the revolution they needed a small victorious war.
+
+On the night of 8 February 1904 Japanese destroyers crept up to Port Arthur and fired sixteen torpedoes at the Russian ships outside, and three of them hit. War was declared two days later. The foreign papers thought it was brilliant. When it was done again thirty-seven years later, in Hawaii, nobody said that.
+--
+The fortress was a very good one, with ditches, barbed wire, concrete and machine guns. General Nogi had taken the place in a day ten years before, when the Chinese had it. This time he sent his men in lines at the machine guns. In August that cost sixteen thousand of them. He tried it again in October, and in November. At last somebody thought about a hill to the west. It was 203 metres high, and from the top you could see the whole harbour.
+
+They fought for that hill for more than a week. Nogi’s elder son had been killed earlier in the year, and now his younger one was. When they had it they put up a telescope and directed the fire of some enormous howitzers that had been brought over from the coast defences of Japan. They sank the fleet one ship at a time. Port Arthur surrendered at New Year. The Japanese had lost nearly sixty thousand men.
+
+When the Emperor Meiji was buried seven years later, Nogi and his wife killed themselves at home.
+--
+The main armies met at Mukden, about six hundred thousand men on a front of more than a hundred kilometres. There had never been a battle that size. Nogi’s army went round the north-west to get behind the Russians. Kuropatkin sent his reserves to the east and then to the west, was worried about both, and decided to retreat. He always retreated before he had quite lost. He did it very tidily.
+
+The Japanese had won, and couldn’t go any further. They were out of men, out of shells and very nearly out of borrowed money. Their chief of staff hurried back to Tokyo to explain that if you light a fire you have to know how to put it out.
+
+All of this was happening in China. The houses that burned were Chinese, and the grain that was taken was Chinese. The government in Peking had marked out an area for them to fight in and declared itself neutral. A Chinese student in Japan, who was learning to be a doctor, was shown a lantern slide in class. One of his countrymen was about to have his head cut off as a Russian spy, and a ring of others stood round looking on. He gave up medicine, and took the pen name Lu Xun.
+--
+The Russians had one thing left, and that was the Baltic fleet. Some forty ships set out in October. Admiral Rozhestvensky had such a temper that he used to throw his binoculars into the sea, and he had taken several dozen pairs. In the North Sea they mistook some English fishing boats for Japanese torpedo boats and shelled them, killed two fishermen, and hit some of their own ships. There was very nearly a war with Britain. The big ships had to go all the way round Africa. They were stuck in Madagascar for two months, and the crews bought monkeys and parrots, and a crocodile. There they heard that Port Arthur had fallen. Nobody told them to come home.
+
+It was misty in the straits of Tsushima on 27 May 1905. A hospital ship had left its lights on, and a Japanese cruiser saw it. Tōgō ran up a signal that the fate of the Empire depended on this battle and that every man should do his utmost. Then he made a U-turn in front of the enemy. One ship after another turned at the same point, and for some ten minutes they could only be shot at. The Russians got some hits, and not enough. When he had finished turning he was lying across the head of their line with every gun he had.
+
+The Russian ships had come halfway round the world. Their bottoms were covered in weed, and there was coal piled on the decks. They were slow, and they burned well. By the next morning all eleven capital ships were gone and five thousand men were dead. The Japanese had lost three torpedo boats. Rozhestvensky was captured unconscious.
+
+President Roosevelt arranged the peace and won the Nobel Prize for it. Russia gave up Port Arthur and half of Sakhalin and didn’t pay a kopek. When the people of Tokyo heard that there would be no indemnity they burned down two-thirds of the police boxes. There was a revolution in Russia that year. It hadn’t been a small victorious war.
+
+=== titanic
+@meta 1912.285|1912年4月14–15日|14–15 April 1912|e|“泰坦尼克”号沉没|The sinking of the Titanic|||-49.95,41.73|EN US
+@zb 那天夜里海面平得像镜子。瞭望员没有望远镜，因为管钥匙的那位军官临开船前被换下去了。
+@eb The sea was as flat as glass that night. The lookouts had no binoculars, because the officer with the key had been taken off the ship before she sailed.
+@key United Kingdom
+@who smith|爱德华·史密斯/Edward Smith|船长/Captain;andrews|托马斯·安德鲁斯/Thomas Andrews|设计师/Designer
+@zh
+1912 年 4 月 10 日，“泰坦尼克”号从南安普敦出发去纽约。它是当时世界上最大的会动的东西，二百六十九米长，船上两千二百多人。头等舱里有土耳其浴室和一只会在喷泉边叫的鸟，三等舱里是去美国找活路的爱尔兰人、瑞典人、叙利亚人，还有几个中国水手。有一本杂志说过，它“几乎不沉”。大家记住的时候，把“几乎”去掉了。
+
+船有十六个水密舱，撞穿任意两个，甚至头上四个，都没有事。救生艇二十条，全坐满能装一千一百七十八人，比法律要求的还多。法律是按吨位定的，定的时候还没有这么大的船。
+
+4 月 14 日是星期天，收到了好几份冰情警报，有的送到了驾驶台，有的压在无线电室的镇纸底下，因为报务员忙着替乘客发私人电报。晚上将近十一点，不远处的“加利福尼亚人”号发报说，我们被冰围住，停船了。“泰坦尼克”号的报务员回：闭嘴，我忙着呢。那边就关了机，去睡觉了。
+
+那天夜里没有月亮，没有风，海上没有一点浪，冰山脚下就看不见白沫。十一点四十分，瞭望员弗利特看见正前方有一块黑影，敲了三下钟，打电话说：正前方，冰山。三十七秒以后，船头躲开了，侧面擦了过去。很多乘客只觉得轻轻一颤，有人捡了甲板上的碎冰放进酒杯。
+
+设计师安德鲁斯下去看了一圈，上来说，进水的是五个舱，不，六个。它还有一个多小时，最多两个小时。
+
+开始放救生艇，妇女和儿童先上。起初没有多少人肯上去，大船亮着灯，暖和，小艇吊在二十米高的黑地方晃。第一条船能坐六十五个人，走的时候坐了二十八个。老施特劳斯夫妇，梅西百货的老板，太太上了艇又下来，说我们一起过了这么多年，你去哪儿我去哪儿。两个人找了椅子坐下。乐队一直在演奏，八个人，一个也没有活下来。
+
+无线电一直在喊。“加利福尼亚人”号离得最近，报务员在睡觉，值班的人看见远处放了八枚白色的火箭，报告了船长，船长问是不是公司的信号，又睡了。“喀尔巴阡”号在九十多公里外，船长下令掉头，把暖气和热水都关掉，把蒸汽全给发动机，在冰山中间全速开了三个半小时。
+
+凌晨两点二十分，船断成两截，沉了下去。水温在零度以下。一千五百来人，大多不是淹死的，是冻死的，叫了大约二十分钟，慢慢没有声音了。多数救生艇停在远处，不敢划回去，怕被人拉翻。有一条回去了，捞起来四个活的。
+
+早上，“喀尔巴阡”号接到了七百零几个人。头等舱的孩子几乎都活着，三等舱的孩子死了三分之二。
+
+从那以后，船上的救生艇必须够每个人坐，无线电必须二十四小时有人听，北大西洋上有了专门看冰山的巡逻队。1985 年找到了残骸，在三千八百米深的海底，人已经没有了，留下一双一双的皮鞋，并排放着。
+@en
+On 10 April 1912 the Titanic left Southampton for New York. She was the largest thing that had ever been made to move, 269 metres long, with more than 2,200 people on board. In first class there was a Turkish bath. In third class there were Irish, Swedes, Syrians and others who were going to America to find work, and a few Chinese seamen. A magazine had called her “practically unsinkable”. When people remembered it they left out the first word.
+
+She had sixteen watertight compartments, and would float with any two of them flooded, or with the first four. There were twenty lifeboats. If every seat was taken they would hold 1,178 people. That was more than the law required. The law went by tonnage, and it had been written when there were no ships of that size.
+
+Sunday 14 April brought several warnings of ice. Some of them went to the bridge. One was put under a paperweight in the wireless room, where they were busy sending passengers’ private messages. A little before eleven that night a ship nearby, the Californian, called to say that she was stopped and surrounded by ice. “Shut up,” answered the Titanic’s operator. “I am busy.” The man on the Californian switched off his set and went to bed.
+
+There was no moon and no wind. The sea was so still that no foam showed at the foot of the bergs. At 11.40 the lookout, Fleet, saw something black straight ahead, rang the bell three times and telephoned the bridge: “Iceberg, right ahead.” Thirty-seven seconds later the bow had cleared it, and the side scraped along. Many passengers felt no more than a slight shudder. Some of them picked up bits of ice from the deck and put them in their drinks.
+
+Thomas Andrews, who had designed her, went below to look. Five compartments were flooding, and then he said six. She had an hour and a half, perhaps two hours.
+
+They began to lower the boats, women and children first. At first few people wanted to go. The ship was warm and full of light, and the boats swung over the side in the dark, twenty metres above the water. The first one had room for sixty-five and left with twenty-eight. Mrs Straus, whose husband owned Macy’s, got into a boat and got out again. They had been together for many years, she said, and where he went she would go. They sat down together on deck. The band played on. There were eight of them, and none survived.
+
+The wireless went on calling. The Californian was the nearest. Her operator was asleep. The men on watch saw eight white rockets in the distance and reported it. Her captain asked if they were company signals, and went back to sleep. The Carpathia was more than ninety kilometres away. Her captain turned round, shut off the heating and hot water to give the engines every pound of steam, and drove at full speed among the icebergs for three and a half hours.
+
+At 2.20 in the morning the ship broke in two and went down. The water was below freezing. Some fifteen hundred people were in it. Most of them did not drown. They died of cold. They cried out for about twenty minutes, and then little by little it became quiet. Most of the boats kept their distance, afraid of being pulled over. One went back, and found four people alive.
+
+In the morning the Carpathia took up a little over seven hundred. Nearly all the children in first class were living. Of the children in third class two-thirds were dead.
+
+Since then there has had to be a place in a lifeboat for everyone on board, and somebody listening to the wireless day and night, and there is a patrol in the North Atlantic that watches the ice. The wreck was found in 1985, 3,800 metres down. There are no bodies. There are pairs of shoes, lying side by side.
+
+=== sarajevo
+@meta 1914.49|1914年6月28日|28 June 1914|e|萨拉热窝事件|The assassination in Sarajevo|第一次世界大战|First World War|18.4289,43.8579|AT SR
+@zb 司机拐错了弯，停下来倒车，正好停在一个刺客面前一米五的地方。
+@eb The driver took a wrong turning and stopped to reverse. He had stopped five feet away from a man with a pistol.
+@key Austria-Hungary
+@who ferdinandf|弗朗茨·斐迪南/Franz Ferdinand|奥匈皇储/Heir to Austria-Hungary;sophie|索菲/Sophie|皇储之妻/His wife;princip|普林西普/Gavrilo Princip|刺客/Assassin
+@zh
+弗朗茨·斐迪南是奥匈帝国的皇储，脾气不好，朋友不多，一辈子打了二十七万多只猎物，都有账。他唯一的好处是真心爱他太太。索菲只是个伯爵小姐，不够格，皇帝准他们结婚，条件是孩子不能继位，她也不能跟他坐在一起出席活动，走路得排在最后头。只有一种场合例外：他以军队总监的身份去视察的时候。1914 年 6 月 28 日是他们结婚十四周年，他去波斯尼亚视察，可以带她坐在自己身边。
+
+波斯尼亚六年前刚被奥匈吞掉，当地的塞尔维亚人很不服气。那天又偏偏是塞尔维亚人纪念五百多年前科索沃战败的日子。六个年轻人，从塞尔维亚军方一个秘密组织手里拿了手枪、炸弹和毒药，沿着河边的大路一个一个站好。
+
+车队过来，第一个没动，说后面站着警察。第二个动了，把炸弹扔出去，砸在折起来的车篷上弹开了，在后面一辆车底下炸了，伤了二十来个人。他吞了毒药跳进河里。毒药过期了，河水只有十几厘米深。
+
+皇储到了市政厅，市长照着稿子念：殿下，全体市民怀着无比热烈的心情欢迎您。斐迪南说，我来做客，你们拿炸弹欢迎我？念完了他决定改路线，先去医院看受伤的军官。谁都同意了，没有人告诉司机。
+
+司机照原来的路拐了弯。总督在前座喊，错了，走河边！司机踩了刹车，倒车，车熄了火。
+
+街角的熟食店门口站着十九岁的普林西普。他以为早上那一下失败了，这事已经完了，正站在那儿发愣，车停在了他面前。他开了两枪。一枪打中索菲的肚子，一枪打中斐迪南的脖子。斐迪南说，索菲，索菲，别死，为了孩子们活下去。旁边的人问他疼不疼，他说了好几遍，没什么。十一点半两个人都死了。
+
+老皇帝据说松了口气，说，上帝把我没能维持住的秩序恢复了，这是说他俩的婚事。维也纳那天照常有人在公园里听音乐。
+
+后面就像倒了一排牌。奥地利要收拾塞尔维亚，先问德国，德国说随便你，我们跟着，说完皇帝坐船度假去了。奥地利磨蹭了快一个月，因为匈牙利不同意，也因为农民在收麦子。塞尔维亚背后有俄国，俄国背后有法国，德国的计划是要打俄国就得先打法国，打法国就得先过比利时，比利时后面站着英国。每一家都有铁路时刻表，都说动员一旦开始就停不下来。
+
+8 月 4 日大家都在打仗了，都说圣诞节以前回家。打了四年多，死了大约一千七百万人，四个帝国没了，奥匈是其中一个。普林西普因为差二十七天满二十岁，不能判死刑，关在牢里得了结核病，1918 年 4 月死了，没有看到仗打完。
+@en
+Franz Ferdinand was the heir to Austria-Hungary. He had a bad temper and few friends, and kept a list of everything that he had shot, which came to more than 270,000. The best thing about him was that he truly loved his wife. Sophie was only a countess, and that wasn’t good enough. The Emperor had let them marry on condition that their children couldn’t inherit. She wasn’t allowed to sit beside her husband at public occasions, and at court she had to come in last. There was one exception, which was when he was travelling as Inspector General of the army. On 28 June 1914 they had been married for fourteen years, near enough, and he was going to Bosnia to inspect, and she could sit next to him in the car.
+
+Austria had swallowed Bosnia six years before, and the Serbs who lived there were furious about it. It was also the day on which Serbs remember losing the battle of Kosovo in 1389. Six young men had been given pistols, bombs and poison by a secret society in the Serbian army, and took up their places one after another along the road by the river.
+
+When the cars came the first one did nothing. He said afterwards that there had been a policeman behind him. The second threw his bomb. It bounced off the folded roof, went off under the next car and wounded about twenty people. He swallowed his poison and jumped into the river. The poison was out of date, and the river was a few inches deep.
+
+They got to the town hall, and the Mayor read out his speech. All the citizens were filled with happiness, he said. “I come here on a visit and I get bombs thrown at me,” said the Archduke. Afterwards he decided to go and see the wounded officer in hospital, which meant a different route. Everybody agreed. Nobody told the driver.
+
+The driver turned right, where he had been told to in the first place. The Governor shouted from the front seat that it was the wrong way. The driver put on the brake, and tried to reverse, and the car stalled.
+
+On the corner, outside a delicatessen, stood Gavrilo Princip, who was nineteen. He had supposed that it had all gone wrong and was over, and the car had stopped in front of him. He fired twice. One bullet hit Sophie in the stomach and the other hit Franz Ferdinand in the neck. “Sophie, Sophie, don’t die,” he said. “Stay alive for our children.” They asked him if he was in pain, and he said several times that it was nothing. By half past eleven they were both dead.
+
+The old Emperor is said to have been almost relieved. A higher power, he remarked, had restored an order that he himself had been unable to uphold. He meant the marriage. In Vienna that evening there was music in the park.
+
+After that it went like a row of dominoes. Austria wanted to punish Serbia, and asked Germany, and Germany said that it would stand behind whatever they did, and the Kaiser went off on his yacht. Austria then dithered for nearly a month, because the Hungarians didn’t agree, and because of the harvest. Behind Serbia there was Russia, and behind Russia there was France. Germany’s only plan for a war with Russia began with an attack on France, and that went through Belgium, and behind Belgium there was Britain. They all had railway timetables, and they all said that once it had started it couldn’t be stopped.
+
+By 4 August everyone was at war, and they all said that they would be home by Christmas. It lasted for more than four years and killed about seventeen million people. Four empires disappeared, and Austria-Hungary was one of them. Princip had been twenty-seven days short of twenty, and so he couldn’t be hanged. He died of tuberculosis in prison in April 1918, before it was over.

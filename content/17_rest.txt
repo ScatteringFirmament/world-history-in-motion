@@ -1,0 +1,504 @@
+=== changping
+@key Qin|-261
+@note 战场位置据高平一带的遗址与地形推定，军队位置为示意。|Positions follow the finds around Gaoping and the lie of the land, and are approximate.
+@st 守着不打/Not coming out|前262–前260年春/262 – spring 260 BC|-259.7|前260年春/Spring 260 BC
+@st 两边都换将/Both sides change generals|七月/The seventh month|-259.4|前260年七月/Seventh month, 260 BC
+@st 四十六天/Forty-six days|七月–九月/To the ninth month|-259.25|前260年九月/Ninth month, 260 BC
+@col Q=#26282d Z=#8a4b2a
+f|Z|0|112.98,35.98 112.96,35.9 112.95,35.82 112.98,35.72 113.02,35.64|wall
+w|Q|7|0|112.35,35.66 112.55,35.7 112.76,35.76|王龁/Wang He|e d=-10,14 k=b:秦:#1d1d20:#e9dcc0 i=qin_x,30,.3,0,-36,f
+b|Z|0|z1|113.03,35.82|18,60|0|廉颇，坚守不出/Lian Po stays behind his wall|s d=16,-4 k=b:赵:#5c4a3a:#f3e6c4
+w|Z|8|1|113.02,35.8 112.9,35.79 112.78,35.76|赵括全军出击/Zhao Kuo attacks with everything|s d=14,-6 k=b:赵:#5c4a3a:#f3e6c4 i=horse_arch,48,.5,0,-36,f
+w|Q|5|1|112.8,35.72 112.68,35.7 112.56,35.68|白起佯退/Bai Qi pretends to fall back|m d=0,28 k=b:秦:#1d1d20:#e9dcc0 dash
+w|Q|6|2|112.75,35.95 112.92,36.0 113.08,35.93|奇兵两万五千，断后路/25,000 men cut the road behind|m d=0,-22 k=b:秦:#1d1d20:#e9dcc0 i=qin_h,32,.6,10,-34,n
+w|Q|6|2|112.76,35.6 112.92,35.57 113.08,35.65|骑兵五千，切成两截/5,000 horsemen cut it in two|m d=0,26 k=b:秦:#1d1d20:#e9dcc0 i=horse_arch,48,.6,12,36,n
+b|Z|2|z1|112.95,35.79|34,30|0|赵军被围/Zhao army, trapped|s d=22,0 k=b:赵:#5c4a3a:#f3e6c4
+x|2|112.92,35.8|长平/Changping
+p|上党/Shangdang|*|113.0,36.12|s
+p|丹河/Dan River|*|112.96,35.68|s nd dk
+p|沁河/Qin River|*|112.5,35.6|e nd dk
+g|太行山/Taihang Mountains|18|*|113.35,35.75|r=70
+c|lianpo|Z|b:赵:#5c4a3a:#f3e6c4|0|113.4,35.95|廉颇/Lian Po|赵军主将/Zhao commander
+c|zhaokuo|Z|b:赵:#5c4a3a:#f3e6c4|12|113.4,35.95|赵括/Zhao Kuo|接任主将/The new commander
+c|baiqi|Q|b:秦:#1d1d20:#e9dcc0|12|112.42,35.92|白起/Bai Qi|秦军主将/Qin commander
+@tags 战役/Battle,战国/Warring States
+@res 秦军胜/Qin victory
+@A b:秦:#1d1d20:#e9dcc0 秦军/Qin;baiqi|白起/Bai Qi|主将/Commander;wanghe|王龁/Wang He|先为主将/First commander
+@B b:赵:#5c4a3a:#f3e6c4 赵军/Zhao;lianpo|廉颇/Lian Po|先为主将/First commander;zhaokuo|赵括/Zhao Kuo|接任主将/His successor
+@u qin_x|数十万，确数不详/Hundreds of thousands, number unknown|史载“死者过半”/“More than half died”, says the Shiji|兵力/Troops|史载约 45 万/c. 450,000 in the Shiji|史载约 45 万，仅 240 人获释/c. 450,000; 240 were let go|horse_arch
+@unote 人数出自《史记》，今人多认为偏高。高平永录乡发现过成批的尸骨坑。/The numbers are Sima Qian’s, and are generally thought too high. Pits full of bones have been found at Yonglu, near Gaoping.
+@zh
+秦国打韩国，韩国把上党那块地割给它。上党的太守不愿意，转手送给了赵国。赵王的弟弟说，这是白捡的便宜，要；有个大臣说，无缘无故的好处最可怕。赵王要了。秦王算了算，是我打的仗，你收的地。
+
+赵国派老将廉颇去守。廉颇输了几阵，就看明白了，秦军走了那么远的路，粮食要翻山来，耗着，它先垮。他修好墙，谁骂也不出去，一守就是很久。赵王急了，说你怕什么，出去打呀。
+--
+秦国的宰相范雎，拿出千金派人到邯郸去散话：廉颇好对付，快要投降了，秦国最怕的是赵括。
+
+赵括是名将赵奢的儿子，兵书背得比谁都熟，跟他爹讨论打仗，他爹说不过他，可从来不夸他。他妈问为什么，赵奢说，打仗是要死人的事，他说得太轻巧。赵王要用赵括，病得起不来的蔺相如说，不行，他只会读他爹留下的书。赵括的妈亲自上书说，不能用，他爹得了赏全分给部下，他得了赏全拿回家，天天看哪块地便宜。赵王说，我定了。他妈说，那他要是败了，别连累我。赵王答应了。
+
+赵括到了，把规矩全改了，把军官全换了。秦国那边也换了一个，悄悄换的，军中下令，谁敢说出去，斩。换来的是白起，打了三十多年仗，没有输过。
+
+赵括一到就打，秦军一打就退，退到自己的墙后面，不动了。
+--
+两万五千人绕到赵军背后，五千骑兵插进赵军营垒中间，粮道断了。秦王亲自跑到河内，给老百姓每人加爵一级，把十五岁以上的男人全叫上，去堵赵国的援兵和粮食。
+
+断粮四十六天，《史记》写了四个字，暗相杀食。赵括分成四队轮番往外冲，冲了四五回，出不去，自己带着精兵出来，被射死了。
+
+四十万人投降了白起。白起说，上党的老百姓不愿意跟秦国，这些赵国人反复无常，留着要出事。他骗他们说没事，然后把他们全坑杀了，只放了年纪小的二百四十个回去，让他们去说。
+
+赵括的妈，因为有话在先，没有连坐。
+
+三年以后，白起跟秦王闹翻了，秦王派人送去一把剑。白起说，我对天犯了什么罪，要落到这一步？想了很久，他说，我本来就该死，长平那几十万人，是降了的，我把他们骗着坑杀了，这就够了。
+@en
+Qin was at war with Han, and Han gave it a piece of land called Shangdang to make it stop. The governor of Shangdang didn’t care for that, and gave it to Zhao instead. The King of Zhao’s brother thought that it was a wonderful bargain. One minister said that there was nothing more dangerous than a benefit you’ve done nothing for. The King took it. In Qin they felt that they had done the fighting and somebody else had got the land.
+
+Zhao sent old Lian Po to hold it. He lost a few small fights and then saw how things were. The Qin army was a very long way from home, and its food had to come over the mountains. If he waited, they would go under first. He built his walls and stayed behind them, whatever they shouted at him. This went on for a very long time. The King of Zhao couldn’t stand it. What was he afraid of? Why didn’t he go out and fight?
+--
+The chief minister of Qin spent a thousand pieces of gold on a rumour. Lian Po was easy, people were saying in the capital of Zhao, and was about to surrender anyway. The one that Qin was really afraid of was Zhao Kuo.
+
+Zhao Kuo was the son of a famous general, and he knew every book on war by heart. When he argued about strategy with his father, his father could never beat him, and never praised him either. His mother asked why. War is a matter of life and death, said the old man, and he makes it sound so easy. A minister who was too ill to stand said that all the boy could do was read his father’s books. Then his mother wrote to the King herself. When her husband was given a reward he shared it out among his men, she said. When her son was given one he took it home, and looked round for property to buy. The King had made up his mind. In that case, she said, if he fails I am not to be punished with him. The King agreed.
+
+Zhao Kuo arrived, and changed all the rules and all the officers. Qin had changed generals too. It was done in secret, and anyone in the army who mentioned it would lose his head. The new one was Bai Qi, who had been fighting for more than thirty years and had never lost.
+
+Zhao Kuo attacked at once. The Qin army fell back at once, as far as its own wall. There it stopped.
+--
+Twenty-five thousand men went round behind the Zhao army, five thousand horsemen rode in between its camps, and no more food came through. The King of Qin went to the front in person. He gave every commoner in the district a step up in rank and called out every male over fifteen, to keep out help from Zhao.
+
+They had nothing to eat for forty-six days. “In secret,” says Sima Qian, “they killed and ate each other.” Zhao Kuo tried to break out in four columns, one after another, four or five times. Then he led the best of what he had left, and was shot.
+
+Four hundred thousand men surrendered. The people of Shangdang had not wanted to belong to Qin, thought Bai Qi, and the men of Zhao could not be trusted, and there would be trouble. He told them that they had nothing to fear. Then he had them buried in pits. Two hundred and forty of the youngest were sent home to tell people about it.
+
+Zhao Kuo’s mother was not punished. It had been agreed.
+
+Three years later Bai Qi quarrelled with his king, who sent him a sword. “What have I done against Heaven,” he said, “to come to this?” He thought for a long time. “I ought to die. At Changping there were hundreds of thousands who had surrendered, and I deceived them and killed them all. That is enough.”
+
+=== chibi
+@key Han Dynasty|207
+@note 赤壁的确切地点有争议，这里采用湖北赤壁市的说法；曹军兵力采用周瑜的估计。|Where exactly this was is disputed. The map follows the site at Chibi in Hubei, and the numbers for Cao Cao are Zhou Yu’s estimate.
+@st 顺江东下/Down the river|208年秋/Autumn 208|208.85|208年秋/Autumn 208
+@st 火/Fire|208年冬/Winter 208|208.95|208年冬/Winter 208
+@col W=#26282d S=#9c3324
+w|W|8|0|112.15,30.85 112.2,30.5 112.3,30.15 112.9,29.75 113.45,29.92|曹操水陆并进/Cao Cao, by land and water|e d=-14,2 k=b:魏:#26282d:#e9dcc0 i=han_cav,54,.15,44,0,n
+w|S|6|0|114.35,30.6 114.05,30.2 113.75,29.95|周瑜、程普三万人/Zhou Yu and Cheng Pu, 30,000|s d=14,-4 k=b:吴:#3f6b4c:#f3e6c4
+w|S|4.5|0|114.15,30.75 113.9,30.4 113.65,30.05|刘备/Liu Bei|m d=-10,-20 k=b:汉:#b3201f:#f7dc86
+b|W|1|cao|113.52,30.0|56,12|-35|曹军战船连成一片/Cao Cao’s ships, chained together|e d=-36,-14 k=b:魏:#26282d:#e9dcc0
+w|S|7|1|113.75,29.84 113.68,29.89 113.6,29.95|黄盖，十条火船/Huang Gai, ten fire ships|s d=14,8 k=b:吴:#3f6b4c:#f3e6c4
+w|S|5|1|113.9,29.98 113.8,30.02 113.68,30.05|周瑜/Zhou Yu|s d=14,-4
+w|W|6|1|113.4,29.98 113.0,29.75 112.6,29.6 112.35,29.95 112.22,30.25|华容道，退回江陵/The Huarong road, back to Jiangling|m d=0,30 k=b:魏:#26282d:#e9dcc0 dash
+x|1|113.6,29.92|赤壁/Red Cliffs
+p|江陵/Jiangling|*|112.19,30.35|e
+p|襄阳/Xiangyang|0|112.15,31.0|s
+p|夏口/Xiakou|*|114.29,30.56|s
+p|巴丘/Baqiu|*|113.1,29.37|s d=8,14
+p|当阳/Dangyang|0|111.8,30.82|e
+g|长江/Yangtze|18|*|113.05,29.6|r=20 dk
+g|云梦泽/Yunmeng marshes|17|*|113.0,30.3|
+c|caocao|W|b:魏:#26282d:#e9dcc0|*|112.0,29.85|曹操/Cao Cao|汉丞相/Chancellor of Han
+c|zhouyu|S|b:吴:#3f6b4c:#f3e6c4|*|114.6,29.85|周瑜/Zhou Yu|孙权军左都督/Sun Quan’s commander
+@tags 战役/Battle,汉末/End of Han
+@res 孙刘联军胜/Sun and Liu win
+@A b:吴:#3f6b4c:#f3e6c4 孙刘联军/Sun Quan and Liu Bei;zhouyu|周瑜/Zhou Yu|左都督/Commander;liubei|刘备/Liu Bei|盟军/Ally;huanggai|黄盖/Huang Gai|诈降的老将/The old general who “defects”
+@B b:魏:#26282d:#e9dcc0 曹军/Cao Cao’s army;caocao|曹操/Cao Cao|丞相/Chancellor
+@u han_cav|约 5 万/c. 50,000|不详/Unknown|兵力/Troops|约 22–24 万（周瑜估计）/220,000–240,000 (Zhou Yu’s estimate)|“死者大半”/“More than half died”|han_cav
+@unote 曹操自称八十万。借东风、草船借箭、关羽华容道放人，都是后来小说里写的。/Cao Cao claimed 800,000. The wind that was called up by magic, the straw boats and the mercy of Guan Yu all come from a novel written much later.
+@zh
+曹操收拾完北方，带兵南下，荆州的刘表刚好死了，儿子没跟人商量就投降了。住在荆州的刘备最后一个知道，带着人往南跑，一路跟了十几万老百姓，一天走十几里，被曹操的骑兵一天一夜追上，老婆孩子都顾不上了。
+
+曹操给江东的孙权写了封信，说我最近练了八十万水军，想跟将军您在吴地打打猎。孙权拿给大家看，个个脸都白了。老臣张昭说，还是迎接他吧。鲁肃等孙权出来上厕所，跟在后面说，我们都可以投降，降了照样做官，只有您不行，您降了，往哪儿放？
+
+周瑜赶回来，给孙权算了笔账：什么八十万，他自己带来的不过十五六万，走累了，刘表那儿收来的七八万，心里还不服；北方人骑惯了马，来跟我们划船，水土不服，一定要生病。给我三万人。孙权拔刀砍掉桌子一角，说，谁再说投降，就跟这张桌子一样。
+--
+曹军果然病了一大片，头一仗就不利，退到江北岸，跟周瑜隔着江看。北方兵晕船，曹操就叫人把船头接船尾连在一起，走在上面稳稳当当。
+
+老将黄盖跟周瑜说，敌人多，我们少，拖不起，我看他那些船都连着，可以烧。他写信给曹操说要投降，说得很有道理：大势如此，江东谁都看得出来，就是周瑜、鲁肃两个人死脑筋。曹操把送信的人仔细盘问了半天，信了。
+
+那天刮东南风，冬天里难得有。黄盖带了十条快船，装满干芦苇，浇上油，外面拿布蒙着，插着约好的旗子。曹军的人都出来看，指着说，黄盖来投降了。到了离对岸二里地，十条船一齐点火，顺风，快得像箭。水上烧完烧到岸上，人和马烧死的、淹死的，数不清。黄盖自己中箭落水，给捞上来，扔在厕所里没人认得，使劲喊了一声老朋友的名字才得救。
+
+曹操从华容道走，全是烂泥，叫病弱的兵背草来铺路，骑兵从上面踩过去，又死了一片。出来以后他很高兴，别人问他高兴什么，他说，刘备跟我差不多，就是主意来得慢一点，他要是早点在这儿放把火，我们就全完了。话刚说完，后面起火了。
+
+后来他写信给孙权说，赤壁那一次，是碰上生病，我自己把船烧了退的，倒叫周瑜白白得了个名声。
+
+天下从此分成三块，分了七十来年。
+@en
+When Cao Cao had dealt with the north he marched south. The governor of Jing had just died, and his son surrendered without mentioning it to anyone. The last to hear was Liu Bei, who had been living there as a guest. He ran. More than a hundred thousand ordinary people ran with him, at three or four miles a day. Cao Cao’s cavalry caught them up in a day and a night. Liu Bei got away without his wives and children.
+
+Cao Cao wrote to Sun Quan, who held the lands along the lower Yangtze. He had recently been training eight hundred thousand men for the water, he said, and thought of coming for a little hunting with him. Sun Quan passed it round. Everyone went white. The senior minister thought that they had better welcome him. Sun Quan got up to go to the lavatory, and Lu Su went after him. The rest of us can surrender, he said, and we shall still have our positions. You can’t. Where would he put you?
+
+Zhou Yu hurried back and did the sum again. It wasn’t eight hundred thousand. Cao Cao had brought a hundred and fifty or sixty thousand, who were worn out, and taken over seventy or eighty thousand more, who didn’t like him. They were northerners. They were used to horses, and now they were to fight in boats, and they were going to be ill. Give me thirty thousand, he said. Sun Quan drew his sword and cut the corner off the table. Anyone who talked about surrender again would end up like the table.
+--
+They were ill. Cao Cao lost the first skirmish and moved over to the north bank, and the two sides looked at one another across the river. The northerners were also seasick. So he had the ships joined together, bow to stern, and then you could walk about on them as if you were on land.
+
+An old general, Huang Gai, went to see Zhou Yu. There were too many of them to wait for, he said, but their ships were all joined together and would burn. He wrote to Cao Cao offering to change sides. It was a very sensible letter. Everybody in the south could see how things were going, it said, apart from Zhou Yu and Lu Su, who were stubborn. Cao Cao questioned the messenger for a long time, and believed it.
+
+That day the wind was from the south-east, which it hardly ever is in winter. Huang Gai had ten fast ships full of dry reeds soaked in oil. They were covered with cloth, and flew the flag that had been agreed on. Cao Cao’s men came out to look. There was Huang Gai, they said, coming to surrender. Half a mile or so off he set fire to all ten, and with the wind behind them they came like arrows. The fire went through the fleet and up the bank into the camp. Nobody could count the men and horses that were burned or drowned. Huang Gai himself was hit by an arrow and fell in. He was fished out by his own side, and nobody knew who he was, and they left him in a latrine. He managed to shout the name of an old friend.
+
+Cao Cao went back along the Huarong road, which was all mud. The sick and the weak were told to carry straw and lay it down, and the cavalry rode over it, and over them. When they were through he was in very good spirits. Somebody asked him why. Liu Bei was as good as he was, he said, only a little slower. If he had thought of lighting a fire here, it would have been the end of them. Just then a fire started behind them.
+
+Later he wrote to Sun Quan about it. There had been sickness, he said, and he had burned his own ships and left. It was a pity that Zhou Yu should get the credit.
+
+After that there were three countries, and there went on being three for about seventy years.
+
+=== romulus
+@who romulus|罗慕路斯·奥古斯都/Romulus Augustulus|末代皇帝/The last emperor;odoacer|奥多亚克/Odoacer|日耳曼将领/German general
+@zh
+五世纪的西罗马皇帝，最后那二十来年换了九个，大多数是大将军挑的，挑了不满意就换。475 年，轮到大将军欧瑞斯特斯挑。这人早年给匈人王阿提拉当过秘书，字写得好。他自己不当，让儿子当，那孩子十来岁，叫罗慕路斯·奥古斯都。罗马的第一个王叫罗慕路斯，第一个皇帝叫奥古斯都，名字全占齐了，老百姓嫌太大，叫他奥古斯都路斯，小奥古斯都。
+
+军队里早就没有几个罗马人了，都是日耳曼人。他们看高卢那边的亲戚都分到了地，就来跟欧瑞斯特斯说，意大利的地，也给我们三分之一吧。欧瑞斯特斯说不行，毕竟是罗马的地。士兵们里有个大个子，叫奥多亚克，说，要是你们听我的，我给。
+
+8 月底，欧瑞斯特斯在皮亚琴察给抓住砍了头。9 月 4 日，奥多亚克进了拉文纳，皇帝就住在那儿，外面全是沼泽。推翻一位皇帝，照惯例是要杀的。奥多亚克看了看这孩子，年纪小，长得又好看，觉得可怜，就没杀，一年给他六千金币，送他到那不勒斯海边一座很漂亮的别墅里去住，跟亲戚一起。那座别墅是五百多年前的美食家卢库卢斯盖的。
+
+然后他让元老院写了封信，连同皇帝的紫袍、王冠一起，打包寄给君士坦丁堡的皇帝芝诺，说，我们商量过了，西边不需要单独有个皇帝，一个就够了，您兼着吧，我替您在这儿管事。
+
+芝诺的回信很为难，说你们从前有两位皇帝，一位给你们杀了，还有一位赶跑了，叫尼波斯，他还活着，在海对面，你们应该把他请回来。信上称呼奥多亚克的时候，倒是客客气气写了个贵族。尼波斯过了四年给厨房还是卫队里的什么人杀了，这事就没人再提。
+
+那天罗马城里没有出什么事。元老院照样开会，执政官照样选，面包照样发，赛马照样跑。没有哪个人在日记里写，今天西罗马帝国灭亡了。这是过了四十多年，君士坦丁堡有个编年史的人，把旧账往前翻，写了一句：自奥古斯都以来的西边的帝国，随着这个小奥古斯都，完了。东边的那个，又过了快一千年。
+
+小奥古斯都后来怎么样，不知道。三十年以后有人写信给一个叫罗慕路斯的人，确认他那笔年金照发，说不定就是他。
+@en
+In its last twenty years or so the western empire got through nine emperors. Most of them were chosen by a general, who changed them when he wasn’t satisfied. In 475 it was the turn of a general called Orestes. He had once been a secretary to Attila the Hun, because he had good Latin. He didn’t want to be emperor. He made his son emperor, who was ten or a little over, and was called Romulus Augustus. Rome’s first king had been Romulus and its first emperor had been Augustus. People thought that this was rather a lot for him, and called him Augustulus, little Augustus.
+
+There were hardly any Romans left in the army. They were Germans. They had relations in Gaul who had all been given land, and they told Orestes that they would like a third of Italy. Orestes said no. It was, after all, Rome. One of the soldiers was a very tall man called Odoacer. If they made him their leader, he said, they could have it.
+
+At the end of August Orestes was caught at Piacenza and beheaded. On 4 September Odoacer walked into Ravenna, where the emperor lived, with marshes all round him. When you overthrew an emperor it was usual to kill him. Odoacer looked at this one. He was very young, and he was very good-looking, and Odoacer felt sorry for him. He gave him six thousand gold pieces a year and sent him to live with his relations by the sea, near Naples. It was a beautiful house. It had been built more than five hundred years earlier by Lucullus, the one who was so fond of his dinner.
+
+Then he got the Senate to write a letter, and packed it up with the purple robe and the crown, and sent it all to the Emperor Zeno in Constantinople. They had talked it over, it said. There was no need for a separate emperor in the west. One was enough, and Zeno could be it, and Odoacer would see to things here.
+
+It was awkward for Zeno. They had had two emperors from the east, he wrote back. One of them they had killed. The other was called Nepos and they had thrown him out, but he was still alive, just across the water, and they ought to have him back. All the same he addressed Odoacer as Patrician. Four years later Nepos was murdered by somebody on his staff, and it wasn’t mentioned again.
+
+Nothing happened in Rome that day. The Senate went on meeting. Consuls were appointed, bread was handed out, and there were chariot races. Nobody wrote in a diary that the western empire had fallen. More than forty years afterwards a man in Constantinople, who was writing a chronicle, looked back through the years and put in a line to say that the empire which began with Augustus had perished with this Augustulus. The eastern one had nearly another thousand years to go.
+
+We don’t know what became of the boy. Thirty years later somebody wrote to a man called Romulus, to confirm that he would still be paid his pension. It may have been him.
+
+=== mohacs
+@key Kingdom of Hungary|1525
+@st 重骑兵冲锋/The heavy cavalry goes in|下午/Afternoon|1526.66|1526年8月29日下午/29 August 1526, afternoon
+@st 大炮和近卫军/Guns and Janissaries|两小时以后/Two hours later|1526.661|1526年8月29日傍晚/29 August 1526, evening
+@col H=#8c2f39 O=#2f6b4f
+b|H|0|h1|18.74,45.98|60,12|15|匈牙利军两列/Hungarian army, in two lines|m d=20,-26 k=f:hu13
+w|H|7|0|18.71,45.965 18.67,45.945 18.63,45.925|佩雷尼的重骑兵/Perényi’s armoured horse|s d=16,-10 k=f:hu13 i=knight15,60,.1,56,14,n
+b|O|01|o1|18.56,45.93|40,12|100|鲁米利亚军/Army of Rumelia|e d=-14,-16 k=f:ott
+b|O|01|o2|18.55,45.87|46,14|100|近卫军与三百门炮/Janissaries, and up to 300 guns|e d=-14,16 k=f:ott
+i|ot_inf|32|0|18.47,45.9|f
+w|H|6|1|18.66,45.93 18.62,45.905 18.58,45.89|国王中军/The King’s centre|s d=14,10 k=f:hu13
+w|O|6|1|18.5,45.98 18.6,46.03 18.72,46.03|两翼骑兵包抄/Cavalry round the flank|m d=0,-22 k=f:ott i=mamluk,54,.5,0,34,n
+w|H|4.5|1|18.72,45.99 18.73,46.05 18.74,46.11|国王逃往切莱河/The King, towards the Csele|s d=14,0 dash
+x|1|18.6,45.91|莫哈奇/Mohács
+p|莫哈奇镇/Mohács town|*|18.68,45.99|e d=-10,-22
+p|切莱河/Csele brook|1|18.73,46.12|s nd dk
+g|多瑙河/Danube|18|*|18.8,45.88|r=75 dk
+c|suleiman|O|ott|*|18.32,45.82|苏莱曼一世/Suleiman I|奥斯曼苏丹/Ottoman sultan
+c|louis2|H|hu13|*|19.02,46.08|拉约什二世/Louis II|匈牙利国王，二十岁/King of Hungary, aged twenty
+@tags 战役/Battle,奥斯曼扩张/Ottoman expansion
+@res 奥斯曼胜/Ottoman victory
+@A ott 奥斯曼/Ottomans;suleiman|苏莱曼一世/Suleiman I|苏丹/Sultan;ibrahim|易卜拉欣帕夏/Ibrahim Pasha|大维齐尔/Grand Vizier
+@B hu13 匈牙利/Hungary;louis2|拉约什二世/Louis II|国王/King;tomori|托莫里·帕尔/Pál Tomori|大主教，战场指挥/Archbishop, in command
+@u ot_inf|约 5–7 万/50,000–70,000|约 1,500 人/c. 1,500|兵力/Troops|约 2.5–3 万/25,000–30,000|约 1.5–2 万/15,000–20,000|knight15
+@u ot_gun|约 200–300 门/200–300|0|火炮/Guns|约 53–85 门/53–85|全部/All|gun18
+@zh
+匈牙利国王拉约什二世二十岁，十岁当的王。国库空得厨房都赊不到账，贵族们各管各的。苏莱曼派使者来，说交点贡吧，使者给扣住了，也有说给杀了的。1521 年贝尔格莱德先丢了。1526 年夏天，苏丹亲自带着几万人往北走，下了一路的雨，在德拉瓦河上花五天架了一座桥，对岸没有一个人拦着，因为贵族们说，照规矩，国王不去我们不去。
+
+国王派人拿着一把沾了血的剑到处召人，来得慢。指挥打仗的是一位大主教，托莫里，从前当过兵。大家劝国王，再等等，特兰西瓦尼亚的军队在路上，克罗地亚的也在路上，不过几天的事。贵族们不肯等，说等就是怕。有位主教说，那么今天算是匈牙利的殉道日了，两万个匈牙利人，应该请首相赶快去一趟罗马，叫教宗把他们都封了圣。首相后来活了下来，把这话记在书里。
+
+8 月 29 日，两边在河边的平地上站了一天，苏丹的人还没到齐，有的已经准备扎营了。下午，大主教觉得正是时候，重骑兵冲了出去，全身铁甲，一下子冲垮了第一线。
+--
+再往里冲，有几个骑士冲到了苏丹跟前，一箭射在他的胸甲上。然后他们碰见了大炮，炮用铁链子连着，后头一排一排是近卫军，端着火枪。那是另外一个时代。两边的轻骑兵从侧面包上来，前后大概两个钟头，天开始下大雨。
+
+死了七位主教，二十八个大贵族，五百来个贵族，差不多是整个匈牙利的管事的人。大主教也死了。国王受了伤，骑马往回跑，过切莱河，那条小河平时抬腿就能过，那天涨了水，马往后一仰，把他压在底下，盔甲太重。两个月以后才找到他。
+
+苏莱曼听说了，据说挺难过，讲，我是带着兵来打他的，可我没有想让他刚尝到一点人生和王位的滋味，就这么断了。第二天他在日记里记：苏丹坐在金宝座上接受朝贺，两千俘虏处死，大雨如注。第三天记：埋了两万步兵，四千铁甲骑兵。
+
+他去布达看了看，把著名的国王图书馆装上船运走，回家了。匈牙利一下子有了两个国王，抢了好多年，后来分成三块，一块归奥地利的哈布斯堡，一块归苏丹，一块夹在中间。哈布斯堡那边，是早就写好的婚约，谁家绝了后，另一家来接。一直接到 1918 年。
+
+匈牙利人倒了霉，至今还会说一句：没什么，莫哈奇丢的比这多。
+@en
+King Louis of Hungary was twenty, and had been king since he was ten. The treasury was so empty that the palace kitchen couldn’t get credit, and every great lord did as he liked. Suleiman sent an envoy to suggest that they pay him tribute. The envoy was locked up, and some say killed. In 1521 they lost Belgrade. In the summer of 1526 the Sultan came north himself, with tens of thousands of men, in the rain. It took him five days to build a bridge over the river Drava. There was nobody on the other side. The nobles had said that they were not obliged to go unless the King did.
+
+The King sent a bloodstained sword round the country to call out the army, and it was slow in coming. The man in command was an archbishop, Tomori, who used to be a soldier. The King was advised to wait. The army of Transylvania was on its way, and so was the one from Croatia, and it was only a matter of days. The nobles wouldn’t hear of it. Waiting was for cowards. In that case, said one of the bishops, this would be the feast of the twenty thousand Hungarian martyrs, and the Chancellor had better go to Rome at once and ask the Pope to canonise them. The Chancellor survived, and put it in his book.
+
+On 29 August they stood on the plain by the Danube all day. The Turks were still arriving, and some of them had begun to pitch their tents. In the afternoon the archbishop judged that this was the moment. The heavy cavalry went in, all in plate armour, and rode straight through the first line.
+--
+They went on. A few of the knights got as far as the Sultan himself, and an arrow hit his breastplate. Then they came to the guns. They were chained together, and behind them stood the Janissaries, row upon row, with muskets. It was a different century. The light cavalry closed in from the sides. It had taken about two hours, and it began to pour with rain.
+
+Seven bishops were dead, with twenty-eight great lords and five hundred nobles, which was more or less everybody who ran Hungary. The archbishop was dead. The King had been wounded and was riding away. He came to a brook called the Csele, which on other days you could step across. It was in flood. His horse reared and fell back on top of him, and his armour was too heavy. They didn’t find him for two months.
+
+Suleiman is supposed to have been sorry. He had come in arms against him, he said, but it had not been his wish that he should be cut off when he had scarcely tasted the sweets of life and royalty. The next day he wrote in his diary: “The Sultan, seated on a golden throne, receives the homage of the viziers. Massacre of two thousand prisoners. Rain falls in torrents.” Two days later he wrote that they had buried twenty thousand infantry and four thousand cavalry in armour.
+
+He went to have a look at Buda, had the famous royal library put on ships, and went home. Hungary now had two kings, who fought about it for years, and then it was in three pieces. One belonged to the Sultan, one was more or less on its own, and one belonged to the Habsburgs in Austria. They had a marriage contract that said that if one family died out the other should have everything. They had it until 1918.
+
+When something goes wrong in Hungary people still say that more was lost at Mohács.
+
+=== surrender
+@who macarthur|麦克阿瑟/Douglas MacArthur|盟军最高统帅/Supreme Allied Commander;shigemitsu|重光葵/Shigemitsu Mamoru|日本外相/Japanese Foreign Minister;umezu|梅津美治郎/Umezu Yoshijirō|日军参谋总长/Army chief of staff
+@zh
+八月六日是广岛，八日苏联宣战，九日是长崎。开会的人还是三比三，有人说再打一场，把美国人拖到谈判桌上。最后请天皇自己决定。天皇说，不打了。
+
+广播稿是 14 日夜里录的，两张唱片。有一群军官不服气，半夜占了皇宫，杀了近卫师团长，满屋子找那两张唱片，找不着，侍从把它塞在一间小屋的柜子里，上面堆着文件。天亮了，领头的在皇宫前面自杀了。15 日中午，日本人头一回听见天皇的声音，说的是宫里的文言，好多人没听懂，里头有一句是，战局未必好转。
+
+1945 年 9 月 2 日，星期天，东京湾里停了两百多条军舰。美国战列舰“密苏里”号，是杜鲁门总统的家乡州。甲板上挂着一面三十一颗星的旧旗，是九十二年前佩里带着黑船来的时候挂的那一面，从博物馆里专门飞过来，太旧了，只能反着挂。水兵们坐在炮塔上晃着腿看。
+
+本来英国人送来一张很漂亮的桃花心木桌子，太小，文件放不下，临时从食堂抬了一张来，铺上一块绿桌布，上面有咖啡印子。
+
+日本代表十一个人，外相重光葵戴着高礼帽，拄着手杖，一瘸一拐，因为十三年前在上海给一个朝鲜人扔的炸弹炸掉了一条腿。陆军参谋总长梅津本来死活不肯来，是天皇叫他来的。他们在几百双眼睛底下站了好几分钟，没有人说话。
+
+麦克阿瑟讲了三分钟，不长，说，希望从血与屠杀之中，走出一个更好的世界。日本的一位随员后来写，他本来准备好了挨骂的。重光坐下来，找不着该签哪儿，麦克阿瑟说，指给他看。九点零四分，签了。麦克阿瑟签字用了好几支笔，头一支送给站在他身后瘦得像影子的温赖特，第二支给珀西瓦尔，一个在菲律宾投降的，一个在新加坡投降的，在战俘营里关了三年多。
+
+各国挨个签。加拿大的代表眼睛不太好，签错了一行，签到法国那儿去了，后面的人只好一路往下错。日本人拿到自己那份一看，说这个不能算数吧？美国的参谋长拿起笔，把底下的国名一个一个划掉改了，说，行了。
+
+二十三分钟。麦克阿瑟说，仪式到此结束。这时候云开了，太阳出来，四百多架 B-29 和一千多架舰载机从头顶上飞过去，轰隆隆响了很久。
+
+第二次世界大战结束了，六年零一天，死了七千万人左右。菲律宾的丛林里还有个日本少尉，没人告诉他，他接着打了二十九年。
+@en
+Hiroshima was on 6 August. The Soviet Union came in on the 8th, and Nagasaki was on the 9th. The six men who had to decide were still divided three against three. Some of them thought that if there were one more battle the Americans might be ready to talk. In the end they asked the Emperor, and the Emperor said that it was over.
+
+His speech was recorded on the night of the 14th, on two records. Some officers couldn’t accept it. They took over the palace in the middle of the night, killed the commander of the Guards, and went through all the rooms looking for those records. A chamberlain had put them in a cupboard under some papers. In the morning the leaders shot themselves in front of the palace. At noon on the 15th the Japanese heard their Emperor’s voice for the first time. He spoke the language of the court, and many of them couldn’t follow it. The war situation, he said, had developed not necessarily to Japan’s advantage.
+
+On Sunday 2 September 1945 there were more than two hundred and fifty warships in Tokyo Bay. The ceremony was on the battleship Missouri. President Truman came from Missouri. On the bulkhead was an old flag with thirty-one stars. It was the one that Commodore Perry had flown when he came with his black ships ninety-two years before. They had had it flown over from a museum, and it was so fragile that it had to be hung the wrong way round. Sailors sat on the gun turrets with their legs dangling.
+
+The British had sent over a handsome mahogany table, but the documents didn’t fit on it. At the last minute they fetched one from the mess and put a green cloth over it, with coffee stains.
+
+There were eleven Japanese. The Foreign Minister, Shigemitsu, was in a top hat, and walked with difficulty, with a stick. A Korean had thrown a bomb at him in Shanghai thirteen years before, and he had an artificial leg. General Umezu, the chief of staff, had refused to come until the Emperor told him to. They stood there for several minutes with hundreds of people looking at them. Nobody spoke.
+
+MacArthur spoke for about three minutes. It was his hope, he said, that a better world would emerge out of the blood and carnage of the past. One of the Japanese wrote later that he had been expecting to be shouted at. Shigemitsu sat down, and couldn’t find where to put his name. “Show him where to sign,” said MacArthur. It was four minutes past nine. MacArthur signed with several pens. The first he gave to General Wainwright, who was standing behind him, as thin as a shadow, and the second to General Percival. One had surrendered in the Philippines and the other in Singapore. They had been prisoners for more than three years.
+
+Then the others signed, one country after another. The Canadian couldn’t see very well and signed on the wrong line, which was the one for France, and everybody after him had to go one lower. When the Japanese were given their copy they pointed out that it could hardly be valid. MacArthur’s chief of staff took a pen, crossed out the names of the countries and wrote them in again. “Now it’s all fine,” he said.
+
+It took twenty-three minutes. “These proceedings are closed,” said MacArthur. Just then the clouds opened and the sun came out, and more than four hundred B-29s and over a thousand planes from the carriers flew across. The noise went on for a long time.
+
+The Second World War had lasted for six years and a day, and killed about seventy million people. In the jungle in the Philippines there was a Japanese second lieutenant whom nobody had told. He went on with it for another twenty-nine years.
+
+=== prc
+@who mao|毛泽东/Mao Zedong|中央人民政府主席/Chairman;zhude|朱德/Zhu De|解放军总司令/Commander-in-chief
+@zh
+抗战打完，国民党和共产党在重庆握了手，一年以后又打起来了。开始的时候，一边有四百多万人，有飞机、坦克，有美国给的卡车；一边一百多万，枪是五花八门的。打了三年多，反过来了。1948 年冬天到 1949 年初，辽沈、淮海、平津，三场大仗接着打，死伤和放下枪的有一百五十来万人。城里钞票一天一个价，买袋米要提一麻袋钱去。
+
+1949 年 4 月，解放军过了长江，占了南京。国民政府搬到广州，又搬到重庆，再搬到成都，年底去了台湾，带走了黄金和故宫的几千箱文物。
+
+共产党这边在北平开会，商量国家叫什么名字，国旗用什么。国旗登报向全国征稿，来了两千九百多件，最后用的那面，是上海一家单位的职员曾联松在自家阁楼上画的，他起初不知道选中了，隔了一年才收到通知。北平改回叫北京。开会的时候，毛泽东说，占人类总数四分之一的中国人从此站立起来了。这句话常被记成开国那天在天安门上说的，其实是九月二十一日，在会场里。
+
+10 月 1 日，星期六，上午还下着雨。下午广场上来了三十万人，好些是天不亮就从各处走来的。三点，毛泽东对着话筒，用湖南口音宣布，中华人民共和国中央人民政府今天成立了。他按了一个电钮，国旗自己升了上去，电动的旗杆是工人连夜试出来的，前一天夜里还卡过，旗升上去下不来，请了消防队也够不着，最后是搭架子上去修的。礼炮响了二十八响，因为共产党成立到这时候正好二十八年。
+
+然后阅兵，走了将近三个钟头，坦克、大炮、战马，牌子五花八门，多半是从对手那里缴来的，对手是从美国人和日本人那里来的。飞机一共十七架，看着太少，就让跑得最快的九架转一个圈，回来接在队伍后头再飞一遍，广场上的人数出来二十六架，外国记者也这么报。有四架是带着真炮弹飞的，怕有人来轰炸。
+
+晚上到处是灯笼，游行的人走到城楼底下不肯走，喊万岁，上头也对着喇叭喊，人民万岁。
+
+那天西南、华南、西藏、海南还没有打完。苏联第二天就承认了，美国过了三十年才正式建交。海峡两边各有一个政府，都说自己是中国，到现在也没有签过停战的约。
+@en
+When the war with Japan was over the Nationalists and the Communists shook hands in Chungking. A year later they were fighting again. At the start one side had more than four million men, with aircraft, tanks and American lorries. The other had a little over a million, with every sort of gun. In three years it had turned round. During the winter of 1948 there were three enormous battles one after another, and about a million and a half men were killed or wounded or laid down their arms. In the cities the money was worth less every morning, and people took a sack of it to buy a sack of rice.
+
+In April 1949 the People’s Liberation Army crossed the Yangtze and took Nanking. The government moved to Canton, then to Chungking, then to Chengdu, and at the end of the year to Taiwan. It took with it the gold reserve and several thousand crates from the Palace Museum.
+
+The Communists were holding a conference in Peking, about what the country should be called and what flag it should have. They had advertised in the newspapers for a flag, and got more than 2,900. The one that they chose had been drawn in an attic in Shanghai by an office worker, Zeng Liansong. He didn’t get a letter about it until a year later. It was there that Mao said that the Chinese people, one quarter of humanity, had now stood up. Everyone remembers him saying it on the Gate of Heavenly Peace. It was ten days earlier, indoors.
+
+1 October was a Saturday. It rained in the morning. By the afternoon there were three hundred thousand people in the square, and many of them had set out before it was light. At three o’clock Mao spoke into a microphone, in a strong Hunan accent, and announced that the Central People’s Government of the People’s Republic of China had been founded that day. He pressed a button and the flag went up by itself. The electric flagpole had been finished at the last minute. The night before it had stuck, with the flag at the top, and the fire brigade’s ladders wouldn’t reach. The guns fired twenty-eight times, because the Party was twenty-eight years old.
+
+The parade went on for nearly three hours. The tanks and the guns were of all makes. Most had been captured from the other side, who had got them from the Americans and the Japanese. There were seventeen aeroplanes. That didn’t look like many, and so the nine fastest went round in a circle and joined on again at the end. The crowd counted twenty-six, and so did the foreign correspondents. Four of them were carrying live ammunition, in case somebody came to bomb it.
+
+In the evening there were lanterns everywhere. People marched up to the gate and wouldn’t go away. They shouted “Long live Chairman Mao”, and he shouted back through the loudspeakers, “Long live the people”.
+
+There was still fighting in the south and the south-west, and Tibet and Hainan were not yet under its control. The Soviet Union recognised the new government the next day. The United States took nearly thirty years. There has been a government on each side of the strait ever since. For a long time both said that they were China, and no peace has ever been signed.
+
+=== inchon
+@key Republic of Korea|1950
+@st 早潮，月尾岛/The morning tide|9月15日 6:30/15 Sept, 06:30|1950.705|1950年9月15日 6:30/15 September 1950, 06:30
+@st 晚潮，汉城/The evening tide, and Seoul|9月15日傍晚–28日/15–28 Sept|1950.73|1950年9月25日/25 September 1950
+@col U=#2b478f K=#8c4a5c
+w|U|7|0|126.2,37.15 126.42,37.3 126.58,37.46|麦克阿瑟，261 艘船/MacArthur, 261 ships|e d=-14,10 k=f:us48 i=lcvp,60,.4,-50,-14,n
+i|us_dd|96|0|126.32,37.33|
+x|0|126.6,37.475|月尾岛/Wolmido
+b|K|0|k1|126.68,37.48|14,40|0|守军约两千/Some 2,000 defenders|s d=14,-14 k=f:xkp
+w|U|6.5|1|126.63,37.46 126.8,37.52 126.93,37.57|陆战1师/1st Marine Division|m d=-30,-24 k=f:us48 i=sherman76,66,.4,0,40,n
+w|U|5.5|1|126.65,37.43 126.9,37.38 127.02,37.27|步兵第7师/7th Infantry Division|m d=0,30 k=f:us48 i=us_inf,28,.3,-30,30,n
+w|U|5|1|127.3,36.98 127.2,37.08 127.07,37.22|从釜山打过来/Up from Pusan|s d=12,2 k=f:kr49
+w|K|5|1|127.1,37.45 127.3,37.65 127.4,37.9|人民军往北撤/The KPA goes north|s d=14,0 k=f:xkp dash
+x|1|126.98,37.57|汉城/Seoul
+p|仁川/Inchon|01|126.64,37.455|s d=8,16
+p|八尾岛灯塔/Palmido lighthouse|0|126.52,37.36|s
+p|金浦机场/Kimpo airfield|01|126.79,37.56|m d=0,-10
+p|水原/Suwon|01|127.03,37.27|s
+g|黄海/Yellow Sea|18|01|126.2,37.35|dk
+g|汉江/Han River|15|01|126.75,37.65|r=-20 dk
+c|macarthur|U|us48|01|126.12,37.0|麦克阿瑟/Douglas MacArthur|“联合国军”总司令/UN commander
+c|kimilsung|K|xkp|01|127.5,37.35|金日成/Kim Il Sung|朝鲜人民军最高司令官/Supreme commander, KPA
+@tags 战役/Battle,朝鲜战争/Korean War
+@res “联合国军”胜/UN victory
+@A us48 “联合国军”/United Nations Command;macarthur|麦克阿瑟/Douglas MacArthur|总司令/Commander-in-chief;almond|阿尔蒙德/Edward Almond|第10军/X Corps
+@B xkp 朝鲜人民军/Korean People’s Army;kimilsung|金日成/Kim Il Sung|最高司令官/Supreme commander
+@u us_inf|约 7.5 万/c. 75,000|伤亡约 3,500，多在汉城/c. 3,500 casualties, mostly in Seoul|兵力/Troops|仁川约 2,000，汉城一带约 2–4 万/2,000 at Inchon, 20,000–40,000 around Seoul|伤亡被俘约 2 万/c. 20,000|sov_inf
+@u us_dd|约 261 艘/c. 261|数艘受伤/A few damaged|舰船/Ships|0|0|0
+@zh
+1950 年 6 月 25 日，朝鲜人民军过了三八线，三天拿下汉城，到 8 月，把韩国军队和美国人挤到了半岛东南角，釜山周围的一小块地方。麦克阿瑟七十岁，住在东京，说，我要在他们背后两百多公里的地方上岸，仁川。
+
+海军的人听完说，凡是登陆不该有的条件，仁川一样不缺。潮水一涨一落差九米多，落潮的时候全是烂泥滩，烂泥有好几公里宽，船搁在上面就是靶子。一个月里只有两三天潮水够高，那天也只有早上三个钟头、傍晚三个钟头。没有海滩，只有一道石头墙，得架梯子爬，爬上去就是市中心。麦克阿瑟抽着烟斗听他们讲了一个多小时，然后讲了四十五分钟，说你们说的这些，正好说明敌人也这么想，这是五千比一的赌注，我要打赢它。
+
+这事在东京的酒吧里人人知道，记者们管它叫“常识行动”。朝鲜那边也有人提醒过，中国总参谋部有个参谋摊开地图算，也算出了是仁川。
+
+美国海军派了一个叫克拉克的上尉，提前两星期住到港外的小岛上去，雇一帮孩子划船去数炮位，夜里自己到泥里量深浅，陷到腰。9 月 14 日夜里，他爬上一座旧灯塔，把灯点亮了。
+
+15 日早上六点半，早潮，陆战队上了月尾岛，四十五分钟插了旗。然后潮水退了，船全走了，他们在岛上等了一整天。
+--
+傍晚五点半，晚潮，下着雨，烟里什么也看不清，陆战队搭着梯子翻过石墙。有个中尉叫洛佩斯，翻墙的照片很有名，拍完没几分钟，他拿着手榴弹中了枪，手举不起来，把手榴弹压在身子底下了。那天美军死了二十来个。运人的登陆艇，好多是日本船员开的，五年前两边还在打仗。
+
+汉城打了一个多星期，一条街一条街，沙袋垒在路口，城里烧掉一大片。麦克阿瑟急着在 25 日宣布拿下来，因为那天正好是战争三个月，其实里面还打了好几天。釜山那边也冲了出来，南边的人民军给切断了，化整为零往北走。
+
+麦克阿瑟从此谁的话都不听了。过三八线，到鸭绿江去，圣诞节以前回家，他说中国人不会来。中国人 10 月来了，走的是夜路。圣诞节他们在往南撤，1951 年 1 月汉城又丢了，3 月又拿回来，一座城一年里换了四次手。4 月，杜鲁门把他撤了职。
+
+打到 1953 年 7 月停的火，停在离开始差不多的地方。死了两三百万人，多半是老百姓。只签了停战，没有签和约。
+@en
+On 25 June 1950 the North Korean army crossed the 38th parallel, and three days later it had Seoul. By August the South Koreans and the Americans had been squeezed into the south-east corner, round the port of Pusan. MacArthur was seventy, and lived in Tokyo. He was going to land more than two hundred kilometres behind them, he said, at Inchon.
+
+The Navy had made a list of everything that a landing place ought not to have. Inchon had them all. The tide went up and down by thirty feet. When it was out there was nothing but mud, miles of it, and a ship on the mud is a target. On two or three days in the month the water was high enough, and then only for three hours in the morning and three in the evening. There wasn’t any beach. There was a stone wall, for which you’d need ladders, and at the top of it you would be in the middle of a town. MacArthur smoked his pipe and listened for more than an hour. Then he talked for forty-five minutes. Everything that they had said, he told them, showed that the enemy would think so too. It was a five-thousand-to-one gamble, and he was used to taking odds like that.
+
+They knew all about it in the bars in Tokyo, where the reporters called it Operation Common Knowledge. The North Koreans had been warned. On the Chinese general staff there was an officer who worked it out from a map, and he had come up with Inchon.
+
+The Navy sent a lieutenant called Clark to live on an island outside the harbour for two weeks. He got boys to row over and count the guns, and went out himself at night to measure the mud, and sank in to the waist. On the night of 14 September he climbed up an old lighthouse and lit the lamp.
+
+At half past six in the morning, on the first tide, the Marines landed on the island of Wolmido. Three-quarters of an hour later they had a flag up. Then the tide went out, and all the ships went with it, and they sat there for the rest of the day.
+--
+The other tide was at half past five. It was raining, and there was so much smoke that nobody could see. The Marines went up the wall on ladders. There’s a famous photograph of a Lieutenant Lopez climbing over it. A few minutes after it was taken he was hit with a grenade in his hand. He couldn’t throw it, and pulled it under his own body. About twenty Americans died that day. Many of the landing ships had Japanese crews. Five years earlier they had been on the other side.
+
+Seoul took more than a week, street by street, with sandbags at every crossing, and a great deal of it burned. MacArthur was in a hurry to announce that it had fallen on the 25th, because that made it exactly three months. There was fighting for several days after that. The troops round Pusan broke out as well, and the North Koreans in the south were cut off and went home over the hills in small groups.
+
+After that MacArthur didn’t listen to anyone. They would cross the parallel and go to the Yalu, and be home for Christmas, and the Chinese wouldn’t come. The Chinese came in October, at night. At Christmas they were on their way south again. In January Seoul was lost once more and in March it was taken once more, so that it had changed hands four times in a year. In April Truman dismissed him.
+
+It stopped in July 1953, very near where it had started. Between two and three million people were dead, and most of them weren’t soldiers. It was only a ceasefire. There has never been a peace treaty.
+
+=== everest
+@who hillary|埃德蒙·希拉里/Edmund Hillary|新西兰养蜂人/Beekeeper, New Zealand;tenzing|丹增·诺尔盖/Tenzing Norgay|夏尔巴登山家/Sherpa climber;hunt|约翰·亨特/John Hunt|探险队长/Expedition leader
+@zh
+1852 年，印度测量局的计算员锡克达算出来，喜马拉雅山里编号十五的那座峰是世界上最高的。英国人拿前任局长的名字给它命名，叫埃佛勒斯，局长本人反对，说当地人念不出来。山两边的人早有名字，藏语叫珠穆朗玛，尼泊尔后来叫萨加玛塔。
+
+英国人从 1921 年开始爬，爬了三十年，死了十几个人。马洛里 1924 年往上走的时候，有人在云缝里看见过他，后来再没有下来。人家问他为什么要爬，他说，因为它在那儿。
+
+1953 年这一回，领队的是一位上校，亨特，按打仗的办法组织：三百六十多个背夫，四千多公斤东西，一座营一座营往上堆。登顶的机会给两组。第一组 5 月 26 日到了离顶一百米的地方，氧气设备出毛病，回来了。
+
+第二组是希拉里和丹增。希拉里三十三岁，在新西兰养蜜蜂；丹增三十九岁，在印度大吉岭长住，爬这座山是第七次，头一次去的时候是当挑夫。5 月 28 日晚上他们在八千五百米的斜坡上搭了个帐篷，里头的地是斜的，一个人睡上半截，一个人睡下半截，喝汤，吃罐头杏子。早上希拉里的靴子冻得像铁，拿炉子烤了两个钟头。
+
+最后有一道十来米高的石壁，希拉里把自己塞进石头和冰中间的缝里，脚往后蹬着一点一点拱了上去，再把丹增拉上来。那地方后来就叫希拉里台阶。再走一阵，前面没有更高的地方了。1953 年 5 月 29 日，十一点半。
+
+希拉里伸出手去，英国式的，丹增一把抱住他，捶他的背。丹增在雪里埋了糖果和饼干，供山神的；希拉里埋了亨特托他带的一个小十字架。他给丹增拍了照片，举着冰镐，上面挂着四面旗。没有他自己的，他说，丹增没用过照相机，那地方也不适合教。待了十五分钟，下来了。碰见的第一个队友叫洛，希拉里跟他说，乔治，我们把那个混蛋撂倒了。
+
+《泰晤士报》买了独家，怕别人抢，约了暗号。记者莫里斯连夜跑下山，找人用无线电发出去的是：雪况恶劣，前进基地昨日放弃，等待好转。别的报馆听见了，以为失败了。译过来是：登顶，希拉里，丹增。消息到伦敦是 6 月 1 日晚上，第二天，伊丽莎白二世加冕，街上等着看游行的人举着湿漉漉的报纸，高兴坏了。
+
+回来以后全世界只问一件事：谁先踩上去的？两个人都不说，说是一起。吵了好几年，后来丹增在书里写，是希拉里，早一步。他又写，这有什么要紧呢？可是大家老问，那我就说了吧。
+
+希拉里后来在山脚下盖了几十所学校和医院。有人问他，你为什么老回去？他说，是他们自己提的，说缺一所学校。
+@en
+In 1852 a man called Radhanath Sikdar, who did the sums at the Survey of India, worked out that number fifteen in the Himalayas was the highest mountain in the world. The British named it after the previous head of the Survey, Everest. Everest was against it, because the people there couldn’t pronounce it. They had names of their own. It was Chomolungma to the Tibetans, and the Nepalese later called it Sagarmatha.
+
+The British had been trying to climb it since 1921, and more than a dozen people had died. In 1924 somebody saw Mallory through a gap in the clouds, still going up, and he never came down. Once he was asked why he wanted to. “Because it’s there,” he said.
+
+The leader in 1953 was a colonel, John Hunt, and he ran it like a military operation. There were more than three hundred and fifty porters and four tons of baggage, and one camp was built up above another. There would be two attempts. On 26 May the first pair got to within a hundred metres of the top, had trouble with their oxygen, and turned back.
+
+The second pair were Edmund Hillary, who was thirty-three and kept bees in New Zealand, and Tenzing Norgay, who was thirty-nine and lived in Darjeeling. It was Tenzing’s seventh time on the mountain. The first time he had been a porter. On the night of the 28th they put up a tent on a slope at 8,500 metres. The floor was on two levels, and each of them had one. They had soup, and tinned apricots. In the morning Hillary’s boots were like iron, and he cooked them over the stove for two hours.
+
+Near the top there was a wall of rock twelve metres high. Hillary got into the crack between the rock and the ice and wriggled up it backwards, and then pulled Tenzing up. It has been called the Hillary Step ever since. They went on for a while, and then there wasn’t anything higher. It was half past eleven on 29 May 1953.
+
+Hillary held out his hand, in the English way. Tenzing threw his arms round him and thumped him on the back. Tenzing buried some sweets and biscuits in the snow for the gods, and Hillary buried a little cross that Hunt had given him. He took a photograph of Tenzing holding up his ice axe, with four flags on it. There isn’t one of Hillary. Tenzing had never used a camera, he said, and the top of Everest was no place to teach him. After fifteen minutes they went down again. The first person whom they met was George Lowe. “Well, George,” said Hillary, “we knocked the bastard off.”
+
+The Times had bought the story, and had a code so that nobody else would get it. Its reporter ran down the mountain in the dark, and what went out by radio was: “Snow conditions bad stop advanced base abandoned yesterday stop awaiting improvement.” Other newspapers picked it up and thought that they had failed. It meant that Hillary and Tenzing had done it. The news reached London on the evening of 1 June. Elizabeth II was crowned the next day. The crowds who were waiting in the rain had it in their wet newspapers, and were beside themselves.
+
+When they came back the whole world wanted to know only one thing. Who had been first? They wouldn’t say. They had done it together. It went on for years. In the end Tenzing wrote in his book that it was Hillary, by a step. It didn’t matter, he said, but since people would keep asking, there it was.
+
+Hillary went on to build dozens of schools and hospitals at the foot of the mountain. He was asked why he kept going back. They had told him that they needed a school, he said.
+
+=== dienbienphu
+@key Democratic Republic of Vietnam|1953
+@st 山谷里的营地/A camp in a valley|1953年11月–1954年3月/Nov 1953 – Mar 1954|1954.19|1954年3月/March 1954
+@st 头两天/The first two days|3月13–17日/13–17 March|1954.2|1954年3月15日/15 March 1954
+@st 五十六天/Fifty-six days|3月30日–5月7日/30 March – 7 May|1954.35|1954年5月7日/7 May 1954
+@col V=#b5342a F=#23408a
+b|F|012|hq|103.01,21.385|38,30|0|主营地，德卡斯特里/Main camp, de Castries|e d=-26,18 k=f:fr
+b|F|0|gab|103.013,21.435|18,14|0|加布丽埃勒/Gabrielle|m d=0,-18 k=f:fr
+b|F|0|bea|103.055,21.41|16,14|0|贝阿特丽丝/Béatrice|s d=14,-4 k=f:fr
+b|F|01|anm|102.985,21.415|18,12|0|安娜-玛丽/Anne-Marie|e d=-12,-4
+b|F|012|isa|103.02,21.325|18,14|0|伊莎贝尔/Isabelle|s d=14,4 k=f:fr
+i|p47|52|0|102.96,21.45|f
+w|V|6|1|103.1,21.44 103.08,21.425 103.06,21.413|第312师/312th Division|s d=12,-6 k=f:xvn i=sov_inf,28,.1,30,30,n
+w|V|6|1|103.05,21.47 103.03,21.455 103.017,21.442|第308师/308th Division|s d=12,-4 k=f:xvn
+i|sov_gun|60|1|103.1,21.39|
+f|V|2|102.985,21.4 103.0,21.408 103.02,21.408 103.036,21.4 103.038,21.38 103.03,21.365 103.005,21.362 102.985,21.37 102.98,21.388 102.985,21.4|
+w|V|6|2|103.07,21.375 103.05,21.38 103.028,21.384|第316师，A1 高地/316th Division, hill A1|s d=12,8 k=f:xvn i=sov_inf,28,.2,20,34,n
+w|V|5|2|102.95,21.4 102.97,21.397 102.995,21.393|第308师/308th Division|e d=-10,-6 k=f:xvn
+x|2|103.026,21.384|埃利亚内/Eliane
+p|飞机跑道/Airstrip|01|103.005,21.397|e d=-10,0
+p|孟芳指挥所/Giap’s headquarters|*|103.145,21.45|m d=0,-10
+g|南荣河/Nam Youm|14|*|103.018,21.345|r=85 dk
+c|giap|V|xvn|*|103.17,21.4|武元甲/Võ Nguyên Giáp|越南人民军总司令/Viet Minh commander
+c|decastries|F|fr|*|102.93,21.34|德卡斯特里/Christian de Castries|守军指挥/Garrison commander
+@tags 战役/Battle,印度支那战争/Indochina War
+@res 越南人民军胜/Viet Minh victory
+@A xvn 越南人民军/Viet Minh;giap|武元甲/Võ Nguyên Giáp|总司令/Commander-in-chief
+@B fr 法军/French Union;decastries|德卡斯特里/Christian de Castries|守军指挥/Garrison commander;navarre|纳瓦尔/Henri Navarre|印度支那法军总司令/Commander, Indochina
+@u sov_inf|约 5 万，另有民工约 26 万/c. 50,000, and 260,000 porters|死 4,000–8,000，伤约 1.5 万/4,000–8,000 dead, c. 15,000 wounded|兵力/Troops|先后约 1.5 万/c. 15,000 in all|死约 2,000，被俘约 1.1 万/c. 2,000 dead, c. 11,000 captured|fr40
+@u sov_gun|约 24 门 105 毫米炮等/24 105 mm guns and others|0|火炮/Guns|约 30 门 105、155 毫米炮/c. 30 of 105 and 155 mm|全部/All|fr75
+@zh
+法国人在越南打了七年，对面总是看不见，打一枪就没了。总司令纳瓦尔想，得找个地方，摆出一块肥肉来，让他们排好队过来打，用大炮和飞机一次打光。他挑了靠近老挝的一个山谷，奠边府，长十几公里，中间有条河，日本人留下过一条跑道。1953 年 11 月，伞兵跳了下去。
+
+指挥官德卡斯特里上校是贵族，骑兵，得过马术冠军，围着红围巾。外围的山头一个一个起了名字，加布丽埃勒，贝阿特丽丝，安娜-玛丽，克洛迪娜，伊莎贝尔，都是女人名，有人说是上校的女朋友们，没人证实。管炮兵的皮罗特只有一条胳膊，将军来视察，问他要不要再加几门，他说，敌人的炮没有一门能打出三发还没被我找着的。四周山上全是树，看不见有路，也就不可能有炮。
+--
+武元甲从前是教历史的老师。他有四个师，要紧的是有炮，一百零五毫米，有的是中国人从美国人手里缴来又送给他的。几百公里山路，拆开了拉，最后一段没有路，几百人拿绳子拖一门，一天一公里，拖上山，再在山背后挖洞，从洞口往外打。二十多万民工挑粮食，还有两万辆自行车，多半是法国的标致牌，车把上绑根竹竿，一辆能推两百多公斤。
+
+本来定在 1 月 25 日打，速战速决。头一天，他一夜没睡，头上敷着艾草，把命令撤了，说没有把握就不打，把炮再拖回去，重新来。他后来说，这是他这辈子最难下的决心。
+
+3 月 13 日下午五点，炮响了，从谁也想不到的地方落下来。贝阿特丽丝当天夜里丢了，第三天加布丽埃勒也丢了，两个都是最硬的。法国的炮不知道该往哪儿还。皮罗特到各处去跟人道歉，说全怪我，回到自己的掩体里，用牙咬开了一颗手榴弹。
+--
+跑道打坏了，飞机下不来，只好往下跳，跳下来的炮弹和香槟有一半落在对面。壕沟一天天往前挖，几百公里，像勒住脖子，越来越细。下雨了，战壕里的水齐膝盖，伤员躺在泥里挖的洞里，有个空军的护士热纳维耶芙，飞机坏了走不了，留下来，报上管她叫奠边府的天使。美国人商量过要不要去炸，包括要不要用原子弹，没有去。
+
+埃利亚内是最后一道坎，越南人叫 A1 高地，在它底下挖了个洞，塞了将近一吨炸药，5 月 6 日夜里炸了。7 日下午，有人摇着白旗上来了，指挥部里跟河内通最后一次电话，那边说，不要投降，不要挂白旗。德卡斯特里已经是将军了，军衔是空投下来的，投偏了，落在对面。
+
+第二天，日内瓦开会，议程上正好轮到印度支那。越南从十七度线分成两半，说好两年以后选举，没有选。一万来个俘虏走着去战俘营，几个月以后回来三千三百人。法国人走了，美国人觉得自己跟法国人不一样，来了。
+@en
+The French had been fighting in Vietnam for seven years, against people who fired one shot and weren’t there any more. General Navarre thought that what was needed was some bait. The enemy would come and line up to attack it, and could be dealt with by guns and aircraft all at once. He chose a valley near Laos, Dien Bien Phu, ten miles long, with a river in the middle and an airstrip that the Japanese had left. In November 1953 the parachutists went in.
+
+The commander was Colonel de Castries. He was an aristocrat and a cavalryman, had been a champion rider, and wore a red scarf. All the hills round the edge had been given women’s names, Gabrielle, Béatrice, Anne-Marie, Claudine, Isabelle. People said that they were his mistresses. Nobody has ever proved it. Piroth, who had the artillery, had only one arm. A general asked if he needed more guns. No Viet Minh gun would fire three rounds, he said, before he had found it and destroyed it. The hills round about were covered with trees. There weren’t any roads up there, and so there couldn’t be any guns.
+--
+General Giap used to be a history teacher. He had four divisions, and more to the point he had guns, big American ones. The Chinese had captured them and passed them on. They came hundreds of miles in pieces. For the last part there wasn’t a road, and several hundred men pulled each one on ropes, about half a mile a day. They were taken up the mountains and put in holes dug through from behind, to fire out of the front. More than two hundred thousand porters carried the rice. There were also twenty thousand bicycles, a good many of them French ones, made by Peugeot. With a bamboo pole tied to the handlebars you could push more than four hundred pounds on one.
+
+It was fixed for 25 January, as fast as possible. The night before he didn’t sleep, and lay with a poultice on his head. Then he called it off. If they weren’t sure of winning they weren’t going to fight. They hauled all the guns back again and started from the beginning. It was the hardest decision of his life, he said later.
+
+At five in the afternoon on 13 March the shells began to land, from where no shells could come. Béatrice was gone that night, and Gabrielle two nights later, and those had been the strong ones. The French guns didn’t know what to shoot at. Piroth went round apologising to people. It was all his fault, he said. Then he went into his dugout and pulled the pin of a grenade with his teeth.
+--
+The airstrip was knocked out. After that everything had to be dropped, and half of the shells and the champagne came down on the wrong side. The trenches got nearer every day, hundreds of miles of them, like a hand round a neck. It rained. The water was up to their knees, and the wounded lay in holes in the mud. A nurse, Geneviève de Galard, had been stranded when her plane was hit, and she stayed. The papers called her the Angel of Dien Bien Phu. The Americans discussed whether to come and bomb, and even whether to use the atomic bomb. They didn’t come.
+
+The last hill was Eliane. The Vietnamese dug a tunnel under it, put in nearly a ton of explosive, and blew it up on the night of 6 May. The next afternoon there was a last call to Hanoi. They weren’t to surrender, said Hanoi, and they weren’t to put out a white flag. De Castries was a general by now. They had dropped him his stars by parachute, and those had come down on the wrong side too.
+
+The next day at the conference in Geneva they came to the item on Indochina. Vietnam was divided at the seventeenth parallel. There were to be elections in two years, and there weren’t. About ten thousand prisoners set off on foot for the camps, and a few months later three thousand three hundred came back. The French left. The Americans felt that they weren’t at all like the French, and came.
+
+=== sputnik
+@who korolev|科罗廖夫/Sergei Korolev|总设计师/Chief Designer;khrushchev|赫鲁晓夫/Nikita Khrushchev|苏联领导人/Soviet leader;eisenhower|艾森豪威尔/Dwight D. Eisenhower|美国总统/US President
+@zh
+苏联造了一枚大火箭，本来是装氢弹的，能打到美国。造它的人叫科罗廖夫，年轻时候给关过劳改营，牙都掉了，现在是国家机密，报上只许写“总设计师”。他老跟赫鲁晓夫说，这个火箭也能送个东西上天，不耽误放炸弹。赫鲁晓夫说，行，别耽误放炸弹就行。
+
+原来要上去的是一颗一吨多重的科学卫星，做不完了，科罗廖夫听说美国人也快了，说，那就做个最简单的。一个铝球，直径五十八厘米，八十三点六公斤，四根天线，里头是电池和一个发报机，什么都不测，只会响。他要求把球擦得锃亮，工人说，又没人看见。他说，这个球将来是要进博物馆的。
+
+1957 年 10 月 4 日夜里，在哈萨克的草原上，点火。火箭上去了，一屋子人不敢说话，等它绕一圈回来。九十多分钟以后，喇叭里传来嘀、嘀、嘀。
+
+赫鲁晓夫在基辅开会，半夜接到电话，挺高兴，说了句恭喜，去睡觉了。第二天的《真理报》登了一小条。隔天看见全世界的反应，《真理报》用了一整版。
+
+那声音谁都能听见，在二十兆赫，家里有短波收音机就行。美国的广播台录下来反复放。傍晚站在院子里，能看见一个亮点慢慢走过去，其实那是火箭的壳子，球太小了。美国人抬着头，心里想的是，能放球，就能放炸弹。总统艾森豪威尔说，一个小球而已，去打高尔夫了。有个海军上将说，那是一块谁都能扔上去的破铁。参议员约翰逊说，他们很快就会从天上往下扔炸弹，像孩子从天桥上往汽车上扔石头。
+
+一个月后上去了第二颗，半吨重，里面有一条狗，莱卡，在莫斯科街上捡的。官方说它活了好几天。2002 年才说了实话，几个小时，太热了。
+
+12 月，美国人请全国看电视直播，发射自己的卫星，柚子那么大。火箭升起来一米多，坐回去，炸了，那颗小球滚到一边，还在响。报上管它叫扑通尼克、完蛋尼克。苏联代表在联合国问，贵国需不需要我们对落后国家的技术援助。
+
+诺贝尔奖委员会写信来问，这是谁的功劳，我们想发奖。赫鲁晓夫说，是全体苏联人民。科罗廖夫的名字，1966 年他死了以后才登报，满城的人才知道有这么个人。
+
+那颗球响了二十一天，电池没电了，又默默转了两个多月，1958 年 1 月掉下来烧掉了。美国成立了宇航局，中学里加了数学课。有两个听嘀嘀声的年轻人发现，凭声音变高变低，能算出它在哪儿。后来反过来用，知道它在哪儿，就能算出自己在哪儿。你手机上的导航，是从这里来的。
+@en
+The Russians had built a very large rocket. It was meant to carry a hydrogen bomb to America. The man who built it was Sergei Korolev. When he was young he had been in a labour camp and lost his teeth. Now he was a state secret, and the papers only called him the Chief Designer. He kept telling Khrushchev that this rocket could also put something into orbit, without getting in the way of the bomb. All right, said Khrushchev, as long as it doesn’t get in the way of the bomb.
+
+It should have been a scientific satellite that weighed over a ton, and that wasn’t ready. The Americans were said to be nearly there. Then let’s make the simplest thing we can, said Korolev. It was a metal ball, fifty-eight centimetres across, and it weighed 83.6 kilos. It had four aerials, a battery and a transmitter. It didn’t measure anything. All it could do was beep. He insisted that it should be polished until it shone. Nobody’s going to see it, said the workmen. “This ball,” he said, “will be exhibited in museums.”
+
+They lit it on the night of 4 October 1957, on the steppe in Kazakhstan. The rocket went up. Nobody in the room dared to speak until it had been all the way round. A little over ninety minutes later there it was on the loudspeaker: beep, beep, beep.
+
+Khrushchev was in Kiev. They rang him up in the middle of the night, and he was pleased, congratulated everyone and went to bed. The next morning there was a short item in Pravda. The day after that they had seen what the rest of the world thought, and it had the whole front page.
+
+Anybody with a short-wave radio could hear it. American stations recorded it and played it over and over again. If you stood in the garden in the evening you could see a bright point going slowly across. That was really the rocket casing, because the ball was too small. The Americans looked up. If you can put up a ball, they thought, you can put up a bomb. President Eisenhower said that it was one small ball in the air, and went to play golf. An admiral called it a hunk of iron that almost anybody could launch. Before long, said Senator Johnson, they would be dropping bombs on us from space, like kids dropping rocks on to cars from freeway overpasses.
+
+A month later a second one went up. It weighed half a ton and there was a dog in it, Laika, a stray from the streets of Moscow. The Russians said that she had lived for several days. In 2002 they told the truth. It was a few hours. It had been too hot.
+
+In December the Americans invited the whole country to watch on television while they launched theirs, which was the size of a grapefruit. The rocket rose four feet, sat down again and exploded. The little satellite rolled away, still beeping. Flopnik, said the papers, and Kaputnik. At the United Nations a Soviet delegate asked whether the United States would like to apply for technical assistance to backward countries.
+
+The Nobel Prize committee wrote to ask who had done it. The whole Soviet people, answered Khrushchev. Korolev’s name wasn’t in the papers until he died, in 1966, and that was how the city learned that he had existed.
+
+The ball beeped for twenty-one days, until the battery ran out. It went round for another two months or so without a word, and burned up in January 1958. America set up NASA, and put more maths into its schools. Two young men who had been listening to the beeps noticed that you could tell where it was from the way that the note went up and down. Later somebody turned that round. If you know where the satellite is, you can tell where you are. That’s how the map on your phone works.

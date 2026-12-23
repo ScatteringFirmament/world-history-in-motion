@@ -1,0 +1,445 @@
+=== verdun
+@meta 1916.14|1916年2月21日–12月18日|21 February – 18 December 1916|b|凡尔登战役|Battle of Verdun|第一次世界大战|First World War|5.39,49.2|DE FR
+@zb 法金汉说他不要凡尔登，只要法国人为它把血流干。打到后来，两边流得差不多。
+@eb Falkenhayn said that he didn’t want Verdun. He wanted the French to bleed to death defending it. In the end both sides bled about the same.
+@key German Empire|1915
+@st 十小时炮击/Ten hours of shelling|2月21–25日/21–25 Feb|1916.15|1916年2月25日/25 February 1916
+@st 圣路/The Sacred Way|2月底–6月/Feb – June|1916.42|1916年6月/June 1916
+@st 夺回来/Taking it back|10–12月/Oct–Dec|1916.81|1916年10月24日/24 October 1916
+@col D=#4b5056 F=#23408a
+w|D|7|0|5.42,49.34 5.4,49.3 5.385,49.262|德国第5集团军/German Fifth Army|m d=0,-20 k=f:gem i=ger_inf,28,.3,-40,0,n
+w|D|6|0|5.52,49.33 5.49,49.28 5.45,49.225|
+i|ger_gun|58|0|5.34,49.33|
+f|F|0|5.25,49.25 5.32,49.265 5.38,49.25 5.44,49.215 5.5,49.16 5.55,49.12|
+f|D|1|5.24,49.215 5.31,49.215 5.36,49.2 5.41,49.195 5.46,49.175 5.52,49.14|
+w|D|6|1|5.3,49.27 5.3,49.245 5.305,49.225|西岸：死人山/West bank: Mort-Homme|e d=-12,-6
+w|D|6|1|5.47,49.25 5.45,49.225 5.43,49.205|沃堡/Fort Vaux|s d=12,-6 i=ger_inf,30,.1,46,-20,f
+w|F|7|1|5.24,49.105 5.29,49.12 5.33,49.138 5.365,49.155|圣路，十四秒一辆车/The Sacred Way, a lorry every 14 seconds|s d=16,10 k=f:fr
+f|F|2|5.25,49.235 5.31,49.24 5.36,49.225 5.41,49.22 5.45,49.205 5.51,49.15|
+w|F|7|2|5.36,49.175 5.38,49.195 5.395,49.215|尼维尔、芒让反攻/Nivelle and Mangin|e d=-12,14 k=f:fr i=fr75,56,.1,-60,20,n
+w|F|5|2|5.43,49.165 5.435,49.185 5.44,49.2|
+p|凡尔登/Verdun|*|5.385,49.16|e d=-8,14
+p|杜奥蒙堡/Fort Douaumont|*|5.4386,49.2166|s d=10,-6
+p|沃堡/Fort Vaux|02|5.47,49.2|s d=8,14
+p|弗勒里/Fleury|12|5.428,49.1975|e d=-8,2
+p|死人山/Mort-Homme|1|5.253,49.229|m d=0,-10
+g|默兹河/Meuse|15|*|5.32,49.2|r=-50 dk
+c|falkenhayn|D|gem|*|5.6,49.31|法金汉/Erich von Falkenhayn|德军总参谋长/German chief of staff
+c|petain|F|fr|*|5.17,49.12|贝当/Philippe Pétain|凡尔登守将/Commander at Verdun
+@tags 战役/Battle,一战/WWI
+@res 法军守住/France holds
+@A gem 德军/Germans;falkenhayn|法金汉/Erich von Falkenhayn|总参谋长/Chief of staff
+@B fr 法军/French;petain|贝当/Philippe Pétain|第二集团军/Second Army;nivelle|尼维尔/Robert Nivelle|接任指挥/His successor
+@u ger_inf|先后约 50 个师/c. 50 divisions in turn|伤亡约 33.7 万人/c. 337,000 casualties|军队/Army|先后约 75 个师/c. 75 divisions in turn|伤亡约 37.7 万人/c. 377,000 casualties|fr40
+@u ger_gun|开战时约 1,200 门/c. 1,200 at the start|0|火炮/Guns|开战时约 270 门/c. 270 at the start|0|fr75
+@unote 双方合计死亡约三十万人。/About 300,000 of these were killed.
+@zh
+打了一年半，从瑞士到海边，两边各挖了一条沟，谁也过不去。德国总参谋长法金汉想了个新主意：不求突破，挑一个法国人死也不肯丢的地方，用大炮等着，让他们把整个师整个师往里填，把法国的血放干。他挑中了凡尔登，一座默兹河边的老要塞，三面都能打着，后头只有一条小铁路和一条公路。这个计划是他后来在回忆录里写的，当时有没有想得这么清楚，不好说。
+
+法国人那边，总司令霞飞觉得要塞过时了，早把大炮拆走大半。有个议员上校德里昂写信告状，说这儿防不住，被训了一顿。他就守在最前头那片树林里。
+
+2 月 21 日早上，一千两百多门炮开火，打了十个小时，两百多公里外都听得见。德里昂的一千两百人，两天以后剩下一百来个，他自己也死在林子里。25 日，号称天下第一的杜奥蒙堡丢了，丢得很离谱：里头只剩五十来个炮兵，一个德国中士带着几个人从炮眼里爬进去，在走廊里转来转去，见人就抓，差不多是一个人把它拿下来的。
+--
+半夜霞飞派贝当去救场。贝当当时不在司令部，副官在巴黎一家旅馆里找到他的，房门口摆着他的军靴，旁边是一双女人的鞋。他说，有什么事明天早上再说。
+
+第二天他到了，接着就得了肺炎，躺在床上指挥。他看明白了，这一仗打的是运输。只剩一条七米宽的公路，他规定只许走卡车，坏了的直接推到沟里，两边常年有人往路面上铲碎石子。最多的时候平均十四秒钟过一辆，一个星期运九万人五万吨东西。后来这条路叫圣路。他还让部队轮换，打十来天就撤下来，法国陆军四分之三的人都到过凡尔登。
+
+法国人不下来，德国人也停不住了。西岸叫死人山，东岸叫沃堡，里头的守军渴得喝自己的尿，放出最后一只信鸽，鸽子中了毒气，飞到就死了，得了一枚勋章。弗勒里村来回换了十六次手，现在地图上还有它，没有房子。
+
+有个军官写道，人类疯了。地狱也不会比这更可怕。
+--
+7 月英国人在索姆河开打，德国人的炮调走了。法金汉丢了官。秋天法国人把杜奥蒙堡夺了回来，这回是炮跟着人一起往前走，比夺丢的时候快多了。到 12 月，前线差不多回到 2 月的地方。
+
+三百来天，两边死了大约三十万人，落下来六千万发炮弹。那一片地到现在还有禁区，每年都在往外挖铁和骨头。山上有一座灵塔，从外面的小窗子往里看，里面是十三万个认不出是哪国人的人。
+
+贝当成了英雄，说过“不许他们过去”的是尼维尔，大家也记到了他头上。二十四年后德国人又来了，法国人想起了凡尔登的救星，把八十四岁的贝当请了出来。他请大家停火。
+@en
+After a year and a half there was a trench from Switzerland to the sea, and another one opposite, and nobody could get past. Falkenhayn, the German chief of staff, had a new idea. He wouldn’t try to break through. He would pick a place that the French could never bear to lose, have the guns ready, and let them pour in one division after another until France had bled to death. The place was Verdun, an old fortress on the Meuse, which could be shelled from three sides and had only a small railway and one road behind it. At least, that is what he says in his memoirs. How clear it was to him at the time is another matter.
+
+On the French side Joffre thought that forts were out of date, and had taken most of the guns away. A member of parliament who was a colonel there, Driant, wrote to complain, and was told off for it. He was in the wood at the very front.
+
+On the morning of 21 February more than twelve hundred guns opened up, and went on for ten hours. You could hear it over two hundred kilometres away. Driant had twelve hundred men. Two days later there were a hundred or so, and he was dead. On the 25th they lost Fort Douaumont, which was supposed to be the strongest in the world. There were fifty-odd old gunners inside. A German sergeant got in through a gun embrasure with a few men, walked about the corridors and arrested people, and very nearly captured it by himself.
+--
+In the middle of the night Joffre sent for Pétain. He wasn’t at his headquarters. His aide found him in a hotel in Paris. Outside the bedroom door stood his boots, and next to them a pair of lady’s shoes. It could wait until the morning, said Pétain.
+
+He got there the next day, caught pneumonia, and gave his orders from bed. He could see that it was a matter of transport. There was one road, seven metres wide. He gave it over to lorries, and any that broke down was pushed into the ditch. Men stood along it shovelling gravel under the wheels. At the busiest time one went past every fourteen seconds, and in a week they took up ninety thousand men and fifty thousand tons. Later it was called the Sacred Way. He also saw to it that nobody stayed too long, and in the end three-quarters of the French army had been through Verdun.
+
+The French wouldn’t leave, and now the Germans couldn’t stop. On the west bank there was a hill called Mort-Homme, the Dead Man. On the east was Fort Vaux, where the garrison were drinking their own urine. They sent off their last pigeon, which had been gassed. It arrived, and died, and was given a medal. The village of Fleury changed hands sixteen times. It’s still on the map. There are no houses.
+
+“Humanity is mad,” one officer wrote. “Hell cannot be so terrible.”
+--
+In July the British attacked on the Somme, and the German guns had to go there. Falkenhayn lost his job. In the autumn the French took back Douaumont, with the shells moving forward just ahead of the men. By December the front was more or less where it had been in February.
+
+It had been three hundred days. About three hundred thousand men were dead, and some tens of millions of shells had come down. Parts of it are still closed off, and every year they dig up more iron and more bones. There is a great ossuary on the hill with little windows. If you look through them you see what is left of 130,000 men, and nobody knows which side they were on.
+
+Pétain was a hero. It was Nivelle who said, “They shall not pass,” but people remembered it as Pétain’s. Twenty-four years later the Germans came again, and the French thought of the man who had saved Verdun. He was eighty-four. He asked them to stop fighting.
+
+=== somme
+@meta 1916.5|1916年7月1日–11月18日|1 July – 18 November 1916|b|索姆河战役|Battle of the Somme|第一次世界大战|First World War|2.7,50.02|EN FR DE CW
+@zb 炮轰了七天，一百五十万发炮弹。将军说，连老鼠都活不下来，你们走过去就行。第一天倒下五万七千人。
+@eb They shelled for seven days, a million and a half shells. Not even a rat would be alive, said the general, and the men could walk across. On the first day 57,000 of them fell.
+@key United Kingdom|1915
+@st 第一天/The first day|7月1日/1 July|1916.5|1916年7月1日/1 July 1916
+@st 一片树林一片树林/Wood by wood|7–9月/July–Sept|1916.62|1916年8月/August 1916
+@st 坦克/Tanks|9月15日/15 Sept|1916.71|1916年9月15日/15 September 1916
+@st 泥/Mud|10–11月/Oct–Nov|1916.88|1916年11月18日/18 November 1916
+@col E=#b3262e D=#4b5056 F=#23408a
+f|E|0|2.63,50.15 2.65,50.08 2.68,50.04 2.7,50.0 2.76,49.99 2.8,49.97 2.82,49.92 2.83,49.88|
+f|D|0|2.65,50.15 2.67,50.08 2.7,50.04 2.72,50.005 2.77,50.0 2.815,49.975 2.84,49.92 2.85,49.88|
+w|E|6|0|2.56,50.09 2.6,50.085 2.66,50.08|罗林森第4集团军/Rawlinson’s Fourth Army|m d=-20,-22 k=f:uk i=uk_inf,26,.1,-30,40,n
+w|E|6|0|2.6,50.0 2.64,50.01 2.69,50.02|
+w|F|6|0|2.74,49.9 2.78,49.93 2.85,49.94|法国第6集团军/French Sixth Army|e d=-12,8 k=f:fr
+b|D|0|d1|2.85,50.04|60,12|70|德国第2集团军/German Second Army|s d=24,-6 k=f:gem
+f|E|1|2.66,50.1 2.7,50.06 2.75,50.04 2.8,50.02 2.85,49.99 2.87,49.94 2.88,49.89|
+w|E|5|1|2.7,50.02 2.74,50.03 2.78,50.035|马梅茨林、德尔维尔林/Mametz Wood, Delville Wood|m d=0,26
+b|D|123|d1|2.9,50.06|60,12|60|德军/Germans|s d=24,-6 k=f:gem
+f|E|2|2.67,50.12 2.73,50.075 2.79,50.06 2.85,50.04 2.89,50.01 2.91,49.96 2.91,49.9|
+w|E|6.5|2|2.76,50.03 2.8,50.05 2.84,50.075|四十九辆坦克/Forty-nine tanks|m d=-10,28 k=f:uk i=mark1,72,.3,-60,-30,n
+f|E|3|2.68,50.13 2.75,50.09 2.81,50.075 2.86,50.055 2.9,50.02 2.92,49.97 2.92,49.9|
+i|uk_inf|40|3|2.72,50.02|
+i|biplane|58|12|2.62,50.06|
+p|阿尔贝/Albert|*|2.65,50.0|e
+p|蒂耶普瓦勒/Thiepval|*|2.688,50.054|e d=-8,-6
+p|巴波姆/Bapaume|*|2.85,50.104|m d=0,-10
+p|佩罗讷/Péronne|*|2.935,49.93|s d=8,12
+g|索姆河/Somme|15|*|2.68,49.905|dk
+c|haig|E|uk|*|2.45,50.13|黑格/Douglas Haig|英军总司令/British commander-in-chief
+c|below|D|gem|0|2.98,49.99|贝洛/Fritz von Below|德军第2集团军/German Second Army
+@tags 战役/Battle,一战/WWI
+@res 未分胜负/Indecisive
+@A uk 英军与法军/British and French;haig|黑格/Douglas Haig|总司令/Commander-in-chief;rawlinson|罗林森/Henry Rawlinson|第4集团军/Fourth Army
+@B gem 德军/Germans;below|贝洛/Fritz von Below|第2集团军/Second Army
+@u uk_inf|先后约 80 个师/c. 80 divisions in turn|伤亡约 62 万人/c. 620,000 casualties|军队/Army|先后约 50 个师/c. 50 divisions in turn|伤亡约 43–50 万人/430,000–500,000 casualties|ger_inf
+@u mark1|首次使用，49 辆/49, their first use|0|坦克/Tanks|没有/None|0|0
+@unote 英军第一天伤亡 57,470 人，其中 19,240 人死亡。/On the first day the British lost 57,470 men, of whom 19,240 were killed.
+@zh
+本来是法国人唱主角，可法国人陷在凡尔登了，变成英国人唱。英国的老兵头两年差不多打光了，这回来的是志愿兵，一条街、一家工厂、一支足球队的人一起报名，编在一起，叫“伙伴营”。许诺是，你们一块儿参军，就一块儿打仗。没有想到另一层意思。
+
+总司令黑格先轰了七天，一百五十来万发炮弹。可是里面有三分之一是哑弹，剩下的多半是榴霰弹，剪不断铁丝网，更够不着地下十米深的德国人的坑道。
+
+7 月 1 日早上七点半，天气好极了，有云雀在叫。炮声停了，哨子响了。士兵背着三十公斤的东西，排成一排排，照命令走着过去，不许跑。有个内维尔上尉给每个排发了一个足球，说谁先踢进德国战壕有奖。他自己没走到。
+
+炮一停，德国人就知道来了，从坑道里往上爬，架机关枪，用了两三分钟。阿克灵顿的伙伴营，七百来人，半个钟头倒了将近六百。纽芬兰团八百人，第二天点名来了六十八个。这一天英军伤亡五万七千，死了一万九，是英国陆军历史上最黑的一天。黑格第二天在日记里写，考虑到参加的人数，不能算太严重。
+--
+南边倒是有些进展，于是就接着打。往后是一片林子一片林子地抢，马梅茨林、高林、德尔维尔林，南非旅进去三千一百人，六天后走出来一百四十三个。澳大利亚人在波济耶尔，六个星期丢的人跟在加里波利八个月一样多。
+
+拍了一部电影，8 月就在伦敦上映，还在打着呢，两千万人去看，有的是去看看自己儿子在不在里头。
+
+德国那边有条死命令，丢一寸就要夺回一寸，所以他们丢的人也差不多。一个德国军官写，索姆河，整部世界史里也找不出一个更吓人的词。
+--
+9 月 15 日，英国人拿出一样新东西。运的时候怕泄密，跟工人说是给俄国造的水箱，“坦克”这个名字就这么留下来了。一共四十九辆，路上坏了一批，陷了一批，真开到对面的二十来辆，时速跟走路一样，里头五十度，八个人在油烟里靠敲扳手说话。
+
+德国人看见一座铁房子从雾里走出来，子弹打上去叮当响，有的扔下枪就跑。飞机上的人报告：一辆坦克正沿着弗莱尔村的大街走，英国兵跟在后面欢呼。
+
+一天就用完了。很多人埋怨黑格，不该拿这么几辆就亮了底牌。他又订了一千辆。
+--
+10 月开始下雨。泥能把人吞掉，伤员从担架上滑下去就没了。11 月 18 日下了雪，不打了。四个半月，最远往前推了十来公里，巴波姆，第一天就该拿下的那座小镇，还在前面五公里。
+
+加起来伤亡一百多万。德军里有个二十七岁的传令兵，10 月被弹片打伤了大腿，叫希特勒。对面有个二十四岁的少尉得了战壕热，送回国去，在医院里开始写一些精灵的故事，他叫托尔金，他的好朋友差不多都死在这里了。
+
+蒂耶普瓦勒的山坡上现在有一座红砖的拱门，刻着七万两千个名字，都是找不到遗体的。
+@en
+It was meant to be mainly a French battle, but the French were stuck at Verdun, and so it became a British one. Most of the old British army was dead. These were volunteers. Whole streets, whole factories and whole football teams had joined up together, and had been put in the same battalions. They were called the Pals. They had been promised that if they enlisted together they would serve together. Nobody had thought what else that might mean.
+
+Haig began with a week of shelling, a million and a half shells. A third of them didn’t go off. Most of the others were shrapnel, which doesn’t cut barbed wire and certainly doesn’t reach Germans who are sitting ten metres underground.
+
+At half past seven on 1 July it was a beautiful morning, and there were larks. The guns stopped and the whistles blew. The men had thirty kilos on their backs. They went over in straight lines, and had been told to walk. A Captain Nevill had given each of his platoons a football, with a prize for the first one to be kicked into the German trench. He didn’t get that far himself.
+
+When the guns stopped the Germans knew what it meant. It took them two or three minutes to climb the steps and set up the machine guns. The Accrington Pals went forward with about seven hundred men, and in half an hour nearly six hundred had been hit. The Newfoundlanders had eight hundred, and sixty-eight answered their names the next day. There were 57,000 casualties, and 19,000 of them were dead. The British army has never had a worse day. Haig noted that considering the numbers engaged it couldn’t be considered severe.
+--
+In the south there had been some progress, so they went on with it. After that it was a matter of woods. There was Mametz Wood, and High Wood, and Delville Wood, where 3,100 South Africans went in and after six days 143 walked out. At Pozières the Australians lost as many men in six weeks as they had in eight months at Gallipoli.
+
+They made a film of it, and it was showing in London in August, with the battle still going on. Twenty million people went. Some of them were looking for their sons.
+
+The Germans had orders to win back every foot of ground that they lost, so they were losing men nearly as fast. “Somme,” wrote a German officer. “The whole history of the world cannot contain a more ghastly word.”
+--
+On 15 September the British brought out something new. To keep it a secret the workmen had been told that they were making water tanks for Russia, and the name stuck. There were forty-nine. Some broke down and some got stuck, and twenty or so reached the other side. They went at a walking pace. It was fifty degrees inside, and the crew of eight talked to each other by banging on the engine with spanners.
+
+The Germans saw an iron house come out of the mist, with the bullets ringing on it, and some of them threw down their rifles and ran. A pilot reported that a tank was walking up the main street of Flers with the British army cheering behind it.
+
+It was all used up in a day. People have blamed Haig for giving away the surprise with so few of them. He ordered a thousand more.
+--
+In October it started to rain. The mud could swallow a man, and wounded men slid off their stretchers and were gone. On 18 November it snowed, and they stopped. In four and a half months they had gone forward about ten kilometres at the furthest. Bapaume, which they were supposed to have reached almost at once, was still five kilometres ahead.
+
+There had been more than a million casualties. A German dispatch runner, who was twenty-seven, was hit in the thigh by a shell splinter in October. His name was Hitler. On the other side there was a second lieutenant of twenty-four who was sent home with trench fever, and began writing stories about elves in hospital. That was Tolkien. Nearly all his close friends had been killed there.
+
+On the ridge at Thiepval there is a great arch of red brick. It has seventy-two thousand names on it. They are the ones who were never found.
+
+=== winterpalace
+@key Russian Empire
+@who lenin|列宁/Vladimir Lenin|布尔什维克领袖/Bolshevik leader;trotsky|托洛茨基/Leon Trotsky|苏维埃主席/Chairman of the Soviet;kerensky|克伦斯基/Alexander Kerensky|临时政府总理/Prime Minister
+@zh
+1917 年 3 月，彼得格勒的女工出来要面包，士兵不肯开枪，五天，沙皇没了。接手的叫临时政府，说要等选举，要分土地，这些都以后再说，先把仗打完。前线的士兵不想打完，他们想回家。
+
+列宁那时候住在瑞士，一月还跟年轻人说，我们这些老人也许看不到革命了。德国人给他安排了一节火车，路上不许下车，把他送回俄国。丘吉尔后来说，那就像往一座大城市的自来水里倒一瓶伤寒菌。他到了车站就说，和平、面包、土地，全部权力归苏维埃。自己人都觉得他过分了。
+
+七月闹了一次没成，他刮了胡子，戴上假发，躲到芬兰去了。到秋天，总理克伦斯基把谁都得罪完了，住在冬宫里，睡沙皇的床。10 月列宁戴着假发偷偷回来，开了一夜会，十票对两票，决定动手。两个反对的把这事捅给了报纸，全城都知道了，还是没有人来拦。
+
+11 月 7 日，俄历是 10 月 25 日，照那边的日子叫十月革命。天亮前，托洛茨基派人占了邮局、电话局、车站、银行、桥，都没怎么开枪，有的地方就是进去说，换班了。电车照跑，剧院照演，夏里亚宾那晚在唱歌剧。早上克伦斯基坐着从美国大使馆借来的汽车跑了，说去搬兵。
+
+冬宫里还剩十几位部长。守卫的是一些士官生、几十个哥萨克、一个女兵营，等到晚上，好多人饿了，走了。九点多，停在河上的“阿芙乐尔”号巡洋舰放了一炮，是空炮，因为船在修，没带实弹。要塞那边打了三十来发，中了两三发，掉了块石膏。
+
+没有万人冲锋。大门没锁好，人们三五成群从边门溜进去，在一千多间屋子里迷了路，今天这伙抓那伙，过一会儿又反过来。有人碰上了沙皇的酒窖，那才是真正麻烦的事，后来为了不让大家喝，派去看守的也喝醉了，只好把酒往涅瓦河里倒。
+
+凌晨两点多，安东诺夫带人推开一间小餐厅的门，部长们坐在桌子旁边。他说，以革命军事委员会的名义，你们被捕了。屋里的钟停在两点十分，现在还停着。
+
+三年以后庆祝，排了一场大戏，八千人冲冬宫，还有真的军舰。又过七年，爱森斯坦拍成电影，人山人海撞开大门，据说拍的时候打坏的东西，比真那天多。教科书上用的照片，就是从那里来的。
+
+第二天夜里，列宁走上讲台，手扶着桌子，说，我们现在开始建设社会主义。然后是四年内战，死了好几百万人。
+@en
+In March 1917 the factory women of Petrograd came out to ask for bread, and the soldiers wouldn’t shoot at them, and in five days there was no Tsar. The people who took over were called the Provisional Government. There would be elections, and there would be land for the peasants, but all that would have to wait until they had won the war. The soldiers didn’t want to win the war. They wanted to go home.
+
+Lenin was in Switzerland. In January he had told some young people that those of his age might not live to see the revolution. The Germans gave him a railway carriage, on condition that nobody got out on the way, and delivered him to Russia. Churchill compared it to pouring typhoid into a city’s water supply. As soon as he arrived Lenin called for peace, bread, land, and all power to the Soviets. His own party thought that he had gone too far.
+
+In July there was a rising that failed. He shaved off his beard, put on a wig and went to Finland. By the autumn Kerensky, the Prime Minister, had fallen out with everybody. He was living in the Winter Palace and sleeping in the Tsar’s bed. In October Lenin came back in the wig, and after an all-night meeting they voted by ten to two to do it. The two told the newspapers. The whole city knew, and nobody did anything about it.
+
+It was 7 November, or 25 October in the old Russian calendar, which is why it is called the October Revolution. Before it was light Trotsky’s men had taken the post office, the telephone exchange, the stations, the bank and the bridges. There was hardly any shooting. In some places they just walked in and said that they had come to relieve the guard. The trams ran and the theatres were open, and Chaliapin was singing at the opera. In the morning Kerensky left to find some troops, in a car borrowed from the American embassy.
+
+That left the ministers in the Winter Palace. They were guarded by some officer cadets, a few Cossacks and a company of women, and by the evening a lot of these were hungry and had gone. A little after half past nine the cruiser Aurora, out on the river, fired one shot. It was a blank. She was being refitted and hadn’t any shells. The fortress fired thirty or so real ones, hit the palace two or three times and brought down some plaster.
+
+Nobody stormed it. A side door had been left open. People got in a few at a time and lost their way in more than a thousand rooms, where they were arrested by the defenders, and then arrested the defenders. Some of them came upon the Tsar’s wine cellar, and that was the real battle. The guards who were posted to stop people drinking got drunk too, and in the end the bottles had to be emptied into the Neva.
+
+Soon after two in the morning a man called Antonov opened the door of a small dining room, and there were the ministers round the table. In the name of the Military Revolutionary Committee, he told them, they were under arrest. The clock in that room was stopped at ten past two, and it still says so.
+
+For the third anniversary they put on a pageant, in which eight thousand people stormed the palace with the help of a real warship. A few years after that Eisenstein made his film, with enormous crowds breaking down the gates. More is said to have been damaged in the filming than on the day. That’s where the picture in the history books comes from.
+
+The next night Lenin stepped up to the lectern and held on to its edge. “We shall now proceed,” he said, “to construct the socialist order.” After that there were four years of civil war, and millions of people died.
+
+=== versailles
+@meta 1919.49|1919年6月28日|28 June 1919|e|《凡尔赛条约》|Treaty of Versailles|第一次世界大战|First World War|2.1204,48.8049|DE FR EN US IT JP
+@zb 五年前的同一天，大公在萨拉热窝挨了两枪。四十八年前，在同一间屋子里，德意志帝国宣布成立。法国人挑日子和地方，挑得很仔细。
+@eb Five years earlier to the day, the Archduke had been shot in Sarajevo. Forty-eight years earlier, in the same room, the German Empire had been proclaimed. The French had chosen the date and the place with care.
+@key French Third Republic
+@who clemenceau|克列孟梭/Georges Clemenceau|法国总理/French Prime Minister;wilson|威尔逊/Woodrow Wilson|美国总统/US President;lloydgeorge|劳合·乔治/David Lloyd George|英国首相/British Prime Minister
+@zh
+1919 年 1 月，三十来个国家的人到巴黎来给世界重新画地图，管事的是三个人。美国总统威尔逊带着十四点原则来的，欧洲人像见了救世主一样欢迎他。法国总理克列孟梭七十七岁，外号老虎，见过普鲁士人两次打进法国，他说，上帝也只有十诫，威尔逊先生要十四条。英国首相劳合·乔治刚靠“让德国人赔到最后一个子儿”赢了选举，心里又怕赔狠了没人买英国货。后来有人问他跟那两位相处怎么样，他说，坐在耶稣基督和拿破仑中间，还能怎么样。
+
+会开了半年，趴在地上看地图。有一天劳合·乔治问，西里西亚在哪儿来着。波兰、捷克斯洛伐克、南斯拉夫从地图上长了出来，奥匈没有了，中东用尺子划了线。日本要写一条种族平等，没有写进去，要山东，给了。北京的学生听说以后上了街，那天是五月四日。一个在巴黎洗盘子、修照片的越南青年租了身礼服，来递请愿书，没有人见他，他后来叫胡志明。
+
+德国没有人参加谈判。5 月 7 日把他们叫来，发了一本书一样厚的条约，说有意见十五天内书面提。领土少了八分之一，人口少了十分之一，军队不许超过十万人，不许有飞机坦克潜艇，殖民地全交，莱茵河西边让人占十五年。第二百三十一条说，战争造成的一切损失，由德国负责，后面就好算账了。数目没定，两年以后定的是一千三百二十亿金马克。
+
+德国代表坐着没站起来，说，你们要我们承认自己是唯一有罪的人，这话从我嘴里说出来，是撒谎。总理辞了职，说哪只手签这个，哪只手就该烂掉。可是协约国的封锁还没有解除，国内还在挨饿，最后期限前四个小时，国会同意了。
+
+6 月 28 日下午三点，凡尔赛宫镜厅。法国人特意请了五个脸被打烂的老兵，站在签字桌旁边。两个德国代表进来，脸色惨白，掏出自己带的钢笔，不肯用法国人的。前后五十分钟。外面放礼炮，喷泉头一回重新开了水。中国代表没有来签字。
+
+英国代表团里的经济学家凯恩斯早就辞职回去写书了，他说这样逼一个国家，用不了多久，复仇就会来。法国元帅福煦说的是反话，他嫌太轻，说，这不是和平，这是停火二十年。
+
+美国参议院没有批准，威尔逊到处演讲，累得中了风。德国的账赔了一部分，1932 年不赔了，剩下的利息一直到 2010 年才还清。福煦的数算得很准，二十年零两个月。
+@en
+In January 1919 people from some thirty countries came to Paris to draw the map of the world again, and three men decided it. President Wilson had brought his Fourteen Points, and crowds had greeted him as if he were the Saviour. Clemenceau, the French Prime Minister, was seventy-seven and known as the Tiger. He had seen the Germans in France twice. God had been satisfied with ten commandments, he remarked, but Mr Wilson needed fourteen. Lloyd George had just won an election by promising to squeeze Germany until the pips squeaked, and was worried that there would be nobody left to buy British goods. Somebody asked him later how he had done. Not badly, he said, considering that he had been sitting between Jesus Christ and Napoleon.
+
+It went on for six months, a good deal of it on the floor with the maps. One day Lloyd George had to ask where Silesia was. Poland, Czechoslovakia and Yugoslavia grew out of the map, Austria-Hungary went, and lines were ruled across the Middle East. Japan wanted a sentence about the equality of races and didn’t get it, and wanted Shandong and did. When they heard that in Peking the students came out on the streets, and it was 4 May. A young Vietnamese who retouched photographs in Paris hired a suit and brought a petition. Nobody would see him. He was later known as Ho Chi Minh.
+
+The Germans weren’t asked. On 7 May they were sent for and handed a treaty as thick as a book, and told that they had fifteen days to comment in writing. They were to lose an eighth of their land and a tenth of their people. They could have a hundred thousand soldiers, and no aeroplanes, tanks or submarines. They would give up all their colonies, and the west bank of the Rhine would be occupied for fifteen years. Article 231 made Germany responsible for all the loss and damage, so that there would be something to base the bill on. The amount was left blank. Two years later it was filled in, at 132,000 million gold marks.
+
+The German delegate didn’t get up to speak. “It is demanded of us that we confess ourselves the only ones guilty of the war,” he said. “Such a confession in my mouth would be a lie.” Their Chancellor resigned, saying that the hand that signed it ought to wither. But the blockade was still on, and people at home were starving. Four hours before the time ran out they agreed.
+
+At three in the afternoon on 28 June, in the Hall of Mirrors, the French had placed five old soldiers beside the table whose faces had been shot away. Two Germans came in, very white. They had brought their own pens and wouldn’t use the French ones. It took fifty minutes. The guns were fired and the fountains were turned on for the first time in years. The Chinese didn’t come.
+
+There had been an economist called Keynes with the British delegation. He had resigned and gone home to write a book, in which he said that if you did this to a country vengeance would not limp. Marshal Foch thought the opposite, that it was far too mild. “This is not peace,” he said. “It is an armistice for twenty years.”
+
+The American Senate wouldn’t have it. Wilson travelled about making speeches for it until he had a stroke. Germany paid some of the bill and stopped in 1932, and the last of the interest on the loans was settled in 2010. Foch was right to within about two months.
+
+=== warsaw1920
+@meta 1920.62|1919–1921年|1919–1921|b|苏波战争：华沙战役|Polish–Soviet War: Warsaw|||21.4,52.35|PL RU
+@zb 红军离华沙只剩十几公里了，外交官都在收拾行李。八月的一个星期，全翻了过来。
+@eb The Red Army was within a dozen kilometres of Warsaw, and the diplomats were packing. Then in one week in August it all turned round.
+@key Second Polish Republic|1920
+@st 往西方去/To the West|1920年7–8月/July–Aug 1920|1920.6|1920年8月10日/10 August 1920
+@st 兵临城下/At the gates|8月13–15日/13–15 Aug|1920.62|1920年8月14日/14 August 1920
+@st 从南边捅一刀/From the south|8月16–25日/16–25 Aug|1920.63|1920年8月18日/18 August 1920
+@col P=#2b5a8c R=#c4232b
+w|R|7|0|25.1,53.75 24.0,53.6 22.6,53.4 21.2,53.1|图哈切夫斯基西方面军/Tukhachevsky, Western Front|m d=-20,-20 k=f:su i=cossack,54,.4,0,-34,f
+w|R|6|0|25.1,52.7 24.0,52.6 22.9,52.5 21.9,52.4|
+w|R|5.5|0|25.2,51.35 24.7,51.3 24.3,51.28|布琼尼骑兵军还在南边/Budyonny’s cavalry, still in the south|m d=-30,24 dash
+b|P|1|p1|21.18,52.32|40,11|75|华沙桥头堡/Warsaw bridgehead|e d=-18,18 k=f:pl
+w|R|6.5|1|22.2,52.55 21.7,52.45 21.3,52.36|攻拉济明/Radzymin|s d=12,-6 k=f:su i=sov_inf,26,.3,10,40,f
+w|R|6|1|21.8,53.1 20.9,53.0 20.1,52.8 19.7,52.65|绕到西北边/Round to the north-west|m d=0,-20
+w|P|5|1|20.7,52.5 20.9,52.62 21.2,52.75|西科尔斯基/Sikorski|e d=-12,12
+w|P|7.5|2|21.9,51.5 22.2,51.95 22.5,52.5 22.7,53.05|毕苏斯基反击/Piłsudski’s counter-blow|s d=14,14 k=f:pl i=cossack,56,.3,46,10,n
+w|P|6|2|21.7,51.6 21.75,52.0 21.8,52.35 22.0,52.85|
+w|P|5|2|20.8,52.55 21.2,52.75 21.7,52.95|西科尔斯基/Sikorski|e d=-12,-4
+w|R|5|2|21.4,53.0 22.4,53.45 23.8,53.75 25.0,53.9|红军溃退/The Red Army in flight|m d=20,-22 dash
+p|华沙/Warsaw|*|21.01,52.23|e d=-8,10
+p|拉济明/Radzymin|12|21.18,52.415|m d=0,-10
+p|布列斯特/Brest|*|23.68,52.1|s
+p|维尔诺/Wilno|0|25.0,53.95|e d=-8,-4
+g|维斯瓦河/Vistula|15|*|20.3,52.45|r=15 dk
+g|布格河/Bug|14|*|23.0,52.3|r=-10 dk
+c|pilsudski|P|pl|*|20.6,51.65|毕苏斯基/Józef Piłsudski|波兰国家元首/Polish head of state
+c|tukhachevsky|R|su|*|24.4,53.25|图哈切夫斯基/Mikhail Tukhachevsky|西方面军司令/Commander, Western Front
+@tags 战役/Battle,苏波战争/Polish–Soviet War
+@res 波军胜/Polish victory
+@A pl 波兰军/Poles;pilsudski|毕苏斯基/Józef Piłsudski|总司令/Commander-in-chief;sikorski|西科尔斯基/Władysław Sikorski|第5集团军/Fifth Army
+@B su 红军/Red Army;tukhachevsky|图哈切夫斯基/Mikhail Tukhachevsky|西方面军/Western Front;budyonny|布琼尼/Semyon Budyonny|第一骑兵军/First Cavalry Army
+@u fr40|约 11–12 万人/110,000–120,000|伤亡失踪约 3.6 万人/c. 36,000 casualties|军队/Army|约 10–14 万人/100,000–140,000|伤亡约 2.5 万，被俘约 6.6 万/c. 25,000 casualties, c. 66,000 taken|sov_inf
+@zh
+波兰从地图上消失了一百二十三年，1918 年又回来了，回来的时候没有边界，六个方向跟六家邻居打仗。东边那条最说不清，波兰人想起四百年前的大版图，列宁想的是另一头的柏林：德国有工人，有革命，中间隔着一个波兰。
+
+1920 年春天，波兰人先动手，跟乌克兰人联手一口气打到了基辅，进城的时候坐的是电车。一个月以后，又一口气退了回来。
+
+红军的司令图哈切夫斯基二十七岁，贵族出身，在德国战俘营里跟一个高个子法国军官关在一起，那人叫戴高乐。他下的命令写得像诗：越过白色波兰的尸体，通向世界大火的道路，向西去！骑兵打头，一天走二十公里，追得波兰人收不住脚。
+--
+8 月中旬，红军到了华沙门口，最近的地方十三公里。外交官都上了火车，留下来的有教廷大使拉蒂，后来当了教宗。法国派来的军事顾问魏刚将军到了，毕苏斯基问，您带了几个师？他说一个也没有。毕苏斯基说，那您来做什么？
+
+毕苏斯基关上门，在屋里走了一夜，想出一个主意，大家都说荒唐：从守城的军队里抽人，悄悄拉到南边一百公里外，从敌人的肋骨缝里捅进去。命令有一份被俄国人缴获了，图哈切夫斯基看了，说这是假的，哪有这么干的。
+
+波兰这边其实早能听见他们说话。有几个华沙的数学家破了俄国人的密码，几个月里读了好几千份电报，知道哪儿有个空档。华沙的电台找到一个频率，不停地念《圣经》，从《创世记》念起，一念两天，俄国人的无线电什么也收不到。
+--
+8 月 16 日毕苏斯基亲自领着五个师往北走，走了一天，前面没有人，他以为自己走错了地方，越走越不放心。没有错，那儿就是没有人，本来该来补上的布琼尼骑兵还在南边打利沃夫，政委不肯调，那位政委叫斯大林。
+
+两三天，波兰人插到了红军背后。图哈切夫斯基在五百公里外的明斯克，看着墙上的地图，小旗子一面一面对不上了，据说他关起门一天没出来。红军三个集团军散了架，六万多人当了俘虏，四万人跑进了东普鲁士，被德国人缴了枪。
+
+波兰人叫它维斯瓦河上的奇迹，不喜欢毕苏斯基的人说，那是圣母的功劳，言下之意，不是他的。
+
+第二年划了边界，波兰多了一大片东边的土地，也多了好几百万不想当波兰人的人。图哈切夫斯基后来当了元帅，说起当年，老埋怨斯大林没有来。1937 年他被枪毙了。1939 年 9 月 17 日，红军又来了，这回没有人在南边等着。
+@en
+Poland had been off the map for 123 years, and in 1918 it came back. It came back without any frontiers, and fought six of its neighbours at once. The eastern one was the hardest to settle. The Poles remembered how big they had been four hundred years before. Lenin was thinking of Berlin, where there were workers and might be a revolution, and Poland was in the way.
+
+In the spring of 1920 the Poles moved first. With some Ukrainian allies they went all the way to Kiev in one rush, and rode into it on a tram. A month later they came all the way back in another.
+
+Tukhachevsky, who commanded the Red Army on that front, was twenty-seven and came of a noble family. He had been in a German prison camp with a very tall Frenchman named de Gaulle. He wrote orders like poems. “Over the corpse of White Poland lies the road to world conflagration. Forward to the West!” They did twenty kilometres a day with the cavalry in front, and the Poles couldn’t stop.
+--
+In the middle of August they were at Warsaw, thirteen kilometres away at the nearest point. The diplomats took the train. One of the few who stayed was the Pope’s envoy, Ratti, who later became Pope himself. The French sent General Weygand to advise. “How many divisions have you brought?” asked Piłsudski. He hadn’t brought any. “Then what are you here for?”
+
+Piłsudski shut himself up and walked about all night. The plan he came out with was thought to be mad. He would take men away from the defence of the city, send them a hundred kilometres south, and stab upwards through the ribs. A copy of the order was captured, and Tukhachevsky read it and said that it was obviously a fake.
+
+The Poles had in fact been listening to him for a long time. Some mathematicians in Warsaw had broken the Russian codes and read several thousand telegrams, and knew where there was a gap. And a Warsaw radio station had found the Russians’ frequency and was reading the Bible on it, beginning at Genesis. It read for two days, and the Russian wireless could hear nothing else.
+--
+On 16 August Piłsudski led five divisions north. They went for a whole day and didn’t meet anybody. He thought that he must be in the wrong place and grew more and more uneasy. He was in the right place. There wasn’t anybody there. Budyonny’s cavalry ought to have come up to fill the gap, but it was still down in the south, attacking Lwów, and one of its commissars wouldn’t let it go. The commissar was called Stalin.
+
+In two or three days the Poles were behind the Red Army. Tukhachevsky was in Minsk, five hundred kilometres away, looking at a wall map on which one little flag after another had stopped making sense. He is supposed to have locked his door and not come out all day. Three armies fell apart. More than sixty thousand men were taken, and another forty thousand or so ran into East Prussia, where the Germans took their rifles away.
+
+The Poles call it the Miracle on the Vistula. The people who gave it that name didn’t like Piłsudski, and wanted it understood that the Virgin Mary had done it.
+
+The next year a frontier was drawn, and Poland had a great deal of land in the east, and several million people who didn’t want to be Polish. Tukhachevsky became a marshal, and when he talked about it he complained that Stalin hadn’t come. In 1937 he was shot. On 17 September 1939 the Red Army came back, and there was nobody waiting in the south.
+
+=== crash
+@meta 1929.82|1929年10月24–29日|24–29 October 1929|e|华尔街崩盘|The Wall Street Crash|||-74.011,40.7069|US
+@zb 连擦皮鞋的都在荐股票的时候，老肯尼迪觉得差不多了，把手里的全卖了。大多数人没有让他擦鞋。
+@eb When the boy who shined his shoes began giving tips on shares, Joe Kennedy decided that it was time to sell. Most people didn’t go to that boy.
+@key United States of America
+@who hoover|胡佛/Herbert Hoover|美国总统/US President
+@zh
+二十年代的美国，什么都在涨。汽车、收音机、冰箱，可以分期付款；股票也可以，自己出一成，剩下九成跟经纪人借，涨了是自己的。八年里大盘涨了五倍。电梯工买，寡妇买，演滑稽戏的格劳乔·马克斯也买，他说这钱怎么这么好赚。擦皮鞋的小伙子一边擦一边告诉客人哪支要涨，据说老肯尼迪就是听了这个，回去把股票全卖了。
+
+9 月 3 日到了顶。10 月中，耶鲁最有名的经济学家费雪说，股票价格看来已经站上了一个永久的高原。
+
+永久了一个多星期。10 月 24 日星期四，开盘一小时，忽然没有人买了，卖单一堆一堆扔出来，自动报价机跟不上，比实际慢了好几个钟头，大家不知道自己已经破产了没有。门外的街上站了一万人，安安静静，像在等什么。中午几个大银行的老板在摩根银行碰头，出来以后，一位叫惠特尼的走进交易大厅，走到钢铁那个摊位，用高出市价好几块的价钱大声喊，买一万股！大家松了口气，那天还涨回来不少。
+
+拉蒙特，摩根的合伙人，跟记者说，刚才有一点点抛售压力。
+
+星期一又掉，掉了百分之十三。星期二，10 月 29 日，一千六百多万股。有个机灵的送信小伙子听说有支股票没有人要，挂了个一块钱一股的单子，真的买到了，一天前那是十一块。银行家们又开了会，这回没有人走进大厅。
+
+传说满街都是跳楼的。旅馆的伙计问来开房间的客人，您是睡觉还是要跳？那是笑话，当时的记录查得出来，十月、十一月纽约自杀的人比夏天还少。丘吉尔正好在纽约，早上醒来看见窗外围着人，有一位先生从十五楼掉了下去，他自己这几天赔掉了一大笔，回去只好多写书。那位喊买钢铁的惠特尼，后来当了交易所主席，再后来因为偷客户的钱进了监狱。
+
+股票一直掉到 1932 年夏天，掉掉了百分之八十九。要回到 1929 年 9 月那天，得等到 1954 年。
+
+股票跌本来不一定要命。可是钱是借来的，借给他们的是银行，银行倒了九千家，存钱的人跟着没了钱。工厂关门，四个人里有一个没工作，麦子烂在地里没人买得起，城里人排队领汤。总统胡佛说，繁荣就在街角。大家用捡来的木板和铁皮搭棚子住，管那种地方叫胡佛村。
+
+美国人不买东西了，也不往外借钱了，全世界都跟着倒。1928 年，德国有个小党在选举里得了百分之二点六的票。四年以后，德国六百万人失业，它得了百分之三十七。
+@en
+In America in the twenties everything went up. You could buy a car, a radio or a refrigerator on instalments. You could do it with shares, too. You put down ten per cent and borrowed the rest from your broker, and if they went up, it was yours. In eight years the market had gone up five times over. Lift boys bought, and widows bought. Groucho Marx bought, and couldn’t understand why he had ever worked. Shoeshine boys told their customers what was going to go up. The story is that Joe Kennedy heard one of them, went back to his office and sold everything.
+
+The top was on 3 September. In the middle of October Irving Fisher of Yale, the most famous economist in the country, said that stock prices had reached what looked like a permanently high plateau.
+
+It was permanent for about another week. On Thursday 24 October, an hour after the opening, there was suddenly nobody buying. The orders to sell came in heaps, and the ticker fell hours behind, so that people didn’t know whether they were ruined yet. Ten thousand of them stood in the street outside, very quiet, as if something were going to happen. At noon the heads of the big banks met at Morgan’s. Afterwards a man called Whitney walked on to the floor and over to the US Steel post, and shouted out a bid for ten thousand shares at several dollars more than the price. Everyone breathed again, and by the end of the day a lot of it had come back.
+
+There had been, said Lamont of Morgan’s, a little distress selling.
+
+On Monday it fell by thirteen per cent. On Tuesday 29 October more than sixteen million shares were sold. A bright messenger boy heard that nobody wanted a certain company and put in a bid for a dollar a share. He got them. They had been eleven the day before. The bankers met again. This time nobody walked on to the floor.
+
+It’s said that they were jumping out of windows all over New York, and that hotel clerks asked whether you wanted the room for sleeping or for jumping. That was a joke. The figures exist, and there were fewer suicides that October and November than in the summer. Churchill was in New York, and woke up one morning to find a crowd under his window, because a gentleman had just fallen fifteen floors. He had lost a fortune that week himself, and had to write a good many books. Whitney, who had shouted for the steel, became president of the Exchange, and after that went to prison for stealing from his clients.
+
+It kept on falling until the summer of 1932, by which time it had lost eighty-nine per cent. It was 1954 before it was back where it had been on that day in September.
+
+A stock market can fall without doing much harm. But this had been done with borrowed money, and it had been borrowed from banks. Nine thousand of them failed, and took people’s savings with them. Factories closed. One man in four was out of work. Wheat rotted in the fields because nobody could afford it, and in the cities they queued for soup. Prosperity was just around the corner, people were told. They built huts out of planks and tin on waste ground, and called them Hoovervilles, after the President.
+
+Americans had stopped buying and had stopped lending, and so everyone else went down too. In Germany in 1928 a small party had got 2.6 per cent of the vote. Four years later six million Germans were unemployed, and it got thirty-seven.
+
+=== spain
+@meta 1936.54|1936年7月17日–1939年4月1日|17 July 1936 – 1 April 1939|b|西班牙内战|Spanish Civil War|||-3.7,40.42|SP DE IT RU
+@zb 将军们打算三天政变成功，结果打了快三年。德国和意大利来试飞机，苏联来收黄金，英国和法国来宣布不干涉。
+@eb The generals had planned on a coup of a few days, and it took nearly three years. The Germans and Italians came to try out their aircraft, the Russians came for the gold, and the British and French came to say that they weren’t taking part.
+@key Second Spanish Republic|1936
+@pid spain36
+@st 飞过海峡的军队/An army by air|1936年7–11月/July–Nov 1936|1936.85|1936年11月/November 1936
+@st 格尔尼卡/Guernica|1937年/1937|1937.32|1937年4月26日/26 April 1937
+@st 切成两半/Cut in half|1938年/1938|1938.6|1938年7月/July 1938
+@st 最后的边境/The frontier|1939年1–4月/Jan–Apr 1939|1939.1|1939年2月/February 1939
+@col N=#7a3f4c R=#b8860b I=#4c9460
+w|N|7|0|-5.5,35.7 -5.9,36.9 -6.3,38.6 -5.4,39.8 -4.0,40.3|佛朗哥的非洲军团/Franco’s Army of Africa|m d=30,24
+w|N|5|0|-4.7,42.3 -4.1,41.6 -3.8,41.1|莫拉/Mola|e d=-12,-8
+x|0|-3.7,40.45|马德里/Madrid
+w|N|6|1|-3.0,42.6 -2.8,42.9 -2.75,43.1|秃鹰军团/Condor Legion|e d=-14,6 i=he111,66,.2,-50,30,n
+x|1|-2.68,43.31|格尔尼卡/Guernica
+w|N|7|2|-1.4,41.2 -0.4,40.9 0.4,40.5|冲到地中海/To the Mediterranean|m d=0,-20
+w|R|5.5|2|1.0,41.3 0.7,41.15 0.4,41.05|共和军强渡埃布罗河/The Republic crosses the Ebro|s d=12,-6 i=fr40,18,0,40,26,f
+w|N|7|3|0.6,41.4 1.5,41.6 2.6,42.1 2.9,42.45|攻占加泰罗尼亚/Catalonia falls|m d=-20,-20
+w|R|5|3|2.2,41.9 2.7,42.4 2.85,42.7|五十万难民/Half a million refugees|s d=14,2 dash
+w|N|6|3|-4.6,40.6 -4.1,40.5 -3.75,40.43|3月28日进马德里/Madrid, 28 March|e d=-12,-8
+p|马德里/Madrid|123|-3.7,40.42|s
+p|巴塞罗那/Barcelona|*|2.17,41.39|s d=8,12
+p|塞维利亚/Seville|*|-5.98,37.39|e
+p|巴伦西亚/Valencia|*|-0.38,39.47|s
+p|布尔戈斯/Burgos|*|-3.7,42.34|m d=0,-10
+p|特鲁埃尔/Teruel|2|-1.1,40.34|e
+p|休达/Ceuta|0|-5.31,35.89|s d=8,14
+g|比利牛斯山/Pyrenees|14|*|0.6,42.95|r=6
+c|franco|N|es|0123|-8.4,40.6|佛朗哥/Francisco Franco|国民军首领/Nationalist leader
+c|azana|R|0|012|1.5,38.5|阿萨尼亚/Manuel Azaña|共和国总统/President of the Republic
+@tags 内战/Civil war,西班牙/Spain
+@res 国民军胜/Nationalist victory
+@A es 国民军/Nationalists;franco|佛朗哥/Francisco Franco|大元帅/Generalísimo;mola|莫拉/Emilio Mola|北方军/Northern army
+@B b:共:#b8860b:#3a1d12 共和国/Republic;azana|阿萨尼亚/Manuel Azaña|总统/President;negrin|内格林/Juan Negrín|总理/Prime Minister;ibarruri|“热情之花”/La Pasionaria|议员/Deputy
+@u fr40|约 60–100 万人/600,000–1,000,000|0|军队（1938年）/Army (1938)|约 45–70 万人/450,000–700,000|0|sov_inf
+@u he111|德、意提供约 1,500 架/c. 1,500 from Germany and Italy|0|飞机/Aircraft|苏联提供约 650–800 架/c. 650–800 from the USSR|0|il2
+@unote 死亡约五十万人，其中后方被处决者约十五万至二十万。/About 500,000 died, of whom 150,000–200,000 were executed behind the lines.
+@zh
+1931 年西班牙国王走了，成了共和国。左边嫌改得太慢，右边嫌改得太多，教堂有人烧，矿工有人反。1936 年选举，左派联盟赢了，将军们开始打电话。电报里的暗号据说是：全西班牙，万里无云。
+
+7 月 17 日动的手，只成了一半：半个军队反了，半个没有，海军的水手把军官扔进海里，留在共和国这边。最能打的非洲军团在摩洛哥，过不来。佛朗哥派人去见希特勒，希特勒刚听完歌剧《齐格弗里德》，心情正好，给了二十架运输机，一趟一趟把人运过海峡。这是历史上头一回用飞机搬一支军队。
+
+他们从塞维利亚往北一路杀上来，到了马德里外头。有个将军跟记者说，我有四个纵队在城外，还有第五纵队在城里。“第五纵队”这个词就是从这儿来的。政府搬走了，市民拿着猎枪上了街垒，“热情之花”在广播里喊，不许他们过去！11 月，头一批国际纵队唱着歌走过大街，五十多个国家来了三万五千人，有矿工，有诗人，还有本来要去参加人民奥运会的运动员。马德里守住了。
+--
+英国和法国组织了一个不干涉委员会，二十七国签字，德国和意大利也签了。希特勒派来秃鹰军团，墨索里尼派了七万多“志愿者”。斯大林也派了坦克、飞机和顾问，不过要先付钱，共和国把五百一十吨黄金运到了莫斯科。斯大林据说在宴会上讲，西班牙人看不见这黄金了，就像人看不见自己的耳朵。
+
+1937 年 4 月 26 日，星期一，北边巴斯克的小城格尔尼卡赶集。下午四点半，教堂敲钟，飞机来了，一波一波，三个小时，先扔炸弹，再扔燃烧弹，战斗机低飞下来扫人。城烧了三天。死了多少，几百到一千多，说法很多。佛朗哥那边说是赤色分子自己放的火。
+
+毕加索那时候在巴黎，欠着共和国馆一幅画，一直没想好画什么。他用了五个星期画完。后来有个德国军官看着明信片问他，这是您干的？他说，不，是你们干的。
+
+共和国这边自己也在打自己。五月的巴塞罗那，共产党和无政府主义者在街上开枪，有个来当志愿兵的英国人刚从前线回来，站在屋顶上看了几天，后来脖子上挨了一枪，回去写了一本书，再后来写了一本叫《1984》，他叫奥威尔。
+--
+1938 年春天，佛朗哥冲到了地中海边上，把共和国切成两半，士兵跑进海里泼水。共和国把最后的兵凑起来，连十七岁的都叫上了，叫“奶瓶兵”，7 月夜里划船渡过埃布罗河，打了将近四个月，又退了回来。
+
+总理内格林想，再撑一撑，欧洲大战一打起来，英国法国就得站到我们这边。9 月，英国法国在慕尼黑跟希特勒签了字。10 月，国际纵队在巴塞罗那走了最后一次，大家朝他们扔花。
+--
+1939 年 1 月，巴塞罗那丢了，将近五十万人在雪里往法国走。法国人把他们圈在海滩上，四面铁丝网，没有棚子，挖沙坑睡。诗人马查多走过边境，几个星期以后死在一家小旅馆里，外套口袋里有一张纸条，写着，这些蓝色的日子，这童年的太阳。
+
+3 月 28 日，佛朗哥的军队进了马德里。4 月 1 日他宣布战争结束，教宗发来贺电。监狱里关了几十万人，枪毙了好几年。
+
+五个月以后，德国的轰炸机去了华沙。飞行员已经很熟练了。佛朗哥没有参加那场战争，他一直当到 1975 年，死在自己床上。
+@en
+In 1931 the King of Spain left and there was a republic. For the left it changed things too slowly, and for the right it changed too much. Churches were burned, and miners rebelled. When a left-wing coalition won the election of 1936 the generals began to telephone each other. The signal is said to have been a weather report: over all Spain, the sky is cloudless.
+
+They started on 17 July and half succeeded. Half of the army rebelled and half didn’t. In the navy the sailors threw their officers into the sea and stayed with the Republic. The best troops, the Army of Africa, were in Morocco, and couldn’t get across. Franco sent somebody to Hitler, who had just come back from Siegfried and was in an excellent mood, and gave them twenty transport planes. Nobody had ever moved an army by air before.
+
+They fought their way up from Seville to the edge of Madrid. One of the generals told a journalist that he had four columns outside the city and a fifth inside it, and that is where the expression comes from. The government left. People went to the barricades with shotguns. La Pasionaria was on the radio, saying that they should not pass. In November the first International Brigade marched up the Gran Vía, singing. Thirty-five thousand people came from more than fifty countries, miners and poets, and athletes who had been on their way to a People’s Olympics. Madrid held.
+--
+Britain and France set up a Non-Intervention Committee, and twenty-seven countries signed, including Germany and Italy. Hitler sent the Condor Legion, and Mussolini sent more than seventy thousand “volunteers”. Stalin sent tanks, planes and advisers, but he wanted to be paid first, and the Republic shipped 510 tons of gold to Moscow. The Spaniards would no more see their gold again, he is supposed to have said at a banquet, than a man can see his own ears.
+
+Monday 26 April 1937 was market day in Guernica, a small Basque town in the north. At half past four in the afternoon the church bell rang, and the planes came. They came in waves for three hours, first with bombs and then with incendiaries, and fighters flew low and shot at people. It burned for three days. Some say that several hundred were killed, and some say more than a thousand. Franco’s side announced that the Reds had set fire to it themselves.
+
+Picasso was in Paris. He owed the Spanish pavilion a painting and hadn’t been able to think of anything. He did it in five weeks. Later a German officer looked at a postcard of it and asked whether he had done that. “No,” said Picasso. “You did.”
+
+The Republic was also fighting itself. In May the Communists and the Anarchists were shooting at each other in the streets of Barcelona. An English volunteer, back from the front, sat on a roof for several days and watched. Not long afterwards he was shot through the neck. He wrote a book about it, and later another one called Nineteen Eighty-Four. That was Orwell.
+--
+In the spring of 1938 Franco reached the Mediterranean and cut the Republic in two, and his soldiers ran into the sea and splashed each other. The Republic scraped together everybody it had left, down to boys of seventeen, who were known as the baby’s-bottle call-up. In July they rowed across the Ebro at night. They fought there for nearly four months and then went back.
+
+If they could only hold on, thought Negrín, the Prime Minister, there would be a big war in Europe, and the British and French would have to be on their side. In September the British and French signed an agreement with Hitler in Munich. In October the International Brigades marched through Barcelona for the last time, and people threw flowers.
+--
+Barcelona fell in January 1939, and nearly half a million people walked to France through the snow. The French put them on the beaches behind barbed wire. There were no huts, and they slept in holes in the sand. The poet Machado got across and died in a small hotel a few weeks later. There was a scrap of paper in his coat pocket. “These blue days,” it said, “and this sun of childhood.”
+
+Franco’s troops entered Madrid on 28 March. On 1 April he announced that the war was over, and the Pope sent a telegram of congratulation. Hundreds of thousands were in prison, and the shootings went on for years.
+
+Five months later the German bombers went to Warsaw. The crews had had plenty of practice. Franco kept out of that war. He was in power until 1975, and died in bed.
