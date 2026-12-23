@@ -40,6 +40,14 @@ Portraits can be swapped: click one in the side panel, choose a picture, drag to
 - `tools/`: scripts for borders, terrain, flags, silhouettes and photos, the helmet adjuster, UI tests · 疆域、地形、旗帜、剪影、照片脚本，钢盔调整窗口，界面测试
 - `mockup/`, `previews/`: the early design mockups · 早期示意图
 
+## Licence · 许可
+
+- **Code** (`app/*.js`, `app/*.css`, `app/index.html`, `tools/`, `mockup/`): [MIT](LICENSE)
+- **Text** (the stories, event lists and map captions in `app/data/`, and `docs/`, `PROJECT.md`, this page): [CC BY 4.0](LICENSE-TEXT). Please credit “World History in Motion” and link to this repository.
+- **Everything made by others** (flags, portraits, silhouettes, borders, terrain, fonts, libraries) keeps its own licence and is **not** covered by the two above. See [CREDITS.md](CREDITS.md).
+
+代码用 [MIT](LICENSE)，文字用 [CC BY 4.0](LICENSE-TEXT)，转载时请写明“World History in Motion”并附上本仓库链接。旗帜、头像、剪影、疆域、地形、字体和程序库来自他人，各按原来的许可，不在上面两份许可之内，详见 [CREDITS.md](CREDITS.md)。
+
 ## Credits · 署名
 
 See [CREDITS.md](CREDITS.md). Some silhouettes are licensed for **non-commercial use only**.

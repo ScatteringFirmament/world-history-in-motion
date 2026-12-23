@@ -67,7 +67,7 @@
 - 好笑的地方必须是真事。来源对不上的说法不写（例如“苏军坦克掉进自家反坦克壕”）。
 
 ## 非商业与许可
-- 项目不商用，打算开源发到 GitHub。代码 MIT，文案 CC BY 4.0。
+- 项目不商用，开源在 GitHub。代码 MIT（`LICENSE`），文案 CC BY 4.0（`LICENSE-TEXT`），用户 2026-12-23 确认。他人的素材各按原许可，列在 `CREDITS.md`。
 - `Spring: 1944` 的模型是 CC BY-NC 3.0，用到的剪影（Sd.Kfz. 251、T-34/76 炮塔、leFH 18、ZiS-3）单独标“仅限非商业”。
 - FlightGear FGAddon（九九舰爆、Ju 87、MS.406、He 111、伊尔-2）是 GPL。
 - animagus32 的 ww2-fleet-midway / ww2-tank-battle：军舰为作者自建；SBD-3 作者 PaintedTarget、四号坦克作者 Greg McKechnie，CC BY 4.0；T-34 作者 Federico Oviedo，CC BY 4.0。
@@ -126,5 +126,4 @@
 2. 等用户看过试玩版的意见。
 3. 其余条目，每写完几篇给用户审。
 4. 其余六种语言，各时代剪影、旗帜，疆域缺口。
-5. 仓库里还没有许可文件（打算代码 MIT、文案 CC BY 4.0），等用户点头。
 交付：先发私有的 claude.ai 页面给用户试玩（多文件发布，每个文件不超过 32 MB），满意后再写进仓库首页。
