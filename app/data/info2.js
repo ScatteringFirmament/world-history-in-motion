@@ -259,7 +259,7 @@ Territory of Papua and New Guinea|au|莫尔兹比港/Port Moresby
 Austria-Hungary|1867:ah
 Habsburg Monarchy|hab|维也纳/Vienna
 House of Habsburg|habc|1260:布鲁格、维也纳/Brugg, later Vienna
-Papal States|755:pap08,1808:pap70|罗马/Rome
+Papal States|755:pap08,1803:pap03,1825.7:pap70|罗马/Rome
 Kingdom of the Franks|462:mero,768:kar
 West Franks|kar
 East Franks|kar
@@ -423,7 +423,67 @@ Norman Italy|hau
 Republic of Venice|828:ven|威尼斯/Venice
 Kingdom of Thessalonica|lat|塞萨洛尼基/Thessaloniki
 Margraviate of Brandenburg|fbra
-Tsardom of Russia|1547:mosc,1668:ryl,1693:ru|莫斯科/Moscow`.split('\n');
+Tsardom of Russia|1547:mosc,1668:ryl,1693:ru|莫斯科/Moscow
+Belgian Congo|cfs
+Francoist Spain|1939:sp38,1945.8:sp45
+Spanish Nationalists|1936.6:sp38
+Second Spanish Republic|sp31
+First Spanish Republic|es
+Free City of Danzig|danz
+Albania|1912:alb
+Kingdom of Hejaz and Nejd|nejd
+Third Saudi State|nejd
+South African Republic|1858:tra
+Free Orange State|1857:ofs
+United Provinces of Central America|cam
+Qatar|1936:qat
+Mali Federation|mlf
+Angevin Empire|1198:engr
+Duchy of Warsaw|warw
+Kingdom of Italy (Napoleonic)|itn
+Kingdom of Naples (Napoleonic)|1811:napn
+Principality of Transylvania|tran
+Duchy of Courland|cour
+Republic of Pisa|pisa
+Republic of Hawai'i|haw
+Kingdom of Hawaï'i|1845:haw
+Great Mongol State|bogd
+Republic of New Granada|1834:ngr
+Granadine Confederation|ngr
+Grand Duchy of Tuscany|1569:tusc,1737:0
+Republics of the Soviet Union|rsf
+Venezuela|1863:ven63,1930:ve30
+Río de la Plata|1816:ar
+Argentine Confederation|ar
+State of Buenos Aires|ar
+Kingdom of Prussia|1701:pru
+Kingdom of Sardinia|1720:sav,1851:it61
+Principality of Bulgaria|bg
+First Hellenic Republic|gr
+Second Hellenic Republic|gr
+Hungarian Nationalists|hu
+Electorate of Brandenburg|fbra
+House of Ascania|fbra
+Duchy of Bavaria|1240:bav
+House of Wittelsbach|bav
+County of Savoy|1263:sav
+Duchy of Savoy|sav
+House of Oldenburg|dk
+Kingdom of Denmark|936:rav,1100:0,1219:dk
+Beylik of Karaman|kar
+Blue Horde|gol
+Nicaean Empire|lab
+Serbian Despots|ser
+Moravian Serbia|ser
+Eastern Hungarian Kingdom|hu13
+Ethiopian Empire|1897:et
+Kingdom of Yemen|1927:ye27
+Oriental Republic of Uruguay|uy
+Dominican Republic|1849:xdo
+Republic of Haiti|1820:xht
+Principality of Serbia|1835:sr
+United Principalities of Moldavia and Wallachia|1867:ro
+Free French|fr`.split('\n');
 const two=s=>{const i=s.indexOf('/');return [s.slice(0,i),s.slice(i+1)]};
 for(const l of rows){const [k,f,c,t,r]=l.split('|'),o=I[k]={...(I[k]||{})};
  if(f==='0')delete o.f;else if(f){if(f[0]==='b')o.f=f;else if(/^-?\d/.test(f))o.f=f.split(',').map(x=>{const m=x.match(/^(-?[\d.]+)[:=](.+)$/);return [+m[1],m[2]==='0'?null:m[2]]});else o.f=f}

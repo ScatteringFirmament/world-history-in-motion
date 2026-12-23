@@ -1,0 +1,445 @@
+=== samarkand1220
+@meta 1220.2|1220年2–3月|February – March 1220|b|蒙古军攻取撒马尔罕|The Mongols take Samarkand|蒙古西征|The Mongols go west|66.97,39.65|MO
+@zb 国王的总督杀了一支商队，国王又杀了来讲理的使者。于是成吉思汗自己来了。
+@eb The Shah’s governor killed a caravan, and the Shah killed the envoy who came to complain. So Genghis Khan came himself.
+@key Khwarezmid Empire|1219
+@note 花剌子模的军队分守各城，数目各书相差很大。|The Shah’s troops were spread among his towns. The books differ wildly about the numbers.
+@st 从沙漠里钻出来/Out of the desert|1220年2月/February 1220|1220.12|1220年2月/February 1220
+@st 撒马尔罕/Samarkand|3月/March|1220.2|1220年3月/March 1220
+@col M=#2f6ea5 K=#3f7350
+w|M|7|0|69.6,43.9 68.9,43.3 68.3,42.85|窝阔台、察合台围讹答剌/Ögedei and Chagatai at Otrar|e d=-12,-10 k=f:mong
+w|M|8|0|69.2,42.3 67.4,41.6 65.6,41.2 64.7,40.6 64.45,39.95|成吉思汗穿过红沙漠/Genghis Khan crosses the Kyzylkum|m d=0,-26 k=f:mong i=mongol,56,.35,0,34,f
+b|K|0|sam|66.97,39.65|30,18|0|国王的大军在这儿等/Where the Shah was expecting him|s d=20,12
+b|K|0|bu|64.42,39.77|20,14|0||
+w|M|8|1|64.6,39.78 65.4,39.9 66.3,39.8 66.85,39.7|从背后来了/From the wrong side|e d=-12,-10 k=f:mong i=mongol,56,.4,0,34,n
+w|M|6|1|68.4,42.6 68.0,41.4 67.4,40.3 67.05,39.8|北边三路也到了/The other three columns|s d=14,-6 k=f:mong
+b|K|1|sam|66.97,39.65|26,16|0|撒马尔罕/Samarkand|s d=18,8
+w|K|5|1|66.8,39.2 65.2,38.9 62.0,38.6 58.5,38.3|国王往西跑/The Shah runs west|m d=0,24 dash
+x|1|66.95,39.68|
+i|eleph|64|1|67.4,39.35|
+p|讹答剌/Otrar|*|68.3,42.82|s d=10,10
+p|布哈拉/Bukhara|*|64.42,39.74|m d=0,18
+p|玉龙杰赤/Urgench|*|59.15,42.32|s
+g|红沙漠/Kyzylkum Desert|19|*|64.0,42.3|
+g|锡尔河/Syr Darya|15|*|66.2,43.9|r=20 dk
+g|阿姆河/Amu Darya|15|*|62.2,40.4|r=-40 dk
+c|genghis|M|mong|*|62.0,41.4|成吉思汗/Genghis Khan|蒙古大汗/Great Khan
+c|muhammad2|K|0|*|68.9,39.0|摩诃末二世/Muhammad II|花剌子模沙/Shah of Khwarezm
+@tags 围城/Siege,蒙古/The Mongols,游牧/Steppe
+@res 蒙古胜/Mongol victory
+@A mong 蒙古/Mongols;genghis|成吉思汗/Genghis Khan|大汗/Great Khan;jebe|哲别/Jebe|追兵/In pursuit;subutai|速不台/Subutai|追兵/In pursuit
+@B 0 花剌子模/Khwarezm;muhammad2|摩诃末二世/Muhammad II|沙/Shah;inalchuq|亦纳勒术/Inalchuq|讹答剌总督/Governor of Otrar
+@u mongol|约 10 万上下/About 100,000|不详/Unknown|军队/Army|守城约 4–5 万，说法不一/40,000–50,000 in the city, accounts differ|守军几乎全部/Nearly all the garrison|horse_arch
+@zh
+成吉思汗本来是想做买卖的。1218 年他派了四百五十个商人，都是穆斯林，赶着五百头骆驼，驮着金子、丝绸、貂皮，到花剌子模去。花剌子模是个大国，从里海一直到印度边上，刚拼起来没有多久。边境城市讹答剌的总督看见这么多货，说，这些人是探子，货留下，人杀了。只有一个赶骆驼的在洗澡，跑了回来。
+
+成吉思汗又派了三个人去见国王摩诃末，说，把那个总督交出来，我们还是朋友。总督是国王妈妈的亲戚，国王说不行，杀了为头的，把另外两个的胡子烧了送回来。成吉思汗上了一座山，脱了帽子，把腰带搭在脖子上，三天三夜，然后下来说，走。
+
+国王有好几十万兵，他不敢放在一起，怕将军们造反，就一座城放一点。他在撒马尔罕等着，收了三年的税拿去修城墙，后来又加收了一回。蒙古人在北边围住了讹答剌，打了五个月，总督最后在屋顶上拿砖头扔人。给他的说法是把化开的银子灌进了眼睛和耳朵，因为他喜欢钱。
+
+成吉思汗自己不见了。北边和布哈拉中间隔着三百里红沙漠，大家都知道过不去。他找了个本地人带路，冬天沙漠里有一点雪水，1220 年 2 月，布哈拉人早上起来，看见城墙外面全是马。守军夜里往外冲，跑光了。他骑着马进了大清真寺，问，这是国王的家吗？他们说，是真主的家。他下了马，走上讲台，说，马饿了。装经书的箱子就倒空了喂马。他又对有钱人说，你们犯了大罪，要问凭什么，凭的就是我。你们要是没有罪，上天怎么会派我来？
+--
+撒马尔罕的墙修好了，水也通了，还有二十头大象。蒙古人从布哈拉那一边来，赶着抓来的百姓走在前面，每十个人举一面旗，远看像是来了好几十万。国王已经走了。他每经过一个地方就跟人家说，各自想办法吧。
+
+守军出来打了一回，中了埋伏。大象也放出来了，挨了箭，掉头往回踩。第五天，城里的教长和法官出来开门。国王雇的突厥兵说，我们跟蒙古人是一家，你们收下我们吧。成吉思汗说好，收了武器，天黑以后全杀了，说对自己主人都不忠的人要来干什么？大象问吃什么，说吃草，那就放了去吃草，饿死了。
+
+三万个工匠分给儿子们和将军们带走，三万个壮丁带去攻下一座城，剩下的交钱回家。以前十万户的城，一年以后剩四分之一。再往后别的城更惨，有的城一个人也没有留，抵抗过的，投降了又反悔的，都是这样。史书上的数字没有人敢信，没有争议的是，很多地方的水渠断了，几百年没有再种上庄稼。
+
+哲别和速不台带两万人去追国王，三句话交代的：不抓住他别回来，他有兵就绕着走，他没兵就一直追。国王从一座城跑到下一座城，最后上了里海的一条船，岸上的箭落在水里。他在一座小岛上得了肺病，天天有村民送点吃的来，他高兴，就赏人家一块地，地在哪儿，早不是他的了。年底他死了，没有裹尸布，用仆人的一件衬衣。
+
+哲别和速不台没有抓到人，写信回去问，既然来了，能不能绕着里海走一圈再回家？那边都有些什么人？成吉思汗说行。
+@en
+What Genghis Khan had wanted was trade. In 1218 he sent four hundred and fifty merchants, all of them Muslims, with five hundred camels carrying gold, silk and sable, to Khwarezm. It was a great country that ran from the Caspian to the edge of India, and it hadn’t been put together very long. The governor of a frontier town called Otrar looked at the goods. These people were spies, he said. He would keep the goods and kill the men. One camel driver was in the bath at the time, and got home.
+
+Genghis Khan sent three men to the Shah, Muhammad. If he would hand over the governor they could still be friends. The governor was a relation of the Shah’s mother. The Shah killed the leader and sent the other two back with their beards burned off. Genghis Khan went up a mountain, took off his cap, hung his belt round his neck, and stayed there for three days and nights. When he came down he said that they were going.
+
+The Shah had hundreds of thousands of men and didn’t dare keep them in one place, in case his generals turned on him, so he put a few in every town. He waited in Samarkand. He had collected three years’ taxes in advance to build up the walls, and then collected them again. In the north the Mongols surrounded Otrar. It held out for five months, and at the end the governor was on a roof, throwing bricks. The story is that they poured molten silver into his eyes and ears, seeing that he was fond of money.
+
+Genghis Khan himself had disappeared. Between the north and Bukhara there were three hundred miles of red desert, and everybody knew that it couldn’t be crossed. He found a local man who knew the way. There was a little snow water in winter. One morning in February 1220 the people of Bukhara got up, and there were horses as far as you could see. The garrison made a rush for it at night and was gone. He rode into the great mosque. Was this the Sultan’s house? It was the house of God, they told him. He got off, went up into the pulpit, and remarked that the horses were hungry, and the chests in which the Korans were kept were emptied out and used as mangers. Then he spoke to the rich. They had committed great sins, he said. If they asked him for proof, he was the proof. If they hadn’t sinned, Heaven wouldn’t have sent them somebody like him.
+--
+Samarkand had its new walls, and its water, and twenty elephants. The Mongols came from the Bukhara side, driving their prisoners in front, with a flag to every ten, so that from a distance there seemed to be hundreds of thousands. The Shah had left. In every place that he passed through he told people to do the best they could for themselves.
+
+The garrison made one sortie and walked into an ambush. The elephants were sent out too. They were hit by arrows, and turned round and trampled their own side. On the fifth day the clergy and the judges came out and opened the gates. The Shah’s Turkish mercenaries pointed out that they and the Mongols were practically cousins, and asked to be taken on. Certainly, said Genghis Khan. He took their weapons, and after dark he had them all killed. He had no use for men who weren’t loyal to their master. What did the elephants eat? Grass, he was told. Then they could go and eat grass, and they starved.
+
+Thirty thousand craftsmen were shared out among his sons and generals. Thirty thousand able-bodied men were taken along for the next siege. The rest paid, and were allowed home. It had been a city of a hundred thousand families, and a year later there was a quarter of that. It was worse in other places. Where a town had resisted, or had given in and then changed its mind, sometimes nobody was left. Nobody trusts the figures in the chronicles. Nobody disputes that in many places the canals were broken, and that nothing was grown there for hundreds of years.
+
+Jebe and Subutai were sent after the Shah with twenty thousand men. They weren’t to come back without him. If he had an army they were to go round it, and if he hadn’t they were to keep going. He ran from town to town, and at last got into a boat on the Caspian, and their arrows fell in the water behind him. He was ill in the lungs, and lived on a little island. The villagers brought him something to eat every day. He was pleased, and rewarded them with grants of land, which hadn’t been his for some time. He died at the end of the year. There was no shroud, and they used a servant’s shirt.
+
+Jebe and Subutai hadn’t caught him. They wrote home to ask whether, since they were there, they might go round the Caspian and come back the other way. What sort of people lived up there? Genghis Khan said that they might.
+
+=== kalka1223
+@meta 1223.41|1223年5月31日|31 May 1223|b|卡尔卡河战役|Battle of the Kalka River|蒙古西征|The Mongols go west|37.5,47.25|MO KR
+@zb 库曼人跑来说，今天占了我们的地，明天就占你们的。罗斯的王公们一起出兵，各走各的。
+@eb Today they have taken our land, said the Cumans, and tomorrow it will be yours. The princes of Rus set out together, each on his own account.
+@key Principality of Kiev|1222
+@note 卡尔卡河是今天哪一条河，没有定论。|Nobody is certain which river the Kalka was.
+@st 追了九天/Nine days’ chase|5月/May|1223.39|1223年5月/May 1223
+@st 卡尔卡河/The Kalka|5月31日–6月2日/31 May – 2 June|1223.41|1223年5月31日/31 May 1223
+@col M=#2f6ea5 R=#a5342a C=#b8860b
+w|R|7|0|34.6,48.5 35.0,48.0 35.8,47.6 36.6,47.4|罗斯诸王公/The princes of Rus|m d=20,-26 k=f:rur i=rom_cav,54,.3,0,36,n
+w|C|5|0|34.5,47.3 35.5,47.3 36.6,47.25|库曼人/Cumans|m d=0,24 k=f:cum
+w|M|6|0|35.6,47.9 36.5,47.7 37.7,47.45|哲别、速不台往后退/Jebe and Subutai fall back|m d=20,-22 k=f:mong dash
+w|R|6.5|1|37.2,47.2 37.5,47.27 37.8,47.32|大胆的姆斯季斯拉夫先过河/Mstislav the Bold crosses first|e d=-12,12 k=f:rur
+b|R|1|kv|37.2,47.38|22,16|0|基辅大公在山上看/The Prince of Kiev, watching from a hill|e d=-16,-10 k=f:rur
+w|M|8|1|38.4,47.55 38.1,47.45 37.9,47.36|蒙古军/The Mongols|s d=14,-8 k=f:mong i=mongol,56,.1,50,10,f
+w|M|6|1|38.3,47.05 38.0,47.12 37.75,47.22||
+w|C|5|1|37.75,47.4 37.4,47.32 36.8,47.3|库曼人先跑了/The Cumans bolt first|e d=-20,-22 k=f:cum dash
+x|1|37.6,47.24|
+p|霍尔季察岛/Khortytsia|*|35.1,47.82|e d=-10,6
+g|第聂伯河/Dnieper|16|*|34.8,48.65|dk
+g|亚速海/Sea of Azov|17|*|36.8,46.75|dk
+c|mstislavb|R|rur|*|35.6,46.95|大胆的姆斯季斯拉夫/Mstislav the Bold|加利奇王公/Prince of Halych
+c|subutai|M|mong|*|38.65,48.0|速不台/Subutai|蒙古将军/Mongol general
+@tags 战役/Battle,蒙古/The Mongols,游牧/Steppe
+@res 蒙古胜/Mongol victory
+@A mong 蒙古/Mongols;subutai|速不台/Subutai|将军/General;jebe|哲别/Jebe|将军/General
+@B rur 罗斯诸国与库曼人/Princes of Rus and Cumans;mstislavb|大胆的姆斯季斯拉夫/Mstislav the Bold|加利奇/Halych;mstislavk|姆斯季斯拉夫三世/Mstislav III|基辅/Kiev;koten|忽滩/Köten|库曼汗/Khan of the Cumans
+@u mongol|约 2 万/About 20,000|不详/Unknown|军队/Army|约 3–8 万，说法不一/30,000–80,000, accounts differ|大半，十来位王公/Most of them, and a dozen princes|rom_cav
+@zh
+哲别和速不台绕着里海走了一圈。经过波斯，收了几座城的钱，经过格鲁吉亚，把去参加十字军的骑士打垮了一批。翻高加索山的时候，路给堵住了，对面是库曼人和山里人。蒙古人派人对库曼人说，咱们都是草原上的，不用帮外人，送了马和绸子。库曼人走了。蒙古人打完了山里人，追上库曼人，把礼物也拿了回来。
+
+库曼的老汗忽滩跑到罗斯，他女婿是加利奇王公，叫姆斯季斯拉夫，外号大胆的。他带着骆驼、水牛和姑娘当礼物，说，今天他们占了我们的地，明天就占你们的。罗斯那时候分成十几个国家，一家人，见面就打，这回居然答应一起去。
+
+蒙古人派了十个使者来，说，我们不是来打你们的，我们打的是我们的马夫。王公们把使者杀了。又来了一拨，说，你们不讲道理，要打就打，上天看着。这一拨放走了。罗斯军在第聂伯河边碰上一小队蒙古兵，赢了，带队的军官受了伤，藏在一座老坟堆的坑里，库曼人把他挖出来要去杀了。大家觉得，也就这样。就追，追了九天，队伍拉得有好几天的路那么长。
+--
+到了卡尔卡河，大胆的姆斯季斯拉夫自己先过去了，没有告诉后面的人，史书上说是因为嫉妒，不想让别人分功劳。基辅大公也叫姆斯季斯拉夫，跟他合不来，在河这边的石头山上扎营，看着。
+
+蒙古人掉过头来。库曼人走在最前面，一冲就垮了，往回跑，从自己人的营地上踩过去。罗斯的队伍还没有排好，就乱了。大胆的那位跑回第聂伯河，把船都砍了，不让追兵过来，后头的自己人也没有过来。
+
+基辅大公在山上看完了全部经过，用木头围了个圈，守了三天。蒙古人派了个当地的游民头子去说，亲了十字架发誓，说交赎金就放你们走，一滴血也不会流。他们出来了，捆了交过去。蒙古人说话算话：王公的血不能流在地上。他们把几位王公放倒，上面铺上木板，将军们坐在木板上吃了顿庆功饭。
+
+蒙古人又往前走了一段，然后掉头回东边去了。哲别回去的路上病死了。成吉思汗问速不台，那边怎么样？速不台说，草很好。
+
+诺夫哥罗德的教士写：这些人从哪里来的，说什么话，是什么种，信什么教，没有人知道，只有上帝知道。他们又到哪里去了，我们也不知道。王公们回了家，接着互相打。十四年以后，速不台带着十几万人来了，路他认识。
+@en
+Jebe and Subutai went round the Caspian. They crossed Persia, where several towns paid them to go away, and Georgia, where they destroyed a body of knights who had been getting ready for a crusade. When they were coming over the Caucasus they found the road blocked by the Cumans and the mountain tribes. They sent to tell the Cumans that they were all children of the steppe, and why help strangers? There were presents too, horses and silk. The Cumans went off. When the Mongols had finished with the mountain tribes they caught up with the Cumans, and took the presents back as well.
+
+The old Cuman khan, Köten, ran to Rus. One of his sons-in-law was prince there, at Halych, a man called Mstislav, known as the Bold. He brought camels, buffaloes and girls for presents. Today they had taken his land, he said, and tomorrow it would be theirs. Rus at the time was a dozen countries, all of one family, who fought whenever they met. This time, to everyone’s surprise, they agreed to go together.
+
+The Mongols sent ten envoys. They hadn’t come to attack Rus, they said. They were only after their own grooms. The princes killed them. More envoys came. If that was how they wanted it, then let them fight, and Heaven would judge. These were let go. By the Dnieper the Russians met a small party of Mongols and won. The officer was wounded, and hid in a hole in an old burial mound, and the Cumans dug him out and asked if they might kill him. So that was all that there was to it. They went after the rest for nine days, and by then the column was several days long.
+--
+At the River Kalka, Mstislav the Bold crossed over by himself and didn’t tell the people behind. It was jealousy, says the chronicle. He didn’t want to share the credit. The Prince of Kiev, who was also called Mstislav, wasn’t on speaking terms with him. He pitched camp on a stony hill on this side and watched.
+
+The Mongols turned round. The Cumans were in front, broke at the first charge, and came back through the Russian camp, over the top of it. The Russians hadn’t formed up yet, and it was a rout. Mstislav the Bold got back to the Dnieper and had all the boats chopped up, so that the Mongols couldn’t follow him. Neither could the rest of his own side.
+
+The Prince of Kiev had seen the whole thing from his hill. He put a fence of logs round it and held out for three days. The Mongols sent him a local headman, who kissed the cross and swore that if they paid a ransom they could go, and that not a drop of their blood would be shed. They came out, and were tied up and handed over. The Mongols kept their word. Princes’ blood mustn’t be spilt on the ground. They laid the princes down, put boards across them, and the commanders sat on the boards and had their victory dinner.
+
+The Mongols went on a little further, and then turned back to the east. Jebe fell ill on the way and died. Genghis Khan asked Subutai what it was like there. The grass, said Subutai, was very good.
+
+A monk in Novgorod wrote that nobody knew who these people were or where they had come from, or what language they spoke, or of what race or faith they were. God alone knew. Nor did anybody know where they had gone. The princes went home and took up their quarrels where they had left off. Fourteen years later Subutai came back with more than a hundred thousand men. He knew the way.
+
+=== mohi1241
+@meta 1241.28|1241年4月11日|11 April 1241|b|蒂萨河战役（莫希）|Battle of Mohi|蒙古西征|The Mongols go west|20.92,47.98|MO HU
+@zb 匈牙利王把大车一辆挨一辆拴紧，围成了一座营。蒙古将军在山上看了看，说，羊圈。
+@eb The King of Hungary chained his wagons together, wheel to wheel, round the camp. A Mongol general looked at it from a hill and thought of a sheepfold.
+@key Kingdom of Hungary|1240
+@st 桥/The bridge|4月10日夜/Night of 10 April|1241.277|1241年4月10日夜/Night of 10 April 1241
+@st 留了一个口子/A gap in the ring|4月11日/11 April|1241.28|1241年4月11日/11 April 1241
+@col M=#2f6ea5 H=#3f7350
+b|H|0|cp|20.86,47.965|60,30|20|贝拉四世的营地/Béla IV’s camp|e d=-38,-6 k=f:hu13
+w|H|6|0|20.88,47.975 20.9,47.985 20.925,47.995|科洛曼守桥/Coloman holds the bridge|m d=-16,-24 k=f:hu13 i=knight,56,0,-30,30,n
+w|M|7|0|21.06,48.03 21.0,48.015 20.945,48.0|拔都/Batu|s d=14,-8 k=f:mong i=mongol,56,.3,20,-34,f
+w|M|6|0|21.08,47.98 21.05,47.93 20.98,47.9|速不台从下游搭桥/Subutai bridges it downstream|s d=14,8 k=f:mong
+b|H|1|cp|20.85,47.955|56,28|20|营地挤成一团/The camp, packed solid|m d=0,-30 k=f:hu13
+w|M|7|1|20.96,48.01 20.9,48.015 20.84,48.005|拔都，用石炮开路/Batu, with catapults in front|m d=20,-22 k=f:mong i=mongol,54,.3,10,-46,f
+w|M|7|1|20.97,47.89 20.92,47.905 20.87,47.93|速不台到了/Subutai arrives|s d=14,8 k=f:mong
+w|M|5|1|20.76,48.02 20.76,47.98 20.79,47.955||
+w|H|5|1|20.81,47.94 20.74,47.9 20.62,47.87|往佩斯跑/Towards Pest|e d=-12,8 dash
+x|1|20.88,47.975|
+p|莫希/Muhi|*|20.92,47.945|s d=8,12
+g|绍约河/Sajó|15|*|20.88,48.1|dk
+g|蒂萨河/Tisza|16|*|21.13,47.88|dk
+c|bela4|H|hu13|*|20.6,48.04|贝拉四世/Béla IV|匈牙利王/King of Hungary
+c|batu|M|mong|*|21.19,48.05|拔都/Batu|西征主帅/In command of the west
+@tags 战役/Battle,蒙古/The Mongols,游牧/Steppe
+@res 蒙古胜/Mongol victory
+@A mong 蒙古/Mongols;batu|拔都/Batu|主帅/Commander;subutai|速不台/Subutai|实际指挥/The brains of it
+@B hu13 匈牙利/Hungary;bela4|贝拉四世/Béla IV|国王/King;coloman|科洛曼/Coloman|国王的弟弟/The King’s brother;frederickb|好战的腓特烈/Frederick the Quarrelsome|奥地利公爵，先走了/Duke of Austria, went home
+@u mongol|约 3 万/About 30,000|不详，不小/Unknown, not small|军队/Army|约 2.5–6 万/25,000–60,000|大部分/Most of them|knight
+@zh
+基辅已经没有了。1240 年底蒙古人破了城，过了几年有个教士经过，看见满地是骨头，还剩两百来间房。库曼汗忽滩又跑了一回，这回带着四万家人跑到匈牙利。国王贝拉四世收下了，给他们施洗，想着自己又多了四万骑兵。本地人不高兴，羊吃了庄稼，库曼人又看不出有什么规矩。
+
+拔都来了一封信，说，听说你收留了我的奴隶库曼人，不要留。他们跑起来容易，赶上帐篷就走，你住在房子里，有城有堡，你往哪儿跑？信末尾还说，我派了三十拨使者，你一个也没有放回来。
+
+贝拉叫全国集合，贵族们带着条件来的，磨磨蹭蹭，说了，国王吃点苦头也好。蒙古人两天能走两百多里，已经到佩斯城外了。抓了个俘虏一看，是库曼人，大家说，看吧，他们是一伙的，冲进忽滩的住处，把他杀了，脑袋从窗户扔出来。库曼人一路抢着往南走了，国王那四万骑兵就没有了。奥地利公爵来帮了一天忙，也回家了。
+
+国王往前追，蒙古人往后退，退到绍约河对岸，不见了。国王把大车围成一圈，拴在一起，盾牌挂在外面，帐篷一个挨一个，绳子拉得人都走不过去。有个被抓去的罗斯奴隶夜里游过来，说，他们今晚就过桥。国王的弟弟科洛曼带人赶到桥头，果然撞上了，打赢了，回来睡觉，留了几个弩手。
+--
+天快亮的时候，桥那边推来了七架石炮，扔石头，还扔会响会冒烟的东西。匈牙利人没有见过这个，退了。速不台从下游一处水深的地方搭桥，比说好的晚了，拔都为这个后来骂过他，说你害我死了三十个护卫。速不台说，你那边水浅，我那边水深，你没有等我。
+
+等国王的人醒过来，营地外面三面都是人。蒙古人没有冲，只是往里射箭，射带火的箭。里面人和马挤在一起，绳子绊着，军官找不到兵。科洛曼和圣殿骑士冲出去几次，骑士团的大师死了，科洛曼伤得很重，后来也死了。
+
+这时候有人看见西边没有人。先跑出去几个，没有事，大家就都从那里走，走成一长条，为了走得快，盔甲和刀都扔了。那个口子是留的。蒙古人跟在两边走，像赶路一样，走了两天，边走边射。从战场到佩斯，两天的路，躺满了。这次打败仗的前两天，北边另一路蒙古兵在莱格尼察把波兰和德意志的骑士也收拾了，割了九口袋耳朵。
+
+国王换了马跑掉了，跑到奥地利公爵那里，公爵请他进去坐，然后算了一笔旧账，把他身上的钱和三个郡扣下，才放他走。他一直跑到亚得里亚海的小岛上，蒙古人追到海边，朝岛上看了看。他们拿到了国王的印，写了些假信，说，大家不要怕这群狗，不要离开家。很多人就没有离开。
+
+1242 年春天，蒙古人忽然走了。大汗窝阔台在老家喝酒喝死了，拔都要回去看看谁来接班。这是一种说法。也有人说是那年春天水多泥大，草不够。贝拉四世回来，数了数，少了四分之一到一半的人。他把库曼人请了回来，又下令全国修石头城堡，说下回来了有地方待。四十四年后他们真的又来了，没占到便宜。匈牙利人叫他第二位建国的国王。
+@en
+Kiev was gone. The Mongols had taken it at the end of 1240. A friar who passed some years later saw bones lying everywhere, and barely two hundred houses. Köten, the old khan of the Cumans, ran away once more, and this time he took forty thousand families to Hungary. King Béla IV let them in and had them baptised, and reckoned that he was forty thousand horsemen the richer. His people weren’t pleased. The sheep got into the corn, and the Cumans didn’t seem to have any manners.
+
+A letter came from the Mongols. I hear, it said, that you are keeping my slaves, the Cumans. I advise you not to. It is easy for them to escape, for they have no houses and go about in tents. You live in houses, and have towns and castles, so how will you escape? It also said that thirty embassies had been sent, and that not one of them had come back.
+
+Béla called out the whole country. The nobles arrived slowly and with conditions, and said that it might do the King good to have a bit of a fright. The Mongols could cover seventy miles in a day, and were already outside Pest. A prisoner was taken, and turned out to be a Cuman. There, said everyone, they were in it together. A crowd broke into Köten’s house, killed him, and threw his head out of the window. The Cumans went off to the south, looting on the way, and that was the end of the forty thousand horsemen. The Duke of Austria came to help, for a day, and went home too.
+
+The King advanced and the Mongols withdrew, over the River Sajó, and vanished. The King put his wagons in a ring, chained them together, and hung shields on the outside. The tents inside were so close that you couldn’t get between them for the ropes. In the night a Russian slave swam the river. They would be crossing the bridge that very night, he said. The King’s brother Coloman hurried there, met them on it, and beat them. He went back to bed, and left a few crossbowmen.
+--
+Towards dawn seven catapults came up on the far side. They threw stones, and also things that went off with a bang and a great deal of smoke. The Hungarians hadn’t met those before, and gave way. Subutai was building another bridge, downstream, where it was deep, and he was late. Batu, who was in command, held it against him afterwards. He had lost thirty of his guard through it. It was shallow where you were, said Subutai, and deep where I was, and you didn’t wait.
+
+By the time the King’s men were awake there were Mongols on three sides. They didn’t charge. They shot into the camp, and some of the arrows were on fire. Inside, men and horses were jammed together and falling over the ropes, and officers couldn’t find their men. Coloman and the Templars broke out several times. The Master of the Temple was killed. Coloman was badly wounded, and died of it.
+
+Then somebody noticed that there was nobody on the west side. A few tried it and came to no harm, and the rest followed, in a long string, throwing away their armour and swords so as to go faster. The gap had been left for them. The Mongols rode along on both sides, as if they were all travelling together, and shot as they went. It is two days’ march from there to Pest, and it was covered the whole way. Two days before this another Mongol army, in the north, had dealt with the knights of Poland and Germany at Legnica, and collected nine sacks of ears.
+
+The King got away by changing horses, and came to the Duke of Austria. The Duke asked him in, remembered an old debt, and kept his money and three of his counties before he would let him go on. He didn’t stop until he was on an island in the Adriatic. The Mongols followed him to the edge of the sea, and looked at it. They had found his seal, and sent out letters in his name. Nobody was to be afraid of these dogs, or to leave home. A good many people didn’t.
+
+In the spring of 1242 the Mongols suddenly left. The Great Khan, Ögedei, had drunk himself to death at home, and Batu wanted to see who would be next. That is one account. Others say that it was a wet spring, all mud, and there wasn’t enough grass. Béla came back and counted. Between a quarter and a half of the people were gone. He invited the Cumans back, and ordered stone castles to be built all over the country, so that next time there would be somewhere to go. There was a next time, forty-odd years later, and the Mongols got very little out of it. The Hungarians call him their second founder.
+
+=== ainjalut1260
+@meta 1260.67|1260年9月3日|3 September 1260|b|艾因贾鲁特战役|Battle of Ain Jalut|蒙古西征|The Mongols go west|35.36,32.55|MM MO CR
+@zb 蒙古人几十年里把草原上的孩子卖到埃及当奴隶兵。这些孩子长大了，在泉水边等着他们。
+@eb For years the Mongols had been selling boys from the steppe to Egypt as slave soldiers. The boys had grown up, and were waiting for them beside a spring.
+@key Mamluk Sultanate|1260
+@st 诱饵/The bait|9月3日早上/Morning|1260.67|1260年9月3日/3 September 1260
+@st “伊斯兰啊！”/“O Islam!”|中午/Midday|1260.671|1260年9月3日中午/3 September 1260, midday
+@col E=#b8860b M=#2f6ea5
+w|E|6|0|35.42,32.585 35.37,32.555 35.33,32.53|拜巴尔斯先上，然后跑/Baybars goes first, and runs|m d=-30,-30 k=f:mam i=mamluk,56,.3,-30,-14,n
+w|M|8|0|35.6,32.68 35.53,32.64 35.46,32.6|怯的不花/Kitbuqa|s d=14,-8 k=f:mong i=mongol,56,.2,10,-36,f
+b|E|0|q1|35.29,32.47|46,12|-30|忽都斯，藏在山里/Qutuz, hidden in the hills|e d=-28,6 k=f:mam
+b|E|0|q2|35.4,32.5|40,12|-30||
+b|M|1|m1|35.36,32.55|40,16|-30|蒙古军/The Mongols|s d=24,-12 k=f:mong
+w|E|7|1|35.27,32.45 35.3,32.49 35.33,32.53|忽都斯/Qutuz|e d=-12,6 k=f:mam i=mamluk,56,.1,-46,-20,n
+w|E|7|1|35.44,32.49 35.42,32.52 35.385,32.54|拜巴尔斯/Baybars|s d=14,8 k=f:mam
+w|E|5|1|35.25,32.56 35.28,32.56 35.325,32.555||
+w|M|5|1|35.4,32.58 35.47,32.55 35.52,32.52|往贝桑退/Towards Beisan|s d=14,4 dash
+x|1|35.355,32.545|歌利亚之泉/Goliath’s Spring
+p|贝桑/Beisan|*|35.5,32.5|s d=8,12
+g|耶斯列谷/Jezreel Valley|17|*|35.25,32.62|
+c|qutuz|E|mam|*|35.17,32.5|忽都斯/Qutuz|马穆鲁克苏丹/Mamluk sultan
+c|kitbuqa|M|mong|*|35.62,32.58|怯的不花/Kitbuqa|蒙古将军/Mongol general
+@tags 战役/Battle,蒙古/The Mongols,伊斯兰世界/The Islamic world
+@res 马穆鲁克胜/Mamluk victory
+@A mam 马穆鲁克/Mamluks;qutuz|忽都斯/Qutuz|苏丹/Sultan;baybars|拜巴尔斯/Baybars|前锋/Vanguard
+@B mong 蒙古/Mongols;kitbuqa|怯的不花/Kitbuqa|将军/General
+@u mamluk|约 1.5–2 万/15,000–20,000|不详/Unknown|军队/Army|约 1–2 万/10,000–20,000|大部分/Most of them|mongol
+@zh
+巴格达两年前没有了，哈里发也没有了。旭烈兀接着往西走，阿勒颇，大马士革，一座一座。他给开罗写了封信，说，你们听说过别的地方怎么样了，你们往哪儿跑？我们的马快，我们的箭尖，我们的心硬得像山，我们的人多得像沙子。开罗的苏丹叫忽都斯，从前是个奴隶，刚把上一个苏丹换下来。他把四个使者砍成两截，头挂在城门上。
+
+埃及是这么个国家：苏丹买草原上的男孩，教他们骑马、射箭、念经，长大了给他当兵。后来这些兵嫌麻烦，自己当了苏丹。草原上的男孩哪里来的？多半是蒙古人打库曼人那几年卖出来的。拜巴尔斯就是，卖了八百个银币，又退了货，因为一只眼睛里有块白的。
+
+正在这时候，大汗蒙哥死在中国的一座城下，几个兄弟要争位子。旭烈兀带着大部分人往东回了，也是因为叙利亚的草喂不了那么多马。留下一万多人，交给怯的不花。怯的不花是基督徒，老婆孩子都带着。
+
+忽都斯说，这时候不打，什么时候打？从埃及往北，要经过十字军的地盘。阿克的骑士们开会，有人说跟着一起打吧，条顿骑士团的说，打完了他就该打我们了。最后说好，不帮忙，也不拦着，路边卖点吃的给他们。
+--
+9 月 3 日，在艾因贾鲁特，意思是歌利亚的泉水，《圣经》里大卫拿石头打死巨人，就在这附近。忽都斯把人藏在山里，叫拜巴尔斯带一小队出去，打了就跑，跑了再打。这一套是蒙古人的拿手戏，这回两边都会。怯的不花追进了山谷，山上都是人。
+
+蒙古人回过头来还是把对面的左翼冲垮了。忽都斯把头盔摘了，往地上一摔，喊了三声，伊斯兰啊！自己冲了下去。打到下午，怯的不花的人劝他走。他说，总要死的，不如死在这儿，谁回去了，跟大汗说，他死几个兵不要紧，就当马今年少下了一批小马。他的马死了，给抓住了。
+
+忽都斯说，你打垮了那么多人家，今天落到我手里了。怯的不花说，我一辈子是我主人的奴才，不像你们，杀自己的主人。就砍了头。他说的是实话。
+
+五十天以后，在回开罗的路上，忽都斯去打兔子。拜巴尔斯本来等着分阿勒颇，没有分到。他上去求一件事，拉住苏丹的手亲，别人就动了刀。回到营里，管事的问，是谁杀的？拜巴尔斯说，我。那你坐这儿吧。开罗满城挂着灯，等忽都斯凯旋，早上报信的人在街上喊，为忽都斯祷告吧，苏丹拜巴尔斯万岁。
+
+蒙古人从来没有这样输过，没有再过来找回去的。旭烈兀想来，北边金帐的亲戚信了伊斯兰教，跟他打起来了，以后蒙古人就各打各的。拜巴尔斯当了十七年苏丹，十字军的城堡给他一座一座拔掉了。条顿骑士说得没错。
+@en
+Baghdad had been gone for two years, and the Caliph with it. Hülegü kept on west. Aleppo went, and Damascus. He wrote to Cairo. You have heard what became of the others, said the letter, and where can you run? Our horses are swift, our arrows sharp, our hearts as hard as the mountains, and we are as many as the sand. The Sultan in Cairo was called Qutuz. He had been a slave once, and had only just removed the last sultan. He had the four envoys cut in half, and their heads hung on the city gate.
+
+Egypt was a peculiar country. The sultans used to buy boys from the steppe, teach them to ride, shoot and pray, and make soldiers of them. In the end the soldiers grew tired of the arrangement and became the sultans. And where did the boys come from? Most of them had been sold when the Mongols were fighting the Cumans. Baybars was one. He was bought for eight hundred pieces of silver, and then returned as faulty, because he had a white spot in one eye.
+
+Just then the Great Khan Möngke died under the walls of a town in China, and there were brothers who wanted his place. Hülegü took most of his men back east. There wasn’t enough grass for them in Syria, either. He left ten thousand or so with a general called Kitbuqa, who was a Christian, and had his wife and children with him.
+
+If they didn’t fight now, said Qutuz, when would they? The way north went through the crusaders’ country. In Acre the knights held a council, and some of them wanted to join in. The Teutonic Knights remarked that when he had finished with the Mongols it would be their turn. In the end they agreed not to help and not to get in the way, and sold him provisions at the roadside.
+--
+It was on 3 September, at Ain Jalut, which means the Spring of Goliath. It was hereabouts, in the Bible, that David killed the giant with a stone. Qutuz hid his men in the hills and sent out Baybars with a small force, to attack and run, and attack and run again. That was the Mongols’ favourite trick, and here for once both sides knew it. Kitbuqa followed him up the valley, and there were men on every hill.
+
+The Mongols turned on them all the same, and broke the left wing. Qutuz pulled off his helmet, threw it on the ground and shouted “O Islam!” three times, and charged down himself. In the afternoon Kitbuqa’s men begged him to go. He would have to die somewhere, he said, and it might as well be here. If anybody got back he was to tell the Khan not to grieve over a few soldiers. Let him imagine that the mares had had no foals this year. His horse was killed and he was taken.
+
+“You have overthrown so many houses,” said Qutuz, “and now I have you.” “I have been my master’s servant all my life,” said Kitbuqa. “I am not like you, who murder yours.” They cut off his head. He had been quite right.
+
+Fifty days later, on the way home to Cairo, Qutuz was out after hares. Baybars had been expecting Aleppo, and hadn’t got it. He came up to ask a favour, and took the Sultan’s hand to kiss it, and held on, and the others drew their swords. Back in camp the officer in charge asked which of them had killed him. “I did,” said Baybars. “Then sit here.” Cairo was hung with lanterns for Qutuz. In the morning the criers went round the streets telling people to pray for the soul of Qutuz, and long live the Sultan Baybars.
+
+The Mongols had never been beaten like that and not come back for it. Hülegü meant to. But his cousins of the Golden Horde had become Muslims, and went to war with him, and after that the Mongols mostly fought one another. Baybars was Sultan for seventeen years, and took the crusaders’ castles one after another. The Teutonic Knights hadn’t been far wrong.
+
+=== kulikovo1380
+@meta 1380.69|1380年9月8日|8 September 1380|b|库利科沃战役|Battle of Kulikovo|罗斯与金帐|Rus and the Horde|38.65,53.65|MO
+@zb 莫斯科大公跟部下换了衣服，自己站在普通士兵里打。打完了大家到处找他，他躺在一棵树底下。
+@eb The Prince of Moscow changed clothes with one of his men and fought in the ranks. Afterwards they looked for him everywhere, and found him under a tree.
+@key Grand Principality of Moscow|1379
+@note 战场位置按传统说法，考古学家还在争。|The site is the traditional one, and archaeologists are still arguing about it.
+@st 过顿河/Over the Don|9月8日早上，大雾/Morning, in fog|1380.69|1380年9月8日/8 September 1380
+@st 树林里的人/The men in the wood|下午/Afternoon|1380.691|1380年9月8日下午/8 September 1380, afternoon
+@col R=#a5342a M=#7a4a2a
+b|R|0|r1|38.655,53.655|70,14|5|季米特里，罗斯军/Dmitry and the men of Rus|m d=0,-22 k=f:mosc
+b|R|0|re|38.7,53.665|20,10|60|埋伏团/The ambush regiment|s d=14,-10
+w|R|5|0|38.62,53.74 38.63,53.71 38.64,53.68||
+w|M|8|0|38.63,53.55 38.64,53.58 38.65,53.61|马麦，金帐军/Mamai and the Horde|m d=0,26 k=f:gol i=mongol,56,.4,50,8,f
+b|R|1|r1|38.645,53.665|54,16|15|左翼垮了/The left gives way|e d=-30,-10 k=f:mosc
+w|M|7|1|38.68,53.6 38.685,53.63 38.675,53.655|往前冲/They break through|m d=10,28 k=f:gol
+b|M|1|m1|38.64,53.635|56,14|5|金帐军/The Horde|e d=-32,10
+w|R|7|1|38.72,53.665 38.71,53.65 38.685,53.635|弗拉基米尔从树林里冲出来/Vladimir comes out of the wood|s d=14,-8 k=f:mosc i=rom_cav,54,0,50,14,f
+x|1|38.675,53.645|
+g|顿河/Don|16|*|38.72,53.705|dk
+g|涅普里亚德瓦河/Nepryadva|14|*|38.55,53.68|dk
+g|库利科沃原野/Kulikovo Field|17|*|38.58,53.6|
+c|donskoy|R|mosc|*|38.47,53.66|季米特里·顿斯科伊/Dmitry Donskoy|莫斯科大公/Grand Prince of Moscow
+c|mamai|M|gol|*|38.8,53.57|马麦/Mamai|金帐汗国权臣/Strongman of the Horde
+@tags 战役/Battle,罗斯/Rus,游牧/Steppe
+@res 罗斯胜/Victory for Rus
+@A mosc 莫斯科与盟友/Moscow and allies;donskoy|季米特里·顿斯科伊/Dmitry Donskoy|大公/Grand Prince;vladimirs|勇敢的弗拉基米尔/Vladimir the Bold|埋伏团/The ambush regiment
+@B gol 马麦的军队/Mamai’s army;mamai|马麦/Mamai|统帅/Commander
+@u rom_cav|约 1–3 万，古书说几十万/10,000–30,000; the old books say hundreds of thousands|惨重/Heavy|军队/Army|相当/About the same|惨重/Heavy|mongol
+@zh
+罗斯给金帐汗国交了一百四十年的贡。莫斯科大公本来是最会交贡的，替大汗把各家的钱收齐了送去，路上留一点，就这么发起来的，有一位外号就叫钱袋子。1360 年以后，汗国自己乱了，二十年换了二十多个大汗，管事的是一位将军，叫马麦，他不是成吉思汗的子孙，当不了大汗，只好养一个小孩在前头坐着。季米特里就不怎么交了。
+
+1380 年马麦来要钱，要从前的数。他雇了热那亚的步兵，还约了立陶宛大公雅盖沃一起来。季米特里去见一位老修士谢尔盖，老头给了他两个会打仗的修士带走，说，去吧。9 月 8 日，他过了顿河。有人说背后是河，打输了没处跑。他说，就是要这样。
+
+早上起了大雾。传说两边各出一个大汉单挑，这边是那位修士佩列斯韦特，那边叫切卢别伊，两匹马对着冲，两杆长矛，两个人都死了。季米特里把大公的披风和红旗交给一个叫布连克的，说你站这儿，自己换了件普通铠甲，到前排去了。
+--
+打了三个来钟头，窄的地方尸体摞着，活人站不下。马麦的骑兵找到了红旗，把布连克砍死了，又把左翼压得往河边退。右后方的树林里藏着一团骑兵，带队的是大公的堂兄弟弗拉基米尔，急得要出去，旁边的老将博布罗克拉着他说，还不是时候，风朝我们脸上吹呢。
+
+风转了。博布罗克说，走。他们从背后冲出来，对面的人以为刚才没死的人又活了。马麦在山坡上看着，上马跑了。追了三十里。
+
+仗打完了，大公找不着。喊他名字，没有人答应。两个士兵在一棵砍倒的白桦树底下翻出一个人来，铠甲全瘪了，身上没有伤，昏过去了。他睁开眼睛问，谁赢了？后来大家管他叫顿斯科伊，意思是顿河的。从战场上收尸，收了八天。雅盖沃的立陶宛兵离这儿只差一天的路，听说打完了，就回去了。六年后他去当波兰国王，三十年后在坦能堡打赢了条顿骑士。
+
+马麦回去没几天，来了个真正的成吉思汗子孙，叫脱脱迷失，把他打垮了。他带着金子跑到克里米亚，热那亚人收下金子，把他杀了。两年后脱脱迷失到了莫斯科，说我们谈谈，大门一开，就烧了，贡又交上了，一百年后才停。
+
+俄国有句话，说到库利科沃去的是莫斯科人、罗斯托夫人、别洛焦尔斯克人，回来的是俄罗斯人。
+@en
+Rus had been paying tribute to the Golden Horde for a hundred and forty years. The princes of Moscow had been the best at it. They collected what everybody else owed and carried it to the Khan, and a little stayed behind on the way, and that was how they got on in the world. One of them was actually known as Moneybag. After 1360 the Horde fell to pieces, and there were more than twenty khans in twenty years. A general called Mamai ran things. He wasn’t descended from Genghis Khan and couldn’t be Khan himself, so he kept a child to sit in front. Prince Dmitry stopped paying as much as he used to.
+
+In 1380 Mamai came for the money, at the old rate. He had hired infantry from Genoa, and arranged with Jagiello, the Grand Duke of Lithuania, to meet him there. Dmitry went to see an old monk called Sergius, who gave him two monks who knew how to fight, and told him to go. On 8 September he crossed the Don. Somebody said that with the river behind them there would be nowhere to run. That, said Dmitry, was the idea.
+
+It was a morning of thick fog. The story goes that each side sent out a champion. Ours was one of the monks, Peresvet, and theirs was called Chelubey. They rode at each other with lances and both fell dead. Dmitry gave his prince’s cloak and the red banner to a man called Brenok and told him to stand there. He put on ordinary armour himself, and went into the front rank.
+--
+It went on for about three hours. In the narrow places the dead were lying in heaps, and there was no room for the living to stand. Mamai’s horsemen found the red banner, and cut Brenok down. Then they pushed the left wing back towards the river. In the wood behind it a body of cavalry was hidden, under Dmitry’s cousin Vladimir. He was wild to go. An old soldier called Bobrok held him back. It wasn’t time yet, he said. The wind was in their faces.
+
+The wind changed. “Now,” said Bobrok. They came out from behind, and the enemy thought that the dead had got up again. Mamai was watching from a hillside. He took a horse, and was chased for thirty miles.
+
+When it was over nobody could find the Prince. They called, and there was no answer. Two soldiers pulled a man out from under a felled birch tree. His armour was beaten flat, and there wasn’t a wound on him, but he was unconscious. He opened his eyes and asked who had won. They called him Donskoy after that, which means of the Don. It took eight days to bury the dead. Jagiello and his Lithuanians were one day’s march off. They heard that it was finished and went home. Six years later he became King of Poland, and thirty years later he beat the Teutonic Knights at Tannenberg.
+
+Mamai had hardly got back when a real descendant of Genghis Khan turned up, whose name was Tokhtamysh, and finished him. He ran to the Crimea with his gold. The Genoese took the gold and killed him. In another two years Tokhtamysh was at Moscow, and suggested a talk. When the gates were opened he burned it. The tribute began again, and went on for another hundred years.
+
+There is a saying in Russia that the men who went to Kulikovo were from Moscow, and Rostov, and Beloozero, and the men who came back were Russians.
+
+=== nicopolis1396
+@meta 1396.73|1396年9月25日|25 September 1396|b|尼科波利斯战役|Battle of Nicopolis|奥斯曼进欧洲|The Ottomans in Europe|24.9,43.68|OT HU FR
+@zb 十字军带了好酒和绸帐篷，没有带攻城的家伙。法国骑士一定要打头阵。
+@eb The crusaders had brought good wine and silk tents, and nothing to besiege a town with. The French insisted on going first.
+@key Ottoman Empire|1395
+@st 争头阵/Who goes first|9月25日早上/Morning|1396.73|1396年9月25日/25 September 1396
+@st 山坡后面/Behind the hill|上午/Later that morning|1396.731|1396年9月25日上午/25 September 1396
+@col X=#2b4fa0 H=#a5342a O=#3f7350
+w|X|8|0|24.9,43.685 24.9,43.665 24.9,43.645|法国骑士/The French knights|e d=-14,-8 k=f:fra i=knight,58,.4,-44,6,n
+b|H|0|h1|24.9,43.7|70,12|0|西吉斯蒙德，匈牙利军在后面/Sigismund and the Hungarians, behind|s d=40,-6 k=f:hu13
+b|O|0|o1|24.9,43.63|60,9|0|轻骑和尖木桩/Light horse and a field of stakes|s d=36,-4 k=f:ott
+b|O|01|o2|24.9,43.612|70,12|0|耶尼切里和步兵/Janissaries and foot|s d=40,8
+b|X|1|x1|24.9,43.605|30,12|0|骑士们爬到了山顶/The knights reach the top|e d=-20,-18 k=f:fra
+w|O|8|1|24.82,43.57 24.85,43.585 24.88,43.6|巴耶济德的重骑兵/Bayezid’s heavy cavalry|e d=-12,10 k=f:ott i=mamluk,58,.1,-40,40,n
+w|O|7|1|24.98,43.57 24.95,43.585 24.92,43.6|塞尔维亚骑士/Serbian knights|s d=14,8 k=f:ser
+w|H|5|1|24.9,43.69 24.93,43.7 24.96,43.708|国王上了船/The King takes to the boats|s d=14,-4 dash
+x|1|24.9,43.59|
+p|尼科波利斯/Nicopolis|*|24.89,43.703|e d=-10,-4
+g|多瑙河/Danube|17|*|24.75,43.72|dk
+c|nevers|X|fra|*|24.68,43.66|讷韦尔的约翰/John of Nevers|法军主帅，二十四岁/French commander, aged 24
+c|bayezid1|O|ott|*|25.13,43.62|巴耶济德一世/Bayezid I|奥斯曼苏丹/Ottoman sultan
+@tags 战役/Battle,十字军/Crusade,奥斯曼/Ottomans
+@res 奥斯曼胜/Ottoman victory
+@A ott 奥斯曼/Ottomans;bayezid1|巴耶济德一世/Bayezid I|苏丹/Sultan;lazarevic|斯特凡·拉扎列维奇/Stefan Lazarević|塞尔维亚君主/Ruler of Serbia
+@B fra 十字军/Crusaders;nevers|讷韦尔的约翰/John of Nevers|勃艮第公爵之子/Son of the Duke of Burgundy;sigismund|西吉斯蒙德/Sigismund|匈牙利王/King of Hungary;coucy|昂盖朗·德·库西/Enguerrand de Coucy|老将/The old hand
+@u mamluk|约 1.5–2 万/15,000–20,000|惨重/Heavy|军队/Army|约 1.5–2 万/15,000–20,000|大部分/Most of them|knight
+@zh
+科索沃以后七年，巴耶济德苏丹，外号闪电，占了保加利亚，围着君士坦丁堡，还放话说要到罗马去，拿圣彼得的祭坛喂马。匈牙利王西吉斯蒙德是下一家，写信向西边求救。英国跟法国正好歇着，没有仗打，骑士们都很高兴。
+
+法国去了一千来个骑士，领头的是勃艮第公爵的儿子约翰，二十四岁，从来没有打过仗。光帐篷和旗子就装了二十四大车，绿绸子的，顺着多瑙河一船一船地运酒。西吉斯蒙德说我们守着，等他们来。骑士们说，我们不是来等的，天要是塌下来，我们用长矛尖顶着。
+
+到了尼科波利斯，才想起来没有带攻城的炮，就围着它吃喝。每天请客，衣服袖子长得拖地，尖头靴子的尖有两尺。有人报告说苏丹来了，割了他的耳朵，说他动摇军心。苏丹离开君士坦丁堡城下，十几天就到了。前几天，骑士们把抓来的俘虏杀了，因为没有人手看着。
+
+西吉斯蒙德来商量，说让我的轻骑先上，前头那些只是来消耗人的，你们留着打后头的好兵。老将库西说有道理。元帅说，国王这是想抢头功。大家都说，对，就上了马，喊着圣丹尼斯，冲上山去了。
+--
+前头的轻骑一碰就散。骑士们往上追，前面是一片尖木桩，斜着插在地里，对着马肚子。他们下来拔木桩，一边拔一边挨箭。拔完了，步行往上打，穿着六十斤的铠甲，九月的太阳，把耶尼切里也打退了。老将说歇一歇，等等匈牙利人吧。年轻的说快到了，山顶上一定是逃跑的。
+
+爬到山顶，山后面排得整整齐齐，是苏丹的重骑兵，一上午没有动过。
+
+匈牙利人在下面，看见没有主人的马往回跑，就猜到了。西吉斯蒙德还是往上打了一阵，差一点就行，这时候塞尔维亚君主斯特凡从旁边冲过来，他是科索沃死掉的那位拉扎尔的儿子，姐姐嫁给了苏丹，给姐夫打仗很卖力。国王上了一条渔船，顺着多瑙河漂走，从黑海绕了一大圈回家，路过海峡，土耳其人把俘虏排在岸边喊，来救你的骑士呀。他说，我们丢了这一天，就为了这些法国人的骄傲。
+
+第二天苏丹知道了那些俘虏的事，气坏了，叫把抓来的骑士排成队，从早上杀到下午，后来他的大臣跪下来求他，才停。约翰站在他身边看，因为他值钱。有个德国小兵，叫席尔特贝格，十六岁，排在队里，苏丹的儿子说这个太小了，留了下来。他给苏丹当了六年跑腿，后来苏丹给帖木儿抓了，他又给帖木儿当差，三十二年后才回到家，写了一本书。
+
+赎约翰花了二十万金币，还有格陵兰的白鹰。他回家当了英雄，外号无畏的约翰。后来他派人在巴黎街上杀了国王的弟弟，自己又在桥上给人杀了，法国分成两派，英国人就又打回来了。阿金库尔那一仗，骑士们也是争着打头阵。
+@en
+Seven years after Kosovo the Sultan was Bayezid, whom they called the Thunderbolt. He had taken Bulgaria and was besieging Constantinople. He let it be known that he was going on to Rome, where he would feed his horse on the altar of St Peter. King Sigismund of Hungary was next on the road, and wrote to the west for help. The English and the French happened to be resting, and there wasn’t any war on, and the knights were delighted.
+
+About a thousand of them came from France. At their head was the Duke of Burgundy’s son John, who was twenty-four and had never been in a battle. The tents and flags alone took up twenty-four wagons, in green satin, and wine came down the Danube by the boatload. Sigismund suggested that they should take up a good position and wait. The knights hadn’t come to wait. If the sky were to fall, they said, they would hold it up on the points of their lances.
+
+When they got to Nicopolis it occurred to them that they hadn’t brought any siege engines. They sat down round it and dined. There were parties every day, with sleeves that touched the ground and toes to their boots two feet long. A man who reported that the Sultan was coming had his ears cut off, for spreading alarm. The Sultan had left Constantinople, and was there in a couple of weeks. A few days before, the knights had killed their prisoners, as there was nobody to look after them.
+
+Sigismund came to discuss it. Let his light horse go first, he said. What the Sultan put in front was only there to wear people out. They should save themselves for the good troops at the back. That was sensible, said Coucy, who was the old hand. The King wanted the glory for himself, said the Constable. So he did, they all agreed, and they mounted, shouted for St Denis, and charged up the hill.
+--
+The light horse in front melted away. The knights went up after them, and came to a field of sharp stakes, planted at a slant, at the height of a horse’s belly. They got down and pulled them out, with arrows falling on them all the time. Then they went on, on foot, in sixty pounds of armour, in the September sun, and beat the Janissaries too. The older men wanted to stop for breath and let the Hungarians come up. The younger ones said that they were nearly there. There would be nothing at the top but people running away.
+
+They got to the top. On the other side, in perfect order, was the Sultan’s heavy cavalry, which hadn’t moved all morning.
+
+Down below the Hungarians saw horses coming back without anyone on them, and understood. Sigismund fought his way up nevertheless, and very nearly did it. Then the ruler of Serbia, Stefan, came in on the flank. He was the son of the Lazar who died at Kosovo. His sister was married to the Sultan, and he worked hard for his brother-in-law. The King got into a fishing boat and went off down the Danube, and all the way round by the Black Sea. As he passed through the straits the Turks lined up the prisoners on the bank, and called to him to come and save his knights. “We lost the day,” he said, “by the pride of these French.”
+
+The next day the Sultan heard about the prisoners, and he was beside himself. The captured knights were made to stand in line, and the killing went on from the morning until the afternoon, when his own ministers went on their knees and begged him to stop. John stood next to him and watched. He was worth money. There was a German boy in the line called Schiltberger, who was sixteen, and the Sultan’s son said that he was too young. He ran errands for the Sultan for six years. Then Timur caught the Sultan, and he worked for Timur. It was thirty-two years before he got home, and wrote a book.
+
+John cost two hundred thousand gold florins, and some white falcons from Greenland. He came back a hero, and they called him John the Fearless. Later on he had the King’s brother murdered in the street in Paris, and was murdered himself on a bridge. France was split in two, and that let the English in again. At Agincourt the knights were quarrelling about who should go first.
+
+=== ankara1402
+@meta 1402.55|1402年7月20日|20 July 1402|b|安卡拉战役|Battle of Ankara|帖木儿|Timur|33.0,40.1|OT TI
+@zb 两位都没有输过的征服者写信对骂了几年，最后在安卡拉见了面。帖木儿先把河水引走了。
+@eb Two conquerors who had never lost a battle had been writing each other rude letters for years. When they met, at Ankara, Timur had moved the river.
+@key Ottoman Empire|1401
+@st 把水引走/The water is gone|7月/July|1402.54|1402年7月/July 1402
+@st 换了边/Changing sides|7月20日/20 July|1402.55|1402年7月20日/20 July 1402
+@col T=#5b6b73 O=#3f7350
+w|T|8|0|32.55,39.6 32.7,39.8 32.84,39.92 32.95,40.02|帖木儿绕到前头，先到了安卡拉/Timur slips past and gets to Ankara first|m d=-20,30 k=f:tim i=mongol,56,.3,-46,-10,n
+w|O|7|0|33.6,40.45 33.4,40.3 33.2,40.2|巴耶济德掉头赶回来，八天没歇/Bayezid hurries back, eight days without a rest|m d=20,-26 k=f:ott i=ot_inf,34,.3,30,20,f
+b|T|1|t1|32.96,40.09|74,16|70|帖木儿军，前面是大象/Timur, with elephants in front|e d=-20,16 k=f:tim
+b|O|1|o1|33.05,40.13|40,14|70|耶尼切里/Janissaries|s d=18,16 k=f:ott
+i|eleph|66|1|32.9,40.17|
+w|O|5|1|33.09,40.2 33.05,40.18 33.02,40.15|塞尔维亚骑士/Serbian knights|s d=14,-8 k=f:ser
+w|T|7|1|33.12,40.05 33.09,40.08 33.06,40.11|鞑靼人和小亚细亚各部倒戈/Tatars and Anatolians change sides|s d=14,10
+w|T|6|1|32.95,40.17 33.0,40.2 33.06,40.21||
+x|1|33.04,40.15|
+p|安卡拉/Ankara|*|32.86,39.94|s d=10,10
+g|丘布克河/Çubuk|14|*|33.02,40.27|dk
+c|timur|T|tim|*|32.62,40.2|帖木儿/Timur|撒马尔罕的埃米尔/Emir of Samarkand
+c|bayezid1|O|ott|*|33.4,40.05|巴耶济德一世/Bayezid I|奥斯曼苏丹/Ottoman sultan
+@tags 战役/Battle,奥斯曼/Ottomans,游牧/Steppe
+@res 帖木儿胜/Timur’s victory
+@A tim 帖木儿帝国/Timurids;timur|帖木儿/Timur|埃米尔/Emir;shahrukh|沙哈鲁/Shah Rukh|左翼/Left wing
+@B ott 奥斯曼/Ottomans;bayezid1|巴耶济德一世/Bayezid I|苏丹/Sultan;lazarevic|斯特凡·拉扎列维奇/Stefan Lazarević|塞尔维亚骑士/Serbian knights
+@u mongol|约 14 万，估计不一/About 140,000, estimates vary|约 1.5–2.5 万/15,000–25,000|军队/Army|约 8.5 万/About 85,000|约 1.5–4 万/15,000–40,000|ot_inf
+@zh
+帖木儿年轻时去偷羊，挨了箭，右腿右手都瘸了，从此打了三十五年仗，从德里打到大马士革，每打下一座不听话的城，就用人头砌塔。他自己住在撒马尔罕，把各地的工匠都搬过去盖房子，盖得很漂亮。巴耶济德在西边，也没有输过。两家中间隔着几个小国，小国的王爷两头跑，两头告状。
+
+两位就写信。帖木儿说，你不过是一只蚂蚁，不要去惹大象。巴耶济德说，你来吧，你要是不来，你老婆就算休了。他要是不敢去迎战，他自己的老婆也算休了。对一位穆斯林君主说起老婆，这话就没有法子收回来了。帖木儿念完信说，这个人疯了。
+
+1402 年夏天，巴耶济德撤了围君士坦丁堡的兵，往东去迎他。帖木儿不见了，绕了个大圈子，从南边走，走的是有草有水的地方，忽然到了安卡拉，在苏丹的背后，围着他的城。巴耶济德只好掉头，在大太阳底下赶了八天路。丘布克河在那里，本来是有水的。帖木儿叫人筑了坝，把河挪到自己这边来了，还有一口泉，扔了死东西进去。
+
+7 月 20 日，奥斯曼人渴着上了战场。
+--
+对面第一排站着三十二头大象，从印度带来的，背上有人扔火。塞尔维亚的骑士冲得很好，帖木儿看着说，这些破衣烂衫的打起来像狮子。
+
+巴耶济德的左翼是鞑靼人，跟对面讲一样的话，帖木儿早写过信给他们，说我们是一家。他们转过身来，从背后射箭。小亚细亚各部的骑兵，几年前刚给巴耶济德吞并，抬头一看，自己从前的王爷站在帖木儿的旗子底下朝他们招手，也过去了。苏丹的大儿子带着人走了，别的儿子也走了。塞尔维亚的斯特凡冲进来三次，劝他走，他不走。
+
+剩下苏丹和几千个耶尼切里，在一座小山上打到天黑，没有水。夜里他骑马往外冲，马绊倒了，捆着送到帖木儿的帐篷里。帖木儿正跟儿子下棋。他看看这位一只眼睛的俘虏，又看看自己的瘸腿，笑了，说，上帝也不怎么看重这个世界，把它分给一个瘸子和一个瞎了眼的。
+
+后来欧洲人都说，帖木儿把苏丹关在铁笼子里，抬着到处走，吃饭的时候当脚凳用。这多半是有人把一个词看错了，他坐的是带栏杆的轿子。第二年春天他死了，有的说是病，有的说是自己不想活。四个儿子打了十一年，才打出一个新苏丹来。
+
+欧洲各国都给帖木儿写了信祝贺。最高兴的是君士坦丁堡，眼看要断粮了，忽然城外没有人了。这一仗又给了它五十年。帖木儿在海边把十字军的士麦那打下来，十五天，就回家去了。他六十九岁，又想去打中国，冬天出发，雪有好几尺深，在路上发烧，大夫给他肚子上放冰块，死了。明朝那边还在等着他来进贡。
+@en
+When Timur was young he went out to steal sheep and was hit by arrows, and he was lame in the right leg and the right arm ever after. He then made war for thirty-five years, from Delhi to Damascus, and when a town gave trouble he built towers of heads outside it. He lived in Samarkand, and moved craftsmen there from everywhere else to put up buildings, which were very beautiful. In the west was Bayezid, and he had never been beaten either. There were some small countries in between, whose princes ran from the one to the other to complain.
+
+So the two of them wrote to each other. You are no more than an ant, said Timur, and shouldn’t provoke an elephant. Then come, said Bayezid. If you don’t, may your wives be divorced from you, and if I don’t come to meet you, may mine be divorced from me. You couldn’t mention wives to a Muslim ruler and take it back afterwards. When Timur had read it he said that the man had gone mad.
+
+In the summer of 1402 Bayezid called off the siege of Constantinople and marched east to meet him. Timur wasn’t there. He had gone round by the south in a great circle, where there was grass and water, and suddenly he was at Ankara, behind the Sultan, besieging one of his own towns. Bayezid had to turn round, and marched for eight days in the heat. There was a river there, the Çubuk, and it ought to have had water in it. Timur had dammed it and turned it over to his own side. There was a spring, too, and something dead had been thrown into it.
+
+On 20 July the Ottomans went into battle thirsty.
+--
+In the front rank opposite them stood thirty-two elephants, brought from India, with men on their backs throwing fire. The Serbian knights charged splendidly. “These ragged fellows fight like lions,” said Timur.
+
+On Bayezid’s left were Tatars, who spoke the same language as the people in front of them. Timur had written to them beforehand to say that they were all one family. They turned round and shot from behind. Then there were the horsemen of Anatolia, whose countries Bayezid had swallowed only a few years before. They looked up, and there were their old princes under Timur’s flag, beckoning. They went over as well. The Sultan’s eldest son took his men away, and so did the others. Stefan of Serbia cut his way in to him three times and begged him to leave, and he wouldn’t.
+
+That left the Sultan and a few thousand Janissaries on a hill, and they fought until dark, without water. In the night he tried to break out. His horse stumbled, and he was brought to Timur’s tent with his hands tied. Timur was playing chess with his son. He looked at the prisoner, who was blind in one eye, and at his own lame leg, and laughed. God couldn’t think much of this world, he said, if he shared it out between a cripple and a man with one eye.
+
+Later on everyone in Europe knew that Timur had kept the Sultan in an iron cage and carried him about in it, and used him for a footstool at meals. Probably somebody had misread a word, and it was a litter with a grille. He died the following spring, of illness, or because he didn’t care to live. His four sons fought for eleven years before there was a sultan again.
+
+The kings of Europe wrote to congratulate Timur. The happiest people of all were in Constantinople. They had been about to starve, and suddenly there was nobody outside. The battle gave them another fifty years. Timur took Smyrna from the crusaders, which needed a fortnight, and went home. He was sixty-eight, and wanted to conquer China next. He started in the winter, with the snow several feet deep, and caught a fever on the way. The doctors put ice on his stomach, and he died. In China they were still expecting him with the tribute.

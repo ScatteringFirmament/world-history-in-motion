@@ -1,0 +1,312 @@
+=== adrian378
+@meta 378.6|378年8月9日|9 August 378|b|阿德里安堡战役|Battle of Adrianople|匈人入侵|The Huns|26.6,41.8|RO WG
+@zb 哥特人被匈人赶过多瑙河来避难，罗马的官拿狗肉跟他们换孩子。两年后，皇帝死在了他们手里。
+@eb The Goths came over the Danube as refugees from the Huns, and Roman officials sold them dog meat in exchange for their children. Two years later they killed the Emperor.
+@key Roman Empire|377
+@note 车阵在哈德良堡以北十几公里，确切位置有争议。|The wagons stood some ten miles north of the city. The exact place is disputed.
+@st 八里路，大太阳/Eight miles in the sun|8月9日中午/Noon|378.6|378年8月9日/9 August 378
+@st 骑兵回来了/The horsemen come back|下午/Afternoon|378.601|378年8月9日下午/9 August 378, afternoon
+@col R=#a5342a G=#3f6b4c
+w|R|8|0|26.56,41.69 26.57,41.73 26.59,41.765|瓦伦斯出城/Valens marches out|e d=-14,6 k=f:emp i=leg,34,.4,-50,0,n
+b|G|01|wg|26.61,41.82|44,34|0|哥特人的车阵/The Gothic wagons|m d=0,-30 k=f:fvis
+b|R|1|r1|26.6,41.785|70,14|0|罗马步兵/Roman infantry|e d=-44,8 k=f:emp
+w|G|7|1|26.74,41.88 26.71,41.82 26.65,41.785|骑兵从山上下来/Cavalry down from the hills|s d=14,-6 k=f:fvis i=horse_arch,54,.3,46,0,f
+w|G|6|1|26.5,41.86 26.51,41.81 26.56,41.785||
+w|R|5|1|26.6,41.77 26.59,41.735 26.565,41.7|逃回城去/Back to the city|e d=-12,14 dash
+i|ger|32|0|26.66,41.85|
+p|阿德里安堡/Adrianople|*|26.555,41.675|s d=10,8
+g|马里查河/Maritsa|16|*|26.42,41.68|dk
+c|valens|R|emp|*|26.4,41.76|瓦伦斯/Valens|罗马东部皇帝/Emperor in the East
+c|fritigern|G|fvis|*|26.84,41.76|弗里提根/Fritigern|哥特首领/Gothic leader
+@tags 战役/Battle,民族大迁徙/The Migrations
+@res 哥特人胜/Gothic victory
+@A emp 罗马帝国/Roman Empire;valens|瓦伦斯/Valens|皇帝/Emperor
+@B fvis 哥特人/Goths;fritigern|弗里提根/Fritigern|首领/Leader
+@u leg|约 1.5–3 万/15,000–30,000|约三分之二/About two thirds|军队/Army|约 1–2 万/10,000–20,000|不详/Unknown|ger
+@zh
+376 年，多瑙河北边来了二十万人，拖家带口，说后面有一种人，骑着小马，长得不像人，见谁杀谁。那是匈人。来的是哥特人，求罗马让他们过河。皇帝瓦伦斯一算，又有兵了，又有人种地了，说，来吧，把武器交了就行。
+
+管接待的两位军官，一位叫卢皮基努斯。粮食拨下来，他们扣着卖，后来连好的也不卖，满街抓狗来卖，一条狗换一个孩子，换来的孩子当奴隶。哥特人为了活命，把武器也换着留了下来，因为军官们更想要他们的地毯和姑娘。有一天卢皮基努斯请哥特首领弗里提根吃饭，打算在饭桌上解决他，卫兵杀了，首领跑了。哥特人就不买狗了，自己拿。
+
+瓦伦斯从东边赶回来。他侄子格拉提安管着西边，刚打了个漂亮仗，写信说，叔叔等等我，我马上到。瓦伦斯五十岁了，不想等一个十九岁的来分功劳。探子又说，对面只有一万人。8 月 9 日一早，他把行李和钱留在阿德里安堡，带着队伍出城，在没有树的路上走了八里地，下午两点看见了一圈大车。
+--
+哥特人派了一位教士来谈，又派了个小人物来谈，谈得很慢。他们把周围的草都点着了，天本来就热，罗马人从早上起没吃没喝，穿着铁甲站在烟里。弗里提根在等人：他的骑兵出去找吃的，还没回来。
+
+有几个罗马弓箭手等得不耐烦，自己动手了。就在这时候骑兵回来了，从山坡上下来。罗马左翼冲到了大车跟前，后面没有人跟上，给压垮了。步兵挤在一起，挤得剑都拔不出来，拔出来的砍不出去。到天黑，三分之二的人没了，还有三十五位军官，管马的、管后勤的都在里头。
+
+皇帝找不着了。有人说中了箭，跟普通士兵倒在一起。有人说他受了伤，给抬进一间农舍，哥特人进不去，嫌麻烦，堆了柴点着就走了，跳窗出来的卫兵告诉他们屋里是谁，他们后悔得不行。
+
+第二天哥特人去打阿德里安堡，钱都在里面。打不下来。弗里提根说过一句话，我跟城墙没有仇。四年后新皇帝跟他们讲和，给了地，让他们住在帝国里，听自己的首领，按自己的规矩。罗马从前也收过外人，都是拆散了收的，这是头一回整个收进来。那些人里头有个小孩，后来当了首领，叫阿拉里克。三十二年后他进了罗马城。
+@en
+In 376 some two hundred thousand people came to the north bank of the Danube with their families and all their belongings. Behind them, they said, there was something on small horses that hardly looked human and killed everyone it met. These were the Huns. The people on the bank were Goths, and they wanted the Romans to let them over. The Emperor Valens thought about it. It would mean more soldiers, and more men on the land. They could come, he said, if they handed in their weapons.
+
+Two officers were in charge of them, and one was called Lupicinus. Food was sent. They kept it back and sold it, and then they stopped selling anything fit to eat. They had the dogs rounded up instead, and the price was one dog for one child, who became a slave. The Goths kept their weapons, too, since the officers were more interested in their carpets and their daughters. One day Lupicinus asked the Gothic leader Fritigern to dinner, and meant to get rid of him over it. The bodyguard was killed. Fritigern got away. After that the Goths didn’t buy dogs any more. They helped themselves.
+
+Valens hurried back from the east. His nephew Gratian, who ruled the west, had just won a fine victory. Wait for me, Uncle, he wrote, I am nearly there. Valens was fifty, and didn’t care to share the credit with a boy of nineteen. His scouts said that there were only ten thousand of them. Early on 9 August he left the baggage and the money in Adrianople and marched his men eight miles along a road without a tree on it. At two in the afternoon he saw a great ring of wagons.
+--
+The Goths sent a priest to talk, and then somebody of no importance, and the talks were very slow. They had set fire to the grass all round. It was hot enough already, and the Romans had had nothing to eat or drink since the morning, and stood there in iron in the smoke. Fritigern was waiting for somebody. His cavalry had gone out to look for food, and it wasn’t back.
+
+Some Roman archers got tired of standing about and began without orders. Just then the cavalry came back, straight down the hillside. The Roman left had got as far as the wagons. Nobody had followed it, and it was crushed. The infantry were packed so close that they couldn’t draw their swords, and those who had drawn them couldn’t lift them. By dark two thirds of the army were dead, and thirty-five senior officers with them.
+
+Nobody could find the Emperor. Some said that he was hit by an arrow, and fell among the common soldiers. Others said that he was wounded and carried into a farmhouse. The Goths couldn’t get in, and it wasn’t worth the trouble, so they piled straw against it, lit it and went on. One of his guards jumped out of a window and told them who was inside. They were very much annoyed.
+
+The next day they tried to take Adrianople, where the money was. They couldn’t. Fritigern used to say that he had no quarrel with walls. Four years later a new emperor made peace. He gave them land inside the Empire, where they lived under their own chiefs and their own laws. Rome had often taken in foreigners, but she had always split them up first. This lot came in whole. One of the children among them grew up to be their king, and was called Alaric. Thirty-two years after the battle he walked into Rome.
+
+=== attila452
+@meta 452.55|452年夏|Summer 452|e|教宗利奥见阿提拉|Pope Leo meets Attila|匈人入侵|The Huns|10.75,45.35|RO
+@zb 阿提拉打进意大利，皇帝派教宗去谈。没有人知道他们说了什么，只知道阿提拉掉头走了。
+@eb Attila was in Italy, and the Emperor sent the Pope to talk to him. Nobody knows what was said. Attila turned round and went home.
+@key Western Roman Empire|451
+@who leo1|利奥一世/Pope Leo I|教宗/Pope;attila|阿提拉/Attila|匈人王/King of the Huns;valentinian3|瓦伦提尼安三世/Valentinian III|西罗马皇帝/Western Emperor
+@zh
+上一年在高卢没打赢，阿提拉第二年又来了，这回走意大利。他说他的未婚妻，也就是那位寄戒指的公主，还没有给他。大将埃提乌斯没料到这么快，阿尔卑斯山的路口上连个站岗的也没有。
+
+头一座大城是阿奎莱亚，他围了三个月，没打下来，人都开始埋怨了，准备拆帐篷。阿提拉绕着城墙走，看见塔楼上一窝白鹳，正叼着小鸟往外搬。他说，鸟比人知道得早，这城要完，再打一次。这回打下来了，拆得干干净净，一百年后去找都找不着在哪儿。跑出来的人躲进了海边的烂泥滩，马下不去，船大了也进不去。后来他们一直住在那儿，插了木桩子盖房，那地方叫威尼斯。威尼斯人自己是这么说的。
+
+米兰没打就开了门。皇宫里有一幅壁画，画着罗马皇帝坐在金椅子上，脚下跪着外族人。阿提拉看了半天，叫了个画匠来改：他坐在椅子上，两位皇帝扛着口袋，往他脚底下倒金子。
+
+皇帝在罗马，手里没有兵，派了三个人去谈，一位前执政官，一位前长官，还有一位是教宗利奥。他们在明乔河边见的面。教宗没留下记录，阿提拉也没有。后来拉斐尔把这件事画在梵蒂冈的墙上，天上有彼得和保罗举着剑，阿提拉吓得直往后仰。
+
+别的原因也有。那年意大利闹饥荒，匈人营里在闹病，东边的皇帝又派兵过了多瑙河，去掏他老家。他的手下还提醒他，上一个进罗马的是阿拉里克，进去没几个月就死了。阿提拉说，公主还是得给我，不然我明年再来，就走了。
+
+第二年他娶了一位新娘，不是那位公主，叫伊尔迪科。喜酒喝多了，仰着睡，夜里流鼻血，呛死了。新娘坐在床边，蒙着脸哭。匈人割了头发，划破了脸，说大英雄不能用女人的眼泪哭，要用男人的血哭。他装在三层棺材里，金的，银的，铁的，挖坟的人都杀了，到今天也没有找到。儿子们分家，分打起来了，没过几年，欧洲就没有匈人了。
+@en
+Attila hadn’t won in Gaul, so the next year he came back, and this time he tried Italy. He still hadn’t been given his fiancée, he said, meaning the princess who had sent him a ring. The general Aetius hadn’t expected him so soon, and there wasn’t so much as a sentry in the Alpine passes.
+
+The first big town was Aquileia. He sat in front of it for three months and couldn’t take it. The men were grumbling, and getting ready to pack up the tents. Attila was walking round the walls when he saw a family of storks on a tower, carrying their young away. Birds knew these things before people did, he said. The town was done for, and they were to try again. This time it fell, and was pulled down so thoroughly that a hundred years later you could hardly find the place. Those who got out hid in the mud flats along the coast, where horses couldn’t follow and big ships couldn’t get in. They stayed there, drove in wooden piles and built houses on them. It is called Venice. That, at any rate, is how the Venetians tell it.
+
+Milan opened its gates. In the palace there was a wall painting of the Roman emperors on golden thrones, with barbarians at their feet. Attila looked at it for some time and sent for a painter to put it right. He was to be on the throne himself, and the two emperors were to have sacks on their shoulders, and be pouring out gold in front of him.
+
+The Emperor was in Rome without an army. He sent three men to talk, a former consul, a former prefect and Pope Leo. They met Attila beside the River Mincio. The Pope left no account of it, and neither did Attila. Raphael painted the scene much later on a wall in the Vatican, with Peter and Paul in the sky, holding swords, and Attila leaning back in alarm.
+
+There were other reasons. There was famine in Italy that year, and sickness in his camp, and the Emperor in the East had sent troops across the Danube to see to things at home. His people reminded him, besides, that the last man to enter Rome was Alaric, who had been dead within months. Attila said that he still wanted the princess, or he would be back next year, and left.
+
+The next year he married, though it wasn’t the princess. Her name was Ildico. He drank too much at the wedding and slept on his back, and in the night he had a nosebleed and choked. They found the bride at the bedside, crying under her veil. The Huns cut off their hair and slashed their faces, because a great warrior ought to be mourned with the blood of men and not with women’s tears. He was put in three coffins, of gold, silver and iron, and the men who had dug the grave were killed. It hasn’t been found. His sons divided what he had and fought over it, and in a few years there weren’t any Huns in Europe.
+
+=== avar626
+@meta 626.6|626年6–8月|June – August 626|b|阿瓦尔人与波斯人围攻君士坦丁堡|Avars and Persians at Constantinople|东罗马|Eastern Rome|28.95,41.02|BY SS
+@zb 阿瓦尔人在西岸，波斯人在东岸，中间隔着一条一公里宽的海，谁也过不去。皇帝还不在家。
+@eb The Avars were on one shore and the Persians on the other, with half a mile of sea between them, and neither could get across. The Emperor was away.
+@key Byzantine Empire|626
+@pid constantinople
+@city
+@note 海岸线与城墙画的是十五世纪的样子，626 年港口更深。|Coast and walls are drawn as in the fifteenth century. In 626 the harbours ran further in.
+@st 两岸点火为号/Signals across the water|6月29日–8月初/29 June – early Aug|626.55|626年7月/July 626
+@st 独木舟/The dugouts|8月7日/7 August|626.6|626年8月7日/7 August 626
+@col A=#7a4a2a P=#7b3a7e B=#3b4f9e
+w|A|8|0|28.87,41.05 28.895,41.035 28.918,41.025|阿瓦尔可汗，约八万人/The Avar Khagan, c. 80,000|m d=-6,-26 k=f:fhun i=horse_arch,56,.3,10,40,n
+w|A|6|0|28.87,41.005 28.89,41.005 28.91,41.005||
+w|P|7|0|29.05,40.968 29.035,40.982 29.02,40.998|沙赫巴拉兹，波斯军/Shahrbaraz and the Persians|m d=10,30 k=f:sas i=imm,34,.5,50,10,f
+w|A|6|1|28.915,41.06 28.935,41.05 28.955,41.035 28.968,41.028|斯拉夫人的独木舟/Slavs in dugouts|e d=-12,-16
+w|B|7|1|28.99,41.015 28.98,41.024 28.965,41.03|罗马舰队/The Roman fleet|s d=14,6 k=f:lab i=dromon,56,0,30,30,n
+w|A|6|1|28.89,41.04 28.915,41.036 28.932,41.036||
+w|P|5|1|29.02,41.03 29.005,41.045 28.99,41.05|波斯人过不来/The Persians can’t get across|s d=14,-6 dash
+x|1|28.945,41.04|布拉赫奈/Blachernae
+p|迦克墩/Chalcedon|*|29.03,40.992|s d=10,8
+g|博斯普鲁斯/Bosphorus|15|*|29.03,41.06|r=-50 dk
+c|sergius|B|lab|*|29.0,40.985|塞尔吉乌斯/Sergius|牧首/Patriarch
+@tags 围城/Siege,东罗马/Eastern Roman Empire,游牧/Steppe
+@res 围城失败/The siege fails
+@A fhun 阿瓦尔与波斯/Avars and Persia;avarkhagan|阿瓦尔可汗/The Khagan|阿瓦尔人/Avars;shahrbaraz|沙赫巴拉兹/Shahrbaraz|波斯将军/Persian general
+@B lab 东罗马帝国/Eastern Roman Empire;sergius|塞尔吉乌斯/Sergius|牧首/Patriarch;bonus|博努斯/Bonus|守城长官/Commander in the city;heraclius|希拉克略/Heraclius|皇帝，在外地/Emperor, abroad
+@u horse_arch|约 8 万，多数是斯拉夫人/About 80,000, mostly Slavs|不详/Unknown|军队/Army|骑兵约 1.2 万，加市民/About 12,000 horse, and the citizens|不详/Unknown|rom_cav
+@zh
+东罗马跟波斯打了二十多年，差不多打光了。叙利亚丢了，埃及丢了，耶路撒冷丢了，连那根真十字架也给搬走了。皇帝希拉克略把教堂的银盘子化了铸钱，凑了一支军队，不守，从海上绕到波斯背后去打。大家说家里怎么办？他说，托给圣母和牧首。
+
+626 年夏天，波斯将军沙赫巴拉兹到了海峡东岸，西岸来了阿瓦尔可汗。阿瓦尔人是骑马从草原来的，马镫就是他们带到欧洲的，自己人不多，赶着大批斯拉夫人走在前头，死了算斯拉夫人的。两边隔着水点火打招呼。波斯人会挖墙，没有船。阿瓦尔人有独木舟，不会挖墙。凑到一起就齐了，差的就是那一公里水。
+
+城里派人去见可汗，可汗说，每人准带一件衬衣走，城和东西留下，除非你们会变鱼从海里跑，变鸟从天上飞。帐篷里还坐着三个波斯使者，穿着绸子。这三个人夜里坐小船回去，给城里的船截住了。一个砍了头，一个砍了手，把前一个的头挂在他脖子上，送回可汗那里。第三个用船送到波斯人看得见的地方，当着他们的面杀了，头扔上岸，附了一张条子：可汗跟我们讲和了。
+--
+可汗决定用独木舟。8 月 7 日，斯拉夫人藏在金角湾里头的一条小河口，约好看见布拉赫奈教堂旁边的墙上点火，就一起冲出来。约好的信号，城里也知道了。管城防的博努斯自己把火先点了。
+
+独木舟高高兴兴划出来，罗马的大船在那儿等着。一条独木舟是一根树干挖的，撞一下就翻，那天的海湾据说都能踩着走过去。守军捞尸体的时候发现有些是女人。游上岸的，爬到布拉赫奈那边，以为是自己人，那里站的是亚美尼亚兵。
+
+可汗在山坡上看着，捶胸口，打自己的脸。他说他看见一个穿得很讲究的女人，独自在城墙上走来走去。城里人听说了，都知道那是谁。牧首塞尔吉乌斯举着圣母像绕城走了一圈，全城站着唱了一夜的歌。那首歌现在希腊教堂里还在唱，唱的时候不许坐，名字就叫《不坐着》。
+
+可汗把攻城的家伙烧了，走了。斯拉夫人看出他也就这么回事，回去就不听他的了。波斯人在对岸又坐了一阵，也走了。第二年希拉克略一直打到波斯都城门口，波斯国王给自己儿子杀了，真十字架扛了回来，他光着脚送进耶路撒冷。
+
+两个大国打了二十六年，回到了开头的地方，谁都没有钱了，也没有人了。那几年南边的沙漠里，有个叫穆罕默德的人在麦地那，也打赢了几仗，规模很小，没有人往这边报。
+@en
+Eastern Rome had been at war with Persia for more than twenty years and had very little left. Syria was gone, Egypt was gone, Jerusalem was gone, and the True Cross had been carried off to Persia. The Emperor Heraclius melted down the church plate for coin and scraped an army together. He didn’t mean to sit and defend with it. He took it round by sea to attack the Persians from behind. And what about home? He was leaving that, he said, to the Mother of God and the Patriarch.
+
+In the summer of 626 the Persian general Shahrbaraz came down to the eastern shore of the strait, and the Khagan of the Avars to the western one. The Avars were horsemen from the steppe. They brought the stirrup to Europe. There weren’t many of them, and they drove great numbers of Slavs in front, who did the dying. The two armies said good evening to each other across the water with bonfires. The Persians knew how to get through walls and had no boats. The Avars had canoes, and didn’t know how to get through walls. Together they had everything. It was only a matter of that half-mile.
+
+The city sent to ask what the Khagan wanted. Each of them might leave in one shirt, he said, and he would have the rest, unless they could turn into fish and swim away, or into birds and fly. Three Persian envoys were sitting there in silk. That night the three went home in a small boat and were caught. One had his head cut off. One had his hands cut off, and the first one’s head was hung round his neck, and he was sent back to the Khagan. The third was taken in a boat to where the Persians could see, and killed in front of them. The head was thrown ashore with a note to say that the Khagan had made peace.
+--
+The Khagan decided on the canoes. On 7 August the Slavs lay hidden in a stream at the top of the Golden Horn. When they saw a fire on the wall by the church of Blachernae they were all to rush out together. The city had heard about the signal. Bonus, who was in charge of the defence, lit the fire himself, a little early.
+
+The canoes came out in high spirits, and the big Roman ships were waiting. A canoe of that kind is a hollow tree trunk, and it goes over at a touch. They said that you could have walked across the bay that day. When the defenders pulled out the bodies they found that some of them were women. The ones who swam made for the shore at Blachernae, where they thought that they had friends. Those were Armenian soldiers.
+
+The Khagan watched from a hill, and beat his breast and slapped his own face. He had seen a lady, he said, very well dressed, walking about on the wall by herself. Everybody in the city knew who that was. The Patriarch Sergius carried the picture of the Virgin round the walls, and the whole town stood and sang all night. The Greek Church still sings it. You aren’t allowed to sit down, and the name of the hymn is just that, the Unseated.
+
+The Khagan burned his siege engines and left. The Slavs had seen what he amounted to, and stopped taking orders. The Persians sat on the other side a little longer, and then they went too. The next year Heraclius got as far as the gates of the Persian capital. The King of Persia was murdered by his own son. The True Cross came home, and the Emperor carried it into Jerusalem barefoot.
+
+Two great powers had been fighting for twenty-six years, and were back exactly where they had begun, without any money or any men. In those same years somebody called Muhammad was at Medina, in the desert to the south. He had won one or two battles as well. They were very small, and nobody sent in a report.
+
+=== talas751
+@meta 751.55|751年7月|July 751|b|怛罗斯战役|Battle of Talas|阿拔斯王朝|The Abbasids|71.9,42.7|TA AB
+@zb 唐朝和阿拔斯王朝在中亚碰上了。打了五天，中间的葛逻禄人换了边。
+@eb Tang China and the Abbasid Caliphate ran into each other in the middle of Asia. They fought for five days, and then the Karluks, who were in between, changed sides.
+@key Abbasid Caliphate|751
+@note 战场在塔拉斯河谷，确切位置不明，这里是示意。|Somewhere in the Talas valley. The exact place isn’t known, and the map is a sketch.
+@st 走了七百里/Seven hundred li|7月/July|751.55|751年7月/July 751
+@st 第五天/The fifth day|战场/On the field|751.56|751年7月/July 751
+@col T=#a5342a A=#33373b K=#7a4a2a
+w|T|7|0|72.8,42.35 72.4,42.45 72.05,42.62|高仙芝，安西军/Gao Xianzhi and the Anxi army|s d=14,8 k=b:唐:#a5342a:#fff i=han_cav,54,.4,20,34,f
+w|K|5|0|72.6,42.95 72.35,42.85 72.1,42.72|葛逻禄人/Karluks|s d=14,-8 i=horse_arch,52,.2,40,-10,f
+w|A|7|0|70.7,42.95 71.1,42.88 71.55,42.76|齐亚德，呼罗珊军/Ziyad and the army of Khorasan|m d=20,-26 k=f:abb i=uma_inf,34,.4,-10,40,n
+b|A|1|a1|71.72,42.72|66,16|80|阿拔斯军/Abbasids|e d=-18,0 k=f:abb
+b|T|1|t1|71.9,42.69|60,16|80|唐军/Tang|m d=6,42 k=b:唐:#a5342a:#fff
+w|K|7|1|72.2,42.88 72.15,42.78 72.02,42.7|葛逻禄人倒戈/The Karluks turn|s d=14,-8 i=horse_arch,54,.2,46,0,f
+w|T|5|1|71.98,42.62 72.3,42.47 72.7,42.36|李嗣业拿棍子开路/Li Siye clears the road with a club|m d=10,26 dash
+x|1|71.95,42.74|
+p|怛罗斯城/Talas|*|71.38,42.9|m d=0,16
+g|天山/Tian Shan|20|*|72.5,42.25|
+c|gaoxianzhi|T|0|*|72.55,42.68|高仙芝/Gao Xianzhi|安西节度使/Governor of Anxi
+c|ziyad|A|abb|*|70.95,42.6|齐亚德·伊本·萨利赫/Ziyad ibn Salih|阿拔斯将军/Abbasid general
+@tags 战役/Battle,中亚/Central Asia,游牧/Steppe
+@res 阿拔斯王朝胜/Abbasid victory
+@A abb 阿拔斯王朝/Abbasid Caliphate;ziyad|齐亚德·伊本·萨利赫/Ziyad ibn Salih|将军/General
+@B b:唐:#a5342a:#fff 唐朝/Tang China;gaoxianzhi|高仙芝/Gao Xianzhi|安西节度使/Governor of Anxi;lisiye|李嗣业/Li Siye|副将/Deputy
+@u uma_inf|数万，不详/Tens of thousands, uncertain|不详/Unknown|军队/Army|约 2–3 万，含盟军/20,000–30,000 with allies|大半/Most of them|han_cav
+@zh
+高仙芝是高句丽人的后代，在唐朝最西边当将军，长得很好看，也很能打，带着一万人翻过帕米尔高原，在四千多米的冰川上往下走，士兵不肯走，他先派了二十个人穿上对面的衣服从山下迎上来，说，欢迎欢迎。士兵就走了。
+
+750 年他去打石国，就是今天的塔什干。先跟人家讲和，讲好了，趁人家没防备打进去，把国王抓到长安，砍了。自己发了大财，光宝石就十几斛，还有几匹骆驼驮的金子。石国的王子跑了出来，一个国家一个国家地讲这件事。中亚的小国听了都不高兴，正好西边来了新主人，打黑旗的阿拔斯人，王子就去找他们。
+
+第二年高仙芝想先下手，带了两三万人，走了七百里，到了怛罗斯城。一半是盟军，里面有葛逻禄人，草原上的部落，骑马的，给谁打都行。对面是阿拔斯王朝呼罗珊的军队，刚把前头那个王朝打垮，正顺手。
+--
+打了五天，没有分出高下。第五天，葛逻禄人忽然从背后打过来了。是早就说好的，还是临时看了看哪边合适，没有人知道。唐军两面挨打，垮了。
+
+夜里副将李嗣业说，将军，跑吧。回去的路是一条窄山道，前面塞满了拔汗那来的盟军，人和骆驼、马车都堵在那里。李嗣业在前头抡着一根大棍，连人带马往两边打，打出一条路来，高仙芝就跟着过去了。有位军官在后面骂，自己逃命，扔下别人，算什么？李嗣业听见了，不好意思，又回头去收人。带来的两三万，回去了几千。
+
+抓走的人里，有个叫杜环的，跟着往西走，一直走到了地中海边上，看见了好些事，十一年后搭商船从广州回家，写了本书，书丢了，剩一千多个字。还有些会造纸的。阿拉伯人自己的书上说，撒马尔罕的纸，就是这些俘虏教的。学者说纸在中亚早就有了。反正那以后不久，巴格达开了纸坊，写书便宜了，很多希腊人的书就是抄在那种纸上，留到了后来。
+
+高仙芝还想再去一次，没有去成。四年后安禄山造反，西边的兵都调回来，他守潼关，跟他一起的太监向皇帝告了一状，砍了头。唐朝再也没有往那么西边去过。阿拔斯人也没有再往东来。葛逻禄人倒是在那一带住下了，后来那里的人都说突厥话，信伊斯兰教。
+@en
+Gao Xianzhi’s family came from Goguryeo, in Korea, and he was a Chinese general on the furthest western frontier. He was very handsome and very good at it. He once took ten thousand men over the Pamirs. On top of a glacier, at fifteen thousand feet, the soldiers looked down the other side and refused to go. He had already sent twenty men ahead in local dress, and up they came from below to say how welcome everyone was. The soldiers went.
+
+In 750 he attacked Tashkent. He made peace with it first, and when it was all agreed, and nobody was on guard, he marched in. The king was sent to the Chinese capital and beheaded. Gao did very well out of it, with precious stones by the bushel and several camels loaded with gold. One of the princes escaped, and went from state to state telling people about it. The small kingdoms of Central Asia didn’t care for the story. There were new masters in the west, the Abbasids, with their black flags, and the prince went to them.
+
+The next year Gao decided to get his blow in first. He had twenty or thirty thousand men, and marched them more than two hundred miles to a town called Talas. Half of them were allies. Some of these were Karluks, a tribe from the steppe, who rode, and would fight for anybody. In front of him was the Abbasid army of Khorasan. It had just finished overthrowing the last dynasty, and had got into the way of it.
+--
+They fought for five days and nobody was winning. On the fifth day the Karluks suddenly attacked from the rear. Perhaps it had been arranged long before, or perhaps they had only just looked to see how things were going. Nobody knows. The Chinese were caught from both sides and broke.
+
+That night an officer called Li Siye told his general that they ought to go. The way home was a narrow mountain road, and it was blocked by their own allies from Ferghana, with their camels and carts. Li Siye went in front with a great club and knocked down men and horses to right and left until there was a road, and Gao followed him through it. Behind them somebody shouted. What sort of men saved themselves and left the others? Li Siye heard it and was ashamed, and went back to collect the rest. A few thousand got home.
+
+One of the prisoners was called Du Huan. He was taken west, as far as the Mediterranean, and saw a great deal. Eleven years later he came home to Canton on a merchant ship and wrote a book about it. The book is lost, except for a page or two. Some of the prisoners, it seems, knew how to make paper. An Arab author says that it was they who taught it to Samarkand. Scholars point out that there was paper in Central Asia already. In any case there was soon a paper mill in Baghdad, and books were cheap, and a good many of the Greeks have come down to us because somebody copied them on it.
+
+Gao meant to go back, and never did. Four years later there was a great rebellion at home, and the western armies were called in. He was holding a pass when the eunuch who had been sent with him wrote to the Emperor to complain, and he was beheaded. China didn’t come so far west again. The Abbasids didn’t go any further east. The ones who stayed were the Karluks. Later on everyone in those parts spoke Turkish and was a Muslim.
+
+=== pliska811
+@meta 811.56|811年7月26日|26 July 811|b|普利斯卡战役（瓦尔比察山口）|Battle of the Varbitsa Pass|保加利亚|Bulgaria|26.75,43.0|BY BG
+@zb 克鲁姆汗求和，皇帝不答应。三天后皇帝死在山沟里，头骨镶了银边，当酒杯。
+@eb Khan Krum asked for peace, and the Emperor said no. Three days later the Emperor was dead in a ravine, and his skull was lined with silver for a drinking cup.
+@key Byzantine Empire|810
+@st 烧了他的家/His house burnt down|7月20–24日/20–24 July|811.55|811年7月23日/23 July 811
+@st 山沟两头/Both ends of the ravine|7月26日天亮前/26 July, before dawn|811.56|811年7月26日/26 July 811
+@col B=#7b2f5e K=#3f6b4c
+w|B|8|0|27.35,42.7 27.3,43.0 27.2,43.3|尼基弗鲁斯一世/The Emperor Nikephoros I|s d=14,6 k=f:lab i=rom_cav,56,.4,50,0,n
+w|K|5|0|27.05,43.35 26.8,43.2 26.7,43.05|克鲁姆上山/Krum takes to the hills|e d=-12,0 k=f:bul1 dash
+w|B|6|1|27.1,43.35 26.95,43.15 26.82,43.02|往回走，走进山沟/Homeward, into the ravine|s d=14,-6
+b|B|1|bc|26.77,42.96|44,18|-50|皇帝的营地/The Emperor’s camp|s d=26,14 k=f:lab
+b|K|1|k1|26.88,43.06|34,9|40|木头墙/A wall of logs|s d=20,-14 k=f:bul1
+b|K|1|k2|26.66,42.87|34,9|40|另一头也是/And one at the other end|e d=-20,14
+w|K|7|1|26.55,43.08 26.63,43.03 26.72,42.98|保加利亚人/Bulgars|e d=-12,-6 k=f:bul1 i=horse_arch,54,.1,-30,-30,n
+w|K|6|1|26.98,42.88 26.9,42.91 26.81,42.94||
+x|1|26.76,42.99|
+p|普利斯卡/Pliska|*|27.12,43.37|s d=10,-4
+g|巴尔干山/Balkan Mountains|18|*|26.45,42.75|
+c|nikephoros1|B|lab|*|27.3,42.85|尼基弗鲁斯一世/Nikephoros I|东罗马皇帝/Eastern Roman Emperor
+c|krum|K|bul1|*|26.42,43.3|克鲁姆/Krum|保加尔可汗/Khan of the Bulgars
+@tags 战役/Battle,东罗马/Eastern Roman Empire,游牧/Steppe
+@res 保加尔人胜/Bulgar victory
+@A lab 东罗马帝国/Eastern Roman Empire;nikephoros1|尼基弗鲁斯一世/Nikephoros I|皇帝/Emperor;staurakios|斯陶拉基奥斯/Staurakios|皇子/His son
+@B bul1 保加尔人/Bulgars;krum|克鲁姆/Krum|可汗/Khan
+@u rom_cav|数万，说法很多/Tens of thousands, accounts differ|大部分/Most of them|军队/Army|不详/Unknown|不详/Unknown|horse_arch
+@zh
+尼基弗鲁斯原来是管钱的大臣，把女皇伊琳娜换了下来，自己当了皇帝。他管钱管惯了，加税，查账，连教堂也要交，教士写的历史书上没有一句好话。北边住着保加尔人，也是骑马从草原上来的，在多瑙河边上住了一百多年，可汗叫克鲁姆，很能打。
+
+811 年皇帝凑了一支大军，把京城的贵族和他们的儿子都带上了，说是去长长见识。克鲁姆看见来了这么多人，派人求和，皇帝不理。7 月 20 日，他们进了普利斯卡，就是可汗的都城，把木头的宫殿烧了，人见了就杀，连牲口也杀，酒窖打开了随便喝。
+
+皇帝打开国库一看，贴了封条，派人看着，说这是我的。底下人动了一件的，割耳朵。他在烧了一半的宫殿里走来走去，说，看，这都是上帝给我的，我要在这儿修一座城，用我的名字。克鲁姆又派人来，话说得很客气：你赢了，看上什么就拿走，走吧。皇帝说不走。史书上说，克鲁姆非常难过。
+--
+皇帝往南回家，要翻过巴尔干山。走的那条路是一道山沟，进去以后发现前头没有路了：一道木头墙，又高又厚，是保加尔人带着老婆孩子砍树搭的，搭了两天。回头，后面也搭了一道。皇帝看了看，说，除非我们长翅膀，不然谁也别想活。他叫大家先别往外说。
+
+那一夜山上打鼓，敲盾牌，喊了一夜，底下没有人睡得着。第二天夜里也是。26 日天亮以前，他们下来了，先冲皇帝的帐篷。皇帝死了，将军死了一大半，来长见识的贵族子弟也死了。剩下的往河边跑，河是烂泥，后面的踩着前面的过去，有人跑到木墙底下，爬上去往下跳，墙外面挖了一条沟，沟里点着火。
+
+四百多年没有皇帝死在战场上了，上一个是瓦伦斯。克鲁姆把他的头插在杆子上，摆了几天给大家看，然后刮干净，外面包上银子，做成酒杯，请斯拉夫人的头领们喝酒，一个一个碰过去。皇子伤了脊梁，抬回去当了三个月皇帝。
+
+克鲁姆第二年打到了君士坦丁堡城下，在城门外面杀牲口祭神，下海洗脚。城里约他出来谈判，都不带武器，暗号是有人摘帽子，墙后头藏着三个弓箭手。他看见对面有人摘帽子，跳上马就跑，中了两箭，没死，气得把城外能烧的全烧了。第二年春天他正准备大攻城的家伙，忽然鼻子、耳朵和嘴一起出血，死了。五十年后，保加尔人受了洗，用起了从希腊字母变来的新字母，就是今天俄国人用的那一种。
+@en
+Nikephoros had been the finance minister. He removed the Empress Irene and became Emperor himself, and went on as he had begun, putting up taxes and going through the accounts, and he made even the churches pay. The histories were written by monks, and there isn’t a kind word for him in any of them. To the north lived the Bulgars, who had also ridden in off the steppe, and had been on the Danube for more than a century. Their Khan was called Krum, and he was good at war.
+
+In 811 the Emperor got together a great army. He took the nobility of the capital with him, and their sons, who were to see something of the world. Krum looked at the size of it and asked for peace. The Emperor didn’t reply. On 20 July they were in Pliska, which was the Khan’s capital. They burned his wooden palace, killed everybody they found, and the animals as well, and opened the cellars.
+
+The Emperor looked into the treasury, put his seal on it and posted a guard. It was his. Anyone who touched a thing had his ears cut off. He walked up and down in what was left of the palace. “See,” he said, “God has given me all this.” He would build a city here and call it after himself. Krum sent again, very politely. You have won. Take what you like, and go. The Emperor wouldn’t. Krum, the chronicle says, was deeply distressed.
+--
+To get home he had to cross the Balkan mountains, and his road went through a ravine. When they were inside it they found that it had stopped. There was a wall of logs across it, high and thick, which the Bulgars and their wives and children had cut and put up in two days. They turned round, and there was another one behind them. “Even if we had wings,” said the Emperor, “not one of us could hope to get out.” He asked them not to mention it.
+
+That night there were drums on the hills, and shouting, and a beating of shields, and nobody below could sleep. The next night it was the same. On the 26th, before it was light, they came down, and went for the Emperor’s tent first. He was killed, and so were most of his generals, and the young gentlemen who were seeing the world. The rest ran for the river, which was mud, and those behind went over on top of those in front. Some reached the wall of logs, climbed it and jumped. On the other side there was a ditch, with a fire in it.
+
+No emperor had been killed in battle for more than four hundred years, and the last was Valens. Krum had the head on a pole for a few days so that everyone could see. Then it was cleaned and lined with silver, and he made a cup of it, and drank to the chiefs of the Slavs, one after another. The Emperor’s son had been hurt in the spine. They carried him home, and he was Emperor for a few weeks.
+
+The next year but one Krum was under the walls of Constantinople, sacrificing animals outside the gate and washing his feet in the sea. They invited him to come and talk, without weapons. Three archers were hidden nearby, and the signal was that somebody would take off his hat. Krum saw a man take off his hat, leapt on his horse and was away with two arrows in him. He lived, and burned everything outside the walls that would burn. The following spring he was getting ready a tremendous siege train when he began to bleed from the nose, ears and mouth, and died. Fifty years later the Bulgars were baptised. They took up a new alphabet made out of the Greek one, and it is the one that the Russians use today.
+
+=== levounion1091
+@meta 1091.33|1091年4月29日|29 April 1091|b|勒班尼翁战役|Battle of Levounion|东罗马|Eastern Rome|26.15,40.88|BY
+@zb 佩切涅格人带着老婆孩子和大车来到了爱琴海边。东罗马请了另一个草原民族来对付他们。
+@eb The Pechenegs had come down to the Aegean with their wives, their children and their wagons. The Eastern Romans sent for another people from the steppe to deal with them.
+@key Byzantine Empire|1090
+@st 请库曼人/The Cumans are invited|4月/April|1091.3|1091年4月/April 1091
+@st 一个白天/A single day|4月29日/29 April|1091.33|1091年4月29日/29 April 1091
+@col B=#7b2f5e P=#7a4a2a C=#b8860b
+w|B|7|0|26.7,40.6 26.45,40.68 26.25,40.78|阿历克塞一世/Alexios I|s d=14,10 k=f:lab i=rom_cav,56,.3,30,34,f
+w|C|7|0|26.0,41.2 26.05,41.08 26.1,40.98|库曼人，约四万骑/Cumans, c. 40,000 horse|e d=-12,-10 k=f:cum i=horse_arch,54,.2,-60,10,n
+b|P|0|p1|26.22,40.9|60,30|10|佩切涅格人和他们的大车/Pechenegs and their wagons|s d=38,-10
+b|B|1|b1|26.2,40.8|66,13|5|罗马人，排成半月/Romans in a crescent|s d=36,18 k=f:lab
+b|P|1|p1|26.18,40.88|46,24|10|佩切涅格人/Pechenegs|s d=32,-2
+w|C|7|1|25.95,40.98 26.02,40.94 26.1,40.9|库曼人/Cumans|e d=-12,-8 k=f:cum i=horse_arch,54,.1,-40,-30,n
+w|B|6|1|26.4,40.78 26.38,40.88 26.28,40.92||
+x|1|26.17,40.85|勒班尼翁/Levounion
+p|埃诺斯/Ainos|*|26.08,40.725|e d=-10,8
+g|马里查河/Maritsa|15|*|26.32,41.0|dk
+g|爱琴海/Aegean Sea|17|*|25.85,40.62|dk
+c|alexios1|B|lab|*|26.55,40.98|阿历克塞一世/Alexios I Komnenos|东罗马皇帝/Eastern Roman Emperor
+@tags 战役/Battle,东罗马/Eastern Roman Empire,游牧/Steppe
+@res 佩切涅格人覆灭/The Pechenegs are destroyed
+@A lab 东罗马与库曼人/Eastern Romans and Cumans;alexios1|阿历克塞一世/Alexios I Komnenos|皇帝/Emperor;togortak|图戈尔坎/Togortak|库曼首领/Cuman chief
+@B 0 佩切涅格人/Pechenegs
+@u rom_cav|约 2 万，加库曼人 4 万/About 20,000, and 40,000 Cumans|不详/Unknown|军队/Army|约 8 万人，含家属/About 80,000, families included|几乎全部/Nearly all|horse_arch
+@zh
+曼齐刻尔特以后二十年，东罗马亚洲那一半差不多没了，欧洲这一半也不安生。多瑙河那边来了佩切涅格人，在黑海北边的草原上放了两百年羊，后面给库曼人赶着，一年年往南挤，在巴尔干吃了好几年大户。皇帝阿历克塞跟他们打过，自己把军旗丢了，把圣母的披风藏在草丛里，才跑回来。
+
+1091 年春天，佩切涅格人到了马里查河口，离京城没有几天的路。海上还有个突厥海盗头子，叫恰卡，在士麦那造了船，自己也想当皇帝，写信约他们一块儿来。阿历克塞手里没有兵，城里能上马的都拉出来了，他还给西边写信，说，借我几个骑士吧。
+
+信还没有回音，他想了个别的办法：去找库曼人。库曼人四万骑，跟佩切涅格人是一样的人，说的话也差不多，前几年刚跟他们吵过分赃不均。皇帝请两位首领吃饭，洗澡，送礼，要了誓言和人质，然后夜里睡不着，因为他们跟对面的人天天有来往，隔着营地聊天。
+--
+4 月 28 日晚上，皇帝叫全军点上蜡烛和火把，插在枪尖上祷告，山坡上亮得像天上的星星。第二天一早就打。没有什么计策，三面围上去，打到中午，天热，附近村子的农民赶着驴送水来，用瓦罐，用皮口袋，用头盔舀了喝，喝完了接着打。
+
+佩切涅格人是全族来的，车上坐着老婆孩子。到太阳落山的时候，差不多没有了。皇帝的女儿安娜后来写书，说，那一天，一个民族，不是几万人，是一个民族，连着女人孩子，都没有了。士兵唱了句顺口溜，说佩切涅格人就差一天，没有看见五月。
+
+抓了几万人，一个兵要看三十个。夜里有个叫西内修斯的军官来跟皇帝说，看不住，杀了吧。皇帝骂他，说他们也是人。半夜里看守的兵还是动了手。皇帝听见喊声，把西内修斯捆起来，关了几天，亲戚们来说情，放了。
+
+库曼人看见了，那天晚上分到的东西也没有要全，连夜就走了。他们说怕皇帝明天轮到他们。阿历克塞派人骑马追上去，把剩下的那份送给他们。
+
+活下来的编进了军队，过了三十年又打了一回，以后书上就很少提这个民族了。阿历克塞缓过一口气，掉头对付突厥人，还是缺骑士。他写到西边去的那些信，四年后到了教宗乌尔班手里。教宗在一片草地上讲了一番话，来的就不是几个了。
+@en
+Twenty years after Manzikert, Eastern Rome had lost most of its Asian half, and wasn’t having much peace in the other. The Pechenegs had come over the Danube. They had kept sheep on the steppe north of the Black Sea for two hundred years, until the Cumans pushed them on from behind, and for years now they had been living off the Balkans. The Emperor, Alexios, had fought them once already. He lost the standard, hid the Virgin’s robe in a bush, and just got home.
+
+In the spring of 1091 they were at the mouth of the Maritsa, a few days’ march from the capital. At sea there was a Turkish pirate called Çaka, who had built a fleet at Smyrna and would have liked to be Emperor himself, and he wrote to suggest that they should all come together. Alexios had no army. Everyone in the city who could sit on a horse was turned out. He wrote to the west as well, to ask whether they could lend him some knights.
+
+There was no answer yet, so he tried something else, and sent for the Cumans. There were forty thousand of them, all mounted. They were the same sort of people as the Pechenegs and spoke much the same language, and had lately quarrelled with them over how to divide some plunder. The Emperor gave their two chiefs dinner, a bath and presents, and got oaths and hostages. Then he lay awake, because they were chatting with the other side every day across the lines.
+--
+On the evening of 28 April he had the whole army fix candles and torches to the points of their lances and pray, and the hillside was as bright as the sky. In the morning they fought. There was nothing clever about it. They closed in from three sides and were still at it at noon, and it was hot. The peasants from the villages round about brought water on donkeys, in jars and skins, and the soldiers dipped their helmets in it, drank and went back.
+
+The Pechenegs had come as a whole people, with their wives and children in the carts. By sunset there were hardly any left. The Emperor’s daughter Anna wrote about it afterwards. A nation, she said, not some tens of thousands but an entire nation, with its women and children, was wiped out in a single day. The soldiers made a rhyme of it. For want of one day, it went, the Pechenegs never saw the month of May.
+
+There were thousands of prisoners, and each soldier had thirty of them to watch. In the night an officer called Synesios came to the Emperor and said that it couldn’t be done, and that they had better be killed. The Emperor told him sharply that they were human beings too. About midnight the guards did it all the same. The Emperor heard the screaming, and had Synesios put in irons. His relations came and spoke for him, and he was let off.
+
+The Cumans had seen it. They left the same night, without waiting for the whole of their share, because they were afraid that it would be their turn next. Alexios sent riders after them with the rest of it.
+
+Those who were left were put into the army. There was one more battle, thirty years later, and after that the name hardly appears again. Alexios had room to breathe, and turned to face the Turks. He was still short of knights. In four years’ time one of his letters to the west came to Pope Urban, who made a speech about it in a field, and then it was a good deal more than a few.

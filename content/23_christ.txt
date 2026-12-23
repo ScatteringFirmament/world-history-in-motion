@@ -1,0 +1,531 @@
+=== kleidion1014
+@meta 1014.57|1014年7月29日|29 July 1014|b|克雷迪昂战役|Battle of Kleidion|保加利亚|Bulgaria|23.0,41.36|BY BG
+@zb 巴西尔二世跟保加利亚打了二十八年。这一仗以后，他把俘虏送了回去，保加利亚沙皇看了一眼，两天后就死了。
+@eb Basil II had been fighting Bulgaria for twenty-eight years. After this battle he sent the prisoners home. The Tsar saw them, and died two days later.
+@key First Bulgarian Empire|1013
+@st 木头墙/The wooden wall|7月/July|1014.55|1014年7月/July 1014
+@st 从后山下来/Down the mountain behind them|7月29日/29 July|1014.57|1014年7月29日/29 July 1014
+@col B=#7b2f5e G=#3f6b4c
+w|B|8|0|23.25,41.35 23.15,41.355 23.05,41.36|巴西尔二世/Basil II|s d=14,8 k=f:lab i=rom_cav,56,.2,30,-34,f
+b|G|01|g1|22.99,41.36|12,46|0|保加利亚人的木墙/The Bulgarian palisade|e d=-14,-20 k=f:bul1
+w|B|5|0|23.2,41.32 23.12,41.29 23.02,41.28|克西菲亚斯找小路/Xiphias looks for a path|s d=12,10
+w|B|7|1|22.98,41.28 22.94,41.31 22.95,41.35|从背后冲下来/Out of the hills behind|e d=-14,10 i=huscarl,34,.3,-36,0,n
+w|B|7|1|23.12,41.36 23.06,41.36 23.01,41.36|巴西尔二世/Basil II|s d=14,-8 k=f:lab
+w|G|5|1|22.94,41.37 22.85,41.38 22.75,41.37|萨穆伊尔骑马逃走/Samuel escapes on his son’s horse|m d=0,-22 k=f:bul1 dash
+x|1|22.985,41.345|
+g|斯特鲁马河/Struma|15|*|23.3,41.43|dk
+g|贝拉西察山/Belasitsa|18|*|23.0,41.31|
+c|basil2|B|lab|*|23.3,41.26|巴西尔二世/Basil II|东罗马皇帝/Eastern Roman Emperor
+c|samuel|G|bul1|*|22.76,41.47|萨穆伊尔/Samuel|保加利亚沙皇/Tsar of Bulgaria
+@tags 战役/Battle,东罗马/Eastern Roman Empire,保加利亚/Bulgaria
+@res 东罗马胜/Eastern Roman victory
+@A lab 东罗马帝国/Eastern Roman Empire;basil2|巴西尔二世/Basil II|皇帝/Emperor;xiphias|克西菲亚斯/Nikephoros Xiphias|将军/General
+@B bul1 保加利亚/Bulgaria;samuel|萨穆伊尔/Samuel|沙皇/Tsar
+@u rom_cav|不详/Unknown|不详/Unknown|军队/Army|约 2 万/About 20,000|被俘约 1.4–1.5 万，说法有争议/14,000–15,000 captured, the figure is disputed|gaul
+@zh
+巴西尔二世五岁就当了皇帝，长大以后发现管事的都是别人。他头一回自己带兵打保加利亚，在一道山口给打得差点回不来，那年他二十八岁。从那以后他就变了个人，不结婚，不吃好的，不看书，不戴首饰，整天跟兵在一起，算账算得很细。别的皇帝夏天打仗，冬天回家，他冬天也不回。
+
+他有一支卫队，六千个维京人，拿大斧子的，是基辅的弗拉基米尔送来的。弗拉基米尔要的回报是娶他妹妹安娜。安娜说你把我当奴隶卖呀，还是去了，弗拉基米尔就受了洗，罗斯人跟着都受了洗。
+
+保加利亚的沙皇叫萨穆伊尔，也很能打。两边打了二十八年，一座城一座城地换手。1014 年，萨穆伊尔在克雷迪昂山口修了一道又一道木墙，自己守在后面。巴西尔冲了几回，冲不动，想回家了。底下有位将军说，您在这儿接着打，声音大一点，我去找找后头有没有路。
+--
+路是有的，翻过贝拉西察山，走了好些天。7 月 29 日，保加利亚人忽然听见背后山上有人喊着冲下来，丢下木墙就跑，前面的人就进来了。沙皇的儿子把他扶上马，跑掉了。抓了一万四五千人。
+
+史书上写，巴西尔把他们一百个分一组，九十九个弄瞎，一个留一只眼睛，让他带着其余的走回家去。他们走了两个多月。萨穆伊尔在普雷斯帕湖边看见他们走过来，一排一排的，手搭着前面人的肩膀，他昏过去了，醒过来要了口凉水，两天后死了。
+
+有些学者觉得人数不对，因为保加利亚后来又打了四年，一下子少了这么多人是打不动的。可是写这件事的不止一本书。两百年后，巴西尔有了一个外号，叫保加利亚人的屠夫。
+
+1018 年，最后一位沙皇死了，贵族们一个一个来交钥匙，巴西尔都客客气气地收下，给他们官当。保加利亚人从前交税是交粮食、小米和酒，他说照旧，不用改成交钱。北边的边界又到了多瑙河，跟四百年前一样。
+
+他死的时候国库里装不下了，在地底下另挖了几条弯弯曲曲的地道来放。没有孩子。他弟弟接了位子，喜欢赛车和洗澡。五十年后，在曼齐刻尔特，这些就差不多花完了。他坟上写着：没有人见过我的长矛闲着。
+@en
+Basil II became Emperor when he was five, and found when he grew up that other people did the governing. The first time that he led an army against Bulgaria himself he was caught in a mountain pass and barely got home. He was twenty-eight. After that he was a different man. He didn’t marry. He didn’t care what he ate, never opened a book and wore no jewels. He lived with the soldiers, and was very careful about the accounts. Other emperors made war in the summer and went home for the winter. He didn’t go home.
+
+He had a guard of six thousand Vikings with great axes. Vladimir of Kiev had sent them. What Vladimir wanted in return was his sister Anna. She was being sold like a slave, said Anna, but she went. Vladimir was baptised, and all the Russians had to be baptised after him.
+
+The Tsar of Bulgaria was called Samuel, and he was a good soldier too. They fought for twenty-eight years, and the towns changed hands one at a time. In 1014 Samuel closed the pass of Kleidion with one line of palisades behind another, and sat down behind them. Basil tried several times, couldn’t get through, and was ready to go home. One of his generals suggested that he should go on attacking, and make plenty of noise. He himself would go and see if there was a way round.
+--
+There was, over the top of Mount Belasitsa. It took him some time. On 29 July the Bulgarians suddenly heard men shouting and running down the mountain behind them. They left the palisades, and Basil came through the front. The Tsar’s son got him on to a horse, and he escaped. Fourteen or fifteen thousand were taken.
+
+The chronicle says that Basil divided them into hundreds. In every hundred ninety-nine were blinded, and one was left with one eye to lead the rest home. They walked for more than two months. Samuel was at Lake Prespa and saw them coming, row upon row, each with his hand on the shoulder of the man in front. He fainted. When he came round he asked for cold water, and two days later he was dead.
+
+Some scholars don’t believe the number, because Bulgaria fought on for another four years, and couldn’t have done it with so many men gone. But there is more than one book that tells the story. Two hundred years afterwards people began to call Basil the Bulgar-Slayer.
+
+In 1018 the last tsar was killed, and the nobles came one after another with their keys. Basil received them all politely and gave them positions. The Bulgarians had always paid their taxes in corn, millet and wine, and he said that they could go on doing so, and needn’t pay in money. The frontier was on the Danube again, where it had been four hundred years before.
+
+When he died the treasury couldn’t hold it all, and he had had winding tunnels dug under the ground for the rest. He left no children. His brother came after him, who was fond of chariot races and baths. By the time of Manzikert, some fifty years later, it had more or less been spent. On Basil’s tomb it says that nobody ever saw his spear at rest.
+
+=== dyrrhachium1081
+@meta 1081.79|1081年10月18日|18 October 1081|b|迪拉基乌姆战役|Battle of Dyrrhachium|诺曼人|The Normans|19.47,41.33|BY
+@zb 黑斯廷斯输掉的英格兰人跑到了君士坦丁堡当卫兵。十五年后，他们又碰上了诺曼人。
+@eb Some of the English who lost at Hastings went off to be guardsmen in Constantinople. Fifteen years later they met the Normans again.
+@key Byzantine Empire|1080
+@st 斧子/The axes|10月18日清晨/Dawn|1081.79|1081年10月18日/18 October 1081
+@st 跑得太远/Too far ahead|上午/Later that morning|1081.791|1081年10月18日上午/18 October 1081
+@col N=#a5342a B=#7b2f5e
+b|N|0|n1|19.5,41.325|14,66|10|罗贝尔·吉斯卡尔，诺曼人/Robert Guiscard and the Normans|e d=-16,26 k=f:hau
+w|B|7|0|19.6,41.35 19.56,41.345 19.52,41.34|瓦兰吉卫队，英格兰人/The Varangian Guard, English|s d=14,-10 k=f:en i=huscarl,36,.1,30,30,f
+b|B|01|b1|19.63,41.33|14,70|10|阿历克塞一世/Alexios I|s d=16,20 k=f:lab
+b|N|1|n1|19.51,41.32|14,56|10|诺曼骑士回过头来/The Norman knights turn round|e d=-16,34 k=f:hau
+w|B|6|1|19.56,41.345 19.5,41.36 19.455,41.375|追到海边/Chasing them to the sea|m d=0,-24
+w|N|7|1|19.49,41.33 19.475,41.35 19.46,41.37|西克尔盖塔/Sikelgaita|e d=-14,-2 i=knight,56,.3,-46,10,n
+w|N|8|1|19.52,41.315 19.57,41.32 19.62,41.325|冲中间/Into the centre|m d=-20,28 k=f:hau i=knight,56,.4,20,36,n
+w|B|5|1|19.64,41.31 19.69,41.27 19.74,41.24|皇帝逃走/The Emperor gets away|s d=14,4 k=f:lab dash
+x|1|19.57,41.325|
+p|迪拉基乌姆/Dyrrhachium|*|19.45,41.315|e d=-10,2
+g|亚得里亚海/Adriatic Sea|18|*|19.32,41.42|dk
+c|guiscard|N|hau|*|19.33,41.25|罗贝尔·吉斯卡尔/Robert Guiscard|阿普利亚公爵/Duke of Apulia
+c|alexios1|B|lab|*|19.74,41.43|阿历克塞一世/Alexios I Komnenos|东罗马皇帝/Eastern Roman Emperor
+@tags 战役/Battle,诺曼人/The Normans,东罗马/Eastern Roman Empire
+@res 诺曼人胜/Norman victory
+@A hau 诺曼人/Normans;guiscard|罗贝尔·吉斯卡尔/Robert Guiscard|公爵/Duke;sikelgaita|西克尔盖塔/Sikelgaita|公爵夫人/Duchess;bohemond|博希蒙德/Bohemond|长子/His eldest son
+@B lab 东罗马帝国/Eastern Roman Empire;alexios1|阿历克塞一世/Alexios I Komnenos|皇帝/Emperor
+@u knight|约 1.5 万/About 15,000|不详/Unknown|军队/Army|约 1.8–2 万/18,000–20,000|约 5,000/About 5,000|huscarl
+@zh
+有个诺曼小贵族生了十二个儿子，地不够分，儿子们一个一个骑马到意大利找活干，先给人当兵，后来当强盗，后来当伯爵。老六叫罗贝尔，外号吉斯卡尔，就是滑头。他有一回叫手下装死，抬进修道院办丧事，棺材一打开，跳出来拿剑的。三十年工夫，南意大利都是他的，教宗想管他，打输了，只好封他当公爵。
+
+他六十多岁了，又想当皇帝。君士坦丁堡正好换了人，从前那位皇帝跟他家定过亲。他找了个修士，说这就是那位下台的皇帝，带着到处给人看，见过真皇帝的人说一点都不像，他说没关系。1081 年他过了海，围住了迪拉基乌姆，今天叫都拉斯。
+
+新皇帝阿历克塞才二十四五岁，刚坐上去半年，国库是空的，借了教堂的银子，凑了两万人赶来。打头阵的是瓦兰吉卫队，拿大斧子的，从前是维京人，这时候多半是英格兰人。1066 年黑斯廷斯打输了，国王死了，地给诺曼人分了，他们坐船到了世界的另一头找饭吃。现在对面站着的，又是诺曼人。
+
+他们跟皇帝说，让我们先上。
+--
+他们下了马，扛着斧子走上去，一斧子连人带马。诺曼人的右边垮了，往海里跑，跑到水里去够船。
+
+公爵夫人西克尔盖塔在那里，她是伦巴第的公主，个子很高，穿着铠甲。史书上写，她瞪着逃跑的人，用自己的话喊，你们要跑多远？站住，像个男人！看他们还跑，就拿起长矛朝他们冲过去。他们就回头了。写这一段的是皇帝的女儿，她很不喜欢诺曼人，可是写到这里没有忍住。
+
+英格兰人追得太高兴，离自己人已经很远了，扛着斧子跑了半天，喘不上气。诺曼骑士从旁边绕过来，把他们围住。剩下的躲进一座小教堂，圣米迦勒的，里面站满了，就爬上屋顶，屋顶塌了。诺曼人在外面点了火。黑斯廷斯的账，就这样又算了一遍。
+
+骑士们接着冲中间。皇帝的脑门上挨了一剑，头发里都是血，三个骑士拿长矛从左边顶他，右边又来了几个，正好把他顶住了，没有掉下来，他的马跳上了一块大石头，跑了。
+
+第二年春天，罗贝尔已经打到一半路程，忽然家里来信，说意大利造反了，皇帝亨利四世也到了罗马城下。信是真的，造反的钱是阿历克塞出的，寄给亨利的金币有十四万四千枚，外加珍珠和一只水晶杯子。四年后罗贝尔又来了一次，发烧死在一座岛上。
+
+阿历克塞自己没有船，请威尼斯人帮忙，答应他们在帝国里做买卖一分税也不交。便宜给得太大了，收不回来。一百二十年后，威尼斯人带着十字军进了君士坦丁堡。罗贝尔的大儿子叫博希蒙德，也是个滑头，十七年后在安条克又见面了。
+@en
+A small Norman nobleman had twelve sons and not enough land to go round. One by one they rode off to Italy to look for work, and were soldiers first, then robbers and then counts. The sixth was Robert, called Guiscard, which means the Crafty. Once he had one of his men play dead, and carried him into a monastery for the funeral, and when the coffin was opened he jumped out, and it was full of swords. In thirty years he had the whole south of Italy. The Pope tried to deal with him, lost the battle, and had to make him a duke.
+
+He was past sixty now, and thought that he would like to be Emperor. Constantinople had just changed emperors, and his daughter had been engaged to the last one’s son. He found a monk, said that this was the emperor who had been deposed, and took him about for people to see. Those who had met the real one said that he wasn’t in the least like him. It didn’t matter, said Robert. In 1081 he crossed the sea and besieged Dyrrhachium, which is now Durrës.
+
+The new Emperor, Alexios, was in his twenties. He had been on the throne for six months, and the treasury was empty. He borrowed the church silver, collected some twenty thousand men and hurried there. In front went the Varangian Guard, with their great axes. They used to be Vikings. By this time a good many of them were English. In 1066 they had lost at Hastings, the King was dead, and the Normans had taken their land, and they had got into ships and gone to the other end of the world to earn a living. And there, opposite, were the Normans.
+
+They asked the Emperor to let them go first.
+--
+They got off their horses and walked up with their axes on their shoulders. One blow did for a man and his horse. The Norman right broke and ran into the sea, and was reaching for the boats.
+
+The Duchess was there. Sikelgaita was a Lombard princess, very tall, and wore armour. She glared at them, says the chronicle, and shouted in her own language to ask how far they meant to run. Stop, and be men! They went on running, so she took a long spear and charged them. They turned round. The person who tells this is the Emperor’s daughter, who couldn’t bear the Normans, but at this point she couldn’t help herself.
+
+The English had enjoyed the chase too much. They were a long way from the rest by now, and had been running for some time with axes, and were out of breath. The Norman knights came round the side and cut them off. Those who were left took refuge in a chapel of St Michael. When it was full they climbed on the roof, and the roof fell in. The Normans set fire to it. So Hastings was settled all over again.
+
+Then the knights went for the centre. The Emperor was cut across the forehead, and there was blood in his hair. Three of them came at him from the left with lances and tipped him over, and several more came from the right and propped him up again. His horse leapt on to a great rock, and he was gone.
+
+By the spring Robert was halfway to Constantinople. Then there was a letter from home. Italy was in revolt, and the Emperor Henry IV was at the gates of Rome. The letter was quite true. The revolt had been paid for by Alexios, who had also sent Henry a hundred and forty-four thousand gold pieces, some pearls and a crystal cup. Four years later Robert came again, and died of a fever on an island.
+
+Alexios had no ships, and asked the Venetians for theirs. In return they could trade in his empire without paying a penny in tax. He had given away far too much, and nobody could ever get it back. A hundred and twenty years later the Venetians came into Constantinople with a crusade. As for Robert’s eldest son, his name was Bohemond, and he was crafty too. Alexios met him again on the way to Antioch.
+
+=== legnano1176
+@meta 1176.41|1176年5月29日|29 May 1176|b|莱尼亚诺战役|Battle of Legnano|皇帝与教宗|Emperors and Popes|8.95,45.6|HR
+@zb 红胡子皇帝把米兰拆平了。米兰人又盖了起来，把城里的十字架装在牛车上，拉到了战场。
+@eb The Emperor Barbarossa had pulled Milan down. The Milanese built it up again, put their cross on an ox cart, and took it to the battle.
+@key Holy Roman Empire|1175
+@st 牛车/The ox cart|5月29日清晨/Dawn|1176.41|1176年5月29日/29 May 1176
+@st 皇帝不见了/The Emperor disappears|下午/Afternoon|1176.411|1176年5月29日下午/29 May 1176, afternoon
+@col E=#8a6a1f L=#a5342a
+w|E|8|0|8.8,45.75 8.86,45.68 8.92,45.62|腓特烈一世，三千骑/Frederick I, 3,000 horse|e d=-14,-6 k=f:rfs i=knight,58,.3,-44,0,n
+b|L|01|ca|8.96,45.595|40,24|20|牛车和步兵/The ox cart and the infantry|s d=26,8 k=f:mil
+w|L|5|0|8.88,45.64 8.9,45.62 8.94,45.6|伦巴第骑兵先垮了/The Lombard cavalry gives way|s d=30,-24 dash
+b|E|1|e1|8.93,45.615|44,14|20|皇帝/The Emperor|e d=-28,-10 k=f:rfs
+w|L|8|1|9.04,45.67 8.99,45.65 8.945,45.63|骑兵回来了/The horsemen come back|s d=14,-8 k=f:mil i=knight,58,.1,36,4,f
+w|L|6|1|8.955,45.6 8.945,45.608 8.935,45.614||
+w|E|5|1|8.91,45.61 8.85,45.56 8.78,45.5|往提契诺河跑/To the Ticino|e d=-12,8 dash
+x|1|8.94,45.615|
+p|莱尼亚诺/Legnano|*|8.915,45.595|e d=-8,10
+p|米兰/Milan|*|9.19,45.465|e d=-8,-6
+g|提契诺河/Ticino|16|*|8.74,45.6|dk
+c|barbarossa|E|rfs|*|8.68,45.68|腓特烈一世“红胡子”/Frederick Barbarossa|皇帝/Emperor
+@tags 战役/Battle,意大利/Italy,神圣罗马帝国/Holy Roman Empire
+@res 伦巴第同盟胜/Victory of the Lombard League
+@A mil 伦巴第同盟/Lombard League;guidol|圭多·达·兰德里亚诺/Guido da Landriano|统帅/Commander
+@B rfs 神圣罗马帝国/Holy Roman Empire;barbarossa|腓特烈一世/Frederick Barbarossa|皇帝/Emperor
+@u knight|约 3,000–4,000 骑，加步兵/3,000–4,000 horse, and infantry|惨重/Heavy|军队/Army|约 3,000 骑/About 3,000 horse|惨重/Heavy|knight
+@zh
+意大利北边的城市名义上归德意志皇帝，实际上自己选人管自己，自己收税，自己打邻居。做布的，放债的，越来越有钱。腓特烈一世，红胡子的，翻过山来说，这些权利都是我的，翻出罗马法典来念给他们听。米兰人把他派来的官扔出了窗户。
+
+他围了米兰一年多，1162 年拿下来了，叫全城的人搬走，把城拆了。出力拆的主要是旁边几座城的人，跟米兰有仇，拆得很高兴，一个星期没有停，还分了片。东方三博士的骨头也运到科隆去了，今天还在科隆大教堂里。
+
+拆完了，那几座城发现皇帝的官收税收得比米兰狠多了，后悔了，跟米兰和好，二十来座城结了个同盟，把米兰又盖了起来。还专门新盖了一座城来挡皇帝的路，用教宗亚历山大的名字，叫亚历山德里亚，盖得急，屋顶都是草，德意志人管它叫稻草城。皇帝围了半年，没打下来。
+
+他要援兵，去求他表弟狮子亨利，亨利在德意志的地比他还多。据说皇帝给他跪下了，亨利骑在马上说，要银矿。皇后说，陛下，您起来，记着今天。1176 年春天，他带着三千来个骑士，在莱尼亚诺碰上了同盟的人。
+--
+米兰人有个办法，叫战车，四头白牛拉着，上面立着城里的十字架，挂着大旗和一口钟，教士站在上面做弥撒。牛走不快，所以谁也不能跑，跑了就是把自己的城丢了。
+
+皇帝的骑士把对面的骑兵冲散了，剩下牛车和一圈步兵，都是裁缝、铁匠、卖面包的，盾牌连着盾牌，长矛朝外。那时候大家都知道，步兵是挡不住骑士的。冲了一次，没有冲动。冲了好几个钟头，没有冲动。
+
+逃走的骑兵碰上别的城来的人，回来了，从旁边撞上来。皇帝的旗手死了，皇帝的马倒了，人不见了。军队就散了，往河边跑，好多人淹死在提契诺河里。同盟捡到了皇帝的盾牌、旗子、十字架和长矛。皇后在科莫穿上了黑衣服。过了三天，皇帝在帕维亚的城门口出现了，是自己走来的。
+
+第二年他在威尼斯跟教宗讲和，差不多打了十八年。圣马可广场上，他脱了大衣，趴下去亲教宗的脚。后来的故事说，他小声说，这不是给你的，是给彼得的。教宗把脚踩在他脖子上，说，给我的，也是给彼得的。过了几年签了和约，城市可以选自己的官，修自己的墙，每年给皇帝交一点钱。
+
+狮子亨利的账后来也算了，地给没收了。皇帝快七十岁去十字军，在一条河里淹死了。德意志人说他没有死，在山洞里睡觉，红胡子长得穿过了石头桌子。
+
+今天意大利国歌里还唱莱尼亚诺。有个政党每年在那里集会，那个政党的主意是，北边挣的钱不应该交给罗马。
+@en
+The cities of northern Italy belonged to the German Emperor in theory. In practice they chose their own officers, collected their own taxes and fought their own neighbours. They made cloth and lent money, and were getting very rich. Frederick I, with the red beard, came over the mountains and told them that all these rights were his. He had the Roman law read out to them. When he sent officials to Milan, they were thrown out of the window.
+
+He besieged Milan for a year, took it in 1162, told everybody to leave, and had it pulled down. Most of the work was done by the towns round about, who couldn’t stand Milan. They shared it out by districts, and went at it for a week with a will. The bones of the Three Wise Men were taken off to Cologne, and are in the cathedral there today.
+
+When it was done the other towns found that the Emperor’s officials squeezed them much harder than Milan ever had. They were sorry, and made it up. Some twenty of them formed a league, and helped to build Milan again. They also put up a brand-new town to be in the Emperor’s way, and called it Alessandria, after Pope Alexander, who was against him. It went up in such haste that the roofs were thatched, and the Germans called it Straw City. The Emperor besieged it for half a year and couldn’t take it.
+
+He needed more men, and went to ask his cousin Henry the Lion, who had more land in Germany than he had. They say that the Emperor went down on his knees. Henry stayed on his horse, and said that he would like a silver mine. “Rise, my lord,” said the Empress, “and remember this day.” In the spring of 1176, with three thousand or so knights, he ran into the League at Legnano.
+--
+The Milanese had an invention called the carroccio. It was a cart with four white oxen, and on it stood the cross of the city with a great banner and a bell, and priests saying Mass. Oxen are slow. So nobody could run away, because that would have meant leaving the city behind.
+
+The Emperor’s knights scattered the horsemen on the other side. That left the cart, with a ring of infantry round it. They were tailors, smiths and bakers, shield against shield, with their spears pointing outwards. Everybody knew in those days that infantry couldn’t stand up to knights. The knights charged and nothing happened. They charged for several hours, and still nothing happened.
+
+The cavalry that had fled met some men from the other towns, and came back, and hit them from the side. The man with the Emperor’s banner was killed. The Emperor’s horse went down, and he disappeared. His army broke up and ran for the river, and a great many were drowned in the Ticino. The League picked up his shield, his banner, his cross and his lance. The Empress, at Como, put on black. Three days later the Emperor appeared at the gate of Pavia, on foot.
+
+The next year he made peace with the Pope at Venice, after eighteen years. In front of St Mark’s he took off his cloak, lay down and kissed the Pope’s foot. Later on it was said that he had muttered that this was for Peter and not for him, and that the Pope put the foot on his neck and said that it was for him, and for Peter too. A few years afterwards there was a treaty. The cities could elect their own officers and build their own walls, and were to send the Emperor something every year.
+
+Henry the Lion was seen to as well, and lost his lands. When the Emperor was nearly seventy he went on a crusade and was drowned in a river. The Germans say that he isn’t dead but asleep in a cave, and that his red beard has grown right through the table.
+
+Legnano is in the Italian national anthem. There is a political party that used to hold its rally near there every year. Its idea was that what the north earns shouldn’t be sent to Rome.
+
+=== beziers1209
+@meta 1209.56|1209年7月22日|22 July 1209|e|贝济耶屠城|The massacre at Béziers|阿尔比十字军|The Albigensian Crusade|3.22,43.34|FR
+@zb 这一次十字军去的不是耶路撒冷，是法国南部。
+@eb This crusade didn’t go to Jerusalem. It went to the south of France.
+@key County of Toulouse|1208
+@who innocent3|英诺森三世/Pope Innocent III|教宗/Pope;amaury|阿诺·阿莫里/Arnaud Amalric|教宗代表/Papal legate;montfort|西蒙·德·蒙福尔/Simon de Montfort|十字军首领/Leader of the crusade;raymond6|雷蒙六世/Raymond VI|图卢兹伯爵/Count of Toulouse
+@zh
+法国南部那时候跟北边不像一个国家，话不一样，诗人在城堡里给太太们唱歌，犹太人可以当官。那一带还有一种信徒，后来叫卡特里派，意思是干净的。他们说这个世界是坏的那个神造的，所以不吃肉，不起誓，不打仗，不生孩子，他们里头的好人两个两个走路，穿黑衣服，自己织布过活。老百姓看看他们，再看看本地主教，主教忙着收租，三十年没有在自己教堂里做过弥撒。
+
+教宗派修士去跟他们辩论。来了一个西班牙人叫多明我，看见教廷的人骑着大马，带着跟班，说，你们这样去，谁会听？就光着脚走去讲。讲了几年，效果也不大。1208 年初，教宗的一位代表跟图卢兹伯爵吵完架，第二天早上在河边上船，给人捅死了。教宗说，那就十字军。谁去打四十天，跟去圣地一样，罪过全免。不用坐船，北边的贵族来了很多。
+
+1209 年 7 月 22 日，他们到了贝济耶。城里两万人上下，那一派的只有两百来个，有名单。主教出来念了名单，说，把这些人交出来，或者你们信天主教的自己出来，免得一起遭殃。城里的人说，都是街坊，不交。
+
+那天中午十字军还在搭帐篷。城里有几个年轻人跑出来骂阵，在桥上打死了一个。随军的伙夫和杂役，光着脚，拿着棍子，跟着他们一路打进了城门，骑士们赶紧拿上家伙也进去了。人都躲进了教堂。教堂里的，主教座堂里的，玛大肋纳教堂里的，都杀了，那天正好是圣玛大肋纳的节日。后来又起了火，教堂的屋顶裂开，塌了。
+
+教宗代表阿诺写信回去说，不分年纪，不分男女，差不多两万人，都用剑杀了，上帝的惩罚真是奇妙。有一句更有名的话。据说进城以前，有人问他，怎么分得出谁是谁呢？他说，都杀了吧，上帝认得自己的人。这是二十年以后，德意志一位修士写在书里的，前面加了“据说”。很多人觉得他没有说过。也没有人觉得他不会说。
+
+别的城听说了，差不多都开了门。带头的换成了西蒙·德·蒙福尔，北边来的小贵族，打起来不要命，也不要别人的命。打了九年，他在图卢兹城下给一块石头打在头上，据说开那架投石机的是几个女人。又打了十一年，图卢兹伯爵认输，把女儿嫁给法国国王的弟弟，说好没有孩子就归国王，后来没有孩子。法国从那时候起才有了地中海边的一大片。
+
+找剩下的人，成立了专门的机构，派多明我会的修士去问话，叫宗教裁判所。1244 年，最后一座山顶城堡蒙塞居投降，两百多人不肯改，自己走下山，走进了山脚下用木桩围起来的火堆。南边诗人写的那种诗，以后就没有人写了。
+@en
+In those days the south of France wasn’t much like the north. The language was different. Poets sang to the ladies in the castles, and Jews could hold office. There was also a kind of believer there who came to be known as Cathars, which means the pure. This world, they said, had been made by the wrong god. So they ate no meat, swore no oaths, fought no wars and had no children. The good men among them went about in pairs, in black, and wove cloth for a living. People looked at them, and then they looked at their bishop, who was busy collecting his rents, and in one case hadn’t said Mass in his own cathedral for thirty years.
+
+The Pope sent monks to argue with them. A Spaniard called Dominic saw the Pope’s representatives on their fine horses, with their servants. Who was going to listen to them like that, he asked, and he went and preached barefoot. After some years it hadn’t made very much difference. Early in 1208 one of the legates had a quarrel with the Count of Toulouse. The next morning he was getting into a boat, and somebody ran him through. Then it would be a crusade, said the Pope. Forty days of it would count for as much as going to the Holy Land, with all one’s sins forgiven, and there was no sea voyage. The nobles of the north came in great numbers.
+
+On 22 July 1209 they were at Béziers. It had perhaps twenty thousand people. Of the heretics there were some two hundred, and there was a list. The bishop came out and read it. The town was to hand these over, or else the Catholics were to come out by themselves, so as not to suffer with the rest. They were neighbours, said the town, and it wouldn’t.
+
+At noon the crusaders were still putting up their tents. A few young men ran out of the gate to shout insults, and killed somebody on the bridge. The cooks and camp servants went after them, barefoot, with clubs, and followed them in through the gate, and the knights snatched up their weapons and went in behind. The people had gone into the churches. They were killed in the churches, in the cathedral, and in the church of the Magdalene. It was St Mary Magdalene’s day. Afterwards there was a fire, and the cathedral split and fell in.
+
+The legate, Arnaud Amalric, reported to the Pope. Without regard to age or sex, he wrote, nearly twenty thousand people had been put to the sword. The vengeance of God had been wonderful. There is another remark that is better known. He had been asked beforehand how they were to tell the one sort from the other. “Kill them all,” he is supposed to have said. “God will know his own.” It was written down twenty years later by a German monk, who put “it is said” in front of it. Many people think that he never said it. Nobody thinks that it wasn’t like him.
+
+When the other towns heard, nearly all of them opened their gates. The leader now was Simon de Montfort, a minor nobleman from the north, who set no value on his own life, or on anyone else’s. After nine years of it a stone hit him on the head under the walls of Toulouse. The catapult is said to have been worked by women. It went on for another eleven. Then the Count gave in, and married his daughter to the King’s brother. If they had no children the land was to go to the King, and they had none. That was how France came to have a long piece of the Mediterranean coast.
+
+To find the ones who were left there was a special institution, and Dominican friars asked the questions. It was called the Inquisition. In 1244 the last castle surrendered, Montségur, on its mountain top. More than two hundred people wouldn’t give up their faith. They walked down the hill by themselves, and into a fire with a fence round it. As for the poetry that they used to write in the south, nobody wrote it any more.
+
+=== vespers1282
+@meta 1282.25|1282年3月30日|30 March 1282|e|西西里晚祷|The Sicilian Vespers|地中海争霸|Power in the Mediterranean|13.36,38.11|SI FR AR BY
+@zb 复活节第二天，巴勒莫城外，一个法国兵说要搜一搜新娘子身上有没有刀。晚祷的钟响了。
+@eb On Easter Monday, outside Palermo, a French soldier said that he must search a young bride for weapons. The bell was ringing for vespers.
+@key Kingdom of Sicily|1281
+@who charlesanjou|安茹的查理/Charles of Anjou|西西里王/King of Sicily;peter3|佩德罗三世/Peter III|阿拉贡王/King of Aragon;michael8|米海尔八世/Michael VIII|东罗马皇帝/Eastern Roman Emperor
+@zh
+安茹的查理是圣路易的弟弟，一点也不像他哥哥，不笑，很少睡觉，说睡觉是浪费时间。教宗请他来意大利收拾腓特烈二世皇帝的后代，他收拾得很干净，十六岁的小康拉丁打输了，在那不勒斯广场上砍了头。西西里就归了他。他又买了耶路撒冷王的头衔，又要了阿尔巴尼亚，下一步是君士坦丁堡。1282 年春天，四百条船停在墨西拿，粮食、马、镣铐都装好了，四月就走。
+
+西西里人很讨厌他。他一次也没有好好来过，税收得很重，官都是法国人，把好马拉走，把好看的人家也占了。
+
+3 月 30 日，复活节后的星期一，巴勒莫人到城外的圣灵教堂去，那里每年有个庙会，大家在草地上吃东西跳舞，等着晚祷。来了几个法国兵，喝过酒，也要一起玩。有个军士拉住一位年轻太太，说，我得搜一搜，身上有没有带刀，手就伸进了衣服里。她昏过去了。她丈夫喊，杀了这些法国人！钟响了。
+
+那天晚上，全城喊着这句话。据说分不清是谁，就叫他念一个词，鹰嘴豆，西西里话叫 ciciri，法国人念不出那个音，念错了就杀。法国人的太太是西西里人的，也没有放过。一个晚上两千人。六个星期，全岛都没有法国人了，墨西拿最后一个动手，把那四百条船烧了。
+
+君士坦丁堡的皇帝米海尔八世，这几年到处送金子，睡不着觉，听说船没有了，写在自传里：要是我说，上帝把自由给了西西里人，是借我的手给的，那也只是说了实话。
+
+西西里人写信给教宗，说我们自己管自己吧，归您。教宗是法国人，把信退回来了。他们就去请阿拉贡王佩德罗，他太太是霍亨斯陶芬家最后的人，他正好带着一支舰队在非洲，离得很近，说是去十字军的。佩德罗来了，巴勒莫给他戴上了王冠。
+
+查理气得咬手杖。他说，我们两个别打仗了，决斗吧，一人带一百个骑士，在波尔多，1283 年 6 月 1 日。那天佩德罗一大早就来了，查理还没有到，他绕场一周，请公证人写了张字据，说对方没有来，走了。过了几个钟头查理来了，佩德罗不在，也写了一张。两边都说自己赢了。
+
+仗又打了二十年。查理只剩下半岛的那一半，也还叫西西里国王，所以有很长时间有两个西西里王国，意大利统一以前那个国家叫两西西里王国，就是这么来的。有人说黑手党的名字是那天晚上口号的头一个字母拼起来的，那是后来的人编的。
+@en
+Charles of Anjou was St Louis’s brother, and couldn’t have been less like him. He never smiled, and hardly slept, because sleep was a waste of time. The Pope had asked him to Italy to get rid of the Emperor Frederick II’s descendants, and he did it thoroughly. The last of them, Conradin, was sixteen when he lost his battle, and he was beheaded in the marketplace at Naples. So Charles had Sicily. He bought the title of King of Jerusalem and helped himself to Albania, and Constantinople was next. In the spring of 1282 there were four hundred ships at Messina, loaded with corn, horses and fetters, and they were to sail in April.
+
+The Sicilians detested him. He had hardly ever set foot there. The taxes were very heavy, and all the officials were Frenchmen, who took the best horses, and whatever else they saw that they liked.
+
+On 30 March, Easter Monday, the people of Palermo went out to the Church of the Holy Spirit. There was a fair there every year, and they were eating and dancing on the grass until it was time for vespers. Some French soldiers turned up. They had been drinking, and wanted to join in. A sergeant took hold of a young married woman. He had to see whether she was carrying a knife, he said, and put his hand inside her dress. She fainted. “Death to the French!” shouted her husband. The bell began to ring.
+
+That night the whole city was shouting it. The story goes that if they weren’t sure of somebody they made him say the word for chickpeas, which in Sicilian is ciciri. A Frenchman can’t manage it, and if he got it wrong he was killed. The Sicilian wives of Frenchmen weren’t spared either. There were two thousand dead by morning. In six weeks there wasn’t a Frenchman on the island. Messina was the last to join in, and burned the four hundred ships.
+
+In Constantinople the Emperor Michael VIII had been sending gold in all directions for years, and hadn’t been sleeping well. Then he heard about the ships. If I should say, he wrote in his memoirs, that God gave the Sicilians their freedom, and that He gave it through me, I should only be telling the truth.
+
+The Sicilians wrote to the Pope and offered to govern themselves under his protection. The Pope was a Frenchman and sent it back. So they asked King Peter of Aragon. His wife was the last of the old family, and he happened to be on the African coast with a fleet, quite close by. He was on a crusade, he said. He came, and was crowned at Palermo.
+
+Charles was so angry that he chewed his sceptre. They needn’t have a war, he said. They would have a duel, with a hundred knights each, at Bordeaux, on 1 June 1283. On the day Peter came early in the morning. Charles wasn’t there yet. He rode round the lists, had a notary write down that his opponent hadn’t come, and left. Some hours later Charles arrived, and Peter wasn’t there, and he had it written down too. They had both won.
+
+The war went on for twenty years. Charles was left with the mainland half, and went on calling himself King of Sicily, so that for a long time there were two kingdoms of Sicily. That is why the country down there was called the Two Sicilies until Italy was united. There is a story that the word Mafia is made up of the first letters of what they shouted that night. Somebody invented it much later.
+
+=== courtrai1302
+@meta 1302.53|1302年7月11日|11 July 1302|b|科特赖克战役（金马刺）|Battle of the Golden Spurs|法兰西与佛兰德|France and Flanders|3.272,50.827|FR
+@zb 织布的、杀猪的、卖鱼的，站在水沟后面等法国骑士。打完了捡到五百副金马刺。
+@eb Weavers, butchers and fishmongers stood behind a ditch and waited for the knights of France. Afterwards they picked up five hundred pairs of golden spurs.
+@key County of Flanders|1301
+@st 水沟/The ditches|7月11日中午/Noon|1302.53|1302年7月11日/11 July 1302
+@st 早上好/Good day to you|下午/Afternoon|1302.531|1302年7月11日下午/11 July 1302, afternoon
+@col F=#2b4fa0 V=#8a6a1f
+b|V|0|v1|3.285,50.828|76,13|-50|佛兰德市民军/The Flemish townsmen|e d=-40,-26 k=f:fla
+b|F|0|f1|3.315,50.815|66,14|-50|阿图瓦伯爵，法国骑士/Robert of Artois and the knights of France|s d=40,14 k=f:fra0 cav
+w|F|5|0|3.305,50.812 3.3,50.816 3.295,50.82|弩手打得正好/The crossbowmen, doing nicely|e d=-14,16
+w|F|8|1|3.325,50.825 3.31,50.829 3.295,50.832|冲过水沟/Over the ditches|s d=14,-8 k=f:fra0 i=knight,58,.2,40,14,f
+w|F|7|1|3.31,50.808 3.3,50.814 3.285,50.82||
+b|V|1|v1|3.283,50.828|72,14|-50|佛兰德人没有动/The Flemings stand still|e d=-40,-22 k=f:fla
+w|V|6|1|3.285,50.832 3.295,50.826 3.305,50.82||
+x|1|3.293,50.826|
+i|pike|34|1|3.262,50.835|
+p|科特赖克/Kortrijk|*|3.265,50.828|e d=-8,14
+g|莱厄河/Lys|15|*|3.24,50.845|dk
+g|赫鲁宁厄溪/Groeninge brook|13|*|3.33,50.842|dk
+c|robertart2|F|fra0|*|3.385,50.8|阿图瓦的罗贝尔二世/Robert II of Artois|法军统帅/French commander
+c|coninck|V|fla|*|3.19,50.815|彼得·德·科宁克/Pieter de Coninck|织工行会/Of the weavers’ guild
+@tags 战役/Battle,佛兰德/Flanders,法兰西/France
+@res 佛兰德胜/Flemish victory
+@A fla 佛兰德/Flanders;coninck|彼得·德·科宁克/Pieter de Coninck|织工/Weaver;gulik|于利希的威廉/William of Jülich|统帅之一/A commander
+@B fra0 法兰西/France;robertart2|阿图瓦的罗贝尔二世/Robert II of Artois|统帅/Commander
+@u pike|约 8,000–10,000 步兵/8,000–10,000 on foot|约 100–300/100–300|军队/Army|约 2,500 骑，5,500 步兵/2,500 horse, 5,500 foot|骑士约 1,000 以上/1,000 or more knights|knight
+@zh
+佛兰德是全欧洲织布最好的地方，羊毛从英格兰来，布卖到君士坦丁堡。这块地归法国国王，国王是美男子腓力四世。他带着王后到布鲁日玩，王后一看街上太太们的穿戴，说，我以为就我一个王后，这儿有六百个。国王想，这里可以多收点税。
+
+税就收了，招待国王的酒席钱也摊在老百姓头上。带头闹的是个织布的，彼得·德·科宁克，矮个子，一只眼睛，很穷，很会讲话。1302 年 5 月 18 日早上，他们在布鲁日挨家找法国兵，也是用念词的办法，叫人说盾牌和朋友，法国人念不好那个音。这一天叫布鲁日晨祷。
+
+国王派表亲阿图瓦伯爵带兵来，两千五百个骑士，是当时最好的。伯爵一辈子没输过。佛兰德人在科特赖克城外等着，八九千个，织布的，漂布的，屠夫，卖鱼的，按行会站，手里拿一根大木棒，头上包铁，铁上安一根钉子，名字叫“你好”。
+
+他们专门挑了块烂地方，面前是两条溪水，自己又挖了好些沟，用树枝盖上，背后是河，跑也没处跑。带兵的贵族把马都牵走了，跟大家一起站着，叫每人抓一把土放进嘴里，下了命令：不抓俘虏，也不准捡东西，谁捡就杀谁。
+--
+法国的弩手先上，射得很好，佛兰德人往后退了一截。眼看步兵就要打赢了。伯爵说，步兵退下来，让骑士上。有位将军劝他，说这地不行，他问，你是害怕了吗？那位说，您要是跟着我的马尾巴走，会走得很远的。他们冲过了自己的步兵，有的弩手把弓弦砍了丢下弩，给马让路。
+
+到了溪边，马得跳，有的跳过去了，有的掉进去了，跳过去的没有几步可以跑，慢吞吞地撞上了一排长矛，长矛后面就是“你好”。左边右边都停住了。中间冲进来一点，后备队又把他们推出去了。然后佛兰德人往前走，把骑士们往沟里赶。
+
+骑士打仗有个规矩，打输了把手套交给对方，坐下来喝一杯，等家里送赎金。卖鱼的不懂这个，也不会讲法语，再说也不准抓俘虏。阿图瓦伯爵的马叫一个大个子修士打倒了，他说我投降，他们说，听不懂法语。总司令、元帅、几十位伯爵和男爵，都在那儿了。骑在后面的一看，调头走了。
+
+晚上他们从地上捡了五百来副金马刺，骑士才能戴的，挂在科特赖克圣母教堂的天花板上。巴黎很多人家都穿黑的，因为没有男人了。八十年后法国人打回来，把马刺取走，顺便烧了城。
+
+7 月 11 日现在是比利时讲荷兰语那一半的节日，放假。其实那天佛兰德这边也有讲法语的，法国那边也有讲佛兰德话的。
+@en
+Flanders made the best cloth in Europe. The wool came from England and the cloth went as far as Constantinople. It belonged to the King of France, who was Philip IV, the Fair. He took the Queen to see Bruges. She looked at the ladies in the street. “I thought that I was the only queen,” she said, “and I see six hundred.” It struck the King that there might be room for some more taxes.
+
+So there were more taxes, and the bill for the King’s reception was sent to the people as well. The one who stirred them up was a weaver called Pieter de Coninck. He was short, had one eye, was very poor, and could talk. On the morning of 18 May 1302 they went from house to house in Bruges looking for French soldiers. Here too there was a password, shield and friend, and a Frenchman couldn’t get his tongue round it. It is called the Matins of Bruges.
+
+The King sent his cousin Robert of Artois, with two and a half thousand knights, the best in the world. Robert had never lost a battle. The Flemings waited outside Kortrijk. There were eight or nine thousand of them, weavers, fullers, butchers and fishmongers, standing by guilds. Many of them had a big wooden club bound with iron, with a spike on the end of it. It was called a good-day.
+
+They had chosen a thoroughly bad piece of ground. There were two brooks in front of it, and they had dug more ditches and covered them with branches. Behind them was the river, and nowhere to run. Their noble commanders had sent the horses away and stood with the rest. Everyone took a little earth and put it in his mouth. No prisoners were to be taken. Nobody was to pick anything up, and if anyone did, the man next to him was to kill him.
+--
+The French crossbowmen went first and shot very well, and the Flemings drew back. The infantry were on the point of winning. The infantry were to stand down, said Robert, and let the knights through. One of his officers told him that the ground was bad. Was he afraid? asked Robert. “Sire,” said the other, “if you come where I am going, you will come well to the front.” They rode over their own infantry. Some of the crossbowmen cut their strings and threw the bows under the horses.
+
+At the brook the horses had to jump. Some got over and some fell in, and those who got over had only a few yards left to run. They came up against a row of pikes at a walk, and behind the pikes was the good-day. On the left and right they stopped dead. In the centre they broke in for a little way, and the reserve pushed them out. Then the Flemings came forward, and drove the knights back into the ditches.
+
+There was a custom among knights. If you lost you gave the other man your glove, sat down and had a drink with him, and waited for the money to come from home. The fishmongers didn’t know about it. They didn’t speak French, and prisoners weren’t allowed in any case. A huge monk brought down Robert’s horse. He surrendered, he said. They didn’t understand French, they told him. The Constable, two Marshals, and some sixty counts and barons were lying there. The ones at the back looked, and turned their horses round.
+
+In the evening they collected about five hundred pairs of golden spurs, which only knights could wear, and hung them from the ceiling of the Church of Our Lady in Kortrijk. Eighty years later the French came back, took them down, and burned the town while they were there.
+
+The 11th of July is a holiday now for the Dutch-speaking half of Belgium. There were people who spoke French on the Flemish side that day, as a matter of fact, and people who spoke Flemish on the French one.
+
+=== bannockburn1314
+@meta 1314.48|1314年6月23–24日|23–24 June 1314|b|班诺克本战役|Battle of Bannockburn|苏格兰独立战争|The Scottish wars|-3.93,56.09|EN SC
+@zb 开打以前，一位英格兰骑士看见苏格兰国王骑着匹小马在散步，就冲过去了。
+@eb Before it had properly begun, an English knight saw the King of Scots riding about on a pony, and charged him.
+@key Kingdom of Scotland|1313
+@st 我的好斧子/My good axe|6月23日/23 June|1314.48|1314年6月23日/23 June 1314
+@st 两条溪中间/Between two streams|6月24日/24 June|1314.483|1314年6月24日/24 June 1314
+@col E=#a5342a S=#2b4fa0
+w|E|8|0|-3.86,56.03 -3.9,56.05 -3.935,56.068|爱德华二世，从南边来/Edward II, from the south|s d=14,8 k=f:engr i=knight,58,.2,40,6,f
+b|S|0|s1|-3.95,56.08|44,16|30|布鲁斯，在新林子里/Bruce, in the New Park|e d=-28,-6 k=f:sc
+w|E|5|0|-3.87,56.05 -3.89,56.085 -3.915,56.1|克利福德绕过去/Clifford goes round|s d=14,-6
+b|S|1|s1|-3.93,56.092|13,30|-20|长矛圆阵/The schiltrons|e d=-20,-20 k=f:sc
+b|S|1|s2|-3.925,56.082|13,30|-20||
+b|S|1|s3|-3.932,56.102|13,30|-20||
+w|S|7|1|-3.925,56.095 -3.91,56.097 -3.898,56.098|往前走/They walk forward|m d=-10,-34 i=pike,34,.5,0,40,n
+b|E|1|e1|-3.885,56.095|30,54|-20|英格兰军挤在溪边/The English, jammed between the burns|s d=22,10 k=f:engr
+w|S|5|1|-3.97,56.075 -3.95,56.08 -3.935,56.086|伙夫和杂役从山上下来/The camp followers come down the hill|e d=-12,14
+w|E|5|1|-3.89,56.105 -3.92,56.12 -3.94,56.125|国王往斯特灵跑/The King makes for Stirling|s d=16,-10 dash
+x|1|-3.905,56.092|
+p|斯特灵城堡/Stirling Castle|*|-3.948,56.124|e d=-10,-2
+g|福斯河/River Forth|15|*|-3.86,56.125|dk
+g|班诺克溪/Bannock Burn|13|*|-3.885,56.065|dk
+c|bruce|S|sc|*|-4.06,56.06|罗伯特·布鲁斯/Robert the Bruce|苏格兰王/King of Scots
+c|edward2|E|engr|*|-3.78,56.075|爱德华二世/Edward II|英格兰王/King of England
+@tags 战役/Battle,苏格兰/Scotland,英格兰/England
+@res 苏格兰胜/Scottish victory
+@A sc 苏格兰/Scotland;bruce|罗伯特·布鲁斯/Robert the Bruce|国王/King;douglas|詹姆斯·道格拉斯/James Douglas|将领/Captain
+@B engr 英格兰/England;edward2|爱德华二世/Edward II|国王/King;bohun|亨利·德·博恩/Henry de Bohun|骑士/Knight
+@u pike|约 6,000–7,000/6,000–7,000|约 200–4,000，说法不一/200–4,000, accounts differ|军队/Army|约 1.3–2 万/13,000–20,000|约 1 万，含骑士数百/About 10,000, with several hundred knights|knight
+@zh
+苏格兰没有国王了，请英格兰的爱德华一世来当裁判，看十三个人里谁该当。他挑了一个，然后说，既然是我挑的，你们就都归我。打了二十年。他死以前叫儿子把他的骨头煮出来带着，接着打苏格兰人。儿子爱德华二世没有带。他喜欢划船、挖沟、跟工匠聊天。
+
+罗伯特·布鲁斯自己把王冠戴上了，一开头很惨，老婆女儿给抓走，三个弟弟砍了头，自己躲在岛上。据说他在山洞里看一只蜘蛛织网，断了六回，第七回织成了，他就又出来了。这个故事是五百年后一位小说家写红的。他一座一座把城堡拿回来，办法很省事，有一回装在草车里进去，有一回披着牛皮爬进去。
+
+剩下斯特灵城堡。他弟弟围着没有事干，跟守将说好，明年夏至以前要是没有援军，你就投降，跟下棋一样。布鲁斯知道了气得不行，这不是请英格兰人来吗？英格兰人就来了，差不多两万人，二十年来最大的一支，后面的大车排起来有几十里长。
+
+6 月 23 日，布鲁斯骑着一匹小马在队伍前面看地方，手里拿着把小斧子。英格兰骑士亨利·德·博恩认出他头上的王冠，端起长矛就冲过来。布鲁斯等他到了跟前，马一偏，在镫子上站起来，一斧子，头盔和脑袋都开了。将军们说，陛下，您这样多危险。他看看手里，说，把我的好斧子弄断了。
+--
+英格兰人晚上过了班诺克溪扎营，那是块湿地，两边都是溪，马都没有卸鞍子，也没有睡。天亮，苏格兰人从林子里走出来了，都是步兵，一人一根四米长的矛，走到一半跪下了。爱德华说，他们求饶了！旁边的人说，是求饶，不过是求上帝。
+
+骑士一批一批撞上矛尖。苏格兰人的圆阵不是站着挨打的，是往前走的，练了一个春天。英格兰人给推着往后，后面是自己人，再后面是溪。弓箭手排在最后头，射出去的箭多半落在前面自己人背上。
+
+打到一半，山上又下来一支人，举着旗子。其实是苏格兰的伙夫、马夫、赶车的，把床单绑在杆子上，下来看看能不能捡点东西。英格兰人以为是新的军队，就垮了。溪里填满了人和马，后面的可以踩着过去，鞋底都不湿。国王跑到斯特灵城堡，守将说，您进来，明天我就得把您也交出去，说好的。他骑马跑到海边，坐了条渔船。
+
+他丢了印章，丢了盾牌，还丢了一位诗人，叫巴斯顿，本来是带来写胜利的，苏格兰人说，那你给我们写一首吧，写完放你走。诗还在，写得愁眉苦脸的。
+
+又拖了十四年，英格兰才承认苏格兰是另一个国家。那时候爱德华二世已经给老婆和她的情人关起来，死了。1603 年两边共一个国王，那个国王是布鲁斯家的后代，是从苏格兰去的。
+@en
+Scotland had no king, and asked Edward I of England to judge which of thirteen candidates it should be. He picked one. Since he had done the picking, he told them, they all belonged to him. That was twenty years of war. When he was dying he asked his son to boil his bones and carry them along against the Scots. His son, Edward II, didn’t. He liked rowing, and digging ditches, and talking to craftsmen.
+
+Robert the Bruce had himself crowned, and it began very badly. His wife and daughter were captured, three of his brothers were beheaded, and he hid on an island. He is supposed to have watched a spider in a cave. It tried to fix its web six times and failed, and the seventh time it did it, and so he came out again. It was a novelist who made the story famous, five hundred years later. He got the castles back one at a time, and cheaply. Once they went in under a load of hay, and once they crawled up under cowhides and were taken for cattle.
+
+That left Stirling. His brother was besieging it and was bored, and came to an arrangement with the commander. If nobody relieved him by midsummer of next year he was to surrender. Bruce was furious. It was an invitation to the English, and they came, some twenty thousand of them, the biggest army in a generation. The wagons at the back would have stretched for sixty miles.
+
+On 23 June Bruce was riding along the front on a pony, having a look at the ground, with a small axe in his hand. An English knight called Henry de Bohun saw the crown on his head, put down his lance and charged. Bruce waited until he was there, turned the pony aside, stood up in the stirrups, and split his helmet and his head in one blow. His captains told him that he had no business to take such risks. He was looking at what was in his hand. “I have broken my good axe,” he said.
+--
+That night the English crossed the Bannock Burn and camped on wet ground between two streams. The horses stayed saddled, and nobody slept. At daybreak the Scots came out of the wood. They were all on foot, each with a spear twelve feet long. Halfway across they knelt down. “They are asking for mercy!” said Edward. They were, he was told, but not from him.
+
+The knights rode on to the points, one lot after another. The Scots didn’t just stand there in their rings of spears. They had been practising all spring, and they walked forward. The English were pushed back on to their own people, and behind those was the stream. The archers had been put at the back, and most of what they shot landed on the English in front.
+
+In the middle of it more men came over the hill, with banners. They were the Scottish cooks, grooms and carters. They had tied sheets to poles, and were coming down to see if there was anything to pick up. The English thought that it was a new army, and that finished it. The burn was so full of men and horses that you could cross it without getting your feet wet. The King rode to Stirling Castle. Come in by all means, said the commander, but tomorrow I shall have to hand you over with the rest, because it was agreed. He galloped to the coast and got into a fishing boat.
+
+He had lost his seal, his shield and a poet. The poet was called Baston, and had been brought along to describe the victory. He might describe theirs, said the Scots, and then he could go home. We still have the poem. It is a gloomy one.
+
+It took another fourteen years before England agreed that Scotland was a separate country. By then Edward II had been locked up by his wife and her lover, and was dead. In 1603 the two came to share a king. He was a descendant of Bruce’s, and went down from Scotland.
+
+=== templars1307
+@meta 1307.78|1307年10月13日|13 October 1307|e|逮捕圣殿骑士|The arrest of the Templars|法兰西|France|2.36,48.862|FR PO
+@zb 法国国王欠圣殿骑士团很多钱。一个星期五的早上，他把全国的圣殿骑士都抓了。
+@eb The King of France owed the Templars a great deal of money. One Friday morning he had every Templar in France arrested.
+@key Kingdom of France|1306
+@who philip4|美男子腓力四世/Philip IV the Fair|法国国王/King of France;molay|雅克·德·莫莱/Jacques de Molay|圣殿骑士团大师/Master of the Temple;clement5|克雷芒五世/Clement V|教宗/Pope
+@zh
+圣殿骑士团最早是九个骑士，在耶路撒冷保护朝圣的人，穷得两个人骑一匹马，印章上就是这么画的。两百年后，他们在全欧洲有几千处庄园。你在巴黎交钱，拿一张写着密码的纸，到耶路撒冷取钱，路上强盗抢了也没有用。国王们的钱也放在他们那里。1291 年阿克丢了，圣地没有了，他们剩下的就是钱。
+
+法国国王腓力四世长得很漂亮，不说话，光看着人。有位主教说，他既不是人，也不是野兽，是一座雕像。他打仗花钱，把银币越铸越轻，把犹太人赶走，财产留下，又对伦巴第的银行家来了一回。有一次巴黎老百姓为钱闹事，追着他打，他躲进了圣殿骑士团的塔楼，住了几天，把里面看清楚了。
+
+1307 年 9 月，他给全国的官员寄了一封信，说到某一天再拆。10 月 13 日，星期五，天亮的时候，全国一起动手。头一天，大师莫莱还在宫里，给国王弟媳妇的葬礼抬棺材呢。罪名都写好了：进团的时候朝十字架吐唾沫，亲不该亲的地方，拜一个会说话的头，叫巴风特。
+
+审问的人先用刑，再记录。脚上抹了油放在火上烤，有个骑士后来出庭，带着从自己脚后跟掉下来的几块骨头。一百三十八个人里，一百三十四个承认了。莫莱也承认了，七十来岁。后来教宗派人来问，他们又都说不是真的。国王说，承认了又反悔，就是又犯，把五十四个人拉到巴黎城外，一天烧了，他们一直喊到死，说骑士团是清白的。
+
+教宗克雷芒五世是法国人，住在阿维尼翁，不敢得罪国王，拖了五年，说，证据不够判他们有罪，不过名声已经坏了，就解散吧。钱归医院骑士团。国王说保管费、审判费、伙食费要扣一扣，扣到最后，医院骑士团说还得倒贴。
+
+1314 年 3 月，在巴黎圣母院门口宣布莫莱终身监禁，他忽然大声说，我有罪，我的罪是怕疼，说了假话，骑士团是干净的。国王听说了，等不到第二天，当天傍晚在塞纳河的一个小岛上把他烧了。
+
+据说他在火里喊，教宗克雷芒，国王腓力，一年之内，上帝面前见。这话是后来的人写的。不过教宗下个月死了，国王十一月打猎从马上摔下来也死了，三个儿子轮流当国王，十四年里全死了，没有留下儿子。英格兰国王说，那该我了，于是打了一百年。
+
+骑士团的宝藏和船队到哪儿去了，写了几百本书。国王要是找到了，后来也不会接着缺钱。大家说十三号星期五不吉利是从这儿来的，那是二十世纪的说法。2001 年，梵蒂冈的档案里翻出一张放错了地方的羊皮纸，上面写着，1308 年教宗的人审过莫莱他们，赦免了。
+@en
+The Templars began as nine knights who guarded pilgrims at Jerusalem. They were so poor that two men rode one horse, and that was what they had on their seal. Two hundred years later they had thousands of estates all over Europe. You paid in your money in Paris and were given a paper in cipher, and in Jerusalem they paid you out. If robbers took it on the way it was no use to them. Kings kept their money there as well. In 1291 Acre fell and there was no Holy Land any more, and what the Templars had left was the money.
+
+King Philip IV of France was very handsome, and never said anything, but only looked at people. He was neither man nor beast, said one bishop, he was a statue. His wars were expensive. He made the silver coins lighter and lighter. He expelled the Jews and kept their property, and then he did the same with the Lombard bankers. Once the people of Paris rioted about the money, and he had to take refuge in the Templars’ tower. He was there for some days, and had a good look round.
+
+In September 1307 he sent a letter to his officers all over the country, with orders to open it on a certain day. At dawn on Friday 13 October they all struck at once. Only the day before, the Master, Jacques de Molay, had been at court, carrying a corner of the pall at the funeral of the King’s sister-in-law. The charges were ready. When a man joined he spat on the cross, and kissed people where one doesn’t, and they worshipped a talking head called Baphomet.
+
+They used torture first and took notes afterwards. A man’s feet were greased and held to the fire. One of them came into court later with some small bones, which had dropped out of his heels. Of a hundred and thirty-eight men in Paris a hundred and thirty-four confessed. So did Molay, who was well over sixty. When the Pope sent somebody to ask, they said that it wasn’t true. Then they had relapsed, said the King. Fifty-four of them were burned in a single day in a field outside Paris, and all of them cried out to the end that the Order was innocent.
+
+The Pope, Clement V, was a Frenchman. He settled at Avignon and was afraid of the King. He put it off for five years. There wasn’t enough evidence to condemn them, he then said, but they had such a bad name by now that they had better be dissolved. The property was to go to the Hospitallers. The King deducted something for storage, for legal costs and for board. By the time that he had finished, said the Hospitallers, they were out of pocket.
+
+In March 1314, in front of Notre-Dame, Molay was sentenced to prison for life. Suddenly he spoke up. He was guilty, he said. His guilt was that he had been afraid of the pain and had told lies. The Order was clean. The King didn’t wait until the next day. He had him burned that evening on a little island in the Seine.
+
+From the fire, they say, he called on Pope Clement and King Philip to meet him before God within the year. That was written down by later people. But the Pope did die the next month. In November the King fell from his horse, out hunting, and died too. His three sons were kings one after the other, and in fourteen years they were all dead and hadn’t left a son between them. Then it is my turn, said the King of England, and there was a war about it for a hundred years.
+
+There are hundreds of books about what became of the treasure and the ships. If the King had found any he wouldn’t have gone on being so short of money. People say that this is why Friday the 13th is unlucky, but nobody said so before the twentieth century. In 2001 a parchment turned up in the Vatican archives, filed in the wrong place. In 1308, it says, the Pope’s men had examined Molay and the others, and absolved them.
+
+=== hus1415
+@meta 1415.51|1415年7月6日|6 July 1415|e|扬·胡斯被烧死|The burning of Jan Hus|宗教改革以前|Before the Reformation|9.175,47.66|BO PO
+@zb 皇帝给他写了通行证，保证他平安来去。他只用上了一半。
+@eb The Emperor gave him a safe-conduct, there and back. He used half of it.
+@key Kingdom of Bohemia|1414
+@who hus|扬·胡斯/Jan Hus|布拉格讲道人/Preacher in Prague;sigismund|西吉斯蒙德/Sigismund|德意志国王/King of the Romans;zizka|扬·杰士卡/Jan Žižka|胡斯派将军/Hussite general
+@zh
+天主教有三个教宗，一个在罗马，一个在阿维尼翁那边，一个在比萨选出来的，互相开除，每人都收税。匈牙利王西吉斯蒙德这时候也是德意志国王，从尼科波利斯逃回来以后，一直想干一件大事。他叫大家到康斯坦茨来开会，一座湖边小城，本来六千来人，一下子来了好几万，主教、公爵、面包师、吹笛子的，据本地人数过，还有七百个做另一种生意的女人。
+
+布拉格有位大学老师叫胡斯，在一座小教堂里用捷克话讲道，挤三千人。他讲教宗的赎罪券是骗钱，讲犯了大罪的主教不算主教，讲老百姓领圣餐也该喝那杯酒。会上说，来，讲清楚。西吉斯蒙德给他写了通行证，自由来，自由停留，自由回去。胡斯写信给朋友，说大概回不来了。
+
+到了没几个星期，枢机们请他去谈一谈，就关起来了，关在修道院厕所旁边。西吉斯蒙德听了很生气，枢机们说，跟异端说话不用算数，他也就算了。当面审他那天，胡斯看着他说，我是凭您的保证来的。大家看见西吉斯蒙德脸红了。一百年后皇帝查理五世在沃尔姆斯，有人劝他把路德抓起来，他说，我不想像我的前任那样脸红。
+
+他们把胡斯没有写过的话也念给他听，要他认错。他说，我没有讲过的，我怎么收回？要是用《圣经》告诉我哪里错了，我就改。1415 年 7 月 6 日，剥了他的教士衣服，头上戴一顶纸帽子，画着三个鬼，绑在木桩上。传说有个老太太也抱着柴来添，他说，多么虔诚的单纯啊。捷克话里胡斯是鹅的意思，后来路德派的人说他讲过，你们今天烧一只鹅，一百年后会来一只天鹅，你们烧不动。骨灰倒进了莱茵河，免得有人留。
+
+捷克人炸了锅。1419 年，布拉格市政厅的窗户里扔出来十几位议员，底下的人拿长矛接着。这是头一回，后来还有。西吉斯蒙德要来当波希米亚王，教宗给他办了五次十字军，五次都给打了回去。
+
+带兵的是个独眼老贵族，叫杰士卡，手下都是农民。他把大车连成一圈，铁链拴着，车上架小炮，骑士冲过来就轰。后来另一只眼睛也瞎了，还是没有输过。有一次十字军远远听见他们唱歌，就跑了。榴弹炮和手枪，欧洲好些国家用的这两个词，就是从捷克话来的。他死的时候，据说叫人把自己的皮剥下来做面鼓，敌人听见就会怕。这个故事多半是对面编的。
+
+最后是他们自己分成两派打垮了自己。教会让了一步，准他们喝那杯酒。会议倒也有成绩：三个教宗都下了台，选了一个新的。其中一位听见风声不对，换了马夫的衣服，趁比武的时候骑马溜了，给抓了回来，罪名有五十四条，念的时候删了十六条，说念出来不好听。
+@en
+The Catholic Church had three popes. One was in Rome, one belonged to Avignon, and one had been elected at Pisa. They excommunicated one another, and all of them collected taxes. Sigismund, the King of Hungary who got away from Nicopolis in a fishing boat, was King in Germany too by now, and wished to do something important. He called everyone to a council at Constance. It was a town of about six thousand, on a lake, and tens of thousands arrived, bishops and dukes, bakers and flute players. Somebody local counted seven hundred ladies who had come on business of another sort.
+
+In Prague there was a university teacher called Hus, who preached in Czech in a chapel that held three thousand. The Pope’s indulgences were a swindle, he said. A bishop in mortal sin was no bishop. At Communion ordinary people ought to have the wine as well. The Council asked him to come and explain himself. Sigismund wrote him a safe-conduct, so that he might freely come, stay and return. Hus wrote to his friends that he probably wouldn’t be back.
+
+He had been there a few weeks when the cardinals asked him in for a talk, and locked him up, in a monastery, next to the latrine. Sigismund was angry. One needn’t keep one’s word to a heretic, the cardinals told him, and he left it at that. At the trial Hus looked at him and said that he had come on the King’s own promise. People saw Sigismund go red. A hundred years later, at Worms, somebody advised the Emperor Charles V to seize Luther. He had no wish, said Charles, to blush like his predecessor.
+
+They read out things that he had never written, and told him to take them back. How could he take back what he hadn’t said? If they would show him from the Bible that he was wrong, he would give way. On 6 July 1415 they stripped him of his priest’s robes, put a paper hat on him with three devils on it, and tied him to a stake. It is said that an old woman came up with her own bundle of sticks. “Holy simplicity!” said Hus. In Czech his name means a goose. The Lutherans told a story afterwards that he had said that they were burning a goose today, but in a hundred years there would be a swan, and that one they wouldn’t burn. His ashes were tipped into the Rhine, so that nobody could keep any.
+
+The Czechs exploded. In 1419 a number of councillors came out of the windows of the town hall in Prague, and there were pikes underneath. It was the first time, and not the last. Sigismund meant to be King of Bohemia. The Pope gave him five crusades for it, and all five were beaten.
+
+The Czechs were led by an old nobleman with one eye called Žižka, and most of his men were peasants. He put farm wagons in a ring, chained them together and mounted small guns on them, and when the knights charged he fired. Later he lost the other eye, and he still never lost a battle. Once a crusade heard them singing in the distance and ran away. Two words used all over Europe, howitzer and pistol, come from the Czech. When he died he is supposed to have left orders that his skin was to be made into a drum, so that the enemy should hear it and be afraid. The enemy probably made that up.
+
+In the end they split into two parties and destroyed themselves. The Church gave way a little and let them have the wine. The Council did get something done. All three popes went, and there was a new one. One of the three had seen which way the wind was blowing. He dressed up as a groom and rode off during a tournament, and was brought back. There were fifty-four charges against him. Sixteen of them weren’t read out, because they were too shocking.
+
+=== pavia1525
+@meta 1525.15|1525年2月24日|24 February 1525|b|帕维亚战役|Battle of Pavia|意大利战争|The Italian Wars|9.17,45.21|FR HR SP
+@zb 法国国王在公爵的猎场里过冬。天没亮，有人把围墙拆了个洞。
+@eb The King of France was spending the winter in a duke’s hunting park. Before dawn somebody made a hole in the wall.
+@key Kingdom of France|1524
+@st 墙上的洞/A hole in the wall|2月24日天亮前/Before dawn|1525.15|1525年2月24日/24 February 1525
+@st 国王冲锋/The King charges|早上/Morning|1525.151|1525年2月24日早上/24 February 1525, morning
+@col F=#2b4fa0 H=#8a6a1f
+w|H|8|0|9.24,45.21 9.23,45.245 9.205,45.25|兰努瓦、佩斯卡拉，绕到北墙/Lannoy and Pescara, round to the north wall|s d=14,-8 k=f:bur i=pike,34,.3,40,10,f
+b|F|0|f1|9.155,45.225|40,14|0|弗朗索瓦一世的营地/Francis I’s quarters|e d=-26,-6 k=f:fra
+b|F|0|f2|9.18,45.195|50,10|20|围城的法军/The besiegers|s d=30,14
+b|H|01|pv|9.157,45.187|20,16|0|帕维亚守军，饿着/The garrison of Pavia, hungry|e d=-16,14 k=f:hre
+w|F|8|1|9.155,45.235 9.17,45.232 9.185,45.23|国王带着骑士冲/The King and his knights charge|e d=-14,-10 k=f:fra i=knight15,58,.4,-10,-36,n
+b|H|1|h1|9.205,45.225|50,14|70|西班牙火绳枪手，躲在树后面/Spanish arquebusiers among the trees|s d=16,-14 k=f:bur
+w|H|7|1|9.2,45.238 9.19,45.235 9.18,45.228||
+w|H|6|1|9.157,45.195 9.165,45.205 9.172,45.215|守军也冲出来/The garrison sallies out|e d=-14,-2 k=f:hre
+w|F|5|1|9.17,45.2 9.15,45.18 9.13,45.165|瑞士人往河边跑/The Swiss make for the river|e d=-12,8 k=f:ch0 dash
+x|1|9.185,45.225|
+g|提契诺河/Ticino|15|*|9.11,45.175|dk
+g|猎场/The park|16|*|9.185,45.27|
+c|francis1|F|fra|*|9.06,45.24|弗朗索瓦一世/Francis I|法国国王/King of France
+c|pescara|H|bur|*|9.3,45.18|佩斯卡拉侯爵/Marquis of Pescara|皇帝军将领/Imperial commander
+@tags 战役/Battle,意大利/Italy,哈布斯堡/Habsburgs
+@res 皇帝军胜/Imperial victory
+@A bur 皇帝军/Imperial army;pescara|佩斯卡拉侯爵/Marquis of Pescara|步兵/Infantry;lannoy|兰努瓦/Charles de Lannoy|那不勒斯总督/Viceroy of Naples;charles5|查理五世/Charles V|皇帝，在西班牙/Emperor, in Spain
+@B fra 法兰西/France;francis1|弗朗索瓦一世/Francis I|国王/King;palice|拉帕利斯/La Palice|元帅/Marshal
+@u pike|约 2.3 万/About 23,000|约 500–1,000/500–1,000|军队/Army|约 2.5 万/About 25,000|约 8,000–12,000/8,000–12,000|knight15
+@zh
+当皇帝要选，七个人投票。1519 年，法国国王弗朗索瓦想当，西班牙国王查理也想当。查理跟银行家富格尔借的钱多一点，就当上了。法国往四面一看，全是他家的地。弗朗索瓦二十几岁，两米高，喜欢打猎、打仗、女人和达·芬奇，写信对查理说，咱们像两个人追同一位小姐，不要伤和气。然后就打了四十年，两个人死了，儿子接着打。
+
+1524 年秋天他翻过山拿了米兰，去围帕维亚。围了三个月，没下来，冬天就住在米兰公爵的大猎场里，里面有鹿，围墙二十里长，他叫人送来酒和戏班子。城里在吃驴，教堂的银器都化成了钱发给兵。皇帝的军队来解围，也没有钱，当兵的说再不发饷就回家了。将军们商量，明天就发不出来了，那就今天打吧。
+
+2 月 24 日，正好是皇帝查理二十五岁的生日。半夜里，工兵用木头桩子去撞猎场的墙，不敢用炮，怕吵醒人。撞了好几个钟头才撞开三个洞，两万人在衬衣外面套了件白衬衣当记号，摸进去了，天有大雾。
+--
+法国人的大炮开头打得很好，对面的队伍里胳膊和脑袋乱飞。弗朗索瓦看见对面的骑兵有点退，对旁边的人说，今天我才真是米兰公爵了，带着全法国最贵的骑士冲了出去。正好冲到自己的炮前面。炮就停了。
+
+骑兵是冲垮了。然后树后头和沟里出来一千五百个西班牙火绳枪手，是佩斯卡拉侯爵叫他们散开躲着的，一个一个瞄。骑士们停在那里转圈，一身好铠甲，找不到冲谁。一个多钟头，法国的贵族差不多都躺在那儿了，跟阿金库尔那天一样多。守军也饿着肚子冲了出来，瑞士人往河边跑，桥给自己人拆了。
+
+国王的马死了，自己站着打，脸上和手上都有伤，一群兵抢着要抓他，差一点把他撕了，因为他值很多钱。总督兰努瓦跑过来跪下，国王把剑给了他。晚上他写信给妈妈，说，除了荣誉，我什么都丢了，还有命，命还在。大家后来就只记得前半句。
+
+死的人里有一位老元帅拉帕利斯。他的兵给他编了首歌，意思是死前一刻钟他还很勇敢，唱着唱着唱走了样，成了：死前一刻钟，他还活着。法国人到今天管这种废话叫拉帕利斯。
+
+弗朗索瓦关在马德里，病得差点死了，一年后签了字，把勃艮第给皇帝，两个儿子留下来当人质，一个八岁，一个快七岁。一过边界，他跳上马就喊，我又是国王了！然后说，关着的时候签的，不算。两个孩子在牢里关了四年，回家的时候小的把法国话都忘了，他后来当了亨利二世。
+
+他妈妈在他关着的时候，悄悄派人到君士坦丁堡去，第一个使者路上给人杀了，第二个把信藏在靴子里。苏莱曼苏丹回信说，国王打输了，给人抓了，不是什么稀奇事，你放心，我的马日夜都备着鞍子。第二年他就到了匈牙利，在莫哈奇。又过一年，皇帝那支还是没有拿到饷的军队，自己走到罗马去了。
+@en
+An emperor had to be elected, and there were seven votes. In 1519 King Francis of France wanted it, and so did King Charles of Spain. Charles had been able to borrow rather more from the bankers, and he got it. The French looked round, and his lands were on every side of them. Francis was in his twenties, over six feet tall, and fond of hunting, war, women and Leonardo da Vinci. They were like two men courting the same lady, he had written to Charles, and needn’t fall out about it. They then fought each other for as long as they lived, and their sons went on with it.
+
+In the autumn of 1524 he crossed the mountains, took Milan, and laid siege to Pavia. After three months it was still there. He spent the winter in the Duke of Milan’s hunting park, which had deer in it and a wall more than twelve miles round, and sent for wine and actors. In the town they were eating donkeys, and the church plate had been melted down to pay the soldiers. The Emperor’s army came to relieve them, and had no money either. The men said that if they weren’t paid they were going home. The generals talked it over. Tomorrow there would be nothing to pay them with, so they had better fight today.
+
+It was 24 February, which happened to be the Emperor’s twenty-fifth birthday. In the middle of the night the engineers went at the park wall with battering rams. They didn’t use guns, for fear of waking people. It took hours to make three holes. Twenty thousand men had put on white shirts over everything else, so as to know one another, and they went in through the fog.
+--
+The French guns did very well at first, and there were arms and heads flying out of the ranks opposite. Francis saw the enemy’s cavalry give a little. “Now,” he said to the man beside him, “I really am Duke of Milan,” and he charged, with the most expensive knights in France behind him. He charged straight across the front of his own guns, and they had to stop.
+
+They did break the cavalry. Then fifteen hundred Spaniards with arquebuses came out from behind the trees and out of the ditches, where the Marquis of Pescara had told them to scatter and hide, and they picked their men. The knights went round and round in their beautiful armour, and couldn’t find anybody to charge. In an hour or so most of the nobility of France was on the ground, as at Agincourt. The garrison came out too, hungry as it was. The Swiss ran for the river, and their own side had taken away the bridge.
+
+The King’s horse was killed, and he fought on foot, with wounds in his face and hand. A crowd of soldiers nearly tore him to pieces, because he was worth so much. The Viceroy, Lannoy, pushed through and knelt, and the King gave him his sword. That evening he wrote to his mother. Of everything, he said, nothing was left to him but honour, and his life, which was safe. People have only remembered the first half.
+
+Among the dead was an old marshal, La Palice. His soldiers made up a song to say that a quarter of an hour before his death he was still full of fight. It got altered in the singing, until it said that a quarter of an hour before his death he was still alive. The French call a remark of that kind a lapalissade to this day.
+
+Francis was kept in Madrid and nearly died there. After a year he signed. The Emperor was to have Burgundy, and two of the King’s sons as hostages, one of eight and one not yet seven. As soon as he was over the border he jumped on a horse and shouted that he was King again. What one signed in prison, he said, didn’t count. The boys were in prison for four years. When they came home the younger had forgotten his French. He was later Henry II.
+
+While he was locked up his mother had quietly written to Constantinople. The first messenger was murdered on the way. The second had the letter in his boot. Sultan Suleiman answered that it was nothing new for a king to be beaten and taken prisoner, and that he should be of good cheer. “Night and day,” he said, “our horse is saddled.” The next year he was in Hungary, at Mohács. A year after that the Emperor’s army, which still hadn’t been paid, walked to Rome by itself.

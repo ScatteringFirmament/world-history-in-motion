@@ -32,7 +32,6 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 293 罗马帝国有了四个皇帝|Rome now has four emperors|RO
 330 君士坦丁堡落成|Constantinople inaugurated|RO BY
 353 王羲之写《兰亭集序》|Wang Xizhi writes the Orchid Pavilion preface|JN
-378 阿德里安堡战役|Battle of Adrianople|RO Gothia
 383 淝水之战|Battle of Fei River|JN Former Qin
 439 北魏统一北方|Northern Wei unites the north|NW
 493 北魏迁都洛阳|Northern Wei moves to Luoyang|NW
@@ -48,7 +47,6 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 645 日本大化改新|Taika Reform in Japan|JP
 663 白江口之战|Battle of Baekgang|TA KO JP
 690 武则天称帝|Wu Zetian takes the throne|TA
-718 君士坦丁堡挡住阿拉伯围城|Constantinople outlasts the Arab siege|BY UM
 755 安史之乱|An Lushan rebels|TA
 762 巴格达奠基|Baghdad founded|AB
 794 日本迁都平安京|Japan moves its capital to Heian|JP
@@ -66,18 +64,14 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 1163 巴黎圣母院动工|Notre-Dame de Paris begun|FR
 1192 源赖朝当上征夷大将军|Minamoto no Yoritomo becomes shogun|JP
 1206 铁木真成为成吉思汗|Temüjin becomes Genghis Khan|MO
-1241 蒙古军打到匈牙利|Mongols reach Hungary|MO HU
 1271 马可·波罗出发，忽必烈定国号大元|Marco Polo sets off; Kublai names his dynasty Yuan|MO VE
 1274 蒙古第一次攻打日本|First Mongol invasion of Japan|MO JP
 1279 崖山海战，宋亡|End of the Song at Yamen|SO YU
-1314 班诺克本战役|Battle of Bannockburn|SC EN
 1356 金玺诏书，七个人选皇帝|Golden Bull: seven men choose the emperor|HR
 1368 朱元璋称帝|Ming dynasty founded|MI YU
 1378 天主教有了两个教宗|There are now two popes|PO FR
-1402 安卡拉战役，帖木儿抓了苏丹|Timur captures the Sultan at Ankara|OT TI
 1405 郑和第一次下西洋|Zheng He’s first voyage|MI
 1420 紫禁城建成|The Forbidden City completed|MI
-1444 瓦尔纳战役|Battle of Varna|OT HU PL
 1446 世宗颁布训民正音|King Sejong publishes Hangul|KO
 1467 应仁之乱|Ōnin War|JP
 1488 迪亚士绕过好望角|Dias rounds the Cape|PT

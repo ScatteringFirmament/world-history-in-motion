@@ -56,7 +56,7 @@ def parse(txt,fn):
                     elif k=='res': b['res']=two(v)
                     elif k in 'AB': 
                         a=[x.strip() for x in v.split(';')]; f,n_=a[0].split(' ',1); b[k]=dict(f=f,name=two(n_),p=[[(q:=[y.strip() for y in x.split('|')])[0],two(q[1]),two(q[2])] for x in a[1:]])
-                        if f[0]!='b' and f not in FL: err.append(f'{id}: 无旗 {f}')
+                        if f[0] not in 'b0' and f not in FL: err.append(f'{id}: 无旗 {f}')
                     elif k=='u':
                         a=[x.strip() for x in v.split('|')]; assert len(a)==7,a; b.setdefault('u',[]).append([a[0] if a[0]!='0' else 0]+[two(x) if x!='0' else 0 for x in a[1:6]]+[a[6] if a[6]!='0' else 0])
                         for q in(a[0],a[6]):

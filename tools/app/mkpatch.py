@@ -5,6 +5,6 @@ D=next(d for d in (R+'ter/',R+'ter/d/',R+'dem/') if os.path.exists(d+'m_marathon
 for k,v in V.items():
     f=D+f'm_{k}.json'
     if os.path.exists(f) and os.path.exists(R+f'app/ter/p/{k}_l.webp'): m=json.load(open(f)); P[k]=dict(v=v,b=m['b'],z=m['z'],s=m['s'],**({'nf':1} if k in NF else {}))
-ALIAS=dict(nika='fourth',schism='fourth',sack1527='rome410',galileo='rome410',stbarth='brumaire',louis14='versailles',charles1='crystal',partition='poland39')   # 借用别处的地形图
+ALIAS=dict(nika='fourth',schism='fourth',sack1527='rome410',galileo='rome410',stbarth='brumaire',louis14='versailles',charles1='crystal',partition='poland39',avar626='constantinople',siege718='constantinople',rome846='rome410',templars1307='brumaire')   # 借用别处的地形图
 for k,v in ALIAS.items(): P[k]=dict(P[v],src=v)
 open(R+'app/data/patches.js','w').write('window.PATCH='+json.dumps(P,separators=(',',':'))+';\n'); print(len(P))

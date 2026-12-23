@@ -1,0 +1,115 @@
+# fr/fronts.txt + 海岸 + 阵营 -> app/data/zones.js（战线、占领区、控制区要用的数据）
+import json,re,subprocess,os,math
+from shapely.geometry import Polygon,MultiPolygon,Point,box
+from shapely.ops import unary_union
+R=__import__('os').environ.get('WHM_WORK','work')+'/'
+D=json.loads(subprocess.check_output(['node','-e',"const d=require('./bld/dump.js'),s=require('./bld/side.js');const o={};for(const k in d.SCENES){const c=d.SCENES[k];o[k]={st:c.st.map(q=>q.pid||k),n:c.st.length,cl:c.o.filter(x=>'way blk'.includes(x.k)).map(x=>x.c)}}console.log(JSON.stringify({s:o,side:s,P:d.PATCH}))"],cwd=R)); SC=D['s']; SIDE=D['side']; PAT=D['P']
+MAN=dict(avar626={'#7b3a7e':'A'},talas751={'#7a4a2a':'A'},levounion1091={'#b8860b':'A','#7a4a2a':'B'},kalka1223={'#b8860b':'B'},nicopolis1396={'#a5342a':'B'},siege718={'#7a4a2a':'B'},constantinople={'#8ea0e6':'B'},kursk={'#17191c':'A','#a3121b':'B'},yellow={'#5a6067':'A','#234a9c':'B','#17191c':'A'},singapore={'#8ea0e6':'B'},fourth={'#2f5a9e':'A'},hundred={'#7a4f86':'A'},orleans={'#7a4f86':'B'},frederick={'#3f7350':'B','#2f6ea5':'B'},somme={'#23408a':'A'},stalingrad={'#7d6a3a':'B'},chalons={'#3f6b4c':'A'},roncevaux={'#7a4a2a':'A'},bouvines={'#a83a2c':'B'},crecy={'#5b6b73':'B'},blenheim={'#8a6a1f':'A'})
+for k,v in MAN.items(): SIDE.setdefault(k,{}).update(v)
+json.dump(SIDE,open(R+'bld/side.json','w')); print(subprocess.check_output(['node','bld/face.js'],cwd=R).decode().split('\n')[0],'个剪影换向'); FACE=json.load(open(R+'bld/face.json'))
+T=json.load(open(R+'app/data/borders.json')); G=T['objects']['p']['geometries']; A=T['arcs']; tr=T.get('transform')
+def arc(i):
+    a=A[~i if i<0 else i]; o=[]; x=y=0
+    for p in a:
+        if tr: x+=p[0]; y+=p[1]; o.append((x*tr['scale'][0]+tr['translate'][0],y*tr['scale'][1]+tr['translate'][1]))
+        else: o.append(tuple(p))
+    return o[::-1] if i<0 else o
+def geo(g):
+    P=[g['arcs']] if g['type']=='Polygon' else g['arcs']; o=[]
+    for p in P:
+        r=[]
+        for ring in p:
+            q=[]
+            for i in ring: q+=arc(i)[(1 if q else 0):]
+            r.append(q)
+        if len(r[0])>3: o.append(Polygon(r[0],r[1:]).buffer(0))
+    return unary_union(o)
+from functools import lru_cache
+@lru_cache(None)
+def at(y,x0,y0):
+    for g in G:
+        q=g['properties']
+        if q['f']<=y<=q['t']:
+            z=geo(g)
+            if z.contains(Point(x0,y0)): return z
+    print('没有国家',y,x0,y0); return Polygon()
+def coast(pid):
+    f=R+f"ter/coast_{PAT[pid].get('src',pid)}.json"
+    if not os.path.exists(f): return None
+    J=json.load(open(f))
+    if not J: return None
+    o=Polygon()
+    for r in sorted((Polygon(r).buffer(0) for r in J if len(r)>3),key=lambda p:-p.area): o=o.symmetric_difference(r)
+    return o
+def rings(z,pid):
+    w=PAT[pid]['v']; s=(w[2]-w[0]); d=max(2,min(5,int(round(3-math.log10(s)))+1)); z=z.simplify(s/900); o=[]
+    for p in (z.geoms if hasattr(z,'geoms') else [z]):
+        if p.geom_type!='Polygon' or p.area<(s/200)**2: continue
+        o+=[[[round(a,d),round(b,d)] for a,b in r.coords[:-1]] for r in [p.exterior]+[i for i in p.interiors if Polygon(i).area>(s/60)**2]]
+    return o
+pts=lambda s:[[float(v) for v in p.split(',')] for p in s.split()]
+def circ(c,km): x,y=c; k=km/111.2; return [[round(x+k*math.cos(a)/math.cos(math.radians(y)),4),round(y+k*math.sin(a),4)] for a in [i*math.pi/12 for i in range(24)]]
+AR={}; FR={}; DROP={}
+COL={}
+for f in os.listdir(R+'ev'):
+    for b in re.split(r'^=== ',open(R+'ev/'+f).read(),flags=re.M)[1:]:
+        m=re.search(r'^@col (.*)$',b,re.M); COL[b.split('\n')[0].strip()]=dict(x.split('=') for x in m[1].split()) if m else {}
+COL['yellow']=dict(U='#1f3b82',D='#45494e')
+for b in re.split(r'^=== ',open(R+'fr/fronts.txt').read(),flags=re.M)[1:]:
+    L=b.split('\n'); id=L[0].strip(); C=COL[id]; FR[id]=[]; pl=[]; mi=[]; box_=None; spec=False; ocs=False
+    for l in L[1:]:
+        if l.startswith('clip'):
+            for t in l[4:].split(';'):
+                t=t.strip()
+                if t=='*': ocs=True; continue
+                if t.startswith('poly'): box_=Polygon(pts(t[4:])); spec=True; continue
+                m=re.match(r'^([+-])(\d{4}) (.*)$',t)
+                if m: mode,yr,t=m[1],int(m[2]),m[3]; spec=True
+                (pl if mode=='+' else mi).append(at(yr,*pts(t)[0]))
+        elif l.startswith('drop'): DROP[id]=l[5:].split()
+        elif l[:2] in ('t|','o|'):
+            a=[x.strip() for x in l.split('|')]
+            if a[0]=='t':
+                st=[-1 if c=='-' else int(c) for c in a[3]]; p=pts(a[4]); FR[id].append(dict(k='ter',a=C.get(a[1],0),b=C[a[2]],s=st,p=p,close=pts(a[5]) if len(a)>5 else [],**({'n':a[6]} if len(a)>6 and a[6] else {})))
+            else: st=[-1 if c=='-' else int(c) for c in a[2]]; c=circ(pts(a[3])[0],float(a[4])); FR[id].append(dict(k='ter',a=0,b=C[a[1]],s=st,p=c+c[:1],close=[],n='o'+a[3]))
+    bg=[o for o in FR[id] if o.get('n')=='bg']; FR[id]=[dict(o,p=o['p']+o['p'][:1]) if o.get('n')=='bg' else o for o in bg]+[o for o in FR[id] if o.get('n')!='bg']
+    for pid in dict.fromkeys(SC[id]['st']):
+        z=coast(pid)
+        if z is None and spec: z=box(-179,-80,179,84)
+        if z is None: continue
+        if pl: z=z.intersection(unary_union(pl).buffer(.06))
+        if mi: z=z.difference(unary_union(mi))
+        if box_: z=z.intersection(box_)
+        AR[f'{id}/{pid}']=rings(z,pid)
+# 其余战役：控制区只裁海岸
+NAVAL='lepanto armada trafalgar midway pearl britain40 chibi'.split(); ZN={}
+for id,s in SC.items():
+    if id in FR or id in('singapore','kursk'): continue
+    c={}
+    for x in s['cl']: c[x]=c.get(x,0)+1
+    sd=SIDE.get(id,{}); m={}
+    for x,n in sorted(c.items(),key=lambda q:-q[1]):
+        if x in sd: m.setdefault(sd[x],x)
+    v=PAT[s['st'][0]]['v']; km=(v[2]-v[0])*111*math.cos(math.radians((v[1]+v[3])/2)); ZN[id]=dict(sd=sd,c=[m.get('A','#555'),m.get('B','#888')],**({'keep':1} if km>150 else {}),**({'sea':1} if id in NAVAL else {}))
+    if id not in NAVAL:
+        for pid in dict.fromkeys(s['st']):
+            z=coast(pid)
+            if z is not None: AR.setdefault('c/'+PAT[pid].get('src',pid),rings(z,pid))
+# 库尔斯克：原有整条战线上换掉几段
+KP=json.loads(subprocess.check_output(['node','-e',"console.log(JSON.stringify(require('./bld/dump.js').SCENES.kursk.front.p))"],cwd=R))
+def sub(p,a,b,new): i=p.index(a); j=p.index(b); return p[:i]+new+p[j+1:]
+N1=[[36.75,52.62],[36.6,52.42],[36.45,52.33],[36.25,52.3],[36.0,52.28],[35.8,52.34],[35.6,52.42]]
+S1=[[35.6,50.84],[35.9,50.9],[36.1,50.97],[36.35,50.97],[36.5,50.88],[36.6,50.72],[36.9,50.62],[36.95,50.45],[36.9,49.95]]; S2=[[35.6,50.84],[35.85,50.95],[36.1,51.03],[36.35,51.06],[36.62,51.04],[36.7,50.92],[36.8,50.8],[37.0,50.78],[37.05,50.6],[36.95,50.4],[36.9,49.95]]
+O3=[[35.1,53.78],[35.42,53.72],[35.55,53.5],[35.8,53.44],[35.95,53.58],[36.3,53.6],[36.6,53.42],[36.72,53.28],[37,53.15]]
+kn=lambda p,n,o:sub(p,[36.75,52.62],[35.6,52.42],n) if n else p
+ks=lambda p,q:sub(p,[35.6,50.84],[36.9,49.95],q)
+KQ=[KP,ks(kn(KP,N1,0),S1),ks(kn(KP,N1,0),S2),sub(ks(KP,S2),[35.1,53.78],[37,53.15],O3)]
+XZ={}; CQ={}
+for l in open(R+'fr/zones.txt'):
+    if l.startswith('//') or not l.strip(): continue
+    a=[x.strip() for x in l.split('|')]
+    if a[1]=='c': CQ.setdefault(a[0],[]).append(dict(c=a[2],s=[int(c) for c in a[3]],p=pts(a[4]),close=pts(a[5])))
+    else: XZ.setdefault(a[0],[]).append(dict(sd=a[1],s=[int(c) for c in a[2]],r=float(a[3]),p=pts(a[4])))
+J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
+open(R+'app/data/zones.js','w').write('// 战线、占领区与控制区：由 content/fronts.txt 和各图的海岸生成\nwindow.ZONE='+J(ZN)+';\nwindow.CLIPS='+J(AR)+';\nfor(const [k,v] of Object.entries('+J(FACE)+'))for(const [i,f] of v)window.SCENES[k].o[i].f=f;\nfor(const [k,v] of Object.entries('+J(FR)+')){const s=window.SCENES[k],d=('+J(DROP)+')[k]||[];if(d[0]==="line")s.o=s.o.filter(o=>o.k!=="line"||o.v);s.o.unshift(...v);s.tf=1}\nwindow.SCENES.kursk.front.q='+J(KQ)+';\nfor(const [k,v] of Object.entries('+J(XZ)+'))window.SCENES[k].z=v;\nfor(const [k,v] of Object.entries('+J(CQ)+'))window.SCENES[k].cq=v;\n')
+print(len(ZN),len(FR),len(AR),os.path.getsize(R+'app/data/zones.js')//1024,'KB',sum(len(r) for v in AR.values() for r in v)); print({k:sum(map(len,v)) for k,v in AR.items() if sum(map(len,v))>900})

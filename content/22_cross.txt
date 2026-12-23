@@ -1,0 +1,849 @@
+=== siege718
+@meta 718.6|717年8月–718年8月|August 717 – August 718|b|阿拉伯军围攻君士坦丁堡|The Arab siege of Constantinople|阿拉伯人与东罗马|Arabs and Eastern Romans|28.95,41.02|UM BY BG
+@zb 哈里发派来了大半个帝国的船和兵，围了整整一年。城里有希腊火，城外下了三个月的雪。
+@eb The Caliph sent most of his ships and most of his soldiers, and they stayed for a year. There was Greek fire inside, and outside it snowed for three months.
+@key Byzantine Empire|717
+@pid constantinople
+@city
+@note 海岸线与城墙画的是十五世纪的样子，八世纪略有不同。|Coast and walls are drawn as in the fifteenth century. The eighth-century line was a little different.
+@st 骗来的皇位/A throne by trickery|717年8–9月/Aug–Sept 717|717.67|717年9月/September 717
+@st 雪/Snow|717–718年冬/Winter 717–718|717.97|717年12月/December 717
+@st 保加尔人/The Bulgars|718年春夏/Spring and summer 718|718.5|718年7月/July 718
+@col A=#3f7350 B=#3b4f9e G=#7a4a2a
+w|A|8|0|28.87,41.03 28.892,41.025 28.912,41.018|马斯拉马，陆军/Maslama, with the army|m d=10,-26 k=f:wht i=uma_inf,34,.3,-10,40,n
+w|A|6|0|28.875,41.0 28.89,41.0 28.91,41.002||
+w|A|7|0|28.945,40.978 28.98,40.984 29.008,41.0 29.02,41.025|舰队进海峡/The fleet enters the strait|e d=-12,-2 k=f:wht i=dromon,58,.35,10,34,f
+w|B|7|0|28.985,41.02 29.0,41.018 29.015,41.015|希腊火/Greek fire|m d=26,-26 k=f:lab i=dromon,54,0,-46,-20,n
+b|A|12|camp|28.895,41.015|26,70|0|营地，雪埋了一百天/The camp, a hundred days under snow|e d=-18,-30 k=f:wht
+w|B|6|1|28.99,41.02 29.005,41.035 29.03,41.05|出来烧船/Out to burn ships|s d=14,-6 k=f:lab
+w|G|8|2|28.86,41.065 28.875,41.05 28.888,41.035|特尔维尔，保加尔人/Tervel and the Bulgars|s d=14,-10 k=f:bul1 i=horse_arch,56,.2,-30,30,n
+w|A|6|2|28.93,40.985 28.955,40.978 28.985,40.976|回家/Home|e d=-12,0 k=f:wht dash
+x|2|28.89,41.035|
+p|布拉赫奈/Blachernae|*|28.94,41.038|s d=8,-6
+g|金角湾/Golden Horn|14|*|28.962,41.03|r=40 dk
+g|博斯普鲁斯/Bosphorus|15|*|29.03,41.06|r=-50 dk
+c|leo3i|B|lab|*|28.985,40.985|利奥三世/Leo III|东罗马皇帝/Eastern Roman Emperor
+c|maslama|A|wht|01|28.887,41.056|马斯拉马/Maslama|哈里发的弟弟/The Caliph’s brother
+@tags 围城/Siege,东罗马/Eastern Roman Empire,伊斯兰世界/The Islamic world
+@res 围城失败/The siege fails
+@A wht 倭马亚王朝/Umayyad Caliphate;maslama|马斯拉马/Maslama|统帅/Commander;suleimanc|苏莱曼/Sulayman|哈里发/Caliph
+@B lab 东罗马与保加利亚/Eastern Rome and Bulgaria;leo3i|利奥三世/Leo III|皇帝/Emperor;tervel|特尔维尔/Tervel|保加尔可汗/Khan of the Bulgars
+@u uma_inf|约 8–12 万/80,000–120,000|大部分/Most of them|军队/Army|约 1.5 万/About 15,000|不详/Unknown|rom_cav
+@u dromon|约 1,800 艘，含运输船/About 1,800, transports included|几乎全部/Nearly all|船只/Ships|不详/Unknown|不详/Unknown|dromon
+@zh
+阿拉伯人从沙漠里出来才八十多年，已经从西班牙打到了印度边上。就剩君士坦丁堡。四十年前来过一回，每年春天来，冬天走，来了好几年，城里一个叙利亚来的工匠发明了一种东西，装在船头的铜管里喷出来，碰到水也不灭，叫希腊火。配方是国家机密，后来机密到自己也忘了，到今天没有人知道是什么。
+
+这回哈里发动了真的，他弟弟马斯拉马带着十来万人，一千八百条船。君士坦丁堡那时候二十年换了七个皇帝，正在换第八个。有一位将军叫利奥，叙利亚边境来的，阿拉伯话说得很好，跟马斯拉马写信交朋友，说，你帮我当上皇帝，城就是你的。马斯拉马想，也好，省得打。利奥进了城，当了皇帝，把门关上了。
+
+阿拉伯人自己的书上还有一段。利奥派人跟马斯拉马说，城里人看你们粮食堆得像山一样，知道你们打算长住，不急着打。你要是把粮食烧了，他们以为明天就要总攻，马上就开门。马斯拉马就烧了。写书的人说，要是个女人上这种当，也够丢脸的了。
+
+9 月 3 日，船队开进海峡，后面二十条大船装着兵，风停了，漂在那儿不动。利奥叫人把金角湾口的铁链放下来，喷火的船划出去，把二十条船点着，有的漂到墙根底下，还在烧。剩下的船再也不肯走近。
+--
+那年冬天下了雪，盖了一百天，地都看不见。阿拉伯人从埃及和叙利亚来，没有见过这个。带来的粮食本来就烧了一堆。他们吃马，吃驴，吃骆驼，骆驼吃完了，史书上写，把面粉掺上别的东西在锅里烤，掺的是什么，我就不翻译了。人死了埋不下去，地冻着，就扔进海里。
+
+哈里发也在那年秋天死了，据说一顿吃了两筐鸡蛋和无花果，消化不好。新的哈里发很虔诚，忙着别的事，过了一阵才想起来海那边还有十万人。
+
+开春来了救兵，埃及来了四百条船，非洲来了三百六十条，装的都是粮食和武器。船停在对面的小海湾里，不敢走近。划船的是埃及的基督徒。那天夜里他们把船上的小艇放下来，划到城里去了，一边划一边喊，皇帝万岁！海面上一片都是。皇帝问了船停在哪儿，喷火的船就去了。粮食搬了回来，城里吃上了。
+--
+陆地上，保加尔可汗特尔维尔来了，利奥给他写了信，也给了钱。据说杀了两万两千人。保加尔人后来自己也要来围这座城，那是后来的事。
+
+新哈里发叫他们回家。718 年 8 月 15 日，正好是圣母升天节，围了一年零几天，船开走了。在马尔马拉海碰上风暴，在爱琴海又碰上，那年海底的火山还喷了东西出来，海水都开了。史书上说一千八百条船，回到叙利亚的五条。这个数不必太认真，反正几百年里他们没有再来围过这座城。
+
+要是破了会怎么样，历史学家写过很多页。多瑙河那边和德意志那边，那时候什么也没有，都是树林和小王爷。十四年以后，另一支阿拉伯军队从西班牙那头进了法国，在图尔给查理·马特挡住了。欧洲人书上写图尔写得多，因为写书的是法国人和英国人。那边来的是一支抢东西的队伍，这边是哈里发的全部家当。
+
+利奥当了二十四年皇帝。他后来觉得，神像不该拜，叫人把宫门上的基督像取下来，搬梯子的人给一群妇女推倒打死了。教堂里的像砸了一百年，也是从他开始的。
+@en
+It was only eighty-odd years since the Arabs had come out of the desert, and they had got from Spain to the edge of India. Constantinople was left. They had tried it forty years before, coming every spring and going away for the winter, for several years. Then a craftsman from Syria, inside the city, had invented something. It was squirted through a bronze pipe in the bows of a ship, and water didn’t put it out. It was called Greek fire. The recipe was a state secret, and so well kept that in the end they lost it themselves. Nobody today knows what was in it.
+
+This time the Caliph meant it. His brother Maslama had about a hundred thousand men and eighteen hundred ships. Constantinople had had seven emperors in twenty years and was busy changing to the eighth. There was a general called Leo, who came from the Syrian border and spoke very good Arabic. He and Maslama wrote to each other and became friends. Help me to be Emperor, said Leo, and the city is yours. Maslama thought that it would save trouble. Leo went into the city, was made Emperor, and shut the gates.
+
+The Arabs have a story of their own about it. Leo sent a message to Maslama. The people in here, he said, see your great heaps of corn, and they know that you have come to stay and aren’t in any hurry. If you burned it they would think that you were going to attack tomorrow, and would open the gates at once. So Maslama burned it. The author who tells this says that it would have been a disgrace even to a woman to be taken in like that.
+
+On 3 September the fleet came up the strait. At the back were twenty big ships full of soldiers. The wind dropped, and they lay there. Leo had the great chain across the Golden Horn let down, and out came the ships with the pipes. All twenty burned, and some of them drifted in under the walls, still burning. The others never came close again.
+--
+That winter it snowed, and for a hundred days you couldn’t see the ground. The Arabs were from Egypt and Syria, and hadn’t met with it before. A good deal of the food had been burned already. They ate the horses, and the donkeys, and then the camels. After the camels, says the chronicle, they mixed the flour with something and baked it in pans, and what the something was I shall leave in the Greek. They couldn’t bury the dead, because the earth was frozen, and threw them into the sea.
+
+The Caliph had died that autumn too, after two baskets of eggs and figs at a sitting, it is said, which disagreed with him. The new one was very devout and had other things on his mind. It was some time before he remembered that he had a hundred thousand men on the far side of the water.
+
+In the spring help came, four hundred ships from Egypt and three hundred and sixty from Africa, full of corn and weapons. They anchored in little bays on the opposite shore and didn’t care to come nearer. The rowers were Egyptian Christians. That night they let down the boats, and rowed across to the city shouting “Long live the Emperor!” The sea was covered with them. The Emperor asked where the ships were, and the ones with the pipes went out. The corn was brought back, and there was something to eat in Constantinople.
+--
+By land the Bulgars came, under their Khan, Tervel. Leo had written to him, and enclosed some money. They are supposed to have killed twenty-two thousand men. Later on the Bulgars wanted to besiege the place themselves, but that was later on.
+
+The new Caliph told them to come home. On 15 August 718, after a year and a few days, the ships sailed. It was the Feast of the Assumption. They ran into a storm in the Sea of Marmara, and another in the Aegean, and there was a volcano under the sea that year which made the water boil. Of eighteen hundred ships, the chronicle says, five got back to Syria. You needn’t take that too literally. At any rate the Arabs never laid siege to the city again.
+
+Historians have written a great deal about what would have happened if it had fallen. Beyond it, on the Danube and in Germany, there was nothing at that time but forests and small princes. Fourteen years later another Arab army came into France from the Spanish side, and Charles Martel stopped it at Tours. There is much more about Tours in the books, because the books were written by Frenchmen and Englishmen. That one was a raiding party. This one was everything that the Caliph had.
+
+Leo was Emperor for twenty-four years. In time he came to believe that one shouldn’t pray to pictures, and ordered the image of Christ over the palace gate to be taken down. The man on the ladder was pulled off it by a crowd of women and killed. They went on breaking pictures in the churches for a hundred years, and that began with him as well.
+
+=== zab750
+@meta 750.5|750年6月|June 750|e|倭马亚家的宴会|The banquet of the Umayyads|伊斯兰世界|The Islamic world|34.93,32.1|UM AB
+@zb 新王朝请旧王朝的亲戚吃饭，八十位都来了。有一位没有来，他从叙利亚一直走到了西班牙。
+@eb The new dynasty asked eighty relations of the old one to dinner, and they came. One young man hadn’t, and he walked from Syria to Spain.
+@key Umayyad Caliphate|749
+@who saffah|萨法赫/As-Saffah|阿拔斯哈里发/Abbasid caliph;abdrahman1|阿卜杜勒·拉赫曼/Abd al-Rahman|倭马亚王子/An Umayyad prince;marwan2|马尔万二世/Marwan II|末代哈里发/The last caliph
+@zh
+倭马亚家当了九十年哈里发，从大马士革管着半个世界。底下的人不满意，阿拉伯人看不起后来信教的波斯人，税也不少收。东边的呼罗珊有个人在串联，不说自己替谁干，只说是替先知家里的一位，到时候你们就知道是谁。747 年他们打起黑旗，一路往西。
+
+知道是谁了，是先知叔叔阿拔斯的后代。头一位哈里发上台讲话，正发着烧，站在讲台上说，我是大方的人，也是流血的人。流血的那个词是萨法赫，后来就成了他的名号。750 年 1 月，两边在大扎卜河打了一仗，末代哈里发马尔万跑到埃及，在一座教堂里给人追上了。他的头送回去的时候，舌头给猫叼走了。
+
+萨法赫的叔叔在巴勒斯坦的一条小河边摆了酒，请倭马亚家剩下的人来，说都过去了，讲和吧。来了八十来位。喝到一半，有人站起来念诗，念的是当年倭马亚家怎么杀先知的外孙。念完，进来了拿棍子的。书上说，人还没有断气，上面就铺了皮毯子，主人坐上去接着吃，底下还在哼哼，他说，我从来没有吃得这么香。大马士革那几位老哈里发的坟，也挖开了。
+
+有个孙子没有来，叫阿卜杜勒·拉赫曼，二十岁。他正生着眼病，躲在幼发拉底河边的屋子里，四岁的儿子哭着跑进来，一看外面，全是黑旗。他带着弟弟跳进河里。岸上的人喊，回来吧，不杀你们。弟弟十三岁，游不动了，信了，回去了。他在对岸看见弟弟的头。
+
+他带着一个仆人，走了五年，巴勒斯坦，埃及，利比亚，摩洛哥，到处都有人要他的命。有一回搜查的人来了，柏柏尔人的一位酋长太太把他藏在自己的裙子底下。他说，身上什么味道他一辈子记得。他母亲是柏柏尔人，在那边总算有了几个亲戚。755 年他过海到了西班牙，那边的阿拉伯人自己正打得不可开交。第二年他进了科尔多瓦。没有旗子，就拿头巾绑在长矛上。
+
+巴格达的下一位哈里发派人来收拾他。他把派来的将军们的头洗干净，拿盐和樟脑腌上，各人耳朵上挂了名牌，装在口袋里托商人带去，搁在哈里发的帐篷门口。哈里发看了说，感谢真主，在我和这个人中间放了一片海。又有一回他问大家，谁配叫古莱什的雄鹰？大家说是您。他说，不是，是阿卜杜勒·拉赫曼，他一个人，没有人帮，凭脑子走过沙漠和大海，建了一个国。
+
+他在科尔多瓦的园子里种了一棵椰枣树，是从叙利亚带的种子，给它写了首诗，说，你跟我一样，离家很远。后来盖了大清真寺，今天还在。他的子孙在那里过了将近三百年。
+@en
+The Umayyads had been caliphs for ninety years, and ruled half the world from Damascus. People weren’t satisfied. The Arabs looked down on the Persians, who had come to the faith later on, and taxed them all the same. In the east, in Khorasan, somebody was going round and organising. He didn’t say on whose behalf. It was for one of the Prophet’s family, he said, and they would find out which when the time came. In 747 they put up black flags and marched west.
+
+Then they found out. It was the descendants of the Prophet’s uncle, Abbas. The first of them to be Caliph made his speech with a high temperature. He was a generous man, he told them from the pulpit, and he was a shedder of blood. The word for that is Saffah, and it stuck to him as a title. In January 750 there was a battle on the Great Zab. The last of the old caliphs, Marwan, fled to Egypt and was run down in a church. When his head was sent home a cat had gone off with the tongue.
+
+As-Saffah’s uncle gave a dinner beside a small river in Palestine. He asked what was left of the Umayyads, and said that it was all over and they ought to be friends. About eighty came. Halfway through it somebody stood up and recited a poem. It was about how their family had killed the Prophet’s grandson. When he had finished, men came in with clubs. Leather carpets were spread over them, the books say, before they were dead, and their host sat down on top and went on eating, and they could still be heard underneath. He had never enjoyed a meal so much, he said. In Damascus they dug up the old caliphs as well.
+
+One grandson hadn’t come. His name was Abd al-Rahman, and he was twenty. He was in a house by the Euphrates, with something wrong with his eyes, when his son of four ran in crying. He looked out, and there were black flags everywhere. He took his brother and jumped into the river. Come back, they shouted from the bank, you won’t be hurt. The brother was thirteen, and couldn’t swim any further, and he believed them. From the other side Abd al-Rahman saw his head cut off.
+
+He had one servant with him, and he was on the road for five years. He went through Palestine, Egypt, Libya and Morocco, and in every place there was somebody who wanted to kill him. Once, when they came to search, a Berber chief’s wife hid him under her skirts. He would remember the smell, he said, as long as he lived. His mother had been a Berber, so that he did at last find some relations. In 755 he crossed over to Spain, where the Arabs were fighting among themselves and had no time for anything else. The next year he entered Cordoba. He hadn’t got a flag, so he tied a turban to a lance.
+
+The next Caliph in Baghdad sent a force to deal with him. He had the generals’ heads washed and packed in salt and camphor, with labels on their ears, and gave them to a merchant in a bag, and one morning they were in front of the Caliph’s tent. “God be praised,” said the Caliph, “for putting a sea between me and that man.” Another time he asked his courtiers who deserved to be called the Falcon of the Quraysh. They said that he did. No, he told them. It was Abd al-Rahman, who had crossed the desert and the sea alone, with nothing but his wits, and founded a kingdom.
+
+In his garden at Cordoba he planted a date palm, from a Syrian seed, and wrote it a poem. You are like me, it says, a long way from home. Later he built the Great Mosque, and it is still there. His family lived in Cordoba for nearly three hundred years.
+
+=== amorium838
+@meta 838.62|838年7–8月|July – August 838|b|阿摩利阿姆之围|The sack of Amorium|阿拉伯人与东罗马|Arabs and Eastern Romans|31.29,39.02|AB BY
+@zb 皇帝烧了哈里发母亲的老家，哈里发就在盾牌上写了皇帝老家的名字，走着去了。
+@eb The Emperor burned the town where the Caliph’s mother was born. The Caliph had the name of the Emperor’s own town painted on the shields, and set out.
+@key Byzantine Empire|837
+@st 下雨/Rain|7月22日/22 July|838.55|838年7月22日/22 July 838
+@st 墙上的补丁/The patch in the wall|8月1–12日/1–12 August|838.61|838年8月12日/12 August 838
+@col A=#33373b B=#7b2f5e
+w|A|7|0|37.6,38.6 37.2,39.4 36.7,40.1|阿夫欣，突厥骑兵一万/Afshin, with 10,000 Turkish horse|s d=14,8 k=f:abb i=horse_arch,56,.4,40,10,f
+w|A|8|0|35.6,37.4 34.6,38.4 33.4,39.4|哈里发穆阿台绥姆/The Caliph al-Mu‘tasim|s d=16,8 k=f:abb
+w|B|7|0|34.2,39.7 35.2,40.0 36.3,40.2|狄奥斐卢斯/Theophilos|e d=-10,-14 k=f:lab i=rom_cav,56,.4,-10,-34,n
+x|0|36.5,40.2|达齐蒙/Dazimon
+w|A|8|1|32.8,39.7 32.1,39.4 31.45,39.1|从安卡拉过来/From Ankara|m d=0,-22 k=f:abb i=uma_inf,34,.3,10,36,f
+w|A|6|1|32.4,38.6 31.8,38.8 31.4,38.95||
+b|B|01|am|31.27,39.02|20,20|0|阿摩利阿姆/Amorium|e d=-16,0 k=f:lab
+x|1|31.32,39.05|
+p|安卡拉/Ankara|*|32.86,39.94|s d=8,-8
+g|安纳托利亚/Anatolia|19|*|34.0,38.0|
+c|mutasim|A|abb|*|35.9,37.9|穆阿台绥姆/Al-Mu‘tasim|阿拔斯哈里发/Abbasid caliph
+c|theophilos|B|lab|*|30.2,39.9|狄奥斐卢斯/Theophilos|东罗马皇帝/Eastern Roman Emperor
+@tags 围城/Siege,东罗马/Eastern Roman Empire,伊斯兰世界/The Islamic world
+@res 阿拔斯胜/Abbasid victory
+@A abb 阿拔斯王朝/Abbasid Caliphate;mutasim|穆阿台绥姆/Al-Mu‘tasim|哈里发/Caliph;afshin|阿夫欣/Afshin|将军/General
+@B lab 东罗马帝国/Eastern Roman Empire;theophilos|狄奥斐卢斯/Theophilos|皇帝/Emperor;aetiosam|埃提奥斯/Aetios|守将/Commander of the town
+@u horse_arch|约 8 万/About 80,000|不详/Unknown|军队/Army|守军约 3 万，野战约 4 万/About 30,000 in the town, 40,000 in the field|军民约 3 万人被杀，其余为奴/About 30,000 killed, the rest enslaved|rom_cav
+@zh
+东罗马皇帝狄奥斐卢斯喜欢穿着旧衣服在街上逛，问白菜多少钱。他也喜欢阿拉伯的东西，照着巴格达的样子盖了一座宫殿。但是仗还得打。837 年他趁哈里发在忙别的，打进边境，烧了一座小城叫扎佩特拉，把人都抓走。那座城，据说是哈里发穆阿台绥姆母亲的老家。
+
+故事是这么说的：有个女人给拖走的时候，喊了一声，穆阿台绥姆啊，你在哪儿！哈里发在巴格达听说了，正端着杯子，把杯子放下，说，我来了。他问，罗马人哪座城最结实？说是阿摩利阿姆，皇帝家就是那里出来的，从来没有破过。他叫人把这几个字写在盾牌和旗子上，走了。算命的说日子不好，要等到无花果和葡萄熟了才行。他没有等。
+
+这位哈里发自己力气很大，能用两个指头折断人的骨头，不大识字。他的兵很多是买来的突厥奴隶，一个一个挑的，骑在马上往哪边都能射。7 月 22 日，皇帝在达齐蒙碰上他们，本来占了上风，突厥人掉头一阵箭，罗马人就跑散了。皇帝身边只剩两千人，给围在一座小山上。这时候下雨了，弓弦湿了，软了，他才冲了出去。
+--
+哈里发到了阿摩利阿姆，城墙四十几座塔。有个从前给抓去、改了信仰、在城里成了家的阿拉伯人溜了出来，说，有一段墙，前几年发大水冲塌了，皇帝叫人修，管事的没有修，听说皇帝要路过，赶紧用石头砌了个面子，里面是空的。
+
+大石头就往那儿砸。守军拿木头挡，木头砸烂了，垫上皮子，墙塌了一个口子。打了三天，进不来，口子太窄，死的人把沟都填平了。
+
+守那个口子的将军叫博伊迪策斯，伤亡太大，去要援兵，别人说各人守各人的。他就跟自己的兵说，我出去谈谈，你们别放箭。他在哈里发的帐篷里坐着，后面的阿拉伯人一步一步往前走，走到了口子边上，他的兵想着将军说过别打，没有打。博伊迪策斯看见了，摸着自己的胡子。哈里发说，你怎么了？他说，我是来谈的，你骗我。哈里发说，你要什么都给你，进去吧。
+
+城烧了好几天，几千人关在教堂里烧死了。剩下的分着卖，来不及看货，喊三声就成交。有四十二位军官带回去，关了七年，劝他们改信，一位一位地劝，没有一个改。845 年在底格里斯河边杀了，教会把他们封了圣。
+
+宫里的大诗人写了一首诗，头一句每个念阿拉伯文的孩子都背过：剑说的话，比书上写的真。那是笑话算命的。皇帝狄奥斐卢斯听到消息，喝了一杯雪水，病了，没有好透，四年后死了，还不到三十岁。
+
+哈里发为了突厥兵跟巴格达的老百姓打架，搬到萨迈拉另盖了一座城。他死了以后，那些买来的兵觉得换个哈里发也不难，九年里杀了四个。
+@en
+The Emperor Theophilos liked to walk about the streets in old clothes and ask the price of cabbages. He also liked Arab things, and had a palace built in the Baghdad style. There was still a war on, all the same. In 837, when the Caliph was busy elsewhere, he crossed the border, burned a small town called Zapetra, and carried off the people. It is said to have been the place where the Caliph al-Mu‘tasim’s mother was born.
+
+This is how they tell it. A woman was being dragged away, and she cried out, “O Mu‘tasim, where are you?” When the Caliph heard of it he had a cup in his hand. He put it down and said, “Here I am.” Which was the strongest town that the Romans had? It was Amorium, they told him. The Emperor’s family came from it, and it had never been taken. He had the name painted on the shields and banners and set off. The astrologers said that it was a bad time, and that he ought to wait until the figs and grapes were ripe. He didn’t wait.
+
+He was so strong that he could break a man’s bone between two fingers, and he could hardly read. Many of his soldiers were Turkish slaves whom he had picked out and bought one by one, and they could shoot from the saddle in any direction. The Emperor met them on 22 July at Dazimon and was getting the better of it, until the Turks swung round and let fly, and his army ran. He was left on a hill with two thousand men and surrounded. Then it began to rain. The bowstrings got wet and went slack, and he broke out.
+--
+There were more than forty towers on the walls of Amorium. A man slipped out to the Caliph. He was an Arab who had been taken prisoner long ago, changed his religion and married there. A few years back, he said, there had been a flood, and a piece of the wall had come down. The Emperor ordered it to be repaired. The man in charge did nothing until he heard that the Emperor would be passing, and then he ran up a face of stone. There was nothing behind it.
+
+That was where the big stones went. The garrison hung timber in front, and the timber was smashed, and they put hides behind it, and the wall fell in. For three days the Arabs couldn’t get through. The gap was narrow, and there were so many dead that they filled the ditch.
+
+The officer holding the gap was called Boiditzes. He had lost a great many men and asked the others for help, and was told that each of them had his own piece to see to. So he told his men that he was going out to talk, and that they weren’t to shoot. While he was sitting in the Caliph’s tent the Arabs came up a step at a time, until they were at the gap. His men remembered what he had said, and didn’t shoot. Boiditzes saw it, and took hold of his beard. What was the matter? asked the Caliph. He had come to talk, he said, and he had been cheated. He might have anything that he liked, said the Caliph, and now they would go in.
+
+The town burned for days. Thousands of people had shut themselves in a church, and it was burned with them in it. The rest were sold. There wasn’t time to look at them properly, and after three calls it was a bargain. Forty-two officers were taken home and kept for seven years, while people came and argued with them, one at a time, to change their religion. Not one of them did. They were put to death beside the Tigris in 845, and the Church made them saints.
+
+The court poet wrote a poem about it, and every child who has done Arabic at school knows how it begins. The sword is truer in what it tells than books. That was for the astrologers. When the news came to Theophilos he drank a glass of snow water and was ill, and never quite got over it. He died in 842, still under thirty.
+
+The Caliph’s Turks were always fighting with the people of Baghdad, so he moved out and built another city for them at Samarra. After his death it occurred to them that changing a caliph wasn’t so very difficult. They killed four in nine years.
+
+=== rome846
+@meta 846.65|846年8月|August 846|e|阿拉伯人洗劫圣彼得大教堂|The Arab raid on Rome|阿拉伯人与意大利|Arabs in Italy|12.45,41.9|PO
+@zb 罗马的城墙很结实。圣彼得大教堂在城墙外面。
+@eb Rome had excellent walls. St Peter’s was outside them.
+@key Papal States|845
+@who leo4|利奥四世/Pope Leo IV|教宗/Pope;lothair|洛泰尔一世/Lothair I|皇帝/Emperor
+@zh
+846 年 8 月，台伯河口来了七十三条船，下来一万来个阿拉伯人，还有五百匹马。他们那几年在西西里打仗，那不勒斯的公爵还雇他们打过邻居，所以意大利海岸哪里有什么，他们都清楚。托斯卡纳的伯爵写信到罗马，说船队快到了，赶紧把圣彼得和圣保罗的东西搬进城。罗马人觉得他大惊小怪。
+
+罗马的城墙是六百年前皇帝修的，又高又厚，没有人想去碰它。可是罗马人埋死人在城外，彼得和保罗都是埋在城外的，教堂就盖在坟上，一座在河那边，一座在南门外，都在墙的外头，里面放着五百年来全欧洲送的礼。
+
+派去河口拦船的，是一群住在罗马的外国人，萨克森人，弗里斯兰人，法兰克人，朝圣来了就住下的。他们守在港口，吃午饭的时候给人包了。阿拉伯人顺着河走上来，罗马人关上城门，在墙上看。他们进了圣彼得大教堂，银祭坛搬走了，金子和宝石撬下来，门上的银片也剥了，连墓也动过，据说到今天考古的人都还看得出来。南边的圣保罗教堂也一样，那里的农民打了他们一回。
+
+他们沿着阿庇亚大道往南走，抢到了蒙特卡西诺修道院底下，天黑了，想着明天再抢，夜里下了大雨，河涨了，过不去，修士们说是圣本笃帮的忙。第二年船队回家，海上来了风暴，沉了。罗马人的书上写，海浪冲上来的死人，怀里还揣着银子。
+
+全欧洲都觉得脸上无光。皇帝洛泰尔下令收一笔特别捐，每家每户都交，给圣彼得也修一道墙。新教宗利奥四世是个能干的人，修了四年，十二米高，四十四座塔，一公里长的俘虏在上面搬砖，因为 849 年阿拉伯人又来了一次，还没有打，又来了风暴，船撞碎在奥斯蒂亚的海滩上，没有淹死的就去修墙了。
+
+墙里头的那一小块，就叫利奥城，在河那边，跟老罗马隔着水，自己有门。一千年以后，意大利统一了，把教宗的国家收得差不多了，剩下的就是墙里头这一块。今天去梵蒂冈，花园里还能看见这道墙。
+@en
+In August 846 seventy-three ships came to the mouth of the Tiber, and about ten thousand Arabs got off them, with five hundred horses. They had been at war in Sicily for some years. The Duke of Naples had even hired them against his neighbours, so that they knew very well what there was along the Italian coast, and where. The Count of Tuscany wrote to Rome. There was a fleet on the way, he said, and they had better bring the treasures of St Peter and St Paul inside at once. The Romans thought that he was making a fuss.
+
+The walls of Rome had been put up by an emperor nearly six hundred years before. They were high and thick, and nobody wished to try them. But the Romans buried their dead outside, and Peter and Paul had been buried there too, and the churches were built on top of the graves. One was across the river and one was beyond the south gate. Both were outside the walls, and in them was everything that the whole of Europe had been sending for five hundred years.
+
+The men who were sent to stop them at the port were foreigners living in Rome, Saxons, Frisians and Franks, who had come as pilgrims and stayed. They were surrounded at lunch. The Arabs walked up the river. The Romans shut the gates and watched from the top of the wall. The Arabs went into St Peter’s. They took the silver altar, prised out the gold and the jewels, and stripped the silver from the doors. They even broke into the tomb, and archaeologists say that you can still tell. It was the same at St Paul’s, except that there the farmers fell on them.
+
+They went south along the Appian Way, looting as they went, and came below the monastery of Monte Cassino as it was getting dark. They left it for the morning. In the night there was a cloudburst, the river rose, and they couldn’t get across. The monks said that it was St Benedict. When the fleet went home the next year it was caught in a storm and lost. The bodies that were washed up, says the Roman chronicle, still had the silver inside their shirts.
+
+All Europe was ashamed of it. The Emperor Lothair ordered a special tax, to be paid by every household, so that St Peter could have a wall as well. The new Pope, Leo IV, was a capable man. It took him four years, and was forty feet high, with forty-four towers. Some of the bricks were carried by prisoners. In 849 the Arabs had come again. Before there was much of a battle there was another storm, and the ships broke up on the beach at Ostia. The ones who weren’t drowned were put to work on the wall.
+
+The bit inside it was called the Leonine City. It lay over the river, apart from old Rome, and had its own gates. A thousand years later Italy was united and took the Pope’s country away from him, nearly all of it. What he has left is more or less what is inside that wall. You can still see it in the Vatican gardens.
+
+=== zallaqa1086
+@meta 1086.81|1086年10月23日|23 October 1086|b|扎拉卡战役（萨格拉哈斯）|Battle of Sagrajas|收复失地运动|The Reconquista|-6.92,38.95|CS
+@zb 塞维利亚王说，宁可在非洲放骆驼，也不在卡斯蒂利亚养猪。于是他请来了非洲人。
+@eb He would sooner herd camels in Africa, said the King of Seville, than pigs in Castile. So he invited the Africans.
+@key Kingdom of Castile|1085
+@st 星期五/Friday|10月23日清晨/Dawn, 23 October|1086.81|1086年10月23日/23 October 1086
+@st 鼓/Drums|傍晚/Evening|1086.811|1086年10月23日傍晚/23 October 1086, evening
+@col C=#a5342a M=#3f7350
+w|C|8|0|-6.8,39.03 -6.86,38.99 -6.92,38.955|阿方索六世/Alfonso VI|s d=14,-8 k=f:cast i=knight,58,.2,40,20,f
+b|M|0|m1|-6.96,38.935|54,13|-45|安达卢西亚各国的兵/The men of the Andalusian kings|e d=-34,-14
+b|M|0|m2|-7.05,38.89|56,16|-45|优素福，藏在山后/Yusuf, behind the hill|e d=-34,4 k=f:almv
+b|C|1|c1|-6.94,38.95|40,14|-45|卡斯蒂利亚军/The Castilians|s d=26,-14 k=f:cast
+w|M|8|1|-7.05,38.93 -7.0,39.0 -6.9,39.03 -6.83,39.01|优素福绕到后面，烧了营地/Yusuf goes round and burns the camp|m d=-30,-24 k=f:almv i=mamluk,56,.4,-10,-40,n
+w|M|6|1|-7.04,38.86 -7.0,38.89 -6.965,38.925|黑人卫队/The black guard|s d=14,10
+w|C|5|1|-6.92,38.96 -6.8,38.99 -6.65,39.05|五百骑逃走/Five hundred riders get away|s d=12,4 dash
+x|1|-6.95,38.945|
+p|巴达霍斯/Badajoz|*|-6.97,38.88|s d=8,10
+g|瓜迪亚纳河/Guadiana|16|*|-6.75,38.88|dk
+c|alfonso6|C|cast|*|-6.6,38.93|阿方索六世/Alfonso VI|卡斯蒂利亚王/King of Castile
+c|yusuf|M|almv|*|-7.2,38.98|优素福·伊本·塔什芬/Yusuf ibn Tashfin|穆拉比特首领/Almoravid leader
+@tags 战役/Battle,西班牙/Spain,伊斯兰世界/The Islamic world
+@res 穆拉比特胜/Almoravid victory
+@A almv 穆拉比特与安达卢西亚/Almoravids and Andalusians;yusuf|优素福·伊本·塔什芬/Yusuf ibn Tashfin|埃米尔/Emir;mutamid|穆耳台米德/Al-Mu‘tamid|塞维利亚王/King of Seville
+@B cast 卡斯蒂利亚/Castile;alfonso6|阿方索六世/Alfonso VI|国王/King;alvarfanez|阿尔瓦尔·法涅斯/Álvar Fáñez|将领/Captain
+@u mamluk|约 7,500–20,000/7,500–20,000|不详/Unknown|军队/Army|约 2,500–14,000/2,500–14,000|过半/More than half|knight
+@zh
+科尔多瓦的哈里发没有了以后，西班牙南边分成二十几个小国，每个国王都养着诗人，盖着漂亮的院子，互相打，打不过就花钱请北边的基督徒国王来帮忙。北边的卡斯蒂利亚王阿方索六世就挨家收保护费，收了二十年，收得他们都穷了。1085 年他干脆把托莱多要了过去，那是从前西哥特人的首都，丢了三百七十多年。
+
+南边的国王们害怕了。塞维利亚王穆耳台米德写诗写得最好，他想去请非洲的穆拉比特人。那些人是撒哈拉边上来的，蒙着脸，念经念得很严，首领优素福七十多岁了，穿羊毛，吃大麦饼、骆驼奶，看不惯喝酒弹琴的。他儿子说，父亲，你把狮子请进来。穆耳台米德说，我不愿意后代骂我把安达卢西亚交给了异教徒。要是只能挑一样，我宁可在非洲放骆驼，也不在卡斯蒂利亚养猪。
+
+优素福过了海，两边在巴达霍斯北边见了面，隔着一条小河，喝同一条河的水。阿方索写信来商量日子，说，明天星期五是你们的节日，后天星期六是犹太人的，我这里也有很多犹太人，星期天是我们的，那就星期一打吧。优素福说好。星期五天还没亮，阿方索来了。
+--
+打头阵的是安达卢西亚各国的兵，差不多都往巴达霍斯城里跑了，只有穆耳台米德没有跑，挨了好几下，死了三匹马。有人去跟优素福说，快上吧，他们顶不住了。优素福说，让他们先挨一会儿，两边都是我的敌人。
+
+然后他绕过去，把阿方索的营地烧了。这边忽然响起了鼓，成百面大鼓，地都在抖，欧洲人打仗没有听过这个。骆驼也上来了，卡斯蒂利亚的马没有见过骆驼，往后直退。傍晚优素福放出了黑人卫队，四千人，拿着河马皮的盾牌，短剑。有一个钻到阿方索跟前，一刀捅进他的大腿，把腿钉在了马鞍上。
+
+阿方索带着五百人跑了出来，伤了二十个，路上又死了不少。砍下来的头堆成小山，叫人站在上面喊大家来祷告，然后装了车，一车一车送到各个城市去看。
+
+本来可以一直打到托莱多，第二天来信，优素福的儿子在家病死了，他就回去了。安达卢西亚的国王们很高兴，又过上了从前的日子，又开始互相告状。优素福后来再来，看了看他们的院子，听了听他们的琴，叫教法学家写了个意见，说这样的国王可以废掉。于是一个一个都废了，四年吞掉了大半。
+
+穆耳台米德给送到摩洛哥的一个山村里，脚上带着铁链，女儿们光着脚给人纺线过日子。他在那里写的诗，比当国王的时候还好。骆驼他倒是见着了。
+@en
+When there was no longer a caliph in Cordoba the south of Spain broke up into some twenty little kingdoms. Each king had poets and beautiful courtyards, and fought the others, and when one of them was losing he would pay a Christian king from the north to come and help. Alfonso VI of Castile went from door to door for twenty years collecting protection money, until there wasn’t much left to collect. In 1085 he simply took Toledo. It had been the capital of the Visigoths, and it had been lost for three hundred and seventy years.
+
+The kings of the south were frightened. The best poet among them was al-Mu‘tamid, the King of Seville, and he thought of the Almoravids in Africa. They came from the edge of the Sahara, wore veils over their faces, and were very strict. Their leader, Yusuf, was over seventy. He dressed in wool, and lived on barley bread and camel’s milk, and he didn’t approve of wine and music. You are bringing a lion into the house, Father, said the King’s son. Al-Mu‘tamid didn’t want to be cursed for handing Andalusia to the unbelievers. If he had to choose, he would sooner herd camels in Africa than pigs in Castile.
+
+Yusuf came over the sea. The two armies met north of Badajoz, with a stream between them, and drank from the same water. Alfonso wrote about a date. Tomorrow is Friday, he said, and that is your holy day. Saturday belongs to the Jews, and I have a good many of them in my army. Sunday is ours. Shall we say Monday? Yusuf agreed. On Friday, before it was light, Alfonso attacked.
+--
+The men of the Andalusian kings were in front, and most of them ran for Badajoz. Al-Mu‘tamid stayed. He was wounded several times and had three horses killed. Somebody went to beg Yusuf to come at once, because they couldn’t hold. Let them have a little more of it, said Yusuf. Both sides were his enemies.
+
+Then he went round them and burned Alfonso’s camp. There was a noise of drums, hundreds of huge drums, so that the ground shook. Nobody in Europe had fought to that before. There were camels as well. The Castilian horses had never seen a camel, and backed away. Towards evening Yusuf let go his black guard, four thousand men with shields of hippopotamus hide and short swords. One of them got in close to Alfonso and drove his dagger through the King’s thigh, and pinned him to the saddle.
+
+Alfonso got away with five hundred men, nearly all of them wounded, and more died on the road. The heads were piled up in a hill, and a man climbed on top of it to call the faithful to prayer. Afterwards they were loaded on carts and sent round the cities for people to see.
+
+They might have gone on to Toledo. The next day there was a letter to say that Yusuf’s son had died at home, and he went back. The kings of Andalusia were delighted. They returned to their old way of life and began informing against one another again. When Yusuf next came he looked at the courtyards and listened to the lutes, and had the lawyers write him an opinion that kings of this sort might be deposed. He deposed them one by one, and in a few years had most of the country.
+
+Al-Mu‘tamid was sent to a village in the mountains of Morocco with irons on his feet. His daughters went barefoot and spun wool for other people. The poems that he wrote there are better than the ones that he wrote when he was King. And he did see some camels.
+
+=== antioch1098
+@meta 1098.49|1097年10月–1098年6月|October 1097 – June 1098|b|安条克之围|The siege of Antioch|十字军|The Crusades|36.16,36.2|SJ BY
+@zb 十字军围了八个月才进城。进城第三天，外面来了大军，把他们围在了里面。
+@eb It took the crusaders eight months to get in. Two days later a great army arrived outside, and they were the ones under siege.
+@key Principality of Antioch|1098
+@st 一扇窗户/One window|1097年10月–1098年6月3日/Oct 1097 – 3 June 1098|1098.42|1098年6月3日/3 June 1098
+@st 长矛头/The Lance|1098年6月5–28日/5–28 June 1098|1098.49|1098年6月28日/28 June 1098
+@col X=#a5342a T=#2f6b4f
+b|T|0|ci|36.165,36.2|40,60|20|亚吉·西延守城/Yaghi-Siyan holds the town|s d=26,16
+w|X|6|0|36.23,36.27 36.205,36.24 36.185,36.22|博希蒙德/Bohemond|s d=14,-8 k=f:hau i=knight,54,.1,40,10,f
+w|X|6|0|36.12,36.28 36.135,36.25 36.15,36.22|戈弗雷与雷蒙/Godfrey and Raymond|e d=-12,-8 k=f:floc i=crusader,34,.1,-46,10,n
+w|X|5|0|36.12,36.16 36.135,36.175 36.15,36.185|菲鲁兹的窗户/Firouz’s window|e d=-12,10
+b|X|1|ci|36.165,36.2|40,60|20|十字军在城里挨饿/The crusaders, starving inside|e d=-30,26
+w|T|8|1|36.38,36.33 36.3,36.29 36.22,36.25|克尔博加，摩苏尔的大军/Kerbogha, with the army of Mosul|s d=14,-6 k=f:fsel i=horse_arch,56,.3,30,20,f
+w|X|7|1|36.15,36.22 36.165,36.245 36.185,36.265|6月28日出城/They march out, 28 June|e d=-14,-14 k=f:hau i=crusader,34,.5,-30,-24,n
+w|T|5|1|36.25,36.24 36.32,36.25 36.4,36.27|散了/They melt away|s d=12,4 dash
+x|1|36.2,36.25|
+g|奥龙特斯河/Orontes|15|*|36.08,36.23|dk
+g|西尔皮乌斯山/Mount Silpius|15|*|36.22,36.18|
+c|bohemond|X|hau|*|36.02,36.13|博希蒙德/Bohemond|诺曼人首领/Norman leader
+c|kerbogha|T|fsel|*|36.4,36.17|克尔博加/Kerbogha|摩苏尔长官/Governor of Mosul
+@tags 围城/Siege,十字军/Crusade,伊斯兰世界/The Islamic world
+@res 十字军胜/Crusader victory
+@A hau 十字军/Crusaders;bohemond|博希蒙德/Bohemond|塔兰托/Of Taranto;raymond4|雷蒙/Raymond|图卢兹伯爵/Count of Toulouse;adhemar|勒皮的阿德马尔/Adhemar of Le Puy|教宗代表/Papal legate
+@B fsel 塞尔柱各方/The Seljuk emirs;yaghi|亚吉·西延/Yaghi-Siyan|守城/In the town;kerbogha|克尔博加/Kerbogha|援军/The relief army
+@u knight|出发约 4 万，突围时约 2 万，马约 200 匹/About 40,000 to begin with; 20,000 and 200 horses at the end|惨重，多半是饿和病/Heavy, mostly hunger and sickness|军队/Army|克尔博加约 3.5–4 万/Kerbogha about 35,000–40,000|不详/Unknown|horse_arch
+@zh
+安条克的城墙是东罗马人修的，查士丁尼时候加固过，四百座塔，圈里头有一座山，还有菜园子和牧场。1097 年 10 月十字军走到这儿，一看，围不过来。他们先把附近能吃的吃了，挑着吃，牛只吃腿和肩膀。到圣诞节就没有了。
+
+那个冬天下雨，剑都锈了。七个人里饿死一个。书上写着草多少钱，马头不带舌头多少钱。隐士彼得，就是那位骑着毛驴把大家说动身的，也半夜跑了，给抓了回来。教宗的代表叫大家斋戒三天，反正也没有吃的。布卢瓦的伯爵斯蒂芬，娶了征服者威廉的女儿，给老婆写过信，说，亲爱的，我现在比出门的时候有钱多了。6 月 2 日他说身体不好，也走了。
+
+他早走了一天。诺曼人博希蒙德认识了城里一个守塔的，叫菲鲁兹，做盔甲的，囤粮食给罚过款。3 日天亮以前，从他那座塔的窗户放下一根绳子，拉上去一架牛皮梯子，上了六十来个人，菲鲁兹着急，说，怎么才这么点法兰克人？梯子又断了，好在底下有扇小门。天亮，城里就挂上了博希蒙德的红旗子。街上躺满了人，走路要踩着过去。
+--
+6 月 5 日，摩苏尔的克尔博加带着大军到了。城里的粮食早给前头那位吃光了，十字军开始煮鞋子，煮皮带。夜里有人用绳子从墙上溜下去逃跑，外号叫走绳子的。
+
+逃走的斯蒂芬在半路上碰见东罗马皇帝，皇帝正带着兵来帮忙。斯蒂芬说，别去了，都死了。皇帝就回去了。十字军后来知道了，说东罗马人不讲义气，本来答应交还给皇帝的城，不还了。
+
+这时候有个穷人叫彼得·巴托罗缪，说圣安德烈托梦给他，扎过耶稣的那根长矛，就埋在这儿圣彼得教堂的地底下。教宗的代表不大信，因为君士坦丁堡已经有一根了。挖了一整天，没有。天黑了，彼得自己跳下坑去，只穿一件衬衣，叫大家祷告，摸出来一块铁。
+
+全城都哭了。6 月 28 日，他们举着这块铁，打开城门出来了，马只剩两百匹，好多骑士骑着毛驴。克尔博加正在下棋，有人劝他趁他们过桥一队一队地打，他说，让他们都出来，一次收拾干净。都出来了，他有点后悔，派人去说条件，已经没有人听了。他带来的各位埃米尔，早就嫌他架子大，一个一个地先走了。十字军说他们看见山上下来一队骑白马的，是圣乔治带着几位圣徒。
+
+博希蒙德说，城是我的。别人不服，争了半年，剩下的人接着往耶路撒冷走，第二年夏天进了城。后来很多人说那根矛头是假的，彼得说，我从火里走过去给你们看。他抱着矛头从两堆火中间走过去，十二天后死了。信的人说是给挤死的。
+
+斯蒂芬回到家，他老婆阿黛拉每天数落他，连在床上也数落，他又去了一次，死在那里了。
+@en
+The walls of Antioch had been built by the Eastern Romans, and there were four hundred towers on them, and a mountain inside, and kitchen gardens and pastures. The crusaders got there in October 1097 and saw that they couldn’t surround it. To begin with they ate everything in the neighbourhood, and picked and chose. Of a cow they would only take the haunch and the shoulder. By Christmas there was nothing.
+
+It rained all winter, and the swords rusted. One man in seven starved. The chronicles give the price of grass, and of a horse’s head without the tongue. Peter the Hermit, who had gone about on his donkey and talked them all into it, slipped off one night and was brought back. The Pope’s legate ordered three days’ fasting, which was no great change. Count Stephen of Blois had married William the Conqueror’s daughter. My dear, he had written to her, I am a good deal richer now than when I left. On 2 June he said that he wasn’t well, and he went too.
+
+He was a day too soon. Bohemond the Norman had got to know a man inside called Firouz. He made armour, had once been fined for hoarding, and was in charge of a tower. Before dawn on the 3rd a rope came down from its window and pulled up a ladder of ox hide. About sixty men climbed in. Firouz was in despair. “We have so few Franks!” he said. Then the ladder broke. Fortunately there was a small gate underneath. By morning Bohemond’s red banner was over the city, and you couldn’t walk in the streets without treading on the dead.
+--
+On 5 June Kerbogha of Mosul arrived with a great army. The food in the town had been finished by the last people. The crusaders boiled their shoes and their belts. At night men let themselves down from the walls and ran away, and were known as the rope dancers.
+
+Stephen, who had left, met the Eastern Roman Emperor on the road, coming with troops to help. There was no point, said Stephen. They were all dead. So the Emperor turned back. When the crusaders heard of it they said that you couldn’t trust the Eastern Romans. They had promised to give him the city, and now they weren’t going to.
+
+There was a poor man called Peter Bartholomew. St Andrew had come to him in dreams, he said, and told him that the lance that pierced the side of Christ was buried here, under the floor of St Peter’s. The legate had his doubts. There was already one in Constantinople. They dug all day and found nothing. When it was getting dark Peter jumped down into the hole himself in his shirt, told everyone to pray, and brought out a piece of iron.
+
+The whole city wept. On 28 June they opened the gate and marched out behind it. They had two hundred horses left, and a good many knights were on donkeys. Kerbogha was playing chess. He was advised to attack them while they were coming over the bridge, one lot at a time. No, he said, let them all come out, and we shall finish it at one go. When they were all out he was sorry, and sent to offer terms, but nobody was listening by then. The emirs he had brought thought him overbearing, and had been waiting for a chance, and one after another they went home. The crusaders saw a company on white horses coming down the mountain. It was St George, they said, with some other saints.
+
+The city was his, said Bohemond. The rest of them quarrelled about it for half a year and then went on, and the following summer they were in Jerusalem. A good many people had begun to say that the lance was a fraud. Peter said that he would walk through fire with it. He walked between two burning heaps, holding it to him, and twelve days later he was dead. Those who believed in it said that he had been crushed by the crowd.
+
+When Stephen got home his wife Adela spoke to him about it every day, and even in bed. He went back, and was killed there.
+
+=== arsuf1191
+@meta 1191.68|1191年9月7日|7 September 1191|b|阿尔苏夫战役|Battle of Arsuf|第三次十字军|The Third Crusade|34.85,32.2|AY EN CR
+@zb 理查叫大家只管走路，挨了箭也别还手。走到第十七天，有两位骑士忍不住了。
+@eb King Richard’s orders were to keep walking and not to hit back. On the seventeenth day two knights couldn’t stand it any longer.
+@key Ayyubid Sultanate|1190
+@st 边走边挨箭/Walking under arrows|9月7日上午/Morning|1191.68|1191年9月7日/7 September 1191
+@st 忍不住了/Out of patience|下午/Afternoon|1191.681|1191年9月7日下午/7 September 1191, afternoon
+@col X=#a5342a S=#b8860b
+w|X|8|0|34.885,32.33 34.865,32.27 34.845,32.21|理查，沿着海边走/Richard, along the shore|e d=-16,0 k=f:en i=crusader,36,.4,-44,0,f
+b|X|0|x1|34.86,32.25|13,80|15|十字军/The crusaders|e d=-14,30
+w|S|6|0|34.97,32.29 34.93,32.27 34.89,32.26|萨拉丁/Saladin|s d=14,-8 k=f:yel i=horse_arch,56,.2,40,10,f
+w|S|6|0|34.96,32.22 34.92,32.215 34.88,32.215||
+b|X|1|x1|34.865,32.24|13,60|15|步兵/Infantry|e d=-14,10
+w|X|8|1|34.875,32.27 34.91,32.28 34.96,32.3|医院骑士先冲/The Hospitallers go first|m d=0,-26 k=f:ksj i=knight,58,.6,20,-34,n
+w|X|7|1|34.87,32.235 34.91,32.235 34.96,32.24|理查跟着冲/Richard goes after them|s d=60,8 k=f:en
+w|X|6|1|34.86,32.205 34.9,32.195 34.95,32.19||
+w|S|5|1|34.94,32.25 35.0,32.23 35.06,32.21|退进树林/Into the forest|s d=12,8 dash
+x|1|34.92,32.255|
+p|阿尔苏夫/Arsuf|*|34.81,32.195|e d=-10,4
+g|地中海/Mediterranean|18|*|34.72,32.32|dk
+g|阿尔苏夫森林/Forest of Arsuf|15|*|35.0,32.38|
+c|richard1|X|en|*|34.72,32.13|狮心王理查/Richard the Lionheart|英格兰王/King of England
+c|saladin|S|yel|*|35.07,32.12|萨拉丁/Saladin|埃及与叙利亚苏丹/Sultan of Egypt and Syria
+@tags 战役/Battle,十字军/Crusade,伊斯兰世界/The Islamic world
+@res 十字军胜/Crusader victory
+@A en 十字军/Crusaders;richard1|狮心王理查/Richard the Lionheart|英格兰王/King of England;nablus|纳布卢斯的加尼耶/Garnier of Nablus|医院骑士团大师/Master of the Hospital
+@B yel 阿尤布王朝/Ayyubids;saladin|萨拉丁/Saladin|苏丹/Sultan;aladil|阿迪勒/Al-Adil|苏丹的弟弟/The Sultan’s brother
+@u knight|约 1–2 万/10,000–20,000|约 700/About 700|军队/Army|约 2.5 万/About 25,000|约 7,000，说法不一/About 7,000, accounts differ|horse_arch
+@zh
+耶路撒冷丢了，三位国王一起去要。德意志皇帝红胡子腓特烈，快七十了，在小亚细亚过一条河，天热，下去凉快一下，淹死了。法国的腓力和英格兰的理查到了阿克，攻下来了，腓力说身体不好，回家了，回去打理查在法国的地。剩下理查。阿克投降的守军，说好拿钱来赎，钱来晚了几天，他把两千七百个俘虏拉到城外，都杀了。
+
+然后他带着人往南走，要去雅法。他的办法很闷：靠着海走，船在旁边跟着送吃的，骑士走里面，步兵走外面挡着，天热，早上走，下午歇，一天走不了几里。萨拉丁的骑兵天天来射箭。穆斯林的史官跟着队伍，写道，我看见一个步兵，背上插着十支箭，照样走他的路，好像没有这回事。他们穿着厚毡子。
+
+他下了死命令，谁也不准冲出去，要等吹六声喇叭。9 月 7 日，走到阿尔苏夫的树林边上，萨拉丁把全部人都放出来了，鼓、锣、喇叭，一起响。走在最后的是医院骑士团，倒着走，马都死了不少。大师骑马跑到前头，说，国王，我们受不了，脸都丢光了。理查说，好大师，忍一忍，人不能同时在两个地方。
+--
+有两位没有忍住，一位是医院骑士团的元帅，一位是国王的跟班，喊了声圣乔治，自己冲出去了。后面的人一看，全都跟着冲了。喇叭没有吹。理查看了一眼，来不及生气，领着人也冲上去，比谁都快。
+
+忍了三个星期，这一下很重。萨拉丁的骑兵有的正下了马在瞄准，没有跑掉。史官说，我往中军跑，中军散了，往左边跑，左边跑得还快，跑到苏丹的旗子底下，只剩十七个人。理查冲到一半叫大家停下来，排好，再冲，一共冲了三次，没有追进树林，因为他知道哈丁那回是怎么输的。
+
+萨拉丁以后不跟他在平地上打了。理查两次走到离耶路撒冷十几里的地方，两次都掉头，因为打下来也守不住。有人叫他爬上山看一眼，他拿盾牌挡住脸，说，我救不了它，就不配看它。
+
+两个人一辈子没有见过面，可是很客气。理查发烧，萨拉丁派人送桃子、梨和山上的雪。理查还出过主意，把自己妹妹嫁给萨拉丁的弟弟，小两口在耶路撒冷当国王王后，大家都不用打了。妹妹听了大发脾气，说死也不嫁穆斯林。他又写信问，要不您弟弟改信我们的？就没有下文了。
+
+最后说好停战三年，海边归十字军，耶路撒冷归萨拉丁，朝圣的可以去。理查回家，在维也纳给人认出来了，说是因为一个厨子戴着那么贵的戒指。他从前得罪过奥地利公爵，把人家的旗子扔在沟里。英国人凑了三十四吨银子把他赎了回来。他当了十年英格兰王，在英格兰住了六个月。萨拉丁第二年就死了，管库的打开箱子，里面有一个金币，四十七个银币，连办丧事的钱都是借的。
+@en
+Jerusalem was lost, and three kings went to get it back. The German Emperor, Frederick Barbarossa, was nearly seventy. In Asia Minor he came to a river on a hot day, went in to cool himself, and was drowned. Philip of France and Richard of England reached Acre and took it. Then Philip said that he wasn’t well, and went home to attack Richard’s lands in France. That left Richard. The garrison of Acre had surrendered against a ransom, and the money was some days late. He had two thousand seven hundred prisoners led out in front of the town and killed.
+
+Then he marched south, for Jaffa. He did it in a very dull way. They kept to the sea, with the ships alongside bringing the food. The knights were on the inside, and the infantry walked on the outside and kept the arrows off them. It was hot, and they marched in the morning and rested in the afternoon, and did only a few miles a day. Saladin’s horsemen came and shot at them every day. His secretary was there. I saw one foot soldier, he wrote, with ten arrows sticking in his back, walking along in the ordinary way as if nothing had happened. They wore thick felt.
+
+Nobody was to charge, on any account, until six trumpets had sounded. On 7 September, by the forest of Arsuf, Saladin sent in everything that he had, with drums and gongs and horns all going together. At the very back were the Knights Hospitaller. They were walking backwards by then, and many of their horses were dead. The Master rode up to the front. They couldn’t bear it, he told the King, and they were being shamed. “Good Master,” said Richard, “it must be borne. Nobody can be everywhere at once.”
+--
+Two of them couldn’t. One was the Marshal of the Hospital and the other was one of the King’s own knights. They shouted “St George!” and went. The rest saw it, and all of them went. No trumpet had sounded. Richard took one look and hadn’t time to be angry. He charged as well, and got there before anyone.
+
+They had been saving it up for three weeks. Some of Saladin’s men had got down to take better aim, and didn’t get up again. I made for the centre, says the secretary, and it had fled. I made for the left, and it was running faster. Then I came to the Sultan’s standard, and there were seventeen men with it. Richard stopped them halfway, formed them up and charged again, three times in all. He didn’t follow into the forest. He knew how Hattin had been lost.
+
+After that Saladin didn’t fight him in the open. Richard came within a dozen miles of Jerusalem, twice, and turned back both times. He could have taken it, but he couldn’t have held it. Somebody called him up a hill to look. He put his shield in front of his face. If he couldn’t save it, he said, he wasn’t fit to see it.
+
+The two of them never met, but they were extremely polite. When Richard had a fever Saladin sent him peaches and pears, and snow from the mountains. Richard had an idea. His sister might marry Saladin’s brother, and they could be King and Queen in Jerusalem, and nobody would need to fight. His sister was furious, and said that she would die before she married a Muslim. He wrote again to ask whether the brother would consider becoming a Christian. Nothing further is recorded.
+
+In the end they agreed on a truce for three years. The crusaders had the coast, Saladin had Jerusalem, and pilgrims could go there. On his way home Richard was recognised in Vienna, because, they say, he was disguised as a cook and had forgotten to take off a very expensive ring. He had once offended the Duke of Austria by throwing his flag into a ditch. The English raised thirty-four tons of silver and bought him back. He was King of England for ten years and spent six months there. Saladin died the following spring. When they opened the treasury there were forty-seven pieces of silver and one of gold, and they had to borrow the money for the funeral.
+
+=== navas1212
+@meta 1212.54|1212年7月16日|16 July 1212|b|拉斯纳瓦斯-德托洛萨战役|Battle of Las Navas de Tolosa|收复失地运动|The Reconquista|-3.55,38.34|CS AR PT
+@zb 山口给堵死了。有个放羊的说，我知道一条路，路口搁着一个牛头骨。
+@eb The pass was blocked. A shepherd said that he knew another way, and that there was a cow’s skull at the turning.
+@key Almohad Caliphate|1211
+@st 放羊的/The shepherd|7月13–15日/13–15 July|1212.53|1212年7月14日/14 July 1212
+@st 铁链/The chains|7月16日/16 July|1212.54|1212年7月16日/16 July 1212
+@col C=#a5342a M=#3f7350
+w|C|8|0|-3.55,38.55 -3.57,38.47 -3.63,38.42 -3.62,38.37|绕过去/The way round|e d=-14,-10 k=f:cast i=knight,58,.5,-46,0,n
+b|M|0|m0|-3.5,38.38|34,10|0|守住山口/Holding the pass|s d=20,-6 k=f:almo
+b|M|01|m1|-3.58,38.29|80,18|0|穆瓦希德军/The Almohads|s d=44,10 k=f:almo
+b|C|1|c1|-3.58,38.345|70,12|0|阿方索八世，中间/Alfonso VIII, in the centre|m d=0,-22 k=f:cast
+b|C|1|c2|-3.65,38.345|34,11|0|阿拉贡/Aragon|e d=-20,-4 k=f:ara
+b|C|1|c3|-3.51,38.345|34,11|0|纳瓦拉/Navarre|s d=20,-4 k=f:nav
+w|C|7|1|-3.51,38.335 -3.53,38.305 -3.565,38.28|桑乔冲到铁链跟前/Sancho reaches the chains|s d=14,10 i=knight,56,.4,46,4,f
+b|M|1|tn|-3.58,38.272|16,16|0|哈里发的红帐篷/The Caliph’s red tent|e d=-22,14
+w|M|5|1|-3.59,38.26 -3.65,38.2 -3.72,38.14|骑马跑了/He takes a horse and goes|e d=-10,8 dash
+x|1|-3.565,38.31|
+g|莫雷纳山脉/Sierra Morena|18|*|-3.75,38.46|
+c|alfonso8|C|cast|*|-3.84,38.36|阿方索八世/Alfonso VIII|卡斯蒂利亚王/King of Castile
+c|nasir|M|almo|*|-3.37,38.23|纳西尔/Al-Nasir|穆瓦希德哈里发/Almohad caliph
+@tags 战役/Battle,西班牙/Spain,十字军/Crusade
+@res 基督教诸国胜/Christian victory
+@A cast 卡斯蒂利亚、阿拉贡、纳瓦拉/Castile, Aragon and Navarre;alfonso8|阿方索八世/Alfonso VIII|卡斯蒂利亚/Castile;peter2|佩德罗二世/Peter II|阿拉贡/Aragon;sancho7|桑乔七世/Sancho VII|纳瓦拉/Navarre
+@B almo 穆瓦希德/Almohads;nasir|纳西尔/Al-Nasir|哈里发/Caliph
+@u knight|约 1.2–1.4 万/12,000–14,000|约 2,000/About 2,000|军队/Army|约 2–3 万/20,000–30,000|惨重/Heavy|mamluk
+@zh
+穆拉比特人后来给另一群非洲人换掉了，叫穆瓦希德，更严。1195 年他们在阿拉科斯把卡斯蒂利亚王阿方索八世打得很惨。他是个勤快人，等了十七年。教宗把这一回算作十字军，法国那边来了好几万人。
+
+7 月的西班牙中部，太阳底下能把人烤熟。外国骑士打下头一座城，想照规矩杀人抢东西，国王说，城里的人讲好了条件投降，放他们走。骑士们说那来干什么？天又热，酒又不好，差不多都回家了。回去的路上顺手想抢托莱多，托莱多关上了门。剩下三个国王：卡斯蒂利亚的，阿拉贡的，还有纳瓦拉的桑乔，两米二高，跟阿方索是仇人，本来不想来，主教们说你好意思吗，带了两百个人来了。葡萄牙的王没有来，来了些骑士。
+
+走到莫雷纳山，唯一的山口窄得几个人就能守住，对面守着。国王们坐在石头上开会，回去吧，难看，往前吧，过不去。这时候来了个乡下人，说自己常在这儿放羊逮兔子，知道一条路，绕过去正好出来在平地上，找一个牛头骨就是路口，狼吃剩下的。派了两个人跟着去看，真有。教会后来说那是圣伊西多罗，马德里的主保圣人。那人家里人姓了牛头，后来出了一位走遍美国南部的探险家。
+
+第二天早上，哈里发抬头一看，对面山上搭着他们的帐篷。
+--
+7 月 16 日，哈里发纳西尔坐在一座小山上的红帐篷前面，拿着书在念，书里说他一定赢。帐篷周围站着一圈卫兵，用铁链锁在一起，有的说是把腿埋在土里，这样就跑不了。
+
+卡斯蒂利亚的头一排冲上去，陷进去了。第二排上去，也陷进去了，有人开始往回走。阿方索跟身边的大主教说，主教，咱们俩今天死在这儿吧。大主教说，不，陛下，您今天在这儿赢。国王就带着最后一排冲了，两边的国王看见也冲了。
+
+纳瓦拉的大个子桑乔冲到了铁链跟前。有的说他用斧子砍断的，有的说他骑马跳进去的，也有人说头一个进去的根本不是他。反正纳瓦拉的国徽，从那以后就是一圈铁链，中间一块绿宝石，据说是哈里发头巾上的，今天西班牙国徽右下角就是。哈里发本来说死也不走，有个阿拉伯人牵了匹母马给他，说，主人，还要坐到什么时候？他就走了，跑到哈恩才停下来换马，回到摩洛哥，关上门喝酒，第二年死了。
+
+营地里捡到的箭杆和矛杆，两天烧火做饭都没有烧完。哈里发帐篷上的一块挂毯，据说现在还在布尔戈斯的修道院里。
+
+以后南边就没有大军来了。穆瓦希德人自己打起来，科尔多瓦二十四年后丢了，塞维利亚三十六年后丢了，只剩下格拉纳达，靠着山和交钱，又过了两百五十年。
+@en
+The Almoravids had been replaced in their turn by other people from Africa, the Almohads, who were stricter still. In 1195 they gave Alfonso VIII of Castile a terrible beating at Alarcos. He was a patient man, and waited seventeen years. The Pope declared that this one was a crusade, and tens of thousands came over from France.
+
+In central Spain in July the sun would roast you. When the foreign knights took the first town they expected to kill everyone and loot it, in the usual way. The King said that the people had surrendered on terms and were to go free. Then what were they there for? It was hot, besides, and the wine was bad, and nearly all of them went home. On the way they thought that they might loot Toledo, and Toledo shut its gates. Three kings were left. There was Castile, and there was Aragon. The third was Sancho of Navarre, who was over seven feet tall. He was no friend of Alfonso’s and hadn’t meant to come, but the bishops had asked him how he could, and he brought two hundred men.
+
+In the Sierra Morena there was only one pass, so narrow that a few men could hold it, and it was held. The kings sat on the rocks and talked it over. If they went back it would look bad, and they couldn’t go forward. Then a countryman turned up. He kept sheep in these hills, he said, and caught rabbits, and he knew of a path that went round and came out on level ground. They would know the turning by a cow’s skull. The wolves had had the rest. Two men went with him to look, and there it was. The Church said afterwards that he was St Isidore, the patron of Madrid. The family took the name Cabeza de Vaca, which is Cow’s Head, and one of them later explored a good part of Texas.
+
+The next morning the Caliph looked up, and their tents were on the hill opposite.
+--
+On 16 July the Caliph, al-Nasir, sat in front of his red tent on a small hill and read aloud from a book, which said that he was going to win. Round the tent stood his guard, chained together, or, as some say, buried to the knees, so that they couldn’t run away.
+
+The first line of the Castilians charged and stuck. The second charged and stuck too, and some of them began to come back. “Archbishop,” said Alfonso to the man beside him, “let us die here, you and I.” “No, sire,” said the Archbishop, “here you will win.” The King charged with the last line, and the kings on both sides saw him and did the same.
+
+Sancho, the giant, got as far as the chains. Some say that he cut them with an axe, and some that he jumped his horse over, and some that he wasn’t the first at all. At all events the arms of Navarre have been a net of chains ever since, with a green stone in the middle which is supposed to have come from the Caliph’s turban, and you can see them in the bottom corner of the arms of Spain. The Caliph had meant to stay to the end. An Arab brought him a mare. How long, my lord, he said, are you going to sit there? He went, and didn’t stop until he changed horses at Jaén. In Morocco he shut himself up and drank, and the next year he died.
+
+There were so many broken arrows and lances in the camp that they cooked with them for two days and couldn’t finish them. A hanging from the Caliph’s tent is said to be the one in the convent at Burgos.
+
+No great army came from the south again. The Almohads fought one another. Cordoba was lost twenty-four years later, and Seville after thirty-six. Only Granada was left. It had its mountains, and paid when it was asked, and it lasted another two hundred and fifty years.
+
+=== mansurah1250
+@meta 1250.11|1249年6月–1250年5月|June 1249 – May 1250|b|曼苏拉战役|Battle of Mansurah|第七次十字军|The Seventh Crusade|31.38,31.04|AY FR
+@zb 苏丹死了，他太太照常往帐篷里送饭，没有告诉任何人。外面，法国国王正往这边打。
+@eb The Sultan was dead. His wife went on sending in his meals and told nobody. The King of France was coming up the Nile.
+@key Ayyubid Sultanate|1248
+@st 弟弟的街/The King’s brother|1250年2月8日/8 February 1250|1250.11|1250年2月8日/8 February 1250
+@st 回头路/The way back|4月/April|1250.26|1250年4月6日/6 April 1250
+@col F=#2b4fa0 M=#b8860b
+w|F|8|0|31.8,31.4 31.7,31.28 31.55,31.17 31.43,31.08|路易九世，从达米埃塔来/Louis IX, from Damietta|s d=14,-4 k=f:fra0 i=knight,58,.4,46,-8,f
+w|F|6|0|31.45,31.07 31.42,31.05 31.385,31.04|阿图瓦伯爵冲进城/Robert of Artois rides into the town|s d=20,14
+b|M|01|ma|31.37,31.035|20,16|0|曼苏拉/Mansurah|e d=-16,6 k=f:mam
+w|M|6|0|31.27,31.0 31.31,31.02 31.35,31.03|拜巴尔斯/Baybars|e d=-12,8 k=f:mam i=mamluk,56,.1,-30,34,n
+w|F|6|1|31.43,31.09 31.5,31.17 31.58,31.24|往回走/Back again|s d=14,8 k=f:fra0 dash
+w|M|8|1|31.36,31.06 31.44,31.17 31.54,31.25|马穆鲁克追上来/The Mamluks catch up|e d=-12,-4 k=f:mam i=mamluk,56,.5,-40,-16,n
+w|M|6|1|31.42,31.02 31.55,31.12 31.62,31.2||
+x|0|31.39,31.055|
+x|1|31.59,31.23|法里斯库尔/Fariskur
+p|达米埃塔/Damietta|*|31.81,31.42|s d=10,-4
+g|尼罗河/Nile|17|*|31.62,31.36|dk
+c|louis9|F|fra0|*|31.85,31.2|路易九世/Louis IX|法国国王/King of France
+c|shajar|M|mam|*|31.18,31.12|舍哲尔·杜尔/Shajar al-Durr|苏丹的太太/The Sultan’s wife
+@tags 战役/Battle,十字军/Crusade,伊斯兰世界/The Islamic world
+@res 埃及胜/Egyptian victory
+@A fra0 十字军/Crusaders;louis9|路易九世/Louis IX|法国国王/King of France;robertart|阿图瓦的罗贝尔/Robert of Artois|国王的弟弟/The King’s brother;joinville|茹安维尔/Joinville|后来写了书/Wrote the book
+@B mam 埃及/Egypt;shajar|舍哲尔·杜尔/Shajar al-Durr|苏丹遗孀/The Sultan’s widow;baybars|拜巴尔斯/Baybars|马穆鲁克军官/Mamluk officer
+@u knight|约 1.5 万/About 15,000|大部分，连国王/Most of them, and the King|军队/Army|数万/Tens of thousands|不详/Unknown|mamluk
+@zh
+法国国王路易九世病得快死了，护士要拿被单盖他的脸，另一个护士说还没有死呢，两个人吵了起来。他醒了，第一句话就是，给我十字架。他妈妈听见他会说话了，高兴得哭，看见他胸口的十字，哭得像他已经死了。
+
+他准备了四年，很周到，在塞浦路斯囤的酒桶堆得像房子，麦子堆得长出了青草。1249 年 6 月到了尼罗河口，水到胸口，他跳下船拿着盾牌就往岸上走。守军跑了，达米埃塔第二天就到手了。大家说，真容易。等尼罗河的水退，等了五个多月，把酒喝了，然后往开罗去。
+
+埃及的苏丹萨利赫躺在曼苏拉的帐篷里，腿上长了坏疽，11 月死了。他太太舍哲尔·杜尔，名字的意思是珍珠树，从前是个女奴，把管事的叫来，说，不要说出去。医生照常进帐篷，饭照常送进去，苏丹早签好了一叠空白的纸，她在上面写命令。一边派人骑马去远方找他儿子。
+
+国王给一条河汊子挡住了，修坝，对面就挖河岸，修一丈挖一丈。对面夜里还扔希腊火。骑士茹安维尔写，像一只大桶，后面拖着一根长矛那么长的火尾巴，声音像打雷，照得营地像白天。每扔一回，国王就在床上坐起来哭，说，好上帝，保住我的人吧。有个本地人收了五百金币，指了一处浅滩。
+
+2 月 8 日天亮，弟弟阿图瓦伯爵先过河，说好了等国王，他没有等，冲进敌人营地，把正在洗澡染胡子的主将杀了，一高兴，又冲进了曼苏拉城。圣殿骑士说别去，他说你们怕了，圣殿骑士就也去了。城门开着，是拜巴尔斯叫人开着的。街很窄，屋顶上的人往下扔木头，前后都堵上了。两百九十个圣殿骑士出来了五个。晚上有人来问国王，知不知道弟弟的消息。国王说，知道，他在天堂里。说着眼泪往下掉。
+--
+国王不肯走，在河边又守了两个月。河里漂着死人，吃的鱼是吃死人的。大家牙床烂了，理发匠给他们割肉，割的时候满营都是叫声，像女人生孩子。国王自己拉肚子拉得，把裤子后面剪了个洞。人家劝他坐船先走，他不干。
+
+4 月往回撤，说好把桥砍断，忘了砍。马穆鲁克在法里斯库尔追上来，有个军士不知道收了谁的钱，喊，国王说投降！大家就放下了家伙。国王躺在一户人家里，头枕在一位巴黎太太的腿上，都以为他过不了夜，也给抓了。病得走不动的，当天就杀了。
+
+王后在达米埃塔，刚知道消息，三天后生孩子。她叫一位八十岁的老骑士守在床边，拉着他的手，说，你发过誓听我的，他们要是进来，就砍了我的头。老骑士说，太太，我早就这么想好了。孩子起名叫让，小名叫伤心。产后第二天，她花三十六万镑把城里的存粮都买了下来，不让意大利人的船跑掉。
+
+赎金八十万金币。苏丹的儿子听说国王一口答应，一个字也没有还价，说，这个法兰克人倒是大方，减他十万。几天以后，这位儿子跟父亲的马穆鲁克们处不来，给他们追到塔楼上，又追到河里杀了。舍哲尔·杜尔当了八十天的女苏丹，铸了钱，巴格达的哈里发写信来问，要是你们那边没有男人，我给你们派一个。她就嫁给了一位军官，让他当。从那以后，埃及归买来的兵管了两百六十多年。
+
+国王数完了钱，差三万，去找圣殿骑士借，人家说这是客人存的，不能动。茹安维尔拿了把斧子说，那我就用国王的钥匙了。钱过完秤，有人说少算了对方一万，占了便宜，国王气得不行，叫人补上。他以后一直睡硬床，不穿毛皮，二十年后又去了一次，死在突尼斯，教会封他当了圣人。美国有个城市叫圣路易。
+@en
+King Louis IX of France was so ill that one of his nurses was going to draw the sheet over his face. The other one said that he wasn’t dead, and they were arguing about it when he came to. The first thing that he asked for was a cross. His mother wept for joy when she heard that he could speak. When she saw the cross on his chest she mourned as if he had died.
+
+He prepared for four years, and thought of everything. The wine casks at Cyprus were stacked up like houses, and the heaps of wheat had stood so long that grass was growing on them. In June 1249 he came to the mouth of the Nile, jumped into the water up to his armpits with his shield round his neck, and waded ashore. The garrison ran, and he had Damietta the next day. How easy it was, everyone said. They waited more than five months for the river to go down, and drank the wine. Then they set off for Cairo.
+
+The Sultan of Egypt, as-Salih, was lying in his tent at Mansurah with gangrene in the leg, and in November he died. He had a wife called Shajar al-Durr, which means Tree of Pearls, and who had once been a slave. She sent for the men in charge and told them not to mention it. The doctors went in to him as usual, and so did his dinner. The Sultan had signed a pile of blank sheets of paper, and she wrote the orders on them. Meanwhile somebody was riding a very long way to find his son.
+
+The King was held up by a branch of the river. He built a dam across it, and the other side dug away their bank, a yard for every yard that he built. At night they threw Greek fire. A knight called Joinville has described it. It was like a big barrel, with a tail of fire behind it as long as a lance, and it roared like thunder, and lit the camp as if it were day. Every time that it came over the King sat up in bed and wept, and said, “Dear Lord, keep my people safe.” In the end a local man showed them a ford, for five hundred gold pieces.
+
+At dawn on 8 February the King’s brother, Robert of Artois, crossed over first. He was to wait for the King. He didn’t. He rode into the enemy’s camp and killed their commander, who was in his bath, having his beard dyed. That went so well that he rode on into Mansurah. The Templars told him not to. They were afraid, he said, so the Templars went too. The gate was open. Baybars had told them to leave it open. The streets were narrow, and people dropped beams from the roofs, and there was no way on or back. Of two hundred and ninety Templars five came out. That evening somebody asked the King whether he had news of his brother. Yes, he said. He was in Paradise. The tears were running down his face.
+--
+The King wouldn’t go. He stayed by the river for two more months. There were bodies in it, and the fish that they ate had fed on them. Their gums rotted, and the barbers cut the flesh away, and all over the camp there were cries like those of women in labour. The King himself had such dysentery that they cut a hole in the seat of his breeches. They wanted him to go ahead by boat. He refused.
+
+In April they retreated. The bridge was to be cut behind them, and somebody forgot. The Mamluks caught them at Fariskur. A sergeant, who may have been paid for it, called out that the King ordered them to surrender, and they put down their arms. The King was lying in a house with his head in the lap of a lady from Paris, and nobody expected him to last the night, and he was taken too. Those who were too ill to walk were killed the same day.
+
+The Queen was at Damietta. She heard the news, and three days later her child was born. She had an old knight of eighty by the bed and held his hand. He had sworn to do what she asked, she said. If they came in, he was to cut off her head. “Madam,” said the knight, “I had already made up my mind to.” The boy was called Jean, and known as Tristan, because of the sorrow. The next day she bought up all the food in the town, for three hundred and sixty thousand pounds, to keep the Italians from sailing away.
+
+The ransom was eight hundred thousand gold pieces. The Sultan’s son had arrived by now. When he heard that the King had agreed at once, without haggling, he said that this Frank was a generous man, and took off a hundred thousand. A few days later he fell out with his father’s Mamluks. They chased him up a tower, and then into the river, and killed him. Shajar al-Durr was Sultan for eighty days and had coins struck. The Caliph wrote from Baghdad. If they had no men left in Egypt, he said, they should let him know, and he would send one. So she married an officer and let him do it. After that Egypt was ruled by bought soldiers for more than two hundred and sixty years.
+
+When the money was counted it was thirty thousand short. They asked the Templars for a loan, and were told that it was other people’s money and couldn’t be touched. Joinville picked up an axe. In that case, he said, he would use the King’s key. It was all weighed and paid, and somebody mentioned that they had cheated the other side of ten thousand. The King was extremely angry and made them pay it. From then on he slept on a hard bed and wore no furs. Twenty years later he went again, and died at Tunis, and the Church made him a saint. There is a city in Missouri called after him.
+
+=== acre1291
+@meta 1291.38|1291年4月5日–5月28日|5 April – 28 May 1291|b|阿克陷落|The fall of Acre|十字军|The Crusades|35.075,32.925|MM CR, Kingdom of Cyprus
+@zb 十字军在东方的最后一座大城。两百年的事情，在码头上结束了。
+@eb It was the last great city that the crusaders had in the east. Two hundred years came to an end on the quayside.
+@key Kingdom of Jerusalem|1290
+@st 投石机/The catapults|4–5月/April–May|1291.3|1291年4月/April 1291
+@st 码头/The quayside|5月18–28日/18–28 May|1291.38|1291年5月18日/18 May 1291
+@col M=#b8860b X=#a5342a
+b|X|0|w1|35.077,32.932|50,10|15|两道城墙/Two lines of wall|m d=-10,22 k=f:jer
+w|M|7|0|35.105,32.955 35.095,32.945 35.085,32.937|苏丹哈利勒/Sultan Khalil|s d=14,-8 k=f:mam i=treb,60,0,40,14,n
+w|M|6|0|35.075,32.965 35.073,32.952 35.071,32.94|哈马的“胜利者”/“The Victorious”, from Hama|e d=-12,-6 i=treb,60,0,-46,16,n
+w|M|6|0|35.115,32.93 35.103,32.93 35.09,32.93||
+b|X|1|tp|35.066,32.92|12,12|0|圣殿骑士团的房子/The Templars’ house|e d=-14,-2
+w|M|8|1|35.1,32.94 35.09,32.935 35.078,32.928|从倒霉塔进城/In by the Accursed Tower|s d=14,-6 k=f:mam i=mamluk,56,.1,30,24,f
+w|M|6|1|35.076,32.945 35.074,32.937 35.071,32.93||
+w|X|5|1|35.073,32.922 35.08,32.915 35.09,32.9|上船去塞浦路斯/By boat to Cyprus|s d=12,6 k=f:jer dash
+x|1|35.08,32.932|
+g|地中海/Mediterranean|17|*|35.04,32.91|dk
+g|海法湾/Bay of Haifa|15|*|35.1,32.89|dk
+c|khalil|M|mam|*|35.125,32.945|哈利勒/Al-Ashraf Khalil|马穆鲁克苏丹/Mamluk sultan
+c|beaujeu|X|jer|*|35.03,32.935|博热的纪尧姆/William of Beaujeu|圣殿骑士团大师/Master of the Temple
+@tags 围城/Siege,十字军/Crusade,伊斯兰世界/The Islamic world
+@res 马穆鲁克胜/Mamluk victory
+@A mam 马穆鲁克/Mamluks;khalil|哈利勒/Al-Ashraf Khalil|苏丹/Sultan
+@B jer 十字军/Crusaders;beaujeu|博热的纪尧姆/William of Beaujeu|圣殿骑士团大师/Master of the Temple;henry2c|亨利二世/Henry II|塞浦路斯王/King of Cyprus
+@u mamluk|数万，确数不详/Tens of thousands, number unknown|不详/Unknown|军队/Army|约 1.5 万/About 15,000|大部分/Most of them|crusader
+@zh
+耶路撒冷早就没有了，十字军的王国剩下海边的一长条，首都是阿克。这个地方住得很挤，威尼斯人、热那亚人、比萨人各占一条街，自己收税，自己有塔，为了一座修道院互相打过一年多仗，拿投石机隔着巷子对着扔。跟埃及的生意做得很好，两边签了十年的和约。
+
+1290 年来了一船新的十字军，意大利北边的农民，没有活干的，也没有人发钱给他们。他们喝了酒，出来看见留胡子的就杀，把来做买卖的穆斯林杀了，留胡子的叙利亚基督徒也杀了好些。苏丹要人，城里开会，圣殿骑士团的大师说，监狱里有死刑犯，把那些交出去算了，别人不肯，写了封信道歉。
+
+老苏丹刚出发就死了，儿子哈利勒接着走。各处拆了投石机往这里运，有一架叫胜利者，从哈马来，拆成一百车，冬天下雨下雪，牛都累死了，平常八天的路走了一个月。押车的小伙子叫阿布·菲达，后来是大学者，他把这一路写下来了。1291 年 4 月 5 日，苏丹的红帐篷搭在了城外的葡萄园里。
+--
+一共九十来架，砸了六个星期，地下还有上千人在挖。5 月 18 日星期五，天没亮，三百面鼓驮在骆驼背上，一起敲。城墙拐角那座塔，早就叫倒霉塔，就从那里进来了。
+
+圣殿骑士团的大师纪尧姆没有穿好铠甲就跑来了，一支标枪从胳肢窝底下扎进去。他转身走，有人喊，大人，别走，走了城就完了。他说，我不是走，我是死了，你们看伤口。他们拿一面大盾牌抬着他，晚上死的。
+
+全城的人都往码头跑。船不够。耶路撒冷的宗主教是个老人，他的小船谁来他都让上，坐满了还让上，船沉了，他也淹死了。有个圣殿骑士叫罗杰·德·弗洛，占了一条大船，贵妇人拿珠宝换位子，他发了财，后来当了海盗，又当了东罗马的大将军。塞浦路斯王走得早一些。没有上船的，男的杀了，女的和孩子卖了，那年大马士革的奴隶市场上，一个姑娘卖一个银币。
+
+圣殿骑士团的房子在海边上，墙很厚，又守了十天。说好了投降放人，进来的兵去拉那些女人，骑士们关上门把他们杀了，又打。苏丹说误会，请他们出来谈，出来的砍了头。28 日，底下挖空了，墙塌下来，里面的人和冲进去的人都埋在一起。
+
+剩下的几座城自己走空了。苏丹叫人把海边的城都拆掉，井填上，省得他们再来。阿克一座教堂的大理石门，拆下来运到开罗，装在一座学校的门口，今天还在那里，尖顶，哥特式的。
+
+欧洲后来又说过很多次要去，画了地图，算了账，写了计划，没有人动身。
+@en
+Jerusalem had been lost long ago. What remained of the crusaders’ kingdom was a strip along the coast, and the capital was Acre. It was very crowded. The Venetians, the Genoese and the Pisans each had a quarter, with their own taxes and their own towers, and had once fought a war there for more than a year over a monastery, bombarding each other across the alleys. Business with Egypt was excellent. There was a treaty of peace for ten years.
+
+In 1290 a new shipload of crusaders arrived. They were peasants from the north of Italy who couldn’t find work, and there was nobody to pay them. They got drunk, came out into the street, and killed every man with a beard. That meant the Muslim merchants, and a number of Syrian Christians too. The Sultan demanded the murderers. At the council the Master of the Temple suggested that there were men in the prison who were condemned already, and that they might send those. The others wouldn’t hear of it, and wrote a letter to apologise.
+
+The old Sultan died just as he was setting out, and his son Khalil went on. Catapults were taken to pieces all over Syria and carried there. One was called the Victorious. It came from Hama on a hundred wagons, through rain and snow, and the oxen died, and it took a month to do a week’s journey. A young man called Abu’l-Fida was with it, who was later a great scholar, and he wrote it all down. On 5 April 1291 the Sultan’s red tent was put up in the vineyards outside the city.
+--
+There were about ninety of them, and they went on for six weeks. A thousand men were digging underneath. On Friday 18 May, before it was light, three hundred drums on the backs of camels all began together. There was a tower at the corner of the walls which had always been known as the Accursed Tower, and that was where they came in.
+
+William of Beaujeu, the Master of the Temple, ran up before he had his armour properly on, and a javelin went in under his arm. He turned to go. Somebody called to him not to leave, or the city was lost. “I am not running away,” he said. “I am dead. Here is the wound.” They carried him off on a big shield, and he died that evening.
+
+Everybody ran for the harbour. There weren’t enough boats. The Patriarch of Jerusalem was an old man, and he let everyone who came get into his. When it was full he went on letting them in, and it sank, and he was drowned. A Templar called Roger de Flor got hold of a large ship, and ladies gave him their jewels for a place. That was the beginning of his fortune. He was later a pirate, and then a very high officer in Constantinople. The King of Cyprus had left rather early. Of those who found no boat the men were killed, and the women and children sold. In Damascus that year you could buy a girl for one piece of silver.
+
+The Templars’ house stood by the sea and had very thick walls. It held out for ten more days. They agreed to surrender and be allowed to go, but the soldiers who came in began to drag the women away, and the knights shut the doors and killed them. The Sultan said that it was a misunderstanding, and would they come out and discuss it? Those who came out were beheaded. On the 28th the foundations gave way. The walls came down on the men inside and the men who were rushing in, all together.
+
+The other towns emptied by themselves. The Sultan had the places along the coast pulled down and the wells filled in, so that nobody should come back. The marble doorway of a church in Acre was taken to Cairo and used for a school. It is there now, with its pointed arch, pure Gothic.
+
+People in Europe often spoke about going again. They drew maps, and worked out the cost, and wrote plans. Nobody set out.
+
+=== varna1444
+@meta 1444.86|1444年11月10日|10 November 1444|b|瓦尔纳战役|Battle of Varna|奥斯曼进欧洲|The Ottomans in Europe|27.9,43.21|OT HU LT
+@zb 苏丹退休了，把位子交给十二岁的儿子。儿子写信说：你要是苏丹，就来带兵；我要是苏丹，我命令你来。
+@eb The Sultan had retired and left the throne to a boy of twelve. If you are Sultan, the boy wrote to him, come and lead your army. If I am Sultan, I order you to.
+@key Ottoman Empire|1443
+@st 长矛上挂着和约/A treaty on a lance|11月10日上午/Morning|1444.86|1444年11月10日/10 November 1444
+@st 五百骑兵/Five hundred riders|下午/Afternoon|1444.861|1444年11月10日下午/10 November 1444, afternoon
+@col X=#a5342a O=#3f7350
+b|X|0|x1|27.87,43.215|14,70|15|匈雅提，匈牙利军/Hunyadi and the Hungarians|s d=14,-22 k=f:hu13
+b|O|0|o1|27.8,43.225|16,60|15|穆拉德二世/Murad II|e d=-18,-14 k=f:ott
+w|O|6|0|27.78,43.27 27.82,43.265 27.86,43.25|轻骑冲右边/Light horse on the right|e d=-12,-8 i=horse_arch,54,.1,-40,-30,n
+b|X|1|x1|27.87,43.215|14,60|15||
+b|O|1|o1|27.79,43.225|18,30|15|耶尼切里/Janissaries|e d=-20,-4 k=f:ott
+w|X|7|1|27.86,43.225 27.83,43.225 27.805,43.225|瓦迪斯瓦夫带五百骑冲过去/Władysław charges with five hundred|m d=30,-28 k=f:polk i=knight,58,.4,10,32,f
+w|X|5|1|27.87,43.19 27.8,43.16 27.72,43.14|匈雅提撤走/Hunyadi gets away|m d=0,24 dash
+x|1|27.797,43.228|
+p|瓦尔纳/Varna|*|27.92,43.205|s d=8,8
+g|黑海/Black Sea|18|*|28.03,43.18|dk
+g|瓦尔纳湖/Lake Varna|14|*|27.83,43.185|dk
+c|wladyslaw3|X|polk|*|28.0,43.27|瓦迪斯瓦夫三世/Władysław III|波兰与匈牙利王，二十岁/King of Poland and Hungary, aged 20
+c|murad2|O|ott|*|27.66,43.25|穆拉德二世/Murad II|奥斯曼苏丹/Ottoman sultan
+@tags 战役/Battle,十字军/Crusade,奥斯曼/Ottomans
+@res 奥斯曼胜/Ottoman victory
+@A ott 奥斯曼/Ottomans;murad2|穆拉德二世/Murad II|苏丹/Sultan
+@B polk 十字军/Crusaders;wladyslaw3|瓦迪斯瓦夫三世/Władysław III|国王/King;hunyadi|匈雅提·亚诺什/John Hunyadi|统帅/Commander;cesarini|切萨里尼/Cardinal Cesarini|教宗代表/Papal legate
+@u ot_inf|约 4–6 万/40,000–60,000|不详，不小/Unknown, not small|军队/Army|约 1.6–2 万/16,000–20,000|约一半/About half|knight
+@zh
+匈牙利的将军匈雅提那两年连着打赢了奥斯曼人好几仗，苏丹穆拉德二世四十岁了，刚死了最喜欢的儿子，没有心思，派人来讲和，十年不打。匈牙利王瓦迪斯瓦夫把手放在福音书上起誓，苏丹把手放在古兰经上起誓。苏丹觉得事情都办完了，就退休了，到小亚细亚去种花念经，把位子交给儿子穆罕默德，十二岁。
+
+瓦迪斯瓦夫也才二十岁，兼着波兰王。教宗的代表切萨里尼枢机跟他说，苏丹走了，管事的是个孩子，机会难得。国王说，我起过誓了。枢机说，对异教徒起的誓不算数，我替教宗给你免了。起誓以后没有几天，他们又起了一个誓，九月就出兵。
+
+他们顺着多瑙河走到黑海边上，要跟威尼斯和教宗的船碰头，坐船去君士坦丁堡。船没有来。船是派去堵海峡的，不让老苏丹从亚洲过来。老苏丹收到了儿子那封信，来了。热那亚人有船，说一个人一个金币，把四万人摆渡过去了。
+
+11 月 9 日晚上，十字军从山坡上往西一看，满地的火堆。枢机说，用大车围起来守着，等船。匈雅提说，跑是跑不掉的，守也守不住，那就打吧。
+--
+苏丹叫人把那份撕毁的和约挂在长矛尖上，举在队伍前头。早上从西边刮来一阵大风，把十字军的旗子全吹断了，只剩国王的一面。
+
+其实打得不错。右边先乱了，左边匈雅提把对面冲垮了，奥斯曼的骑兵大半跑了，据说苏丹也想上马，有个老兵拉住了他的缰绳。山头上就剩他和耶尼切里，围着木桩和沟，还有几匹骆驼。匈雅提跟国王说，在这儿等着，等我回来，咱们一起上。
+
+他走开收拾另一边去了。国王身边的波兰骑士说，陛下，等他回来，这胜仗又是他的了。二十岁的国王就带着五百个人，朝苏丹冲过去了。差一点，真的就差一点。马绊倒了，一个耶尼切里砍了他的头。那个老兵是种过地的，苏丹后来赏了他一大块地。
+
+国王的头泡在蜂蜜里，送到布尔萨，全城出来看，在河里洗干净，插在杆子上。他的身子和铠甲都没有找到。波兰人不肯信，等了三年才选新国王。有一种说法，说他没有死，去了耶路撒冷，后来在马德拉岛上种地，取了个名字叫德国人亨利。枢机也没有回来，有人说他在过多瑙河的时候，船夫看中了他带的金子。
+
+老苏丹又回去种花了。耶尼切里不服小孩，过了两年闹起来，他又给叫了回来，一直当到死。儿子这几年里在位子上坐了坐，又下来了，很没有面子，心里憋着，想着将来要干一件谁也没有干成的事。九年以后，他去了君士坦丁堡。
+@en
+The Hungarian general Hunyadi had been winning battles against the Ottomans for two years. Sultan Murad II was forty. His favourite son had just died, and he had lost heart. He offered peace for ten years. King Władysław of Hungary swore to it on the Gospels, and the Sultan swore on the Koran. Then it seemed to him that everything was settled, and he retired. He went to Asia Minor to say his prayers and look after a garden, and left the throne to his son Mehmed, who was twelve.
+
+Władysław himself was only twenty, and was King of Poland as well. The Pope’s legate, Cardinal Cesarini, pointed out that the Sultan had gone and that a child was in charge. They wouldn’t get such a chance again. But he had sworn, said the King. An oath to an infidel didn’t count, said the Cardinal, and he would release him from it in the Pope’s name. A few days after the first oath they swore another one, to march in September.
+
+They went down the Danube to the Black Sea, where they were to meet the ships of Venice and the Pope and sail to Constantinople. The ships weren’t there. They had gone to block the straits, so that the old Sultan couldn’t come over from Asia. He had had his son’s letter, and he came. The Genoese had boats too. They took forty thousand men across, at a gold piece a head.
+
+On the evening of 9 November the crusaders looked west from the hillside, and the whole country was covered with campfires. The Cardinal wanted to make a ring of wagons and wait for the ships. They couldn’t get away, said Hunyadi, and they couldn’t hold out, so they would have to fight.
+--
+The Sultan had the broken treaty hung on the point of a lance and carried in front of the army. In the morning a great wind got up out of the west and snapped all the crusaders’ flags except the King’s.
+
+It went rather well, as a matter of fact. The right got into difficulties early on. On the left Hunyadi smashed what was in front of him, and most of the Ottoman cavalry ran. The Sultan is said to have called for his horse, and an old soldier took hold of the bridle. There was nobody left on the hill but himself and the Janissaries, behind a ditch and some stakes, with a few camels. Hunyadi told the King to stay where he was. When he got back they would go up together.
+
+He rode off to see to the other wing. The Polish knights round the King spoke to him. If he waited, sire, it would be Hunyadi’s victory again. The King was twenty. He took five hundred men and charged straight at the Sultan. It very nearly came off. His horse went down, and a Janissary cut off his head. He was an old man who had been a farmer, and the Sultan gave him a large estate.
+
+The King’s head was sent to Bursa in a jar of honey. The whole town came out to see it, and it was washed in the river and put on a pole. His body and his armour were never found. The Poles wouldn’t believe it, and waited three years before they had another king. There is a story that he wasn’t killed at all, but went to Jerusalem, and ended up farming on Madeira under the name of Henry the German. The Cardinal didn’t come back either. Some say that he was crossing the Danube, and the boatman noticed how much gold he had with him.
+
+The old Sultan went back to his garden. The Janissaries wouldn’t obey a child, and two years later there was trouble. He was sent for again, and this time he stayed until he died. The boy had sat on the throne and been told to get off it, and he minded very much. He thought about something that nobody had ever managed to do. Nine years after Varna he went to Constantinople.
+
+=== belgrade1456
+@meta 1456.56|1456年7月4–22日|4–22 July 1456|b|贝尔格莱德之围|The siege of Belgrade|奥斯曼进欧洲|The Ottomans in Europe|20.45,44.82|OT HU
+@zb 七十岁的修士带来了几万个扛着镰刀的农民。没有人下命令，他们就把苏丹的大炮抢了。
+@eb A friar of seventy brought an army of peasants with scythes. Nobody gave the order, and they captured the Sultan’s guns.
+@key Kingdom of Hungary|1455
+@st 河上的铁链/A chain across the river|7月14日/14 July|1456.54|1456年7月14日/14 July 1456
+@st 柴火捆/Burning faggots|7月21日夜/Night of 21 July|1456.555|1456年7月21日夜/Night of 21 July 1456
+@st 谁叫你们出去的/Who told you to go out?|7月22日/22 July|1456.56|1456年7月22日/22 July 1456
+@col O=#3f7350 H=#a5342a
+b|H|012|ci|20.452,44.823|24,18|0|贝尔格莱德/Belgrade|s d=16,-14 k=f:hu13
+w|H|7|0|20.36,44.89 20.41,44.86 20.445,44.835|匈雅提的船队/Hunyadi’s boats|e d=-12,-6 k=f:hu13 i=galley,56,.2,-20,-34,n
+b|O|0|sh|20.43,44.85|10,40|50|拴在一起的战船/War galleys on a chain|e d=-20,4 k=f:ott
+b|O|01|gu|20.455,44.795|60,11|0|两百多门炮/Over two hundred guns|m d=0,20 k=f:ott gun
+w|O|8|1|20.45,44.785 20.451,44.8 20.452,44.815|耶尼切里登城/The Janissaries storm the breach|e d=-14,14 k=f:ott i=ot_inf,34,.2,46,10,n
+w|O|6|1|20.5,44.8 20.48,44.81 20.465,44.818||
+w|H|8|2|20.52,44.84 20.5,44.815 20.47,44.795|卡皮斯特拉诺的农民/Capistrano’s peasants|s d=14,-4 k=f:pap08 i=ger,34,.2,40,14,f
+w|H|6|2|20.452,44.815 20.452,44.805 20.453,44.795|匈雅提去占大炮/Hunyadi takes the guns|e d=-14,0
+w|O|6|2|20.44,44.78 20.42,44.75 20.4,44.71|苏丹受伤，撤军/The Sultan is wounded, and leaves|e d=-12,8 k=f:ott dash
+x|2|20.46,44.797|
+g|多瑙河/Danube|17|*|20.55,44.87|dk
+g|萨瓦河/Sava|16|*|20.38,44.8|dk
+c|hunyadi|H|hu13|*|20.3,44.84|匈雅提·亚诺什/John Hunyadi|匈牙利统帅/Hungarian commander
+c|mehmed2|O|ott|*|20.55,44.74|穆罕默德二世/Mehmed II|奥斯曼苏丹/Ottoman sultan
+@tags 围城/Siege,奥斯曼/Ottomans,十字军/Crusade
+@res 匈牙利胜/Hungarian victory
+@A ott 奥斯曼/Ottomans;mehmed2|穆罕默德二世/Mehmed II|苏丹/Sultan
+@B hu13 匈牙利与十字军/Hungary and the crusaders;hunyadi|匈雅提·亚诺什/John Hunyadi|统帅/Commander;capistrano|卡皮斯特拉诺的约翰/John of Capistrano|修士/Friar
+@u ot_inf|约 3–7 万/30,000–70,000|约 1.3 万以上/13,000 or more|军队/Army|守军约 7,000，加农民 3–6 万/Garrison 7,000, and 30,000–60,000 peasants|约 1 万/About 10,000|knight
+@zh
+君士坦丁堡没有了三年，穆罕默德二世二十四岁，要去匈牙利，路上第一道门是贝尔格莱德，两条大河夹着的一座城堡。他把打君士坦丁堡的炮也拉来了。教宗说，这一回非拦住不可，叫各地教堂每天中午敲一次钟，大家停下来祷告。
+
+国王去维也纳附近打猎了，没有回来。贵族们说要先收庄稼。来的是匈雅提，自己掏钱，六十多岁。还有一位方济各会的修士，叫约翰·卡皮斯特拉诺，七十岁，又瘦又小，吃得很少，不会讲匈牙利话，在广场上用拉丁文讲，讲得台下几千人一起哭。他拉来了几万人，农民，学生，小贩，要饭的，拿着镰刀、连枷、弹弓，没有盔甲。
+
+城给围住了，河上用铁链拴着一排船，不让进。7 月 14 日，匈雅提凑了两百条小船，顺着水冲下来，打了五个钟头，把链子撞断了。粮食和人进了城。大家每天早上听老修士在城楼上讲道，然后上班守城。
+--
+炮打了十几天，外城墙差不多平了。21 日晚上，苏丹亲自督战，耶尼切里从缺口进来，占了外城，往里冲。匈雅提早把人撤了，藏在里头。
+
+内城的壕沟里挤满了人，正往上爬。老修士叫人把预备好的柴火捆，浇上硫磺和沥青，点着了，一起往沟里推，连锅、罐子、咸肉也推。史书上说，下去的人一个也没有出来。外城里的那些回不去了，天亮以前都没有了。
+--
+第二天，匈雅提下了死命令，谁也不准出去，谁出去砍谁的头。中午，几个农民在土坡上朝对面放箭，对面骑兵来赶，赶不走，又来了几个帮忙的，又来了一群。老修士跑到墙上喊他们回来，喊不回来，越喊越多。
+
+他就自己下去了，举着十字架，走到最前头，一直走过了萨瓦河，喊耶稣，后面跟着两千人，念的是同一个词。奥斯曼人夜里没有睡，守炮的看见一大片扛着镰刀的过来，喊着听不懂的话，丢下炮就跑。匈雅提一看，既然已经这样了，带骑兵出来把大炮掉了个头，朝着苏丹的营地放。
+
+苏丹气得自己上去打，杀了一个骑士，大腿上中了一箭，昏了。晚上装车往回走，走到半路醒了，问了死了多少将军，要喝毒药，给人拦住了。七十年里没有苏丹再过这道河。
+
+消息传到各国，跟教宗叫大家敲中午钟的那封信差不多同时到，后来大家就都以为，中午敲钟是为了庆祝贝尔格莱德。匈牙利的教堂到今天中午还敲，电台也放。
+
+天热，城外几万具尸体，闹起了瘟疫。三个星期以后，匈雅提死了，老修士给他做的临终祷告，十月他也死了。那年夏天天上有一颗大彗星，两边都说是冲对面来的，就是后来叫哈雷的那一颗。
+@en
+Constantinople had been gone for three years. Mehmed II was twenty-four and on his way to Hungary, and the first door on the road was Belgrade, a fortress in the corner between two great rivers. He had brought the guns that he had used on Constantinople. This time he must be stopped, said the Pope. Every church was to ring its bell once in the middle of the day, and everyone was to stop and pray.
+
+The King had gone hunting near Vienna, and didn’t come back. The nobles said that there was the harvest to get in. Hunyadi came, at his own expense. He was about fifty, or sixty, depending on whom you ask. The other one who came was a Franciscan friar called John of Capistrano, who was seventy, small and thin, ate hardly anything, and didn’t know a word of Hungarian. He preached in the squares in Latin, and thousands of people wept together. He brought tens of thousands with him, peasants, students, pedlars and beggars, with scythes and flails and slings, and no armour.
+
+The town was surrounded, and a line of ships chained together closed the river. On 14 July Hunyadi came down on the current with two hundred small boats. It took five hours, and then the chain broke. Food and men came in. Every morning they listened to the old friar preaching from the battlements, and then went to work on the walls.
+--
+After some ten days of the guns the outer wall was more or less level with the ground. On the evening of the 21st the Sultan directed it himself. The Janissaries came in through the breach, took the outer town, and went on. Hunyadi had pulled his men back and hidden them inside.
+
+The ditch of the inner castle was full of men, climbing. The old friar had had bundles of brushwood soaked in sulphur and pitch. They were lit and pushed over all together, and after them went pots, pans and sides of bacon. Of those who were in the ditch, the chronicle says, not one came out. The ones in the outer town couldn’t get back, and by morning there weren’t any of them either.
+--
+The next day Hunyadi gave the strictest orders. Nobody was to go out, on pain of death. At about noon a few peasants stood on a bank and shot arrows at the other side. Some horsemen came to drive them off and couldn’t. A few more went to help them, and then a crowd. The friar ran up on the wall and shouted to them to come back. The more he shouted, the more of them went out.
+
+So he went down himself. He walked in front with his cross, straight over to the enemy, calling on Jesus, and two thousand people behind him were calling the same thing. The Ottomans had been up all night. The gunners saw a great mass of people coming at them with scythes, shouting something that they couldn’t understand, and they left the guns and ran. Since it had come to that, thought Hunyadi, and he brought out the cavalry, turned the guns round, and fired them into the Sultan’s camp.
+
+The Sultan was so angry that he went into it himself. He killed a knight, was hit in the thigh by an arrow, and fainted. They loaded him on a cart in the night and set off. On the road he came round, asked how many of his generals were dead, and called for poison, and had to be restrained. It was nearly seventy years before a sultan got past that river.
+
+The news went round Europe at about the same time as the Pope’s letter about the bell, and people came to believe that the bell at noon was for Belgrade. They still ring it in Hungary, and it is broadcast on the radio.
+
+It was hot, and there were tens of thousands of dead lying about, and the plague came. Three weeks later Hunyadi died of it. The friar had prayed with him, and in October he died too. There was a great comet in the sky that summer. Each side said that it was meant for the other. It was the one that is now called Halley’s.
+
+=== malta1565
+@meta 1565.68|1565年5月18日–9月8日|18 May – 8 September 1565|b|马耳他之围|The Great Siege of Malta|奥斯曼与地中海|The Ottomans at sea|14.518,35.892|OT SP
+@zb 骑士团在这座岛上的房租，是每年给西班牙国王一只猎鹰。苏丹派来了四万人。
+@eb The Knights’ rent for the island was one falcon a year, payable to the King of Spain. The Sultan sent forty thousand men.
+@key Ottoman Empire|1564
+@st 圣埃尔莫/St Elmo|5月24日–6月23日/24 May – 23 June|1565.47|1565年6月23日/23 June 1565
+@st 七月和八月/July and August|7月15日–8月/15 July – August|1565.62|1565年8月/August 1565
+@st 援军/Relief|9月7–8日/7–8 September|1565.68|1565年9月8日/8 September 1565
+@col O=#3f7350 K=#a5342a
+b|K|0|el|14.518,35.902|13,13|45|圣埃尔莫堡/Fort St Elmo|s d=12,-12 k=f:ksj
+b|K|012|an|14.519,35.891|13,11|0|圣安杰洛堡/Fort St Angelo|s d=12,-4 k=f:ksj
+b|K|012|se|14.515,35.886|15,22|-30|森格莱阿与比尔古/Senglea and Birgu|s d=16,14
+w|O|8|0|14.49,35.887 14.502,35.893 14.514,35.9|穆斯塔法，大炮/Mustafa and the guns|e d=-12,-6 k=f:ott i=ot_gun,66,.1,-40,-30,n
+w|O|6|0|14.55,35.915 14.535,35.91 14.524,35.905|德拉古特从海上来/Dragut, from the sea|s d=14,-6 i=galley,58,.1,20,24,f
+w|O|7|1|14.49,35.88 14.5,35.882 14.51,35.885|穆斯塔法/Mustafa|e d=-12,4 k=f:ott i=ot_inf,34,.2,-20,32,n
+w|O|7|1|14.54,35.878 14.532,35.882 14.523,35.886|皮亚利/Piali|s d=14,8 k=f:ott
+w|O|5|1|14.497,35.899 14.504,35.893 14.511,35.889||
+b|O|1|elo|14.518,35.902|13,13|45|已经丢了/Lost|s d=12,-12
+w|K|7|2|14.38,35.95 14.42,35.93 14.45,35.91|西西里来的援军/The relief from Sicily|s d=12,-8 k=f:bur i=pike,34,.2,-30,20,n
+w|O|6|2|14.48,35.9 14.45,35.935 14.42,35.96|上船回家/To the ships, and home|s d=14,-2 k=f:ott dash
+x|2|14.41,35.945|
+g|地中海/Mediterranean|17|*|14.58,35.93|dk
+g|马耳他/Malta|18|*|14.44,35.87|
+c|valette|K|ksj|*|14.6,35.87|拉瓦莱特/Jean de Valette|骑士团大师，七十岁上下/Grand Master, about 70
+c|mustafap|O|ott|*|14.41,35.835|穆斯塔法帕夏/Mustafa Pasha|陆军统帅/Commander on land
+@tags 围城/Siege,奥斯曼/Ottomans,地中海/The Mediterranean
+@res 骑士团守住了/The Knights hold out
+@A ott 奥斯曼/Ottomans;mustafap|穆斯塔法帕夏/Mustafa Pasha|陆军/Army;piali|皮亚利帕夏/Piali Pasha|海军/Fleet;dragut|德拉古特/Dragut|的黎波里来的海盗/Corsair, from Tripoli
+@B ksj 医院骑士团与马耳他人/The Knights and the Maltese;valette|拉瓦莱特/Jean de Valette|大师/Grand Master
+@u ot_inf|约 3–4 万/30,000–40,000|约 1–2 万/10,000–20,000|军队/Army|骑士约 500，共约 6,000–8,500/500 knights, 6,000–8,500 in all|约 2,500，加平民 7,000/About 2,500, and 7,000 civilians|crusader
+@zh
+医院骑士团丢了耶路撒冷，搬到阿克，丢了阿克，搬到罗得岛，1522 年又给苏莱曼苏丹请了出来。苏莱曼那时候年轻，敬重他们守得好，放他们带着旗子走了。西班牙国王给了他们一座岛，叫马耳他，上面差不多只有石头，租金是每年万圣节一只猎鹰。他们没有别的手艺，就在海上抢土耳其人的船。四十年后苏莱曼七十岁了，说，早知道就不放了。
+
+1565 年 5 月，来了一百八十来条船，三四万人。守岛的有五百来个骑士，几千个兵和马耳他人。大师叫拉瓦莱特，七十岁上下，年轻时给抓去在土耳其船上划过一年桨。岛上有个大港，港口尖上有座小堡叫圣埃尔莫，工程师说，几天就能拿下来。陆军统帅和海军统帅合不来，海军的要先拿它，好停船。
+
+一个月才拿下来。每天夜里，小船从对面送人过去补，天亮了又打光。里面有几个年轻骑士写信说守不住了，让我们出去死吧。大师回信说，那你们回来，我换别人去，愿意去的人很多，他们脸红了，没有回来。最后几天，军官站不起来，坐在椅子上守缺口。6 月 23 日城堡没有声音了，一千五百个人，会游泳的马耳他人逃出来几个。
+
+奥斯曼这边死了八千，还有最懂行的老海盗德拉古特，给一块石头打在头上。穆斯塔法站在圣埃尔莫的废墟上看对面的大堡，说，儿子就这么贵，老子要多少钱？
+
+他把死了的骑士砍了头，绑在木头十字架上，顺着水漂过去。大师看见了，叫人把抓来的俘虏都杀了，头装进大炮，打了回去。以后两边都不抓俘虏了。
+--
+后来两个月，每天都差不多。七月半，苏丹的人从陆上和水上一起来，十条船载着一千个精兵绕到边上，正好在一个炮位底下，那个炮位他们没有看见，两炮打沉了九条。水里还打过仗：马耳他人嘴里咬着刀，跟对面来砍木桩的人在水底下打。女人和孩子搬石头，倒热汤，倒的不是喝的那种。
+
+8 月 7 日，墙破了，人已经进来了，忽然自己退了，说后面来了援军。没有援军，是老城里的一百来个骑兵，趁他们营里没有人，去烧了帐篷。大师自己也拿着长矛上去堵过缺口，腿上挨了一下，别人叫他下去，他说，敌人的旗子还在那儿呢，我往哪儿下去？
+
+西西里的总督写信说，六月底一定到。又写，七月底一定到。
+--
+9 月 7 日，援军真的来了，八九千人。奥斯曼人已经在拆炮装船了，本来也快没有吃的了。有个逃过去的摩里斯科人跟穆斯塔法说，来的只有五千，累坏了。穆斯塔法觉得丢人，叫已经上船的人又下来，打一仗再走。来的不止五千，也不累。海滩上的水红了好多天。
+
+运回去的人不到一半，船队叫晚上进港，省得京城的人看见。苏莱曼说，我的剑只有在我自己手里才赢。第二年他亲自去打匈牙利，死在那里了。
+
+骑士们在圣埃尔莫后面那座光山头上盖了座新城，用大师的名字叫瓦莱塔，今天是马耳他的首都。他们又住了两百多年，抢船的手艺慢慢生疏了，医院倒是办得好，病人用银盘子吃饭。1798 年拿破仑去埃及路过，说要上来加点水，他们就投降了，因为里头有一半是法国人。
+@en
+The Knights of the Hospital had lost Jerusalem and moved to Acre. They had lost Acre and moved to Rhodes, and in 1522 Sultan Suleiman had them out of that. He was young then, and admired the way that they had fought, and he let them march off with their flags. The King of Spain gave them an island called Malta, which was mostly rock. The rent was one falcon a year, on All Saints’ Day. They had no other trade, so they went to sea and robbed Turkish ships. Forty years later Suleiman was seventy, and was sorry that he had been so generous.
+
+In May 1565 about a hundred and eighty ships arrived with thirty or forty thousand men. The Knights had some five hundred of themselves, and several thousand soldiers and Maltese. The Grand Master, Valette, was about seventy, and had once spent a year at the oar of a Turkish galley. On the point of the great harbour there was a small fort called St Elmo. The engineers gave it a few days. The general and the admiral weren’t on speaking terms. The admiral wanted it first, for the sake of his ships.
+
+It took a month. Every night boats came across with fresh men, and by the end of the next day they were gone. Some of the younger knights wrote that they couldn’t hold it, and asked to be allowed to go out and die. Then come back, answered the Grand Master, and I shall send others. There were plenty who wished to go. They blushed, and stayed. In the last days there were officers who couldn’t stand up any more, and they had themselves put in chairs in the breach. On 23 June it was quiet. There had been fifteen hundred men in it. A few of the Maltese could swim.
+
+It had cost the Ottomans eight thousand, and the old corsair Dragut as well, who knew more about it than any of them, and was hit on the head by a stone splinter. Mustafa stood on the ruins and looked across at the big forts. If the son was as dear as this, he said, what would they have to pay for the father?
+
+He had the dead knights beheaded, nailed to wooden crosses, and floated across the harbour. The Grand Master saw them. He had his prisoners killed, and fired the heads back out of the cannon. After that neither side took any prisoners.
+--
+For two months one day was much like another. In the middle of July they came by land and water at once. Ten boats with a thousand picked men went round the side, and came right under a battery that they hadn’t noticed. Two salvoes sank nine of them. There were even battles in the water. Men with axes swam over to cut down the stakes along the shore, and the Maltese went in after them with knives between their teeth. The women and children carried stones, and poured down soup, though not to drink.
+
+On 7 August the wall was broken and they were already inside, when suddenly they went back. Somebody had said that a relief army was behind them. There wasn’t one. It was a hundred or so horsemen from the old city, who had seen that there was nobody in the camp, and ridden down to burn the tents. The Grand Master went into the breach himself once with a pike, and was hit in the leg. They begged him to withdraw. The enemy’s flags were still there, he said, so where was he to withdraw to?
+
+The Viceroy of Sicily wrote that he would certainly be there by the end of June. Then he wrote that he would certainly be there by the end of July.
+--
+On 7 September he really came, with eight or nine thousand men. The Ottomans had begun taking down their guns. They were running out of food in any case. A deserter told Mustafa that there were only five thousand of them, and that they were tired. Mustafa felt the disgrace of it. He ordered the men who were on board to get off again and fight before they left. There were more than five thousand, and they weren’t tired. The water in the bay was red for days.
+
+Fewer than half got home. The fleet was told to come in at night, so that nobody in the capital should see. “My sword only conquers in my own hand,” said Suleiman. The next year he went to Hungary himself, and died there.
+
+On the bare hill behind St Elmo the Knights built a new city. It is called Valletta, after the Grand Master, and is the capital of Malta. They stayed for more than two hundred years. They were less and less good at robbing ships, but their hospital was excellent, and the patients ate off silver. In 1798 Napoleon was passing, on the way to Egypt, and asked if he could stop for water. They surrendered. Half of them were French.
+
+=== alcacer1578
+@meta 1578.59|1578年8月4日|4 August 1578|b|三王之战（阿尔卡塞尔-吉比尔）|Battle of the Three Kings|葡萄牙与摩洛哥|Portugal and Morocco|-5.88,35.0|PT
+@zb 一天之内死了三个国王。葡萄牙那一位没有找到，有人等了他三百年。
+@eb Three kings died in one day. Nobody could find the Portuguese one, and there were people who waited for him for three hundred years.
+@key Kingdom of Portugal|1577
+@st 二十四岁/Twenty-four years old|8月4日上午/Morning|1578.59|1578年8月4日/4 August 1578
+@st 手指放在嘴上/A finger to his lips|下午/Afternoon|1578.591|1578年8月4日下午/4 August 1578, afternoon
+@col P=#2f6b4f M=#a5342a
+w|P|8|0|-6.1,35.15 -6.02,35.09 -5.93,35.03|塞巴斯蒂昂，带着大炮和马车/Sebastian, with guns and carriages|e d=-10,-14 k=f:po14 i=pike,34,.3,-40,6,n
+b|P|0|p1|-5.92,35.02|50,30|-40|葡萄牙方阵/The Portuguese square|e d=-36,10 k=f:po14
+b|M|0|m1|-5.85,34.97|100,12|-40|阿卜杜勒-马利克，排成新月/Abd al-Malik, in a crescent|s d=40,18 k=f:oma
+b|P|1|p1|-5.92,35.02|34,22|-40|方阵散了/The square breaks up|e d=-28,8 k=f:po14
+w|M|7|1|-5.79,35.03 -5.82,35.07 -5.89,35.06|骑兵从两边包过来/Horsemen round both sides|s d=14,-6 k=f:oma i=mamluk,56,.1,40,10,f
+w|M|7|1|-5.92,34.92 -5.98,34.94 -5.97,35.0||
+w|M|6|1|-5.85,34.97 -5.87,34.99 -5.89,35.0||
+w|P|5|1|-5.94,35.04 -6.0,35.09 -6.06,35.13|过不了河/The river has risen|e d=-12,-6 dash
+x|1|-5.9,35.03|
+p|阿尔卡塞尔-吉比尔/Alcácer Quibir|*|-5.9,34.99|e d=-14,30
+g|大西洋/Atlantic Ocean|18|*|-6.35,35.1|dk
+c|sebastian|P|po14|*|-6.17,34.97|塞巴斯蒂昂/Sebastian|葡萄牙王，二十四岁/King of Portugal, aged 24
+c|abdmalik|M|oma|*|-5.67,34.92|阿卜杜勒-马利克/Abd al-Malik|摩洛哥苏丹/Sultan of Morocco
+@tags 战役/Battle,葡萄牙/Portugal,伊斯兰世界/The Islamic world
+@res 摩洛哥胜/Moroccan victory
+@A po14 葡萄牙与盟友/Portugal and allies;sebastian|塞巴斯蒂昂/Sebastian|葡萄牙王/King of Portugal;mutawakkil|穆泰瓦基勒/Al-Mutawakkil|下台的苏丹/The former sultan
+@B oma 摩洛哥/Morocco;abdmalik|阿卜杜勒-马利克/Abd al-Malik|苏丹/Sultan;mansurm|曼苏尔/Al-Mansur|苏丹的弟弟/The Sultan’s brother
+@u pike|约 1.7–2.3 万/17,000–23,000|约 8,000，其余被俘/About 8,000, the rest captured|军队/Army|约 4–6 万/40,000–60,000|约 3,000–7,000/3,000–7,000|mamluk
+@zh
+塞巴斯蒂昂还没有生下来，他爸爸就死了。他三岁当国王，念的是耶稣会的学校，长大了不喝酒，不看女人，天天骑马，下暴风雨的时候坐船出海玩，一心想到非洲去打一场大仗。叔祖父西班牙的腓力二世劝他别去，说要去也别亲自去。他把祖先的棺材打开看，看见一位能打仗的，说，可惜了，你那时候手底下没有我这么好的兵。
+
+机会来了。摩洛哥的苏丹给叔叔赶下台，跑来找他帮忙。那位叔叔叫阿卜杜勒-马利克，在君士坦丁堡住过，会说西班牙话和意大利话，喜欢音乐，写信给塞巴斯蒂昂，很客气，说你要什么我们可以谈，何必来呢？塞巴斯蒂昂觉得他是怕了。
+
+一万七千来个兵，葡萄牙人，德意志人，西班牙人，还有几百个意大利人，本来是教宗派去爱尔兰的，路过里斯本，给他留下了。跟着来的有主教，有诗人，有贵族家的床和银器，有几千个佣人、太太和小孩，车一千多辆。国王还带了一顶皇冠，等着加冕当摩洛哥皇帝用的。
+
+船可以把他们送到海边那座城，他偏要从陆上走，八月，沙地，走了一个星期，水没了，吃的也没了。走到两条河中间，对面是四五万人，一多半骑马。那位下台的苏丹说，等到下午再打吧，凉快一点，天黑了还能跑。国王说，现在就打。
+--
+阿卜杜勒-马利克病得快不行了，有人说是下了毒，是抬着上战场的。医生都是外国人，写信回家说，他是硬撑着起来的。看见右边有点乱，他从轿子里爬出来，要了马，拔出刀来往前冲，把卫兵都吓跑了，几个人拉他回来，倒下去，手指头放在嘴唇上，意思是别说，就死了。旁边的人把轿子帘子放下，隔一会儿进去一趟，出来说，苏丹有令，往前，往左。底下的人打了一天，不知道是个死人在指挥。
+
+葡萄牙人开头冲得很猛，差一点抢到了炮。有个军官喊，停，停，后来也不知道是谁先喊的，就停了，停下来就散了。骑兵从两边包过来，中间是一千多辆车，佣人和孩子往车底下钻。打了四个钟头。
+
+有人劝国王投降，他说，国王的自由，只能跟命一起丢。说完冲进人堆里去了，有人看见他，后来就没有人看见了。那位下台的苏丹过河逃走，淹死了，皮剥下来填上草，游了街。三位国王，不到六个钟头都没有了。赢了这一仗的是死人，当苏丹的是他弟弟，靠着赎金发了大财，外号金子的曼苏尔。
+
+有一具尸体，光着，伤得认不出来，一个仆人说那是国王，贵族们看了哭，说是。里斯本不信。那天晚上有几个人骑马到丹吉尔叫门，守军不开，他们说国王在这里，是为了哄人开门。这句话就传开了。
+
+他没有孩子，接位的是他叔公，一位枢机，快七十了，两年后死了。葡萄牙就归了西班牙的腓力二世，六十年。日子不好过，大家就说，塞巴斯蒂昂没有死，在一座岛上，哪天早上起大雾，他就骑着白马回来。二十年里冒出来四个塞巴斯蒂昂，有一个是做糕点的，有一个是意大利人，连葡萄牙话都不会说，都给砍了头或者送去划船。到十九世纪，巴西的乡下还有人在等。葡萄牙人到今天还有个说法，一个人等一样不会来的东西，就说他在等塞巴斯蒂昂。
+@en
+Sebastian’s father died before he was born. He was King of Portugal at three. The Jesuits brought him up, and he neither drank nor looked at women, but rode all day, and went out in a boat for fun when there was a storm. What he wanted was to fight a great battle in Africa. His uncle, Philip II of Spain, told him not to, and if he must, not to go himself. He had his ancestors’ coffins opened so that he could look at them. One had been a good soldier. It was a pity, Sebastian told him, that you hadn’t men like mine.
+
+Then he had his chance. The Sultan of Morocco had been thrown out by his uncle, and came to ask for help. The uncle was called Abd al-Malik. He had lived in Constantinople, spoke Spanish and Italian, and was fond of music. He wrote Sebastian a very civil letter. Whatever it was that he wanted, they could surely talk about it, and why put himself to the trouble of coming? Sebastian concluded that he was afraid.
+
+There were about seventeen thousand soldiers, Portuguese, Germans and Spaniards, and a few hundred Italians whom the Pope had been sending to Ireland, and who had made the mistake of calling at Lisbon. There were also bishops, a poet, noblemen’s beds and silver, several thousand servants, wives and children, and more than a thousand carriages and carts. The King had brought a crown, for when he was crowned Emperor of Morocco.
+
+The ships could have put them down where they were going. He preferred to walk. It was August, and sand, and after a week they had no water and nothing to eat. They stopped between two rivers. In front of them were forty or fifty thousand men, more than half of them on horses. The Sultan who had been thrown out thought that they should wait until the afternoon. It would be cooler, and if it went badly it would be dark. They would fight now, said the King.
+--
+Abd al-Malik was dying. Some said that it was poison. He was carried to the battle in a litter. When he saw that his right was giving way he climbed out, called for a horse, drew his sword and charged, and his guards were terrified. They brought him back and he collapsed. He laid a finger on his lips, to say that nobody must be told, and died. The men round him let down the curtains. Every now and then one of them went in, and came out again and said that the Sultan ordered them to go forward, or to the left. The army fought all day and didn’t know that it was commanded by a dead man.
+
+The Portuguese charged splendidly at first, and nearly had the guns. Then an officer shouted to them to halt. Nobody ever found out who had begun it, but they halted, and when they had halted they fell apart. The horsemen came round on both sides. In the middle were the thousand carts, and the servants and children were crawling underneath. It lasted four hours.
+
+They urged the King to surrender. A king’s liberty, he said, was only to be lost with his life. He rode into the thick of it. People saw him, and then nobody saw him. The Sultan who had been thrown out tried to get across the river and was drowned, and his skin was stuffed with straw and shown in the towns. That made three kings in less than six hours. The man who had won the battle was dead. His brother became Sultan, and did so well out of the ransoms that he was called the Golden.
+
+There was a body, naked, and too badly wounded to be recognised. A servant said that it was the King. The noblemen looked at it and wept, and said that it was. Lisbon didn’t believe it. That night some riders had come to the gate of Tangier, and the garrison wouldn’t open. They had the King with them, they said, simply so as to be let in. It got about.
+
+He had no children. The next King was his great-uncle, a cardinal, who was nearly seventy and died in two years. Then Portugal went to Philip II of Spain, and stayed with Spain for sixty years. Times were bad. Sebastian wasn’t dead, people said. He was on an island, and one foggy morning he would come back on a white horse. Four Sebastians turned up in twenty years. One was a pastry cook, and one was an Italian who couldn’t speak Portuguese. They were hanged or sent to the galleys. In the nineteenth century there were still country people in Brazil who were waiting. In Portugal, if somebody is hoping for a thing that isn’t going to come, they say that he is waiting for Sebastian.
