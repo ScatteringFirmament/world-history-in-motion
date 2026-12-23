@@ -111,7 +111,7 @@ XO={}
 for l in open(R+'fr/zones.txt'):
     a=l.strip().split('|')
     if len(a)==3 and a[1] in('on','off'): XO.setdefault(a[0],{})[a[1]]=a[2]
-NAVAL='yalu1894 sumter1861 opium1841 boxer1900 warsaw1944 medway1667 lexington1775 washington1814 santiago1898 jutland1916 preveza1538 chesma1770 navarino1827 suez1956 larochelle1628 hafrsfjord872 svolder1000 salamis480 actium31 spartacus lepanto armada trafalgar midway pearl britain40 kursk weser spain'.split(); ZN={}
+NAVAL='yalu1894 sumter1861 opium1841 boxer1900 warsaw1944 medway1667 lexington1775 washington1814 santiago1898 jutland1916 preveza1538 chesma1770 navarino1827 suez1956 larochelle1628 hafrsfjord872 svolder1000 salamis480 actium31 spartacus lepanto armada trafalgar midway pearl britain40 kursk weser spain sluys1340 diu1509 leyte1944 yashan1279 dannoura1185 poyang1363'.split(); ZN={}
 for id,s in SC.items():
     if id=='singapore' or id in NAVAL: continue
     c={}

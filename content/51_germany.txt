@@ -1,0 +1,178 @@
+=== zollverein1834
+@meta 1834.0|1834年1月1日|1 January 1834|e|德意志关税同盟|The Zollverein|德意志统一|The unification of Germany|11.97,51.2|PR DE SX
+@zb 零点一到，十八个邦的关卡同时抬起来。等在路上的货车排了一夜。
+@eb On the stroke of midnight the customs barriers of eighteen German states went up at once. The carts had been waiting all night.
+@key Kingdom of Prussia|1834
+@who list|弗里德里希·李斯特/Friedrich List|经济学家/Economist;maassen|卡尔·马森/Karl Maassen|普鲁士财政大臣/Prussian finance minister
+@zh
+拿破仑走了以后，德意志还剩三十九个邦，每个邦有自己的关卡、自己的税、自己的尺和秤。从柏林运一车货到瑞士，要过十个邦，交十次税，跟十拨官吏打交道。有个叫李斯特的教授说，这好比把人的四肢一段一段扎起来，不让血流过去。他替商人写请愿书，丢了教职，后来坐了牢，后来去了美国。
+
+普鲁士的办法比较实在。它的地盘一块在东边一块在西边，中间隔着别人，光看边界就要养一大批人。1818 年它先取消了自己家里的税卡，然后把夹在中间的小邦一个一个围起来，过境就收税。小邦的公爵们起先骂人，后来算了算账，加入更划算，因为税钱按人头分，拿回来的比自己收的还多。
+
+1834 年 1 月 1 日零点，十八个邦、两千三百万人的关税同盟开始了。萨克森的公路上，货车从傍晚就排起了长队。钟一敲，栏杆抬起来，车夫们甩着鞭子，喊着往前冲。
+
+有个诗人写了一首诗，把火柴、茴香、煎肠、奶酪、手套一样一样谢过来，说你们做成的事，德意志邦联议会没有做成。
+
+奥地利没有加入，它想护着自己的工厂。梅特涅看得很明白，说这是邦联里又长出一个邦联，普鲁士在里头当头。那时候俾斯麦十八岁，在哥廷根上大学，欠着债，养一条大狗，跟人决斗了二十几回。
+@en
+When Napoleon had gone there were still thirty-nine German states. Each of them had its own frontier, its own duties and its own weights and measures. A cart from Berlin to Switzerland went through ten of them and paid ten times. A professor called List said that it was like tying up a man’s limbs one by one so that the blood couldn’t get through. He wrote petitions for the merchants, and lost his post, and later on he went to prison, and later still to America.
+
+Prussia went about it more quietly. It was in two halves, with other people in the middle, and just guarding the edges took a small army. In 1818 it got rid of the barriers inside its own country. Then it surrounded the little states, one by one, and charged them for coming through. Their dukes were indignant. Then they did some arithmetic. The takings were shared out by population, and it came to more than they had been collecting for themselves.
+
+The customs union began at midnight on 1 January 1834, with eighteen states and twenty-three million people. In Saxony the wagons had been lining up since the evening. When the clock struck, the barriers went up, and the drivers cracked their whips and went through cheering.
+
+A poet wrote some verses to thank the matches, and the fennel, and the sausages, and the cheese and the gloves. They had managed something, he said, that the German Diet never had.
+
+Austria stayed out, to protect its factories. Metternich saw what it was. A state was growing inside the state, he said, and Prussia was at the head of it. Bismarck was eighteen. He was at the university in Göttingen, in debt, with a very large dog and some two dozen duels behind him.
+
+=== frankfurt1849
+@meta 1849.255|1849年4月3日|3 April 1849|e|普鲁士国王不要皇冠|The King of Prussia turns down a crown|德意志统一|The unification of Germany|8.681,50.111|PR DE AT
+@zb 议会开了十个月会，把德意志皇冠送到柏林。国王私下说，那是个狗项圈。
+@eb Parliament had debated for ten months, and then took the crown of Germany to Berlin. In private the King called it a dog collar.
+@key Kingdom of Prussia|1849
+@who fw4|腓特烈·威廉四世/Frederick William IV|普鲁士国王/King of Prussia;simson|爱德华·西姆松/Eduard Simson|议长/President of the Assembly;gagern|海因里希·冯·加格恩/Heinrich von Gagern|首相/Chief minister
+@zh
+1848 年春天，德意志到处是街垒，国王们一害怕，什么都答应。五月，全德意志选出来的议员在法兰克福的圣保罗教堂开会，要写一部宪法，造一个国家。教堂里挂起了黑红金三色旗。
+
+来的多数是教授、法官和律师，都很有学问，都要发言。头几个月讨论人民的基本权利：说话自由，出门自由，法律面前平等，废除死刑。后来的宪法很多是从他们这里抄的。真正难的是另一件：奥地利算不算？奥地利要带着匈牙利人、捷克人、克罗地亚人一起来，那还叫德意志吗？吵了几个月，决定不带奥地利，那就得请普鲁士国王当皇帝。
+
+等他们吵完，军队已经把维也纳和柏林收拾好了，国王们不害怕了。
+
+1849 年 4 月 3 日，代表团到柏林王宫，把皇冠献给腓特烈·威廉四世。国王说很感动，不过要先问问别的君主愿不愿意。给朋友的信里说得比较清楚：那个冠冕是面包师和屠夫给的，带着革命的腐尸味，是一个狗项圈，想把我拴在 1848 年上。他认为皇冠只有上帝能给，或者至少得由一群国王来给。
+
+各邦把代表一个一个叫回家。剩下一百来人搬到斯图加特接着开，六月，骑兵把会场的门堵上了。西南边有人拿起枪，普鲁士军队去平掉了。几十万人陆续搬去了美国。
+
+当时的议长叫西姆松。二十二年以后，他又领着一个代表团，去给普鲁士国王送皇冠。那回国王收了，因为别的国王已经先送过一次了。
+@en
+In the spring of 1848 there were barricades all over Germany, and the kings were frightened and said yes to everything. In May a parliament elected by the whole country met in St Paul’s church in Frankfurt, under a black, red and gold flag. It was to write a constitution, and make a nation to go with it.
+
+Most of the members were professors, judges and lawyers. They were very learned, and every one of them wished to speak. For the first few months they talked about rights: to say what you liked, and go where you liked, and be equal before the law, and not to be put to death. A great deal of it has been copied since. The hard question was Austria. If Austria came in, it would bring Hungarians and Czechs and Croats with it, and could you call that Germany? They argued for months, and decided to leave Austria out. In that case the Emperor would have to be the King of Prussia.
+
+By the time they had finished, the armies had got Vienna and Berlin back, and the kings weren’t frightened any more.
+
+On 3 April 1849 a deputation came to the palace in Berlin and offered Frederick William IV the crown. He was touched, he said, but he would have to ask the other princes. He was plainer in his letters. It was a crown from bakers and butchers. It smelt of the carrion of revolution, and it was a dog collar to chain him to 1848. A crown could come only from God, or at the very least from other kings.
+
+One after another the states called their members home. About a hundred moved to Stuttgart and carried on, until in June they found cavalry in front of the door. There was some fighting in the south-west, and the Prussian army put an end to it. Several hundred thousand people went to America.
+
+The president of the Assembly was called Simson. Twenty-two years later he led another deputation to another King of Prussia, with another crown. That one was accepted. The other kings had asked him first.
+
+=== bismarck1862
+@meta 1862.73|1862年9月22日|22 September 1862|e|俾斯麦上台|Bismarck takes office|德意志统一|The unification of Germany|13.09,52.408|PR DE
+@zb 国王连退位书都写好了。花园里走了一圈，决定再试一个谁都不喜欢的人。
+@eb The King had already written out his abdication. After a walk in the garden he decided to try one more man, whom nobody liked.
+@key Kingdom of Prussia|1862
+@who bismarck|俾斯麦/Otto von Bismarck|驻巴黎大使/Ambassador in Paris;wilhelm1|威廉一世/Wilhelm I|普鲁士国王/King of Prussia;roon|罗恩/Albrecht von Roon|陆军大臣/Minister of War
+@zh
+国王威廉一世要扩军，当兵的年限从两年改成三年。议会说两年够了，不给钱。吵了两年，国王吵不过，太子又站在议会那边，他坐下来写了退位书，就差填日期。
+
+陆军大臣罗恩给巴黎发了一封电报，半句拉丁文半句法文：拖延有险，快来。俾斯麦当时是大使，刚从海边回来，在那里跟一位俄国公使的年轻太太游了一个月的泳。
+
+9 月 22 日，两个人在巴贝尔斯贝格的花园里走路。国王说，没有大臣肯替我办，我只好退位。俾斯麦说，我肯。没有议会的多数呢？也干。没有预算呢？也干。国王把退位书撕了，要扔到桥底下，俾斯麦把纸片捡了起来，说这样丢在花园里不妥当。
+
+王后讨厌他，议会讨厌他，报纸说他是个喝酒打架的乡下贵族。八天以后，他到议会的预算委员会去说好话，从皮夹里拿出一根橄榄枝，说是从阿维尼翁带来给各位的，不过看来时候还没有到。接着说了一句后来人人都记得的话：当代的大问题，不是靠演说和多数表决解决的，那是 1848 年的大错，要靠铁和血。
+
+报上一登，满城大哗。国王正在外地给王后过生日，听了一家人的劝，坐火车往回走。俾斯麦跑到半路一个没有修完的小站，坐在倒扣的手推车上等他。车厢里没有点灯。国王说，我看得很清楚这事的结局：歌剧院广场上，他们先砍你的头，再砍我的头。俾斯麦说：然后呢，陛下？国王说：然后我们就死了。俾斯麦说：反正总要死的，还有比这更体面的死法吗？
+
+到了柏林，国王下车的时候腰板已经直了。税照收，兵照扩，没有预算过了四年。
+@en
+King Wilhelm I wanted a larger army, and he wanted the men to serve for three years instead of two. Parliament said that two was enough, and wouldn’t vote the money. That had gone on for two years. The King was losing, and the Crown Prince was on Parliament’s side. He sat down and wrote out his abdication. Only the date was missing.
+
+The Minister of War, Roon, sent a telegram to Paris, half in Latin and half in French. Danger in delay. Hurry. Bismarck was the ambassador there. He had just come back from the seaside, where he had spent a month swimming with the young wife of a Russian diplomat.
+
+On 22 September the two of them went for a walk in the garden at Babelsberg. The King said that no minister would do what he wanted, and so he would have to go. Bismarck said that he would. Without a majority? Yes. Without a budget? Yes. The King tore up the paper, and was going to throw it off a bridge. Bismarck picked up the bits, since it wouldn’t do to leave that lying in a garden.
+
+The Queen detested him, and so did Parliament. The papers said that he was a country squire who drank and fought duels. A week later he went to see the budget committee, to be pleasant. He took an olive twig out of his cigar-case. He had picked it in Avignon to give to them, he said, but he saw that it was too soon. Then he said something that everybody has remembered. The great questions of the day would not be settled by speeches and majorities, which had been the mistake of 1848, but by iron and blood.
+
+There was an uproar when it was printed. The King had been away for the Queen’s birthday, and his whole family had been talking to him. Bismarck went out to meet his train, at a station that wasn’t finished, and waited in the dark on an upturned wheelbarrow. There was no lamp in the carriage. “I can see exactly how this will end,” said the King. “In front of the Opera, under my windows, they’ll cut off your head, and a little later mine.” “And after that, sire?” “After that we shall be dead.” “Yes,” said Bismarck. “But we have to die some time, and could there be a better way?”
+
+By Berlin the King was sitting up straight. They went on collecting the taxes and enlarging the army, and did without a budget for four years.
+
+=== ems1870
+@meta 1870.53|1870年7月13日|13 July 1870|e|埃姆斯电报|The Ems telegram|德意志统一|The unification of Germany|7.722,50.332|PR DE FR
+@zb 俾斯麦没有改一个字，只是删了几句。六天以后，法国宣战了。
+@eb Bismarck didn’t change a word of the telegram. He only left some out. Six days later France declared war.
+@key North German Confederation|1870
+@who bismarck|俾斯麦/Otto von Bismarck|首相/Chancellor;wilhelm1|威廉一世/Wilhelm I|普鲁士国王/King of Prussia;benedetti|贝内代蒂/Vincent Benedetti|法国大使/French ambassador;napoleon3|拿破仑三世/Napoleon III|法国皇帝/Emperor of the French
+@zh
+西班牙把女王赶走以后，王位空着，托人问了一位霍亨索伦家的亲王，普鲁士国王的远亲。消息漏了出来，巴黎大怒：东边是霍亨索伦，南边再来一个，这是要包围我们。
+
+国王威廉本来就不热心，叫亲戚算了。7 月 12 日，亲王退出。法国赢了，本来可以收工。可是巴黎的大臣们觉得赢得不够响，叫大使去要一个保证：永远不许再提。
+
+7 月 13 日早晨，国王在温泉镇埃姆斯散步，手里拿着报纸。大使贝内代蒂在路上等着，把话说了一遍，又说了一遍。国王很客气，说这种永远的保证他不能给。下午大使又要见，国王派副官去说，没有别的话了。然后叫人给俾斯麦发了封电报，讲了经过，说你看要不要告诉报馆。
+
+那天晚上俾斯麦在柏林请罗恩和毛奇吃饭，三个人都很丧气，觉得仗打不成了，饭也吃不下。电报来了。俾斯麦看了两遍，问毛奇，军队准备得怎么样。毛奇说，早打比晚打好。俾斯麦拿起铅笔，把“国王客气地解释”之类的话划掉，剩下的读起来像是：法国大使提了无礼的要求，国王叫副官告诉他，再也不见他了。据俾斯麦自己说，毛奇听完说，刚才像是求和的鼓，现在像是冲锋的号。大家的胃口都回来了。
+
+当晚就发了出去，第二天是法国国庆节，巴黎的报纸登的时候翻译得更难听，把副官说成了一个当差的。街上的人喊：打到柏林去！
+
+7 月 19 日法国宣战。首相说，他心里很轻松。
+@en
+The Spaniards had got rid of their queen and had a throne going spare, and they asked a Hohenzollern prince, a distant cousin of the King of Prussia. It leaked out, and Paris was furious. There was a Hohenzollern to the east already. Was there to be another to the south?
+
+King Wilhelm had never much liked the idea, and he let his cousin know. On 12 July the prince withdrew. The French had won and could have gone home. But the ministers in Paris felt that nobody had noticed them winning, and told their ambassador to get a promise that it would never happen again.
+
+On the morning of 13 July the King was taking a walk at Ems, where he had gone for the waters. The ambassador, Benedetti, was waiting on the path. He asked for the promise, and then he asked again. The King was polite. He couldn’t promise anything for ever. In the afternoon Benedetti wanted another interview, and the King sent an adjutant to tell him that there was nothing to add. Then he had a telegram sent to Bismarck, to say what had happened. Bismarck could decide whether to tell the newspapers.
+
+Bismarck had Roon and Moltke to dinner in Berlin that evening. It didn’t look as if there would be a war, and they were so low that they couldn’t eat. The telegram came. Bismarck read it twice and asked Moltke about the army. Sooner would be better than later, said Moltke. Bismarck took a pencil and crossed out the parts where people had been polite. What was left read as though the ambassador had been impertinent, and the King had sent an adjutant to say that he wouldn’t see him again. According to Bismarck, Moltke said that it had sounded like a parley, and now it was a fanfare. They all got their appetites back.
+
+It went out that night. The next day was the fourteenth of July. The Paris papers made it worse, by translating “adjutant” as though he had been some kind of sergeant. There were crowds in the streets, shouting “To Berlin!”
+
+France declared war on the nineteenth. The Prime Minister said that he accepted it with a light heart.
+
+=== gravelotte1870
+@meta 1870.63|1870年8月18日|18 August 1870|b|格拉沃洛特战役|Battle of Gravelotte|德意志统一|The unification of Germany|6.03,49.14|FR DE PR SX
+@zb 普法战争里最大的一仗。德军死伤两万，法军没有输，自己退回要塞里去了。
+@eb The biggest battle of the war. The Germans lost twenty thousand men, and the French, who hadn’t been beaten, went back into their fortress.
+@key French Third Republic|1870
+@st 曼斯河沟/The Mance ravine|8月18日中午到下午/Noon and afternoon|1870.63|1870年8月18日/18 August 1870
+@st 圣普里瓦/Saint-Privat|傍晚/Evening|1870.631|1870年8月18日傍晚/18 August 1870, evening
+@col P=#3f464c F=#24458f
+b|F|01|f1|6.075,49.10|14,80|10|弗罗萨尔/Frossard|s d=14,6
+b|F|01|f2|6.065,49.13|14,80|5|勒伯夫/Le Bœuf|s d=14,0
+b|F|01|f3|6.05,49.16|14,80|5|拉德米罗/Ladmirault|s d=14,0
+b|F|0|f4|6.038,49.187|14,80|10|康罗贝尔/Canrobert|s d=14,-6 k=f:fr
+w|P|7|0|5.985,49.10 6.02,49.105 6.055,49.103|施泰因梅茨，第一集团军/Steinmetz, First Army|m d=-20,28 k=f:pru i=ger_inf,28,.3,-10,-34
+w|P|7|0|5.95,49.15 5.99,49.15 6.03,49.145|第九军/IX Corps|e d=-12,0 k=f:pru i=ger_gun,56,.3,0,-34
+w|P|7|1|5.965,49.18 6.0,49.185 6.028,49.187|普鲁士近卫军/The Prussian Guard|e d=-12,4 k=f:pru i=ger_inf,28,.3,0,30
+w|P|7|1|5.97,49.205 6.01,49.22 6.04,49.21 6.04,49.193|萨克森军绕到北面/The Saxons come round from the north|m d=0,-24
+w|F|6|1|6.045,49.187 6.08,49.16 6.13,49.135|康罗贝尔退向梅斯/Canrobert falls back to Metz|s d=70,34 dash
+x|0|6.058,49.104|
+x|1|6.034,49.188|
+p|梅斯/Metz|*|6.176,49.12|s
+p|格拉沃洛特/Gravelotte|*|6.027,49.108|m d=0,24
+p|圣普里瓦/Saint-Privat|1|6.038,49.187|s d=22,-14
+c|moltke|P|pru|*|5.93,49.05|毛奇/Moltke|总参谋长/Chief of the General Staff
+c|bazaine|F|fr|*|6.16,49.07|巴赞/Bazaine|莱茵军团司令/Commander, Army of the Rhine
+@tags 战役/Battle,普法战争/Franco-Prussian War
+@res 德军胜/German victory
+@A pru 普鲁士与盟邦/Prussia and allies;wilhelm1|威廉一世/Wilhelm I|国王，在场/The King, present;moltke|毛奇/Moltke|总参谋长/Chief of Staff
+@B fr 法兰西/France;bazaine|巴赞/Bazaine|元帅/Marshal;canrobert|康罗贝尔/Canrobert|元帅，守圣普里瓦/Marshal, at Saint-Privat
+@u ger_inf|约 18.8 万/About 188,000|约 2 万/About 20,000|军队/Army|约 11.3 万/About 113,000|约 1.2 万/About 12,000|kepi
+@u ger_gun|732 门/732|克虏伯钢炮，后膛装弹/Krupp steel, breech-loading|火炮/Guns|520 门/520|青铜炮，前膛装弹/Bronze, muzzle-loading|gun18
+@zh
+巴赞元帅带着法国最好的一支军队，想从梅斯往西退，两天前在路上给德国人截了一下。他本来还能走，却说缺弹药，退到梅斯城外的高地上，挖好沟等着。那是个好地方，法国步枪比德国的射得远一倍。
+
+结果是两边都背朝着自己的家：法国人面朝巴黎，德国人背对巴黎。
+
+德国第一集团军的施泰因梅茨七十三岁，不听命令，在曼斯河沟那边一次又一次往上冲，炮、马、人在一条堤道上挤成一团，掉头的和往前的撞在一起，乱到跑了好几公里。国王亲自去拦，对着往后跑的兵破口大骂。毛奇转过身去，一句话没有说，后来写道，那次不该让他们冲。
+--
+北头是圣普里瓦村，康罗贝尔守着，他炮不多，工具车也没有到，沟都没有挖。普鲁士近卫军等不及萨克森人绕过去，下午五点多就从正面上来了，排得很整齐，走的是一片光秃秃的缓坡。二十来分钟，倒下去好几千，当天一共八千多，三成多的近卫军。有的营军官一个也没剩。
+
+康罗贝尔派人去求援，一次又一次。巴赞手里有近卫军，三万人，一整天没有动。他待在后头，据说在跟人打台球；比较可靠的说法是，他一直担心左边，右边的事没有放在心上。
+
+天快黑的时候，萨克森人从北面绕到了，两百多门炮一起轰，村子烧着了，在墓地里拿刺刀打完了最后一段。法国右翼一散，巴赞下令全军退进梅斯。
+
+退进去就没有再出来。皇帝拿破仑三世凑了另一支军队去救他，半个月以后在色当全部被俘。十月底巴赞也开城了，交出十七万人。后来法国的军事法庭判他死刑，改成坐牢，他从岛上的监狱翻墙跑了，死在马德里。
+@en
+Marshal Bazaine had the best army in France and wanted to get it away to the west from Metz. The Germans had stopped him on the road two days before. He could still have gone. He said that he was short of ammunition, and went back to the high ground outside Metz, and dug in. It was a good place, and the French rifle carried twice as far as the German one.
+
+So both sides had their backs to their own homes, or rather the wrong way round. The French were facing Paris, and the Germans were coming from there.
+
+General Steinmetz, of the German First Army, was seventy-three and didn’t take orders. He sent his men across the Mance ravine again and again. Guns and horses and infantry were jammed on one causeway, and the ones coming back ran into the ones going forward, and it turned into a panic that went on for miles. The King rode out to stop it and swore at them. Moltke turned away without a word. He wrote afterwards that he ought not to have allowed it.
+--
+The north end of the line was the village of Saint-Privat, where Canrobert was. He was short of guns, and his tools hadn’t arrived, so he hadn’t even got trenches. The Prussian Guard didn’t wait for the Saxons to get round behind him. A little after five they came up from the front, in good order, across a bare slope. Several thousand of them went down in about twenty minutes. They lost more than eight thousand that day, about a third of the corps. In some battalions there wasn’t an officer left.
+
+Canrobert sent for help, over and over again. Bazaine had the Imperial Guard, thirty thousand men, and they had done nothing all day. He was some way behind. He is supposed to have been playing billiards. More probably he was worried about his left, and wasn’t thinking about his right.
+
+As it was getting dark the Saxons arrived from the north. More than two hundred guns fired on the village and it caught fire, and it was finished with bayonets in the churchyard. When the right wing went, Bazaine ordered everybody into Metz.
+
+They never came out. Napoleon III got together another army to rescue him, and a fortnight later the whole of it was captured at Sedan. At the end of October Bazaine gave up as well, with a hundred and seventy thousand men. A French court martial sentenced him to death, and changed it to prison. He climbed out of a fortress on an island, and died in Madrid.

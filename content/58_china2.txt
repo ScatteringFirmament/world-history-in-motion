@@ -1,0 +1,406 @@
+=== shangyang356
+@meta -355.5|前356年|356 BC|e|商鞅变法|The reforms of Shang Yang|中国古代|Imperial China|109.2,34.7|QI WS
+@zb 他在城门口放了一根木头，说谁搬到北门，赏十金。没有人敢信。
+@eb He put a pole by the city gate and offered ten pieces of gold to anybody who would carry it to the other gate. Nobody believed him.
+@key Qin|1
+@who shangyang|商鞅/Shang Yang|卫国人，秦国的客卿/A man of Wey in the service of Qin;xiaogong|秦孝公/Duke Xiao of Qin|秦国国君/Ruler of Qin
+@zh
+秦国在西边，中原诸侯开会不叫它。二十一岁的秦孝公发了通告：谁能让秦国强起来，我给他官做，分他地。卫国有个年轻人叫公孙鞅，在魏国的丞相家里当差，丞相临死对魏王说，这个人要么重用，要么杀掉。魏王出来跟人说，老丞相糊涂了。公孙鞅就去了秦国。
+
+他见了孝公三回。头一回讲尧舜，孝公睡着了。第二回讲周公，还是不想听。第三回讲怎么富、怎么强，两个人谈了几天，孝公的膝盖不知不觉往前挪。
+
+新法写好了，他怕老百姓不信，就在南门立了根三丈的木头，搬到北门的赏十金。没有人动。加到五十金，有个人半信半疑扛过去了，真给了五十金。第二天法令公布。
+
+法令是这样的：五家十家编在一起，一家犯法，别家不告发，一同治罪。打仗砍一颗头升一级爵位，国君的亲戚没有军功也不算亲戚。种地织布多的免劳役，做买卖做穷了的，罚做奴隶。私下打架的，看轻重判刑。
+
+过了一年，太子犯了法。太子不能打，就打他的老师，后来又犯，割了老师的鼻子。秦国人从此都照办了。十年以后，路上丢了东西没有人捡，家家够吃，士兵听见要打仗就高兴。早先说新法不好的人里，有几个跑来说好，商鞅说，这也是捣乱的，全搬到边境去。
+
+他打败了魏国，封在商这个地方，所以叫商鞅。前 338 年孝公死了，太子上台。有人告他谋反，他逃到边境想住店，店主人说，商君有令，客人没有证件，留宿的要连坐。他叹了口气，说，立法的害处，到了这个地步。
+
+他给五匹马拉着分了尸，全家也杀了。新法一条没有改。一百一十七年以后，秦国统一了天下。
+@en
+Qin was out in the west, and when the other states met they didn’t invite it. Its duke was twenty-one. He announced that anybody who could make Qin strong would have a post and some land. There was a young man called Gongsun Yang who worked for the chief minister of Wei. On his deathbed the minister told the King that he must either give this man a great position or have him killed. The King said afterwards that the poor old man’s mind had gone. Gongsun Yang went to Qin.
+
+He had three interviews with the Duke. At the first he talked about the sage kings of old, and the Duke fell asleep. At the second he talked about the founders of Zhou, and that wasn’t much better. At the third he explained how to be rich and strong. They talked for days, and without noticing it the Duke kept shuffling his knees forward on the mat.
+
+The new laws were ready. He was afraid that people wouldn’t take them seriously, so he had a pole put up by the south gate, with ten pieces of gold for anyone who carried it to the north gate. Nobody moved. He made it fifty. One man picked it up, not very hopefully, and carried it across, and was given fifty pieces of gold. The laws were published the next day.
+
+Households were put into groups of five and ten. If one broke the law and the others didn’t report it, they were all punished. You went up one rank for every head that you cut off in battle. The Duke’s own relations had no rank unless they had earned it. People who grew more grain or wove more cloth were let off labour service. People who went into trade and became poor were made slaves.
+
+A year later the Crown Prince broke the law. You couldn’t punish a crown prince, so they punished his tutor. Later on he did it again, and his tutor’s nose was cut off. After that everyone in Qin obeyed. In ten years nobody picked up what somebody else had dropped in the road, every house had enough to eat, and people were glad to hear that there was a war. Some of those who had complained at the beginning came to say how good it was. They were trouble-makers too, said Gongsun Yang, and he sent them all to the frontier.
+
+He beat Wei, and was given a place called Shang, which is why he is known as Shang Yang. In 338 BC the Duke died and the Crown Prince came to the throne. Somebody accused Shang Yang of treason. He fled, and on the border he asked for a bed at an inn. The innkeeper was sorry. By Lord Shang’s law, anyone who took in a traveller without papers was punished with him. Shang Yang sighed, and said that he hadn’t realised how far it went.
+
+He was torn apart by chariots, and his family were killed. Not one of his laws was changed. A hundred and seventeen years later Qin had conquered everybody.
+
+=== gaixia202
+@meta -201.9|前202年|202 BC|b|垓下之战|Battle of Gaixia|中国古代|Imperial China|117.55,33.3|HA,Qin Dynasty
+@zb 半夜，四面八方都在唱他家乡的歌。项羽说，难道楚国已经没有了吗？
+@eb In the middle of the night they heard singing on every side, and the songs were from home. Was Chu lost already, asked Xiang Yu?
+@key Han Dynasty|-202
+@st 四面楚歌/Songs of Chu on every side|前202年初/Early 202 BC|-201.95|前202年/202 BC
+@st 乌江/The Wu River|几天以后/Some days later|-201.9|前202年/202 BC
+@col H=#b8322c C=#5a3b6b
+b|C|0|c1|117.55,33.3|18,90|0|项羽，十万人/Xiang Yu, a hundred thousand men|m d=0,42 k=b:楚:#a5342a:#f6dc8a
+w|H|9|0|117.15,33.85 117.3,33.6 117.45,33.42|韩信，三十万人/Han Xin, three hundred thousand|m d=-20,-20 k=b:汉:#b3201f:#f7dc86 i=han_cav,58,.4,-44,0
+w|H|7|0|116.8,33.3 117.1,33.3 117.35,33.3|刘邦/Liu Bang|e d=-12,0 k=b:汉:#b3201f:#f7dc86
+w|H|7|0|118.2,33.6 118.0,33.45 117.78,33.36|彭越/Peng Yue|s d=12,-6
+w|H|7|0|117.4,32.8 117.45,32.95 117.5,33.12|英布/Ying Bu|m d=0,24
+w|C|7|1|117.55,33.25 117.4,32.75 117.75,32.35 118.2,32.05 118.45,31.9|项羽带八百骑兵突围/Xiang Yu breaks out with eight hundred horsemen|e d=-16,-4 k=b:楚:#a5342a:#f6dc8a i=han_cav,58,.35,-46,8
+w|H|7|1|117.75,33.1 117.65,32.75 117.95,32.4 118.3,32.15|灌婴带五千骑兵追/Guan Ying follows with five thousand|s d=14,-6 k=b:汉:#b3201f:#f7dc86
+x|1|118.47,31.88|
+p|垓下/Gaixia|*|117.55,33.3|s d=16,20
+p|乌江/Wujiang|1|118.47,31.9|s d=26,14
+p|彭城/Pengcheng|*|117.19,34.27|s
+g|淮河/Huai|15|*|117.05,32.85|r=15 dk
+g|长江/Yangtze|15|*|118.3,31.55|r=40 dk
+c|xiangyu|C|b:楚:#a5342a:#f6dc8a|*|116.7,32.6|项羽/Xiang Yu|西楚霸王/Hegemon-King of Western Chu
+c|liubang|H|b:汉:#b3201f:#f7dc86|*|116.6,33.75|刘邦/Liu Bang|汉王/King of Han
+@tags 战役/Battle,楚汉相争/Chu against Han
+@res 汉军胜/Han victory
+@A b:汉:#b3201f:#f7dc86 汉/Han;liubang|刘邦/Liu Bang|汉王/King of Han;hanxin|韩信/Han Xin|主将/Commander
+@B b:楚:#a5342a:#f6dc8a 楚/Chu;xiangyu|项羽/Xiang Yu|西楚霸王/Hegemon-King
+@u qin_h|约 60 万，史书这样写/About 600,000, say the histories|不详/Not recorded|军队/Army|约 10 万/About 100,000|约 8 万/About 80,000|han_cav
+@zh
+秦朝倒了以后，天下归两个人抢。项羽是楚国将门之后，力气大得能举鼎，打仗没有输过。刘邦当过亭长，好酒，欠账，打一仗输一仗，有一回逃命的时候嫌车慢，把自己的儿子女儿推下去好几次。可是他会用人，输了又能再来。
+
+打了四年，两边累了，说好以鸿沟为界，东边归楚，西边归汉。项羽把扣了两年的刘邦父亲和老婆送了回去，自己收兵回家。刘邦也想回家，张良说，现在不追，就是养老虎。刘邦就追了上去。
+
+前 202 年冬天，几路人把项羽围在垓下。项羽兵少粮尽。夜里，四面汉军的营里都唱起楚地的歌。项羽吃了一惊，说，汉军已经把楚国全占了吗，怎么楚国人这么多？他起来喝酒，身边有个姓虞的美人，有匹叫骓的马，他唱：力拔山兮气盖世，时不利兮骓不逝。唱了几遍，流下泪来，旁边的人都不敢抬头。
+--
+他带八百骑兵连夜冲出去，过了淮河，剩一百多人。迷了路，问一个种地的老头，老头说，往左。往左是一片沼泽，就给追上了。
+
+最后剩二十八个人，对面几千。他说，我起兵八年，打了七十多仗，没有败过，今天这样，是天要亡我，不是我不会打，不信我冲给你们看。冲了三次，砍了汉军将领，只损失两个人。他问大家，怎么样？大家说，跟大王说的一样。
+
+到了乌江边，亭长撑着一条船等他，说江东虽小，也有几十万人，够当王了。项羽笑了一下，说，当年带了八千子弟过江，今天没有一个人回去，就算江东父老可怜我，我有什么脸见他们？他把马送给了亭长，走路去打。
+
+他看见追兵里有个老熟人，说，听说我的头值一千金、一万户，这个好处给你吧。然后自己割了脖子。汉军抢他的尸首，自己人踩死了几十个，五个人各抢到一块，都封了侯。
+
+刘邦当了皇帝，国号汉。他给项羽办了葬礼，哭了一场。打下天下的韩信，六年以后给吕后杀了。
+@en
+After Qin fell two men fought for everything. Xiang Yu came from a family of generals in Chu. He was strong enough to lift a bronze cauldron, and he had never lost a battle. Liu Bang had been a village constable who drank and didn’t pay his bills, and he lost nearly all of his. Once, when he was running away, he thought that the carriage was too slow, and kept pushing his own children out of it. But he knew how to choose people, and he always came back.
+
+After four years they were tired out, and agreed to divide the country at a canal, the east to Chu and the west to Han. Xiang Yu had been holding Liu Bang’s father and wife for two years. He sent them back, and set off for home. Liu Bang was going home too. His adviser told him that this was the way to rear a tiger. So he went after him.
+
+In the winter of 202 BC several armies closed round Xiang Yu at Gaixia. He was short of men and had no food. At night he heard the songs of Chu being sung in the enemy’s camp, on all four sides. He was shaken. Had Han taken the whole of Chu already? How could they have so many Chu men? He got up and drank. There was a lady called Yu with him, and there was his horse, Dapple. He made a song. He had had the strength to pull up mountains, it said, but the times were against him, and Dapple would run no more. He sang it several times and there were tears on his face, and nobody round him dared to look up.
+--
+He rode out that night with eight hundred horsemen. By the time they were over the Huai there were a little more than a hundred. They lost their way, and asked an old farmer. “Left,” he said. On the left was a marsh, and there they were caught up with.
+
+In the end there were twenty-eight of them, and thousands of the others. In eight years, he said, he had fought more than seventy battles and never been beaten. It was Heaven that was destroying him, and not any fault in his fighting, and he would show them. He charged three times, and cut down a general, and lost two men. “Well?” he asked. “It is just as Your Majesty said,” they told him.
+
+At the Wu River the ferryman was waiting with a boat. The country across the water was small, he said, but there were several hundred thousand people in it, and that was enough to be king of. Xiang Yu smiled. He had crossed that river with eight thousand young men, and not one of them was coming back. Even if their fathers were sorry for him, how could he look them in the face? He gave the ferryman the horse, and went to fight on foot.
+
+He saw somebody whom he knew among the enemy. “I hear that there is a thousand in gold on my head,” he said, “and ten thousand households. You may as well have it.” Then he cut his throat. They trampled several dozen of their own people to death in the scramble. Five men each came away with a piece, and all five were made marquises.
+
+Liu Bang became emperor, and his dynasty was called Han. He gave Xiang Yu a funeral, and wept at it. Han Xin, who had won the war for him, was put to death by his wife six years later.
+
+=== feishui383
+@meta 383.9|383年11月|November 383|b|淝水之战|Battle of the Fei River|中国古代|Imperial China|116.78,32.6|JN,Former Qin
+@zb 八十七万人排在河边，对方请他们往后退一点，好让大家过河来打。一退就没有停下来。
+@eb Nearly nine hundred thousand men stood by a river. The other side asked them to move back a little, so that they could cross and fight. They moved back, and couldn’t stop.
+@key Former Qin|383
+@st 八公山上/On the hills of Bagong|383年10–11月/October–November 383|383.87|383年11月/November 383
+@st 请往后退一点/Would you mind moving back|决战当天/The day of the battle|383.9|383年11月/November 383
+@col Q=#5b6b73 J=#3f6b8a
+w|Q|9|0|116.35,32.95 116.5,32.78 116.68,32.65|苻坚的前军/Fu Jian’s vanguard|m d=0,-18 k=b:秦:#5b6b73:#f3e6c4 i=horse_arch,54,.4,-44,6
+b|Q|0|q1|116.75,32.57|18,120|10|前秦军，沿河列阵/The Qin army along the river|e d=-22,10
+w|Q|5|0|116.9,32.72 117.05,32.66 117.12,32.6|梁成守洛涧/Liang Cheng at the Luo Creek|m d=0,-18
+w|J|7|0|117.4,32.4 117.25,32.5 117.14,32.58|刘牢之夜袭/Liu Laozhi’s night attack|s d=14,6 k=b:晋:#b3352c:#f3e6c4
+w|J|8|1|117.0,32.58 116.9,32.585 116.81,32.59|谢玄八千人过河/Xie Xuan crosses with eight thousand|s d=16,10 k=b:晋:#b3352c:#f3e6c4 i=han_cav,56,.3,20,34
+w|Q|9|1|116.74,32.6 116.6,32.7 116.42,32.85 116.25,32.97|退成了溃逃/The retreat becomes a rout|e d=-20,30 dash
+x|1|116.75,32.6|
+p|寿阳/Shouyang|*|116.78,32.575|s d=12,20
+g|八公山/Bagong Hills|13|*|116.82,32.68|
+g|淝水/Fei River|13|*|116.85,32.5|r=80 dk
+g|淮河/Huai|15|*|116.55,32.62|r=20 dk
+c|fujian|Q|b:秦:#5b6b73:#f3e6c4|*|116.38,32.45|苻坚/Fu Jian|前秦皇帝/Emperor of Former Qin
+c|xiexuan|J|b:晋:#b3352c:#f3e6c4|*|117.2,32.75|谢玄/Xie Xuan|北府兵主将/Commander of the Northern Garrison
+@tags 战役/Battle,东晋十六国/Eastern Jin
+@res 东晋胜/Eastern Jin victory
+@A b:晋:#b3352c:#f3e6c4 东晋/Eastern Jin;xiean|谢安/Xie An|宰相，在家下棋/Chief minister, playing chess at home;xiexuan|谢玄/Xie Xuan|主将，他的侄子/Commander, his nephew
+@B b:秦:#5b6b73:#f3e6c4 前秦/Former Qin;fujian|苻坚/Fu Jian|皇帝/Emperor;zhuxu|朱序/Zhu Xu|投降过来的晋将/A Jin general who had changed sides
+@u qin_h|约 8 万/About 80,000|不多/Few|军队/Army|号称 87 万，到场的约 20–30 万/870,000 on paper, perhaps 200,000–300,000 present|史书说十个里没了七八个/Seven or eight in ten, say the histories|horse_arch
+@zh
+苻坚是氐族人，把乱了几十年的北方统一了，待人宽厚，打败过的国王都给官做，还让他们带着自己的兵。丞相王猛临死劝他，别打晋国，要当心身边那些降将。过了八年，他忘了。
+
+383 年他下令伐晋，大臣们几乎都反对，说长江天险。苻坚说，我这么多兵，把马鞭子扔进江里，就能让水断流。只有两位投降过来的鲜卑、羌族将领说好，这两位心里各有打算。大军号称八十七万，前头到了淮河，后头还没有出长安。
+
+晋国的宰相谢安让侄子谢玄带八万人去。谢玄问有什么安排，谢安说，已经另有旨意，然后拉他去别墅下棋。
+
+苻坚的前锋占了寿阳，派一个叫朱序的去劝降。朱序本来就是晋国人，到了那边悄悄说，趁他们还没有到齐，赶快打。晋军夜里先打掉了守洛涧的五千人。苻坚登上城楼看，晋军队伍很整齐，又往北看八公山，把山上的草木都看成了兵，回头对弟弟说，这也是强敌，谁说他们弱？
+--
+两军隔着淝水，谁也不好过去。谢玄派人去说，您大老远来，把阵贴着河摆，是打算长住吗？请往后退一点，让我们过河，决个胜负，不好吗？
+
+将领们都说别答应。苻坚说，让他们过到一半，我们用骑兵一冲，不就行了。于是下令后退。
+
+八十多万人里，有氐人、鲜卑人、羌人、汉人，好些是刚抓来的壮丁，说好几种话，后面的看不见前面。一退，就有人问怎么了。朱序在阵后大喊：秦军败了！大家转身就跑。谢玄的八千人已经过了河。苻坚的弟弟骑马去拦，马倒了，给杀掉。逃的人听见风声和鹤叫，都以为是追兵，不敢走路，睡在草里，又冻又饿死掉一大半。
+
+捷报送到建康，谢安正跟客人下棋，看完放在一边，接着下。客人问，他慢慢地说，孩子们已经把敌人打败了。下完棋回屋，过门槛的时候，木屐的齿碰断了，他自己不知道。
+
+苻坚两年以后给从前投降他的羌族将领用绳子勒死了。北方又碎成十来块，过了两百年才合起来。
+@en
+Fu Jian was a Di from the west, and he had put the north back together after decades of chaos. He was generous. When he beat a king he gave him a post, and let him keep his men. His minister Wang Meng, when he was dying, begged him not to attack Jin, and to be careful of all those generals who had surrendered to him. Eight years later he had forgotten.
+
+In 383 he ordered an invasion of the south. Nearly all his ministers were against it, and mentioned the Yangtze. With as many men as he had, said Fu Jian, they had only to throw their whips into the river to stop it flowing. Two people were in favour. Both were generals who had surrendered to him, and each of them had plans of his own. On paper there were 870,000 men. When the front reached the Huai the back hadn’t left the capital.
+
+The chief minister of Jin, Xie An, sent his nephew Xie Xuan with eighty thousand. The nephew asked what the arrangements were. They had been seen to, said Xie An, and took him off to his villa for a game of chess.
+
+Fu Jian’s advance guard took Shouyang, and he sent a man called Zhu Xu to tell the enemy to surrender. Zhu Xu was a Jin general who had been captured. What he actually told them was to hurry, before everyone else arrived. They wiped out an outpost of five thousand in the night. Fu Jian went up on the city wall and saw how well drawn up they were. Then he looked at the Bagong Hills, and took all the trees for soldiers. “This is a strong enemy,” he said to his brother. “Who told me that they were weak?”
+--
+There was a river between them and neither side cared to cross. Xie Xuan sent a message. You have come such a long way, it said, and drawn up your line right along the water. Do you mean to settle here? If you would be good enough to move back a little we could come over, and decide the matter.
+
+The generals told him not to. Fu Jian thought that he would let them get halfway across and then send in the cavalry. He gave the order to move back.
+
+There were Di in that army, and Xianbei, and Qiang, and Chinese, and many of them had only just been conscripted. They spoke several languages, and the ones behind couldn’t see the ones in front. When it began to move back people asked what had happened. “The Qin army is beaten!” Zhu Xu shouted from the rear. They all turned and ran. By then Xie Xuan’s eight thousand were over the river. Fu Jian’s brother tried to stop the rout, and his horse fell, and he was killed. The ones who got away heard the wind, and the cranes calling, and took it for the enemy. They didn’t dare to use the roads, and slept in the grass, and most of them died of cold and hunger.
+
+When the news reached the capital Xie An was playing chess with a visitor. He read it, put it down, and went on playing. The visitor asked. “The boys have beaten the enemy,” he said after a while. When the game was over he went back to his room, and he broke a peg off his clog on the doorstep, and didn’t notice.
+
+Two years later Fu Jian was strangled by one of the generals who had been in favour. The north fell into about ten pieces, and wasn’t put together again for two hundred years.
+
+=== xuanwu626
+@meta 626.5|626年7月2日|2 July 626|e|玄武门之变|The Xuanwu Gate|中国古代|Imperial China|108.945,34.30|TA
+@zb 李世民在宫门口射死了哥哥，然后派人去告诉父亲。父亲正在湖上划船。
+@eb Li Shimin shot his elder brother at the palace gate, and sent somebody to tell their father. Their father was out in a boat.
+@key Tang Dynasty|626
+@who lishimin|李世民/Li Shimin|秦王，次子/Prince of Qin, the second son;jiancheng|李建成/Li Jiancheng|太子，长子/Crown Prince, the eldest;liyuan|唐高祖李渊/Emperor Gaozu|父亲/Their father;yuchi|尉迟敬德/Yuchi Jingde|秦王的将军/The Prince’s general
+@zh
+唐朝的天下，一大半是二儿子李世民打下来的。太子是大儿子建成。四弟元吉站在大哥那边。
+
+两边明争暗斗了好几年。有一回太子请二弟喝酒，他回去吐了几升血。太子又拿一车金银去收买他手下的将军尉迟敬德，敬德不要。后来说突厥人来了，要调秦王府的兵将归元吉管。手下人说，再不动手就晚了。李世民叫人拿龟甲来占卜，张公谨进来把龟甲摔在地上，说，占卜是拿不定主意才用的，不吉利难道就不干了？
+
+626 年 7 月 2 日早上，父亲叫三个儿子进宫，要当面问清楚。李世民先带了十来个人，埋伏在皇宫北边的玄武门里，守门的将军已经给他买通了。建成和元吉骑马进来，走到临湖殿觉得不对，掉头就跑。李世民在后面喊大哥。元吉回身拉弓，拉了三次没有拉满。李世民一箭射死了建成，自己的马也惊了，把他挂在树枝上摔下来，元吉跑过来拿弓弦勒他脖子，尉迟敬德赶到，把元吉射死了。
+
+太子府两千人来攻门，敬德把两颗头挂出去给他们看，就散了。
+
+皇帝正在湖里划船。敬德穿着铠甲、拿着长矛走过来。皇帝吓了一跳：今天是谁作乱？你来干什么？敬德说：太子和齐王作乱，秦王把他们杀了，怕惊动陛下，派我来护卫。皇帝问旁边的大臣怎么办，大臣说，把国事交给秦王就好了。皇帝说：好，这正是我一直想的。
+
+两兄弟的十个儿子当天都杀了。两个月以后父亲让位，李世民就是唐太宗，中国历史上名声最好的皇帝之一。他很在意这件事，后来非要看史官的记录，看完说，不要写得吞吞吐吐，照实写吧。照实写的那一版，说的是他没有办法。
+@en
+Most of the Tang empire had been won by the second son, Li Shimin. The Crown Prince was the eldest, Jiancheng. The fourth brother, Yuanji, was on the Crown Prince’s side.
+
+It had been going on for years. The Crown Prince once asked his brother to dinner, and afterwards he brought up blood. He sent a cartload of gold to one of Li Shimin’s generals, Yuchi Jingde, who returned it. Then the Turks were on the frontier, and it was proposed that Li Shimin’s officers should go and serve under Yuanji. If they didn’t act now, his people said, it would be too late. Li Shimin sent for a tortoiseshell, to have it divined. Somebody came in and threw it on the floor. You consulted the oracle when you were in doubt. If it said no, were they not going to do it?
+
+On the morning of 2 July 626 their father had sent for all three, to have it out. Li Shimin got there first with about ten men, and hid them inside the Xuanwu Gate, on the north side of the palace. He had bought the officer in charge. Jiancheng and Yuanji rode in. By the lake pavilion they felt that something was wrong and turned back. Li Shimin called after them. Yuanji drew his bow three times and couldn’t get it to full stretch. Li Shimin shot Jiancheng dead. Then his own horse bolted into the trees, and a branch knocked him off. Yuanji ran up and started to strangle him with the bowstring, until Yuchi Jingde came and shot him.
+
+Two thousand of the Crown Prince’s guards attacked the gate. Yuchi held up two heads, and they went away.
+
+The Emperor was out on the lake in a boat. Yuchi walked up in full armour with a spear in his hand. The Emperor was startled. Who was making the trouble, and what was he doing there? The Crown Prince had rebelled, said Yuchi, and the Prince of Qin had put him to death, and had been afraid that His Majesty might be alarmed, and had sent him as a guard. The Emperor asked his ministers what he should do. They thought that he should hand over affairs of state to the Prince of Qin. “Good,” he said. “That is what I have always wanted.”
+
+The two brothers had ten sons between them. All ten were killed that day. Two months later the father abdicated. Li Shimin is the Emperor Taizong, and hardly anybody in Chinese history has a better name. He minded about it. He insisted on seeing what the historians had written, which wasn’t allowed. They needn’t be so roundabout, he said. They should simply put down the facts. According to the facts, he had had no choice.
+
+=== anshi755
+@meta 755.96|755年12月16日|16 December 755|e|安史之乱|The An Lushan rebellion|中国古代|Imperial China|108.45,34.30|TA
+@zb 皇帝最喜欢的胡人将军反了。逃到马嵬坡，士兵们不肯走，要先杀贵妃。
+@eb The Emperor’s favourite general rebelled. On the way out of the capital the soldiers stopped, and wouldn’t go on until the lady was dead.
+@key Tang Dynasty|755
+@who xuanzong|唐玄宗/Emperor Xuanzong|皇帝，七十一岁/Emperor, aged 70;yangguifei|杨贵妃/Yang Guifei|贵妃/His consort;anlushan|安禄山/An Lushan|三镇节度使/Governor of three frontiers;guoziyi|郭子仪/Guo Ziyi|朔方节度使/General
+@zh
+唐玄宗前三十年是个好皇帝，长安是当时世界上最大的城，有一百万人。后来他累了，也有了杨贵妃，贵妃原来是他儿媳妇。
+
+安禄山是混血的胡人，会六种话，非常胖，据说肚子垂到膝盖，可是在皇帝面前跳胡旋舞，转得像风一样。皇帝指着他的肚子问，里面装的什么？他说，没有别的，只有一颗忠心。他管贵妃叫干妈，每回先拜贵妃，再拜皇帝，说我们胡人先妈后爹。皇帝很高兴，把东北三个镇的兵都给了他，十八万人，全国最多。
+
+宰相是贵妃的堂兄杨国忠，天天说安禄山要反，说得皇帝不信，说得安禄山不反也不行了。755 年 12 月 16 日，他说奉了密旨讨伐杨国忠，带十五万人从今天的北京一带出发。中原几十年没有打过仗，武器库里的刀都锈了，一个多月就丢了洛阳。
+
+第二年夏天，潼关本来守得住，皇帝催着出战，出去就输光了。皇帝天不亮带着贵妃和几个亲信悄悄出了城，早上来上朝的大臣，看见宫门里头的人往外乱跑。
+
+走了一天多，到了马嵬坡，士兵又饿又气，杀了杨国忠，围着驿站不散。皇帝拄着拐杖出来，叫他们散，没有人动。将军说，国忠谋反，贵妃不该再在陛下身边。皇帝在门口站了很久，说，贵妃住在深宫，怎么知道他谋反？后来还是叫高力士带她到佛堂前，用白绫勒死了。她三十七岁。
+
+乱了八年才平。安禄山给儿子杀了，他的部将史思明也给儿子杀了，所以叫“安史”。开打以前，户部的册子上有五千两百多万人，打完只剩一千七百万，有的是死了，更多的是逃了、登记不上了。唐朝又撑了一百四十多年，可是再也不是从前那个了。
+
+五十年以后，白居易写了一首《长恨歌》，从此大家记得的是爱情。
+@en
+For thirty years Xuanzong was a very good emperor. Chang’an had a million people in it and was the largest city in the world. Then he got tired. He also had Yang Guifei, who had previously been his daughter-in-law.
+
+An Lushan was half Sogdian and half Turk. He spoke six languages and was enormously fat. His stomach is said to have come down to his knees. But when he danced the Sogdian whirl for the Emperor he spun like the wind. The Emperor once pointed at the stomach and asked what was in it. “Nothing but a loyal heart,” said An Lushan. He called Yang Guifei his mother, and bowed to her first and then to the Emperor. Among his people, he explained, one’s mother came first. The Emperor was charmed, and gave him all three armies on the north-eastern frontier, a hundred and eighty thousand men. Nobody else had so many.
+
+The chief minister was the lady’s cousin, Yang Guozhong. Every day he said that An Lushan was going to rebel. He said it until the Emperor didn’t believe it, and An Lushan had no choice. On 16 December 755 An Lushan announced that he had secret orders to punish the minister, and marched from near what is now Beijing with a hundred and fifty thousand men. There hadn’t been a war in the interior for generations, and the swords in the arsenals had rusted. He had Luoyang in just over a month.
+
+The next summer the pass that guarded the capital could have been held. The Emperor told the general to go out and attack, and that was the end of the army. Before dawn the Emperor slipped out of the city with the lady and a few others. When the ministers came for the morning audience, the people inside the palace were running out.
+
+They had been going for a day or so when they came to Mawei. The soldiers were hungry and angry. They killed the minister, and then stood round the post-house and wouldn’t disperse. The Emperor came out with his stick and asked them to go, and nobody moved. The minister had been a traitor, said the general, and the lady ought not to be near His Majesty. The Emperor stood in the doorway for a long time. She lived in the inner palace, he said. How could she have known? In the end he told his eunuch to take her to the shrine, and she was strangled with a silk cord. She was thirty-seven.
+
+It took eight years to put down. An Lushan was murdered by his son. So was the general who took over from him. Before the war there were nearly fifty-three million people on the tax registers, and afterwards there were seventeen million. Some of them were dead. More had run away, or couldn’t be counted. The Tang went on for another century and a half, but it was never the same.
+
+Fifty years later Bai Juyi wrote a poem called “The Song of Everlasting Sorrow”. Since then what people remember is that it was a love story.
+
+=== jingkang1127
+@meta 1127.02|1127年1月9日|9 January 1127|e|靖康之变|The fall of Kaifeng|中国古代|Imperial China|114.35,34.79|SO,Great Jin
+@zb 有个人说会请天兵，皇帝信了，叫他带七千七百七十七个人出城迎敌。
+@eb A man said that he could summon soldiers from Heaven. The Emperor believed him, and sent him out against the enemy with 7,777 men.
+@key Northern Song|1126
+@who huizong|宋徽宗/Emperor Huizong|画家，太上皇/Painter, and retired emperor;qinzong|宋钦宗/Emperor Qinzong|皇帝/Emperor;liganghz|李纲/Li Gang|主张守城的大臣/The minister who wanted to fight;gaozong|康王赵构/Prince of Kang|没有被抓的那个儿子/The son who got away
+@zh
+宋徽宗是中国最好的画家皇帝，花鸟画得一流，自己创了一种书法，叫瘦金体。他还喜欢石头，派人到江南搜奇石，用船队往开封运，过不去的桥就拆掉。
+
+北边的辽国是老邻居，每年送点钱，一百多年没有打仗。东北忽然冒出个金国，徽宗想，跟它一起打辽国，可以把燕京收回来。约好了夹攻，宋军去打快要亡国的辽国，还是输了，最后花钱把空城买回来。金国人看明白了。
+
+1125 年冬天，金兵南下。徽宗在床前写了退位诏书，把皇位给了二十五岁的儿子钦宗，自己说去南边烧香，走了。大臣李纲守住了城，金兵拿了钱退走。人一走，皇帝就把李纲贬了，徽宗也回来了。
+
+第二年冬天又来了。城里有个当兵的叫郭京，说会六甲法，挑七千七百七十七个男子，不管会不会武艺，生辰八字对了就行，可以生擒敌将，一直追到阴山。大臣们把国运押在他身上。大雪天，郭京叫守城的都下来，不许偷看，打开城门，神兵出去，一下就给冲散了。郭京说，得我亲自下去作法，下了城，带着剩下的人往南跑了。金兵就从那个门上了城。
+
+金人要的钱全城搜刮也凑不齐，就拿人顶，公主多少钱，宫女多少钱，开了一张价目表。1127 年春天，两个皇帝、皇后、妃子、皇子公主、工匠、乐师，连书和天文仪器，一共一万四千多人，分七批押去北方。一百六十多年的北宋就这样完了，这件事以钦宗的年号叫“靖康”。
+
+徽宗到了东北，封号叫昏德公，八年以后死在那里。据说他听见所有的财宝都给抢走，没有什么表情，听见书画也没有了，叹了口气。
+
+只有一个儿子当时在外面，后来在杭州当了皇帝，宋朝又过了一百五十年。他从来不太敢提接哥哥回来。
+@en
+The Emperor Huizong was the best painter who has ever been emperor of China. His birds and flowers are first-rate, and he invented a style of handwriting. He was also fond of rocks. Strangely shaped ones were brought to Kaifeng from the south by the shipload, and if a bridge was in the way they pulled it down.
+
+In the north was the state of Liao. The Song paid it something every year, and there had been peace for more than a century. Then the Jin appeared, further off in the north-east. It occurred to Huizong that they could attack Liao together, and he could have Peking back. Liao was on its last legs, and still beat the Song army. In the end he bought the city, empty. The Jin drew their conclusions.
+
+In the winter of 1125 they came south. Huizong wrote out his abdication from his bed, and gave the throne to his son Qinzong, who was twenty-five. Then he went off to the south, to burn some incense. A minister called Li Gang held the city, and the Jin took a large sum of money and left. As soon as they had gone the Emperor dismissed Li Gang. Huizong came back too.
+
+The next winter the Jin were there again. In the city was a soldier called Guo Jing, who knew magic. He needed 7,777 men. It didn’t matter whether they could fight, as long as they had been born at the right hour. They would capture the enemy generals alive, and chase the rest to Mongolia. The ministers staked the empire on it. One day, in heavy snow, he told the garrison to come down from the wall, because nobody was allowed to watch. The gate was opened and out went the heavenly soldiers, and they were ridden down at once. Guo Jing said that he had better go and see to it himself. He went down, collected whoever was left, and ran away to the south. The Jin came in by that gate.
+
+They wanted more money than there was in the city. The difference was made up in people. There was a price-list: so much for a princess, so much for a lady-in-waiting. In the spring of 1127 both emperors were taken away to the north, with the empresses, princes and princesses, craftsmen and musicians, the library and the astronomical instruments. There were more than fourteen thousand people in seven convoys. That was the end of the Northern Song.
+
+In Manchuria Huizong was given a title, the Besotted Duke, and he died there eight years later. When he heard that all his treasure had been taken he is said to have shown no feeling. When he heard that the paintings had gone too he sighed.
+
+One of his sons had been out of town. He became emperor in Hangzhou, and the dynasty lasted another hundred and fifty years. He never seemed very eager to have his brother back.
+
+=== yashan1279
+@meta 1279.21|1279年3月19日|19 March 1279|b|崖山海战|Battle of Yamen|中国古代|Imperial China|113.08,22.2|SO YU MO
+@zb 宋朝最后的二十万人住在船上。船用绳子拴成一座城，淡水在对岸。
+@eb The last two hundred thousand people of the Song dynasty were living on ships. They had tied the ships together to make a city. The fresh water was on the shore.
+@key Yuan Dynasty|1279
+@st 海上的城/A city on the water|2–3月/February–March|1279.18|1279年3月/March 1279
+@st 涨潮和退潮/The ebb and the flood|3月19日/19 March|1279.21|1279年3月19日/19 March 1279
+@col S=#b8322c Y=#4a6a8a
+b|S|*|s1|113.085,22.215|18,120|10|张世杰，一千多条船连在一起/Zhang Shijie, a thousand ships lashed together|m d=-4,-34 k=b:宋:#b8322c:#f7dc86
+w|Y|7|0|113.0,22.02 113.05,22.08 113.075,22.15|张弘范堵住海口/Zhang Hongfan closes the mouth|e d=-14,6 k=f:mong
+w|Y|5|0|113.2,22.3 113.14,22.27 113.1,22.25|断了淡水/The water supply cut off|s d=12,-4
+w|Y|8|1|113.09,22.33 113.09,22.29 113.087,22.245|早上退潮，从北面打/Morning, down on the ebb|m d=0,-22 k=f:mong
+w|Y|8|1|113.06,22.08 113.07,22.13 113.08,22.185|中午涨潮，从南面打/Noon, up on the flood|e d=-14,10 k=f:mong
+w|S|5|1|113.10,22.20 113.13,22.12 113.17,22.03|十六条船冲出去/Sixteen ships get away|s d=14,10 dash
+x|1|113.085,22.215|
+p|崖山/Yashan|*|113.05,22.22|e d=-24,10
+g|南海/South China Sea|16|*|113.1,21.97|dk
+c|zhangsj|S|b:宋:#b8322c:#f7dc86|*|112.92,22.28|张世杰/Zhang Shijie|宋军统帅/Song commander
+c|zhanghf|Y|mong|*|113.26,22.12|张弘范/Zhang Hongfan|元军统帅，汉人/Yuan commander, a Chinese
+@tags 海战/Naval battle,宋元战争/Song and Yuan
+@res 元军胜，宋朝灭亡/Yuan victory; the end of the Song
+@A mong 元朝/Yuan;zhanghf|张弘范/Zhang Hongfan|统帅/Commander;lihengy|李恒/Li Heng|北面一路/The northern fleet
+@B b:宋:#b8322c:#f7dc86 南宋/Southern Song;zhangsj|张世杰/Zhang Shijie|统帅/Commander;luxiufu|陆秀夫/Lu Xiufu|丞相/Chancellor;zhaobing|赵昺/Zhao Bing|皇帝，不满八岁/Emperor, aged seven
+@u 0|约 2–3 万，战船 400 多条/20,000–30,000 men, over 400 ships|不详/Not recorded|军队/Forces|约 20 万人，一半以上是官员家眷/About 200,000, more than half of them officials and families|十余万人淹死或战死/More than 100,000 drowned or killed|0
+@zh
+临安 1276 年就投降了，五岁的皇帝给送去北方。两个更小的皇子由大臣抱着，坐船沿着海边逃，从福建逃到广东。大的那个落水受了惊，病死了。剩下的赵昺七岁，在崖山搭了些棚子当行宫，丞相陆秀夫每天站在旁边给他讲《大学》。
+
+海口窄，张世杰有一千多条船。有人劝他先把海口占住，打不赢还能往外走。他说，老这样在海上漂，什么时候是个头，今天就跟他们决个胜负。他把岸上的房子烧了，用大绳子把船连成一片，周围搭起城楼，皇帝住在中间。船帮上糊了泥，元军放火船来，烧不着。
+
+元军的统帅张弘范是个汉人。他占了海口，断了上岸打水的路。宋军吃了十几天干粮，渴得喝海水，喝了就吐。船上押着一位俘虏，叫文天祥，张弘范要他写信劝降，他写了一首诗：人生自古谁无死，留取丹心照汗青。张弘范看了，笑笑收起来。
+--
+3 月 19 日早上有黑气，下着雨。退潮的时候，元军从北边顺水打，没有打动。中午涨潮，从南边又来，船上奏起音乐，宋军以为他们要吃饭，松了一口气。那音乐是开打的信号。布幔一掀，箭全下来了。
+
+打到傍晚，有一条船的旗子倒了，别的船也跟着倒。张世杰砍断绳子，带十六条船冲了出去，派小船来接皇帝，陆秀夫怕是假的，不肯给。皇帝的船太大，跟别的船拴着，走不了。他先叫自己的妻子跳海，然后对皇帝说，国家到了这一步，陛下应当为国死，不能再受辱了。他把孩子背在背上，用白绸捆好，跳了下去。
+
+后来的七天里，海上浮起十多万人。张世杰遇上台风，上了舵楼，说我为赵家也算尽力了，船翻了。
+
+张弘范在石头上刻了一行字：张弘范灭宋于此。据说后来有人在前面添了一个“宋”字，意思就全变了。
+
+文天祥给押到大都，关了三年，忽必烈亲自劝，请他当宰相，他不肯，1283 年杀了。
+@en
+Hangzhou had surrendered in 1276, and the Emperor, who was five, had been sent north. Some ministers got away with his two brothers and took them along the coast by ship, from Fujian to Guangdong. One fell into the sea and died of the shock. The other was seven. They put up some huts at Yashan for a palace, and every day the Chancellor, Lu Xiufu, stood beside him and gave him his lesson from the classics.
+
+The inlet had a narrow mouth. Zhang Shijie, the commander, had more than a thousand ships. He was advised to hold the entrance, so that they could always get out. How long could they go on drifting about, he said? They would settle it here. He burned the buildings on shore, roped the ships together, and put towers all round them, with the Emperor in the middle. The hulls were plastered with mud. When the Mongols sent fire-ships they wouldn’t burn.
+
+The Yuan commander, Zhang Hongfan, was Chinese. He took the entrance and cut them off from their water. They ate dry rations for more than ten days, and drank sea-water, and were sick. On one of his ships he had a prisoner, Wen Tianxiang, and he wanted him to write to them and tell them to surrender. Wen wrote a poem instead. Everyone has died, since the world began, it said, and he would leave a loyal heart to shine in the histories. Zhang Hongfan read it, and smiled, and put it away.
+--
+On the morning of 19 March it was dark and raining. The Yuan fleet came down from the north on the ebb and got nowhere. At noon the tide turned, and they came from the south. There was music on their ships. The Song thought that they were having their dinner, and took a rest. The music was the signal. The curtains went up, and there were the archers.
+
+Towards evening one ship’s flag came down, and then others. Zhang Shijie cut the ropes and got away with sixteen ships. He sent a boat for the Emperor. Lu Xiufu didn’t know whose it was, and wouldn’t hand him over. The Emperor’s own ship was too large, and tied to all the rest. Lu told his wife to jump first. Then he spoke to the Emperor. It had come to this, he said, and His Majesty must die for his country, and not be shamed again. He took the boy on his back, bound him there with white silk, and jumped.
+
+For the next seven days bodies came up, more than a hundred thousand of them. Zhang Shijie ran into a typhoon. He had done what he could for the house of Zhao, he said, and the ship went down.
+
+Zhang Hongfan had a line carved on a rock: “Here Zhang Hongfan destroyed the Song.” They say that somebody afterwards added one character in front, so that it read “Here Zhang Hongfan of the Song”, and that spoiled it.
+
+Wen Tianxiang was kept in prison in Peking for three years. Kublai Khan himself asked him to be chancellor. He wouldn’t, and in 1283 he was beheaded.
+
+=== poyang1363
+@meta 1363.67|1363年8月30日–10月4日|30 August – 4 October 1363|b|鄱阳湖之战|Battle of Lake Poyang|中国古代|Imperial China|116.2,29.2|YU MI
+@zb 两个造反的抢天下，在湖上打了三十六天。赢的那个从前当过和尚，要过饭。
+@eb Two rebels fought over the empire on a lake, for thirty-six days. The winner had been a monk, and before that a beggar.
+@key Yuan Dynasty|1363
+@st 火船/Fire on the lake|8月30日–9月2日/30 August – 2 September|1363.67|1363年8月31日/31 August 1363
+@st 湖口/The way out|10月3–4日/3–4 October|1363.76|1363年10月3日/3 October 1363
+@col M=#c0261f C=#5a6b3a
+b|C|0|c1|116.28,28.98|20,120|20|陈友谅，大船连在一起/Chen Youliang’s great ships, chained together|s d=24,16 k=b:汉:#26282d:#e9dcc0
+w|M|8|0|116.2,29.45 116.2,29.3 116.24,29.1|朱元璋的小船，分十一队/Zhu Yuanzhang’s smaller boats, in eleven squadrons|e d=-14,-10 k=b:明:#c0261f:#f7dc86
+w|M|6|0|116.12,29.05 116.18,29.02 116.24,28.99|七条火船，借东北风/Seven fire-ships on the wind|e d=-12,8
+w|C|7|1|116.2,29.3 116.2,29.5 116.21,29.68|陈友谅往外冲/Chen Youliang tries to break out|e d=-16,16 k=b:汉:#26282d:#e9dcc0
+b|M|1|m1|116.2,29.74|18,90|0|朱元璋堵住湖口/Zhu Yuanzhang holds the outlet|s d=20,-10 k=b:明:#c0261f:#f7dc86
+x|0|116.26,29.0|
+x|1|116.21,29.7|
+p|南昌/Nanchang|*|115.89,28.68|m d=0,24
+p|湖口/Hukou|*|116.22,29.75|m d=-40,-14
+g|鄱阳湖/Lake Poyang|15|*|116.33,29.15|dk
+g|长江/Yangtze|15|*|116.0,29.78|dk
+c|zhuyz|M|b:明:#c0261f:#f7dc86|*|115.85,29.35|朱元璋/Zhu Yuanzhang|吴国公/Duke of Wu
+c|chenyl|C|b:汉:#26282d:#e9dcc0|*|116.55,28.8|陈友谅/Chen Youliang|自称汉帝/Emperor of Han, by his own account
+@tags 水战/Battle on water,元末/End of the Yuan
+@res 朱元璋胜/Victory for Zhu Yuanzhang
+@A b:明:#c0261f:#f7dc86 朱元璋军/Zhu Yuanzhang;zhuyz|朱元璋/Zhu Yuanzhang|后来的明太祖/The future Hongwu Emperor;liubowen|刘基/Liu Ji|谋士/Adviser;changyc|常遇春/Chang Yuchun|将军/General
+@B b:汉:#26282d:#e9dcc0 陈友谅军/Chen Youliang;chenyl|陈友谅/Chen Youliang|渔民出身/A fisherman’s son;zhangdb|张定边/Zhang Dingbian|将军/General
+@u 0|约 20 万/About 200,000|不详/Not recorded|军队/Army|号称 60 万/600,000, he said|大半伤亡，最后 5 万人投降/Most of them; the last 50,000 surrendered|0
+@zh
+元朝末年到处造反。朱元璋是安徽凤阳的穷孩子，瘟疫半个月里死了爹、娘和大哥，没有地方埋；他进庙当和尚，庙里也没有饭，出去要了三年饭。后来投了军，这时候占着南京。陈友谅是湖北打鱼的，杀了自己的两个上司，当了皇帝，占着长江中游。
+
+1363 年，陈友谅造了几百条大楼船，三层高，涂成红色，上下层说话互相听不见，外面包铁皮，带着老婆孩子和全部家当，号称六十万人，去打南昌。南昌城守了八十五天。朱元璋带二十万人赶来，在鄱阳湖撞上了。
+
+他们的船小，抬着头往上打，头一天好几位将军死了，朱元璋的坐船搁浅，差点给抓住，有个部下换上他的衣服跳进湖里，对方以为他死了，欢呼起来。陈友谅的大船用铁链连着，像一座山。这种事情一千多年以前在赤壁有过一次。傍晚起了东北风，七条小船装满芦苇和火药，扎了穿铠甲的草人，烧过去。一会儿湖水都红了，烧掉几百条，陈友谅的两个弟弟死在里面。
+
+刘基有一回忽然跳起来喊：难星过来了，快换船！刚换好，原来那条船就给炮打碎了。
+--
+朱元璋派人把湖通长江的口子堵上，拉铁链，两岸放兵。陈友谅关在湖里，粮食吃完了，手下有两员大将投了过去。他气得把抓来的俘虏全杀了；朱元璋把俘虏全放了，还给伤的治伤。
+
+10 月 3 日，陈友谅往外硬冲，在口子上从船舱里探出头来看，一支箭穿过眼睛，当场死了。第二天五万人投降。
+
+打完了朱元璋对刘基说，我真不该来这一趟，他要是趁我不在直接去打南京，我就没有家了。他不去打南京，在南昌城下蹲了三个月，不亡还等什么。
+
+五年以后，朱元璋当了皇帝，国号明。他一辈子没有忘记自己要过饭，对贪官特别狠，对一起打江山的老朋友也特别狠。
+@en
+At the end of the Yuan there were rebellions everywhere. Zhu Yuanzhang was a poor boy from Anhui. In one fortnight the plague had killed his father, his mother and his eldest brother, and there was nowhere to bury them. He went into a monastery. The monks had no food either, and he begged on the roads for three years. Then he joined some rebels. By now he had Nanking. Chen Youliang was a fisherman’s son from Hubei. He had murdered two of his superiors and made himself emperor, and he had the middle Yangtze.
+
+In 1363 Chen built several hundred enormous ships. They had three decks and were painted red and covered with iron, and people on one deck couldn’t hear the people on the next. He put his family and everything he owned on board, and six hundred thousand men, or so he said, and attacked Nanchang. It held out for eighty-five days. Then Zhu arrived with two hundred thousand, and they met on Lake Poyang.
+
+Zhu’s boats were small, and his men had to fight looking up. On the first day he lost several generals. His own boat ran aground and he was nearly caught. One of his officers put on his clothes and jumped into the lake, and the other side thought that he was dead, and cheered. Chen’s great ships were chained together like a mountain. Something of the kind had been tried at the Red Cliffs, eleven hundred years before. In the evening the wind got up from the north-east. Seven boats were filled with reeds and gunpowder, with straw men in armour on deck, and sent across. The lake went red. Several hundred ships were burned, and two of Chen’s brothers with them.
+
+At one point Zhu’s adviser Liu Ji jumped up and shouted that an unlucky star was coming over, and that they must change boats at once. They had just done it when the first boat was blown to pieces.
+--
+Zhu sent men to close the outlet to the Yangtze, with chains across it and troops on both banks. Chen was shut up in the lake, and his food ran out. Two of his best generals went over. He was so angry that he killed all his prisoners. Zhu let all his go, and had the wounded ones looked after.
+
+On 3 October Chen tried to break out. At the narrows he put his head out of the cabin to look, and an arrow went through his eye. The next day fifty thousand men surrendered.
+
+Afterwards Zhu told Liu Ji that he ought never to have come. If Chen had gone straight for Nanking while he was away, he would have had no home to go to. Instead he had squatted in front of Nanchang for three months. What could he expect?
+
+Five years later Zhu was emperor, and called his dynasty Ming. He never forgot that he had been a beggar. He was very hard on dishonest officials. He was also very hard on the old friends who had helped him to win.
+
+=== fall1644
+@meta 1644.32|1644年4–6月|April–June 1644|e|明朝灭亡，清军入关|The fall of the Ming|中国古代|Imperial China|116.39,39.92|MI QN
+@zb 皇帝敲钟叫大臣来，一个也没有来。他走到后面的小山上，上吊了。
+@eb The Emperor rang the bell for his ministers, and nobody came. He walked up a small hill behind the palace and hanged himself.
+@key Ming Dynasty|1644
+@who chongzhen|崇祯皇帝/The Chongzhen Emperor|三十三岁/Aged thirty-three;lizicheng|李自成/Li Zicheng|从前的驿卒/Formerly a post-station groom;wusangui|吴三桂/Wu Sangui|山海关守将/Commander at Shanhai Pass;dorgon|多尔衮/Dorgon|清朝摄政王/Regent of the Qing
+@zh
+崇祯皇帝十七岁登基，每天批文件到半夜，衣服打补丁，十七年里换了十九位首辅，杀了两位总督级的大将。他很勤快，运气很坏：小冰期，北方连着旱，蝗虫，鼠疫，南边的银子进不来，东北有清兵。为了省钱，朝廷裁掉一批驿站，有个丢了差事的驿卒叫李自成，后来就去造反了。
+
+1644 年春天，李自成带着几十万人到了北京。崇祯想调兵，没有钱，请大臣和亲戚捐款，丈人捐了一万两，还说是借来的。后来从他家里抄出五十多万。城里刚闹过鼠疫，守城的兵一个垛口站不了一个人，发了饭叫不起来。
+
+4 月 24 日夜里，外城开了。皇帝回宫，让皇后上了吊，砍伤了女儿，说，你为什么要生在我家。天亮以前他自己去敲钟，召大臣上朝，没有人来。他带着一个太监走上煤山，衣襟上写着：都是大臣误了我，尸首随便你们割，别伤百姓。吊死在一棵歪脖子树上，身边只有那个太监，陪着吊死了。
+
+李自成进了宫。他的将军们忙着拷打官员要钱，兵抢百姓。守山海关的吴三桂本来打算投降，半路听说父亲挨了打，自己的爱妾陈圆圆给人抢走了，掉头回去，写信给关外的多尔衮，请清兵帮忙。这是后来诗人写的原因，大概不止这一个。
+
+5 月 27 日，李自成在关前跟吴三桂打了大半天，眼看要赢，刮起大风沙，风停的时候，侧面站着剃了半个头的骑兵。
+
+李自成跑回北京，补办了个登基典礼，第二天放把火走了，一共住了四十二天。6 月 6 日，城里的官员备好车驾，出城迎接太子，来的是多尔衮。他说，我是来替你们皇帝报仇的。然后就没有走，一住两百六十八年。
+@en
+The Chongzhen Emperor had come to the throne at sixteen. He worked on his papers until after midnight, and wore patched clothes. In seventeen years he had nineteen chief ministers, and put two of his best commanders to death. He was hard-working and extremely unlucky. It was the Little Ice Age. There were droughts in the north year after year, and locusts, and plague. No silver was coming in from the south, and the Manchus were in the north-east. To save money the government had closed some of the post-stations. One of the grooms who lost his job was called Li Zicheng, and he became a rebel.
+
+In the spring of 1644 he was outside Peking with a very large army. The Emperor wanted to bring troops back and couldn’t pay them. He asked his ministers and relations to contribute. His father-in-law gave ten thousand taels, and said that he had had to borrow it. More than half a million were found in his house later on. There had just been plague in the city. There wasn’t a man for each gap in the battlements, and when the soldiers were given food they couldn’t be got to their feet.
+
+The outer city was opened on the night of 24 April. The Emperor went back to the palace. He told the Empress to hang herself. He struck at his daughter with a sword, and asked her why she had had to be born into his family. Before dawn he rang the bell himself, to summon the ministers to audience, and nobody came. He walked up Coal Hill with one eunuch. He had written on his robe that his ministers had failed him, and that the rebels might cut up his body, but were not to hurt the people. He hanged himself from a tree. The eunuch did the same.
+
+Li Zicheng moved into the palace. His generals were busy torturing officials for their money, and his soldiers were robbing everyone else. Wu Sangui, who held the pass in the Great Wall at the sea, had meant to surrender. On the way he heard that his father had been beaten, and that somebody had taken his concubine, Chen Yuanyuan. He turned round, and wrote to the Manchu regent, Dorgon, to ask for help. That is the reason that a poet gave later. It probably wasn’t the only one.
+
+On 27 May Li Zicheng fought Wu in front of the pass for most of a day, and was winning. Then there was a sandstorm. When it cleared there were horsemen on his flank, with the front halves of their heads shaved.
+
+Li got back to Peking, had himself crowned in a hurry, and left the next day after setting fire to the palace. He had been there for forty-two days. On 6 June the officials went out of the city with the imperial carriage to welcome the Crown Prince. It was Dorgon. He had come, he said, to avenge their emperor. The Qing stayed for two hundred and sixty-eight years.

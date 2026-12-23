@@ -1,0 +1,228 @@
+=== ceuta1415
+@meta 1415.64|1415年8月21日|21 August 1415|e|葡萄牙攻占休达|The Portuguese take Ceuta|大航海时代|The Age of Discovery|-5.31,35.89|PT,Marinid Sultanate
+@zb 国王想给三个儿子办一场比武大会，儿子们说，不如去打一座城。
+@eb The King of Portugal meant to hold a tournament for his sons. They said that they would sooner have a city.
+@key Kingdom of Portugal|1415
+@who joao1|若昂一世/John I|葡萄牙国王/King of Portugal;henrynav|亨利王子/Prince Henry|第三个儿子，二十一岁/His third son, twenty-one
+@zh
+葡萄牙国王若昂一世有几个儿子到了该封骑士的年纪。照规矩要办一年的比武和宴会。儿子们觉得没有意思，管账的大臣就说，办宴会的钱，够去打一座城了。海峡对面的休达是个好地方，非洲来的金子都在那儿上市。
+
+准备了三年，满欧洲都在猜他们要打谁，连王后也是最后才知道的。王后得了瘟疫，临死把三把剑分给三个儿子。船队出发，先撞上雾，又被风吹散，1415 年 8 月 21 日才靠岸，一天就打下来了。城里的人跑了，兵冲进去抢，把一袋袋胡椒和肉桂踩在脚底下，在有钱人家里看呆了。有个骑士说，我们葡萄牙的房子跟这里比，像猪圈。
+
+城拿到手，商队不来了，改去别的地方。休达从此只花钱，不赚钱。
+
+第三个儿子亨利却记住了一件事：金子是从沙漠南边来的，骆驼走，船也许也走得到。他后来住在海边，一年一年派船沿着非洲往南。水手们说，过了博哈多尔角，海水会煮开，白人会变黑，没有人回得来。派了十几趟，都在那儿掉头。1434 年有一条船终于绕过去了，那边的海跟这边一样，岸上捡到几朵小花。
+
+后来船到了塞内加尔，1444 年带回来两百三十多个奴隶，在拉古什的广场上分，亨利骑在马上看着，拿走五分之一。编年史家写道，母亲抱着孩子不放手，被鞭子抽开。
+
+后人叫他“航海家亨利”。他本人出海最远，就是这次到休达。
+@en
+King John I of Portugal had sons who were old enough to be knighted. That meant a year of tournaments and dinners, and his sons thought it a dull way to go about it. The treasurer remarked that for the price of the dinners one could take a town. There was Ceuta, just across the strait, where the gold of Africa came to market.
+
+They were three years getting ready, and all Europe tried to guess whom they were going to attack. Even the Queen was told late. She caught the plague, and on her deathbed gave a sword to each of the three princes. The fleet ran into fog and was then blown about. On 21 August 1415 they got ashore, and had the town in a day. The people had fled. The soldiers went through the houses, treading pepper and cinnamon into the floor, and stared. Beside these, one of them said, our houses at home are pigsties.
+
+Once it was theirs the caravans went somewhere else. Ceuta cost them money for ever after.
+
+But the third son, Henry, had noticed something. The gold came from the other side of the desert, by camel, and perhaps a ship could get there. He settled near the sea and sent ships down the African coast, year after year. Sailors said that beyond Cape Bojador the sea boiled, and white men turned black, and nobody came back. A dozen expeditions got as far as that and turned round. In 1434 one of them went past. The sea on the other side was the same as the sea on this side. They picked some small flowers and brought them home.
+
+Later on they reached Senegal. In 1444 more than two hundred and thirty slaves were landed at Lagos in the Algarve and shared out in a field, with Henry watching on horseback. He took his fifth. The chronicler wrote that mothers held on to their children and were whipped until they let go.
+
+He is known as Henry the Navigator. He never went to sea any further than to Morocco.
+
+=== dias1488
+@meta 1488.2|1488年3月|March 1488|e|迪亚士绕过好望角|Dias rounds the Cape|大航海时代|The Age of Discovery|18.47,-34.36|PT
+@zb 他在风暴里绕过了非洲最南端，自己不知道，是后来转弯时才发现的。
+@eb He went round the bottom of Africa in a storm and didn’t notice. He only found out when he turned left and there was nothing there.
+@key Kingdom of Portugal|1488
+@who dias|巴尔托洛梅乌·迪亚士/Bartolomeu Dias|船长/Captain;joao2|若昂二世/John II|葡萄牙国王/King of Portugal
+@zh
+葡萄牙人沿着非洲往南摸了七十年，一个角一个角地过，每到一处立一根石柱。1487 年，国王若昂二世派迪亚士去看看，到底有没有尽头。
+
+他带了两条小帆船和一条装粮食的。带粮船是新办法，走到半路留在一个海湾里，等他们回来吃。
+
+过了今天的纳米比亚，风大得靠不了岸，他索性往外海开，十三天没有看见陆地，冷得要命。风停了，他掉头往东去找海岸，找了几天，没有。那就往北，走了一阵，看见山，海岸是东西走向的，坡上有人放牛。他这才明白，非洲的尾巴已经在他后面了。
+
+1488 年 2 月 3 日上岸，想要点淡水，放牛的人扔石头，迪亚士用弩射死了一个。再往东走了几天，水手们不干了，说没有东西吃，再走全得死在这儿。他让大家签了字，说好再走三天。三天以后，海水是暖的，海岸往东北去了，这就是去印度的路。他在最后一根石柱旁边站了很久，据说像跟流放在那里的儿子告别一样。
+
+回去的路上才第一次看清那个角，风大浪大，他叫它“风暴角”。国王说名字不好，叫“好望角”。粮船也找到了，留守的九个人死了六个，有一个看见他们回来，高兴得死了。
+
+十二月回到里斯本，国王听他汇报，旁边站着个红头发的热那亚人，来推销往西去印度的主意。国王说，现在用不着你了。这人叫哥伦布。
+
+迪亚士后来帮达·伽马造船，自己没有轮上去印度。1500 年他跟着别的船队再过好望角，遇上风暴，船沉了。
+@en
+The Portuguese had been feeling their way down Africa for seventy years, one cape at a time, leaving a stone pillar at each. In 1487 King John II sent Dias to find out whether it ever stopped.
+
+He had two small caravels and a store-ship. The store-ship was a new idea. They would leave it in a bay on the way and have something to eat on the way back.
+
+Below what is now Namibia it was blowing so hard that he couldn’t keep in with the coast, so he stood out to sea. For thirteen days they saw no land and it was bitterly cold. When the wind dropped he turned east to find Africa. He sailed for several days and it wasn’t there. He tried north, and after a time there were mountains, and a coast that ran from east to west, with men minding cattle on the slopes. The end of Africa was behind him.
+
+They landed on 3 February 1488 to get water. The herdsmen threw stones, and Dias shot one of them with a crossbow. They went on east for a while, and then the crews had had enough. There was nothing to eat, and they would all die there. He made them sign a paper, and they agreed to go on for three more days. At the end of the three days the water was warm, and the coast was bending away to the north-east, which was the way to India. He put up his last pillar and stood beside it for a long time. It was, he said, like saying goodbye to a son in exile.
+
+They didn’t see the cape itself until they were going home. He called it the Cape of Storms. The King said that that wouldn’t do, and called it the Cape of Good Hope. They found the store-ship too. Nine men had been left in it, and six were dead, and one of the others was so glad to see them that he died.
+
+Dias made his report in Lisbon in December. There was a red-haired Genoese in the room, who had come to interest the King in getting to India by sailing west. The King had no further use for him. His name was Columbus.
+
+Dias helped to build Vasco da Gama’s ships, but he wasn’t chosen to go to India. In 1500 he went past the Cape again with another fleet, and there was a storm, and his ship went down.
+
+=== tordesillas1494
+@meta 1494.43|1494年6月7日|7 June 1494|e|《托尔德西里亚斯条约》|The Treaty of Tordesillas|大航海时代|The Age of Discovery|-5.0,41.503|PT CS AR
+@zb 西班牙和葡萄牙在大西洋上画了一条线，一人一半。没有问过别人。
+@eb Spain and Portugal drew a line down the Atlantic and took half the world each. They didn’t mention it to the rest of the world.
+@key Crown of Castile|1494
+@who isabella|伊莎贝拉一世/Isabella I|卡斯蒂利亚女王/Queen of Castile;joao2|若昂二世/John II|葡萄牙国王/King of Portugal;alexander6|亚历山大六世/Alexander VI|教宗，西班牙人/Pope, and a Spaniard
+@zh
+哥伦布回来的时候，风把他先吹到了里斯本，他就跟葡萄牙国王说，我找到印度了。国王若昂说，照从前的条约，那边归我。然后开始备船。
+
+西班牙那边赶紧去找教宗。教宗亚历山大六世是西班牙人，几个月里发了好几道诏书，一道比一道大方：从亚速尔群岛往西一百里格画一条线，西边归西班牙。
+
+葡萄牙国王不理教宗，直接找西班牙国王谈。1494 年 6 月 7 日，双方在小镇托尔德西里亚斯签了字，把线往西挪到三百七十里格。挪了这么远，后来大家才发现南美洲有一大块鼓出来，正好落在葡萄牙这边，那就是巴西。巴西要到六年以后才有人“碰巧”发现，所以很多人猜，国王是不是早就知道。
+
+条约里有个麻烦：三百七十里格从哪个岛量起，没有写；一里格多长，两国不一样；怎么在海上量经度，要再过两百六十多年才有办法。本来说好十个月里派船一起去量，没有去。
+
+线绕到地球另一面又是一笔账。1529 年又谈了一次，为了出丁香的几个小岛，西班牙国王等钱用，三十五万金币卖给了葡萄牙。后来发现，那几个岛本来就在葡萄牙那一半。
+
+法国国王弗朗索瓦一世说过一句：太阳照着别人，也照着我。我倒想看看亚当的遗嘱，哪一条说世界没有我的份。
+
+线那边原来住着几千万人，条约上没有提到他们。
+@en
+On the way home from his first voyage Columbus was blown into Lisbon, and he told the King of Portugal that he had found the Indies. King John said that according to an earlier treaty that would be his, and began to get some ships ready.
+
+The Spaniards went straight to the Pope. Alexander VI was a Spaniard, and in a few months he issued several bulls, each more generous than the last. There would be a line a hundred leagues west of the Azores, and what lay beyond it was Spain’s.
+
+The King of Portugal ignored the Pope and dealt with Spain directly. On 7 June 1494 they signed a treaty in the little town of Tordesillas. The line was moved to three hundred and seventy leagues. It turned out afterwards that there was a large bulge of South America on the Portuguese side of it, which is Brazil. Nobody was to discover Brazil for another six years, and then it was said to be by accident. A good many people have wondered what the King knew.
+
+There were some difficulties. It didn’t say which island the leagues were to be counted from. A league wasn’t the same length in the two countries. Nobody could measure longitude at sea, and nobody would for another two hundred and sixty years. They had agreed to send ships within ten months and mark the line together. The ships never went.
+
+The line also came out on the other side of the world, and that was another argument. In 1529 they met again, over some small islands that grew cloves. The King of Spain was short of money, and sold his claim to Portugal for three hundred and fifty thousand ducats. It was discovered later that the islands had been in Portugal’s half all along.
+
+Francis I of France said that the sun shone on him as it did on other people. He would like to see the clause in Adam’s will that left him out.
+
+Tens of millions of people were living on the other side of the line. The treaty doesn’t mention them.
+
+=== gama1498
+@meta 1498.38|1498年5月20日|20 May 1498|e|达·伽马到印度|Vasco da Gama reaches India|大航海时代|The Age of Discovery|75.72,11.38|PT,Vijayanagara Empire
+@zb 走了十个多月到了印度，拿出来的礼物是帽子、脸盆和蜂蜜。国王的官员笑了。
+@eb After more than ten months at sea he had reached India at last, and got out the presents. They were hats, wash-basins and honey. The King’s officials laughed.
+@key Kingdom of Portugal|1498
+@who gama|瓦斯科·达·伽马/Vasco da Gama|船队司令/Commander;zamorin|扎莫林/The Zamorin|卡利卡特国王/Ruler of Calicut
+@zh
+1497 年 7 月，达·伽马带四条船离开里斯本，一百七十来人。他没有贴着非洲走，先往西南兜一个大圈子借风，九十多天没有看见陆地，比哥伦布那次长得多。
+
+绕过好望角，到了非洲东岸，他们吃了一惊：港口里停着阿拉伯人的大船，城里有石头房子，人家穿丝绸，看见他们带来的铃铛和珠子，很客气地不要。原来这片海上做生意已经做了上千年，新来的是他们。在马林迪，国王借给他们一位领航员，乘着季风二十三天就过了印度洋。
+
+1498 年 5 月 20 日，到了卡利卡特。第一个上岸的是带来的囚犯，专门派去干危险的事。他碰上两个突尼斯人，会说西班牙话，头一句是：见鬼，你怎么跑到这儿来了？他说，来找基督徒和香料。
+
+达·伽马去见国王，路上进了一座庙，墙上画着神像，嘴里伸出獠牙，有四五条胳膊。他们以为是基督教堂，跪下来祷告。有个人跪着说：要是这是魔鬼，那我拜的是真的上帝。
+
+礼物拿出来，十二块条纹布、四顶红头巾、六顶帽子、四串珊瑚、六个脸盆、一箱糖、两桶油、两桶蜜。管事的笑了，说从麦加来的最穷的商人送的也比这个多。国王叫他照章交税。
+
+回去不等季风，过印度洋走了三个月，一路死人，烧掉了一条船。1499 年回到里斯本，剩下五十五个人。带回来的胡椒和肉桂，据说卖了六十倍的本钱。
+
+第二次去，他带了二十条船，大炮也带足了。他截住一条从麦加回来的朝圣船，船上有几百人，抢光以后关上舱门，放火烧了。以后葡萄牙人在这里做生意，就是这个做法。
+@en
+In July 1497 Vasco da Gama left Lisbon with four ships and about a hundred and seventy men. He didn’t follow the African coast. He went out in a great loop to the south-west to find the wind, and they didn’t see land for more than ninety days, which was a good deal longer than Columbus had gone.
+
+When they had rounded the Cape and come up the other side they had a surprise. There were large Arab ships in the harbours, and stone houses, and people in silk, who looked at their bells and beads and politely declined. Trade had been going on in this ocean for a thousand years. They were the newcomers. At Malindi the Sultan lent them a pilot, and with the monsoon behind them they crossed in twenty-three days.
+
+They got to Calicut on 20 May 1498. The first man ashore was a convict, who had been brought along for risky jobs. He met two men from Tunis, who could speak Spanish. “The devil take you,” they said. “What brought you here?” He said that they had come for Christians and spices.
+
+On his way to the King Da Gama was taken into a temple. The figures on the walls had teeth sticking out of their mouths, and four or five arms. The Portuguese took it for a church, and knelt down. “If this is the devil,” one of them said, on his knees, “I’m worshipping the true God.”
+
+Then the presents were unpacked. There were twelve pieces of striped cloth, four scarlet hoods, six hats, four strings of coral, six wash-basins, a case of sugar, and two casks each of oil and honey. The officials laughed. The poorest merchant from Mecca gave more than that. The King told him to pay the duty like everybody else.
+
+He wouldn’t wait for the monsoon, and it took three months to get back across the ocean. So many died that they had to burn one of the ships. Fifty-five men came home to Lisbon in 1499. The pepper and cinnamon are said to have fetched sixty times what the voyage had cost.
+
+The second time he had twenty ships, with plenty of guns. He stopped a ship that was bringing pilgrims back from Mecca, with several hundred people on board, took everything, shut them below, and set fire to it. That was how the Portuguese did business there from then on.
+
+=== diu1509
+@meta 1509.09|1509年2月3日|3 February 1509|b|第乌海战|Battle of Diu|大航海时代|The Age of Discovery|70.99,20.71|PT MM VE
+@zb 葡萄牙总督为儿子报仇，打掉了埃及和古吉拉特的联合舰队。印度洋从此归有炮的人管。
+@eb The Portuguese viceroy was avenging his son. When he had finished, the Indian Ocean belonged to whoever had the guns.
+@key Portuguese Empire|1509
+@st 进港口去打/Into the harbour|2月3日上午/Morning|1509.09|1509年2月3日/3 February 1509
+@st 大船不肯靠近/The big ships keep off|中午到傍晚/Noon to evening|1509.091|1509年2月3日下午/3 February 1509, afternoon
+@col P=#2f7d55 M=#b8860b G=#7a4a2a
+w|P|8|0|71.10,20.62 71.06,20.66 71.02,20.695|阿尔梅达的舰队/Almeida’s fleet|s d=12,10 k=f:pt3 i=caravel,54,.4,40,6
+b|M|01|m1|70.995,20.712|16,80|60|埃及的桨帆船/The Egyptian galleys|e d=-30,-14
+b|G|01|g1|70.975,20.722|14,70|60|古吉拉特船/Gujarati ships|e d=-16,-34
+w|G|5|0|70.93,20.735 70.95,20.73 70.965,20.725|卡利卡特来的小船/Boats from Calicut|e d=-10,14
+w|P|8|1|71.03,20.68 71.015,20.695 71.0,20.708|接舷/Boarding|s d=14,4 k=f:pt3
+w|P|6|1|71.04,20.70 71.025,20.71 71.01,20.718|旗舰守住出口，只开炮/The flagship blocks the channel and fires|s d=14,-14 i=galleon,58,.2,60,-34
+w|M|5|1|70.99,20.715 70.98,20.735 70.97,20.76|侯赛因乘小船逃走/Hussain gets away in a small boat|s d=16,-34 dash
+x|1|71.002,20.71|
+p|第乌/Diu|*|70.985,20.714|m d=0,24
+g|阿拉伯海/Arabian Sea|17|*|70.98,20.64|dk
+c|almeida|P|pt3|*|71.12,20.70|阿尔梅达/Francisco de Almeida|葡印总督/Viceroy of India
+c|ayyaz|G|0|*|70.90,20.70|马利克·阿亚兹/Malik Ayyaz|第乌总督/Governor of Diu
+@tags 海战/Naval battle,大航海/Age of Discovery
+@res 葡萄牙胜/Portuguese victory
+@A pt3 葡萄牙/Portugal;almeida|弗朗西斯科·德·阿尔梅达/Francisco de Almeida|总督/Viceroy
+@B mam 埃及与古吉拉特/Egypt and Gujarat;hussain|阿米尔·侯赛因/Amir Hussain|埃及舰队司令/Commander of the Egyptian fleet;ayyaz|马利克·阿亚兹/Malik Ayyaz|第乌总督/Governor of Diu
+@u galleon|18 条/18 ships|1 条也没有沉/None lost|船/Ships|约 12 条大船，近百条小船/About 12 large ships and close on 100 small|大船全部被俘或沉没/All the large ships taken or sunk|dromon
+@zh
+葡萄牙人来了十年，胡椒不走红海了，埃及的苏丹收不到税，威尼斯商人没有货。威尼斯是天主教国家，不好明着帮忙，只说造船的木头和工匠可以商量。苏丹把一支舰队在地中海边造好，拆开，用骆驼驮到红海，再拼起来。
+
+1508 年，这支舰队在焦尔打死了葡萄牙总督的儿子洛伦索。小伙子腿给炮打断了，叫人把他绑在桅杆旁边接着指挥。
+
+总督阿尔梅达本来该卸任了。接替的人阿尔布克尔克带着国王的信来了，总督不看，把人关了起来，说，吃了小鸡的，还得吃老公鸡，不然就得赔。
+
+第乌的总督马利克·阿亚兹从前是奴隶，非常聪明。他看得出来，埃及人赢了，自己要受管；葡萄牙人赢了，要遭殃。他写信给阿尔梅达，说您儿子打得像雄狮，十九个俘虏在我这里，吃穿都好。
+--
+2 月 3 日，海水涨起来，葡萄牙船排成一串进了港。埃及人把船靠岸拴着，等岸上的炮帮忙。旗舰“海花”号堵在水道口，一下午打了一千九百多发炮弹，水手说海面像开了锅。小船跑不出来，大船也跑不出来，埃及人的桨帆船又低又轻，禁不住这样打。
+
+葡萄牙人只有十八条船，人也少得多，不过炮大，船高，跳过去的人穿着铁甲。打到傍晚就完了。缴获的旗子送回了葡萄牙。
+
+阿亚兹第二天派人送来吃的和布，说恭喜。他的船出了力，但是他本人刚好不在。俘虏送了回来，个个穿着丝绸。阿尔梅达拿他没有办法，转过身来把抓到的埃及人绑在炮口上，或者活活烧死。
+
+然后他把阿尔布克尔克放出来，交了差，动身回家。船在好望角附近停下来取水，水手跟当地牧民抢牛，打了起来。打赢了整个印度洋的人，在沙滩上给一根木矛刺穿了喉咙。
+@en
+The Portuguese had been there for ten years. Pepper no longer came by the Red Sea, so the Sultan of Egypt had no duties to collect, and the Venetians had nothing to sell. Venice was a Catholic state and couldn’t openly help, but it let it be known that there might be some timber, and some shipwrights. The Sultan had a fleet built on the Mediterranean, taken to pieces, carried across to the Red Sea on camels, and put together again.
+
+In 1508 this fleet caught the Viceroy’s son, Lourenço, at Chaul. A cannon-ball broke his leg. He had himself tied to the mast and went on giving orders until he was killed.
+
+The Viceroy, Almeida, was due to retire. His successor had arrived with a letter from the King. Almeida put him under arrest. Whoever had eaten the cockerel, he said, would have to eat the cock too, or pay for it.
+
+The Governor of Diu was Malik Ayyaz, who had been a slave, and was a very clever man. If the Egyptians won they would be his masters, and if the Portuguese won it would be worse. He wrote to Almeida that his son had fought like a lion. There were nineteen prisoners, he said, and they were being very well looked after.
+--
+On 3 February the tide came in and the Portuguese came in with it, one behind another. The Egyptians had moored close to the shore, so that the guns on land could help. The Flor de la Mar stopped in the channel and fired nineteen hundred shots in an afternoon. The sea, people said, looked as if it were boiling. Neither the small boats nor the large ones could get out past her. The galleys were low and light, and weren’t made for this.
+
+The Portuguese had only eighteen ships, and many fewer men. But their guns were bigger and their ships were higher, and the men who jumped across were in armour. It was over by evening. The captured banners were sent home to Portugal.
+
+The next day Ayyaz sent food and cloth and his congratulations. His ships had taken part, but he himself had happened to be away. The prisoners were returned, and all of them were dressed in silk. Almeida couldn’t do anything to him. He turned to the Egyptians whom he had captured, and had them tied to the mouths of guns, or burned.
+
+Then he let his successor out, handed over, and set off for home. Near the Cape they stopped for water, and some of the men got into a fight with the herdsmen about cattle. The man who had won the whole of the Indian Ocean was killed on a beach, by a wooden spear in the throat.
+
+=== drake1580
+@meta 1580.73|1580年9月26日|26 September 1580|e|德雷克环球归来|Drake comes home round the world|大航海时代|The Age of Discovery|-4.14,50.36|EN SP
+@zb 出门的时候说去埃及做买卖，回来的时候船里全是西班牙的银子。女王分到的比一年的收入还多。
+@eb He had said that he was going to Egypt to trade. He came back the other way with a ship full of Spanish silver, and the Queen’s share was more than a year’s income.
+@key Kingdom of England|1580
+@who drake|弗朗西斯·德雷克/Francis Drake|船长，海盗/Captain, and pirate;elizabeth1|伊丽莎白一世/Elizabeth I|英格兰女王/Queen of England
+@zh
+1577 年底，德雷克带五条船从普利茅斯出发，对水手说是去亚历山大港。走到大西洋中间才说实话：要去南美洲的另一边。西班牙人觉得那边很安全，没有人去过，所以船上不装炮。
+
+过麦哲伦海峡以前，他跟船上一位绅士吵翻了，审了一场，两个人一起领了圣餐，吃了顿晚饭，然后把那位绅士的头砍了。过了海峡遇上五十天的风暴，剩下一条船，就是“金鹿”号。
+
+智利和秘鲁沿岸的西班牙人看见有船进港，敲着鼓欢迎，以为是自己人。有个地方，一个西班牙人睡在岸边，旁边放着十三根银条，他们拿了银条，没有吵醒他。1579 年 3 月追上一条大船，外号叫“拉屎的”，因为船上难得有两门炮。船上有八十磅金子、二十六吨银子，搬了好几天。德雷克请西班牙船长吃饭，还给他开了收条。
+
+回家的路上全是等着他的西班牙人，他索性往西走，过太平洋，在香料群岛买了几吨丁香，后来船撞上礁石，扔了三吨丁香才脱身。
+
+1580 年 9 月进普利茅斯港，他先问一个打鱼的：女王还活着吗？女王要是换了人，他就是海盗，该吊死。女王活着。
+
+西班牙大使要求还钱。女王说，要先查一查。登记以前，允许德雷克自己先拿走一万镑。分红大约是四十七倍，女王那一份还清了外债。第二年春天，她登上“金鹿”号，说西班牙国王要您的脑袋，手里拿着一把金剑，把剑交给法国使臣，请他来封德雷克做骑士。这样就把法国也拉了进去。
+
+八年以后，西班牙的无敌舰队来算账了。
+@en
+At the end of 1577 Drake left Plymouth with five ships and told the crews that they were bound for Alexandria. He told them the truth in the middle of the Atlantic. They were going to the other side of South America. The Spaniards thought it was perfectly safe there, because nobody else had ever come, and didn’t trouble to put guns on their ships.
+
+Before the Strait of Magellan he quarrelled with one of the gentlemen on board. There was a trial. The two of them took Communion together, and had dinner, and then Drake had the gentleman’s head cut off. Beyond the Strait there were fifty days of storms, and at the end of them he had one ship, the Golden Hind.
+
+When she sailed into harbour in Chile and Peru the Spaniards beat a drum to welcome her. They supposed that she was one of theirs. In one place they found a man asleep on the shore, with thirteen bars of silver beside him. They took the silver, and didn’t wake him up. In March 1579 they caught a big ship that sailors called the Cacafuego, politely, the Spitfire. There were eighty pounds of gold in her and twenty-six tons of silver, and it took days to move. Drake had the captain to dinner, and gave him a receipt.
+
+There were Spaniards waiting for him all along the way home, so he went the other way. He crossed the Pacific, and bought some tons of cloves in the Spice Islands. Then he ran on to a reef, and had to throw three tons of them into the sea.
+
+In September 1580 he came into Plymouth Sound and called out to some fishermen. Was the Queen alive? If there had been somebody else on the throne he was a pirate, and would hang. She was alive.
+
+The Spanish ambassador wanted the money back. The Queen said that it would have to be looked into. Before anybody made a list, Drake was to be allowed to help himself to ten thousand pounds. The backers got about forty-seven pounds for every one that they had put in, and the Queen’s share paid off the national debt. The next spring she came on board with a gilded sword. The King of Spain, she said, had asked for Drake’s head. Then she handed the sword to the French envoy, and asked him to do the knighting. That brought in France as well.
+
+Eight years later the Spanish Armada came about the bill.

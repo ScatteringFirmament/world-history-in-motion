@@ -1,0 +1,136 @@
+=== cassel1071
+@meta 1071.14|1071年2月|February 1071|b|卡塞勒战役|Battle of Cassel|卡佩王朝的法兰西|France under the Capetians|2.488,50.80|FR,County of Flanders
+@zb 十八岁的法国国王第一次带大军出门。双方主帅都被俘虏了，只好互相交换。
+@eb The King of France was eighteen and it was his first proper war. Each side captured the other’s leader, and they had to be swapped.
+@key County of Flanders|1071
+@st 山脚下的国王/The King below the hill|2月/February|1071.14|1071年2月/February 1071
+@st 互相俘虏/A fair exchange|战斗当天/The day of the battle|1071.145|1071年2月/February 1071
+@col F=#24458f R=#8a6a1e
+w|F|7|0|2.62,50.62 2.56,50.69 2.52,50.75|腓力一世，法军/Philip I, the French|s d=12,8 k=f:fra0 i=frk_cav,54,.5,40,0,f
+w|F|5|0|2.75,50.70 2.65,50.73 2.56,50.77|里希尔德，埃诺军/Richilde, men of Hainaut|s d=12,-4
+b|R|0|r1|2.488,50.803|16,60|80|罗贝尔，佛兰德军/Robert the Frisian|m d=0,-26 k=f:fla
+w|R|7|1|2.488,50.803 2.52,50.775 2.56,50.745|罗贝尔冲下山/Robert comes down the hill|e d=-14,-6 k=f:fla
+w|F|6|1|2.55,50.74 2.45,50.745 2.36,50.75|腓力退往圣奥梅尔/Philip falls back to Saint-Omer|m d=0,22 dash
+x|1|2.53,50.765|
+p|卡塞勒/Cassel|*|2.488,50.80|e d=-10,-10
+p|圣奥梅尔/Saint-Omer|*|2.262,50.749|
+c|philip1|F|fra0|*|2.72,50.60|腓力一世/Philip I|法国国王/King of France
+c|robertf|R|fla|*|2.36,50.88|罗贝尔/Robert the Frisian|佛兰德争位者/Claimant to Flanders
+@tags 战役/Battle,卡佩王朝/The Capetians
+@res 罗贝尔胜/Victory for Robert
+@A fla 罗贝尔军/Robert’s army;robertf|弗里斯兰人罗贝尔/Robert the Frisian|老伯爵的弟弟/The late count’s brother
+@B fra0 法兰西与埃诺军/French and Hainaut army;philip1|腓力一世/Philip I|法国国王/King of France;richilde|里希尔德/Richilde|伯爵的母亲/The young count’s mother;fitzosbern|威廉·菲茨奥斯本/William FitzOsbern|赫里福德伯爵/Earl of Hereford
+@u knight|佛兰德各城的人马/Men of the Flemish towns|罗贝尔被俘，又放了/Robert captured, then exchanged|军队/Army|国王、埃诺和诺曼骑士/The King’s, Hainaut and Norman knights|少年伯爵与菲茨奥斯本阵亡/The young count and FitzOsbern killed|frk_cav
+@zh
+佛兰德伯爵死了，留下一个十五岁左右的儿子阿努尔和一个很能干的寡妇里希尔德。叔叔罗贝尔觉得这块地该归自己。他从前对父亲发过誓，绝不来抢，发誓的时候手按着圣物，很隆重。
+
+寡妇去找国王帮忙。法兰西国王腓力一世十八岁，八岁登基，这些年一直是别人替他管事，其中有好几年管事的就是佛兰德的老伯爵。他欠这家人情，也很想出去走走。里希尔德还把自己许给了诺曼底来的威廉·菲茨奥斯本，黑斯廷斯那一仗里征服者威廉最信得过的人。菲茨奥斯本带来的骑士据说只有十个，像是来参加婚礼的。
+
+罗贝尔占着卡塞勒。这是平原上孤零零的一座山，一百七十多米，在佛兰德就算很高了。
+--
+二月里打的，打得很乱。罗贝尔从山上冲下来，打垮了对面，追得太远，自己给布洛涅伯爵抓住了。那一边，里希尔德也给罗贝尔的人抓住了。两边一数，都少了主帅，就商量了一下，一个换一个。
+
+换不回来的有两个。十五岁的阿努尔死在战场上，有人说是他自己的家臣下的手。菲茨奥斯本也死了，新郎没有当成几天。
+
+腓力生气，一把火烧了圣奥梅尔，回家以后想了想，跟罗贝尔讲和了。佛兰德归罗贝尔，罗贝尔把继女贝尔塔嫁给国王。这门婚事后来惹出了更大的麻烦，那是二十年以后的事。
+@en
+The Count of Flanders had died and left a son of fifteen or so, called Arnulf, and a very capable widow, called Richilde. His brother Robert thought that Flanders ought to be his. He had once promised his father that he would never try to take it. It had been a solemn affair, with relics.
+
+The widow went to the King. Philip I of France was eighteen. He had been king since he was eight, and other people had done it for him, and for some years the person doing it had been the old Count of Flanders. So he owed the family something, and besides, he had never been anywhere. Richilde had also promised to marry William FitzOsbern, who had been the Conqueror’s right-hand man at Hastings. He is said to have brought ten knights, as if it were a wedding, which in a way it was.
+
+Robert was at Cassel. It is a hill, all by itself, about five hundred and seventy feet high. In Flanders that is a mountain.
+--
+They fought in February, and it was a muddle. Robert came down the hill, broke the people in front of him, and chased them so far that the Count of Boulogne caught him. Meanwhile Robert’s men had caught Richilde. When everybody had been counted, both sides found that they were short of a leader, and after some discussion they exchanged them.
+
+Two people couldn’t be exchanged. Young Arnulf was dead, and there were those who said that one of his own vassals had done it. FitzOsbern was dead too, having been a bridegroom for hardly any time at all.
+
+Philip was angry and burned Saint-Omer. Then he went home, thought it over, and made peace. Robert kept Flanders, and the King married Robert’s stepdaughter Bertha. That marriage was to cause more trouble than the battle had, but it took twenty years.
+
+=== cluny1088
+@meta 1088.75|1088年9月|September 1088|e|克吕尼修院盖起第三座教堂|Cluny begins its great church|卡佩王朝的法兰西|France under the Capetians|4.659,46.434|FR PO,Kingdom of León
+@zb 基督教世界最大的教堂，由一群修士盖起来，钱是西班牙国王从穆斯林王公那里收来的。
+@eb Monks built the largest church in Christendom. A Spanish king paid for it, with money he had been collecting from Muslim princes.
+@key Kingdom of France|1088
+@who hughcluny|休院长/Abbot Hugh|克吕尼院长六十年/Abbot of Cluny for sixty years;alfonso6|阿方索六世/Alfonso VI|莱昂与卡斯蒂利亚国王/King of León and Castile;urban2|乌尔班二世/Urban II|教宗，原是这里的副院长/Pope, formerly prior here
+@zh
+勃艮第有座修道院叫克吕尼，成立的时候运气很好：捐地的公爵在契约里写明，这地方除了教宗，谁也管不着，国王不行，主教不行，公爵自己家也不行。结果大家都愿意把修道院交给它管。到十一世纪末，从英格兰到西班牙，归它的院子有上千家。
+
+院长叫休，二十五岁当上，当了六十年，给皇帝当过教父，皇帝亨利四世在卡诺莎的雪地里站着的时候，在里面替他说情的就有这位教父。法国国王腓力能管的地方，可能还没有他的多。
+
+1088 年，休决定盖一座新教堂，这已经是第三座了。据说图纸是托梦来的，有个瘫痪的老修士梦见圣彼得拉着绳子在地上量尺寸，醒来以后就能走了。钱比较实在，主要是西班牙国王阿方索六世给的，每年两百个金币，是他从安达卢斯的穆斯林王公那里收来的保护费。摩尔人的金子，就这样变成了基督徒的教堂。
+
+教堂盖了四十来年，长一百八十多米，以后四百年里没有比它更长的，直到罗马重修圣彼得大教堂。修士每天在里头唱七八个小时，没有时间种地。1095 年来祝圣大祭坛的教宗乌尔班二世，从前在这里当过副院长。他祝圣完毕，往西走了三个星期，到克莱芒去开会了。
+
+革命的时候修院没收，教堂卖给了几个商人，他们拿它当石料场，一块一块卖，卖了二十五年。如今还剩一座钟楼和一点墙，大约是原来的十分之一。中间那块地方，拿破仑的时候盖了一所养马场，今天还在养马。
+@en
+There was a monastery in Burgundy called Cluny, which had been lucky in its founder. When the Duke gave the land he had it put in the charter that nobody was to interfere with the place except the Pope: no king, no bishop, and none of the Duke’s own family. Everybody else who had a monastery then wanted Cluny to look after it. By the end of the eleventh century it was in charge of about a thousand, from England to Spain.
+
+The Abbot was called Hugh. He got the post at twenty-five and kept it for sixty years. He was godfather to the Emperor, and when Henry IV was standing in the snow at Canossa, Hugh was one of the people inside putting in a word for him. King Philip of France probably had less to look after than he did.
+
+In 1088 Hugh began a new church, the third. The plans are said to have arrived in a dream. A paralysed old monk saw St Peter laying it out on the ground with ropes, and when he woke up he could walk. The money came in a more ordinary way. Most of it was from King Alfonso VI in Spain, who sent two hundred gold pieces a year, and he got them from the Muslim princes of the south, in return for not attacking them.
+
+It took about forty years. The church was more than six hundred feet long, and there was nothing to touch it for four centuries, until they rebuilt St Peter’s in Rome. The monks sang in it for seven or eight hours a day, and had no time left for digging. The Pope who came to bless the high altar in 1095 was Urban II, who had once been prior there. When he had finished he travelled on for three weeks, to a meeting at Clermont.
+
+At the Revolution the abbey was confiscated and the church was sold to some merchants. They used it as a quarry, and went on selling bits of it for twenty-five years. There is one tower left now and some wall, about a tenth. Under Napoleon a stud farm was built where the middle had been. They still keep horses there.
+
+=== bertrade1092
+@meta 1092.37|1092年5月15日|15 May 1092|e|国王带走安茹伯爵夫人|The King runs off with a countess|卡佩王朝的法兰西|France under the Capetians|0.689,47.394|FR PO,County of Anjou
+@zb 腓力一世嫌王后太胖，换了一位，换来的这位是别人的太太。为这事他被开除教籍十来年。
+@eb Philip I found his queen too fat and replaced her with somebody else’s wife. He was excommunicated for it, on and off, for ten years.
+@key Kingdom of France|1092
+@who philip1|腓力一世/Philip I|法国国王/King of France;bertrade|贝特拉德/Bertrade de Montfort|安茹伯爵夫人/Countess of Anjou;fulk4|“坏脾气”富尔克/Fulk the Surly|安茹伯爵/Count of Anjou
+@zh
+腓力一世当了四十八年法国国王，在位时间排得进前几名，可是史书上写他的话不多，大半写的是这一件。
+
+王后是佛兰德的贝尔塔，生过两个孩子。1092 年，国王说她太胖了，把她送去一座城堡住着。然后他到图尔去见安茹伯爵富尔克，见的是伯爵，带走的是伯爵夫人贝特拉德。富尔克外号“坏脾气”，据说脚上长着拇囊炎，尖头鞋就是为他发明的。贝特拉德是他第四位还是第五位太太，史家数法不一样，前面几位多半是他自己送走的。贝特拉德可能算过账，觉得与其等着被送走，不如自己挑个日子。
+
+国王要正式结婚，满法国的主教都来了，只有沙特尔主教伊沃不来。他写信说，与其这样，不如在我脖子上挂块磨盘扔到海里。国王把他关了一阵。
+
+1094 年教会开除了国王的教籍，第二年教宗乌尔班亲自到法国，在克莱芒又开除一次。就是在那次会上，教宗号召大家去解放耶路撒冷。全欧洲最体面的一次远征，法国国王因为这件事没法去，只好派弟弟去。
+
+开除教籍的规矩是，国王到哪座城，哪座城的教堂就不敲钟、不做弥撒，等他走了再敲。腓力出城的时候听见身后钟响，就对贝特拉德说：听见没有，美人儿，他们在赶我们走呢。
+
+这样闹了十年，1104 年冬天，国王光着脚在巴黎向主教们发誓，再也不见她了。大家很满意，给他恢复了教籍。过了两年，国王和贝特拉德一起到昂热做客，主人是前夫富尔克，三个人同桌吃饭，富尔克坐在她脚边的小凳子上。她把两边都哄得很好。
+
+腓力晚年胖得骑不了马。他说自己罪过太大，不配跟祖先一起埋在圣但尼，1108 年葬在了卢瓦尔河边的一座修道院里，到现在还在那儿。
+@en
+Philip I was King of France for forty-eight years, which is one of the longest reigns there, and the chronicles don’t say much about him. Most of what they do say is about this.
+
+His queen was Bertha of Holland, and they had two children. In 1092 he said that she was too fat, and sent her off to live in a castle. Then he went to Tours to call on Fulk, Count of Anjou. He called on the Count and left with the Countess. Fulk was known as the Surly. He had bunions, and pointed shoes are supposed to have been invented for him. Bertrade was his fourth wife or his fifth, depending on who is counting, and he had got rid of most of the others himself. She may have looked at the figures and decided to choose her own date.
+
+The King wanted a proper wedding, and the bishops of France came to it, except Ivo of Chartres. He wrote that he would sooner be thrown into the sea with a millstone round his neck. The King locked him up for a while.
+
+In 1094 the Church excommunicated Philip. The next year Pope Urban came to France in person and did it again, at Clermont. That was the meeting at which he called on everyone to go and free Jerusalem. So the King of France couldn’t go on the grandest expedition of the age, and had to send his brother.
+
+When a king was excommunicated, no bell could be rung and no Mass said in any town while he was in it. As soon as he left they started up again. Philip heard them once as he rode away. “Listen, my dear,” he said to Bertrade. “They’re chasing us out.”
+
+It went on for ten years. In the winter of 1104 the King stood barefoot in Paris and swore to the bishops that he would never see her again. Everyone was very pleased and he was let back in. Two years later he and Bertrade went to stay at Angers, with Fulk. The three of them dined together, and Fulk sat on a footstool at her feet. She had got both of them perfectly in hand.
+
+In the end Philip was too fat to get on a horse. He said that he was too great a sinner to be buried with his ancestors at Saint-Denis. In 1108 they put him in an abbey on the Loire, and he is still there.
+
+=== citeaux1098
+@meta 1098.22|1098年3月21日|21 March 1098|e|熙笃修道院成立|The founding of Cîteaux|卡佩王朝的法兰西|France under the Capetians|5.095,47.128|FR,Duchy of Burgundy
+@zb 二十一个修士嫌修道院太舒服，搬进了沼泽地。没过多久，他们就很有钱了。
+@eb Twenty-one monks thought that their monastery was too comfortable, and moved to a swamp. It wasn’t long before they were rich.
+@key Kingdom of France|1098
+@who robertmol|莫莱姆的罗贝尔/Robert of Molesme|第一任院长/First abbot;harding|斯蒂芬·哈丁/Stephen Harding|第三任院长，英格兰人/Third abbot, an Englishman;bernard|克莱尔沃的贝尔纳/Bernard of Clairvaux|1113年来的新人/A recruit of 1113
+@zh
+克吕尼修得很气派，饭也不错。有个老院长叫罗贝尔，七十岁了，觉得这样不对。圣本笃的规矩里写着要干活、要吃苦、要安静，没有写要盖一百八十米的教堂。他带着二十个人，1098 年春天搬到第戎南边一片长满芦苇的沼泽里，那地方后来叫熙笃。
+
+他们把规矩照字面执行：不染色的羊毛袍子，所以叫白衣修士；没有皮毛，没有猪油；教堂里不要画，不要彩色玻璃，连十字架都是木头的；一天睡一觉，半夜起来唱经。田自己种，因为他们不收别人的佃户，也不收什一税。
+
+这样过了十几年，新人几乎没有，老的一个一个死了。院长斯蒂芬·哈丁是个英格兰人，已经在想要不要关门。1113 年，有个二十二岁的贵族青年来敲门，说想进来，后面跟着三十来个人，是他的兄弟、叔叔和朋友，全是他劝来的。这位就是贝尔纳。据说从此当妈的看见他来，就把儿子藏起来，当太太的把丈夫藏起来。
+
+后来的事情，创办人大概没有想到。沼泽排干了是好田，自己种地不用交租，又不花钱，存下来的就多。他们会修水渠、会炼铁、会养羊，英格兰的羊毛一船一船往外卖。勃艮第那块叫伏旧园的葡萄地，围墙是他们砌的，今天那里的酒还是很贵。贝尔纳死的时候，熙笃会有三百四十多座修院。
+
+再过两百年，又有人嫌熙笃会的日子太舒服了。
+@en
+Cluny was very grand, and the food was good. An old abbot called Robert, who was about seventy, thought this was a mistake. St Benedict’s rule said that monks should work and go without and be quiet. It didn’t say anything about a church six hundred feet long. In the spring of 1098 he took twenty others and moved to a marsh south of Dijon. It was full of reeds, and it came to be called Cîteaux.
+
+They did what the rule said, to the letter. Their habits were of undyed wool, so people called them the White Monks. They had no furs and no lard. In church there were no pictures and no coloured glass, and the crucifix was made of wood. They got up in the middle of the night to sing. They did their own farming, because they wouldn’t take tenants or tithes.
+
+For fifteen years hardly anybody joined, and the old ones died one after another. The abbot by then was an Englishman, Stephen Harding, and he had begun to wonder whether to close. In 1113 a nobleman of twenty-two knocked at the door and asked to come in. There were about thirty people behind him. They were his brothers, an uncle and his friends, and he had talked all of them into it. This was Bernard. It is said that afterwards mothers hid their sons when they saw him coming, and wives hid their husbands.
+
+What followed can’t have been in the plan. A marsh, once it has been drained, is very good land. People who do their own work and never buy anything save a great deal of money. They were clever with water and iron and sheep, and shipped wool out of England by the boatload. In Burgundy they put a wall round a vineyard called the Clos de Vougeot, and the wine is still expensive. When Bernard died there were more than three hundred and forty of their abbeys.
+
+Two hundred years after that, there were people who thought the Cistercians had got too comfortable.

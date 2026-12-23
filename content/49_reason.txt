@@ -1,0 +1,251 @@
+=== principia1687
+@meta 1687.51|1687年7月5日|5 July 1687|e|牛顿出版《原理》|Newton’s Principia|启蒙运动|The Enlightenment|0.119,52.207|EN
+@zb 哈雷来问一个问题，牛顿说早就算过，就是稿子找不着了。
+@eb Halley came with a question. Newton said that he had worked it out years ago, but he couldn’t find the paper.
+@key Kingdom of England|1687
+@who newton|艾萨克·牛顿/Isaac Newton|剑桥教授/Professor at Cambridge;halley|埃德蒙·哈雷/Edmond Halley|天文学家，出钱的人/Astronomer, who paid for it;hooke|罗伯特·胡克/Robert Hooke|皇家学会/Royal Society
+@zh
+1684 年 1 月，三个人在伦敦的咖啡馆里聊天，盖教堂的雷恩、什么都会一点的胡克，还有年轻的天文学家哈雷。问题是：要是太阳的引力按距离的平方减弱，行星走的路是什么形状？胡克说他证明过了，先不告诉别人。雷恩说，谁两个月里拿出证明，我送他一本四十先令的书。书没有送出去。
+
+八月，哈雷去剑桥问牛顿。牛顿马上说，椭圆。哈雷问怎么知道的，牛顿说，算过。翻了半天，稿子找不着了，答应重写一份寄去。
+
+重写这一份，写了将近三年。他忘了吃饭，助手端进去的饭菜原样端出来；有时候走到饭厅，发现走错了方向，站一会儿又回去了。写出来的是一套书，苹果往下掉和月亮往下掉，用的是同一条定律，潮水、彗星、地球为什么有点扁，也都从里面算了出来。
+
+本来该皇家学会出钱印。学会的钱刚印了一本《鱼类史》，卖不掉。哈雷只好自己掏腰包，后来学会发不出他的工资，就拿没卖掉的《鱼类史》抵给他。
+
+胡克说平方那一条是他先讲的，要求写一句。牛顿大怒，把书里已有的胡克的名字一个一个划掉了。
+
+书是拉丁文写的，难得要命，牛顿承认是故意的，免得给一知半解的人纠缠。据说有个学生在街上看见他走过，说：那个人写了一本书，他自己和别人都看不懂。可是大家都听说了一件事：天上和地上归同一条规矩管，而且人算得出来。以后一百年里，有很多人想问，那别的事情是不是也有规矩，是不是也算得出来。
+@en
+In January 1684 three men were talking in a London coffee-house: Wren, who built churches, Hooke, who could do a bit of everything, and a young astronomer called Halley. If the pull of the sun got weaker with the square of the distance, what shape would a planet’s path be? Hooke said that he had proved it, but that he wasn’t telling anybody yet. Wren offered a book worth forty shillings to whoever brought him a proof within two months. He kept the book.
+
+In August Halley went to Cambridge and asked Newton. “An ellipse,” said Newton at once. Halley asked how he knew. He had calculated it. He looked through his papers and couldn’t find it, and promised to do it again and send it on.
+
+Doing it again took nearly three years. He forgot to eat, and his assistant took the meals in and brought them out again. Sometimes he set off for dinner, found that he had gone the wrong way, stood there for a time, and went back to work. What came out was three books. An apple fell and the moon fell, and it was the same law. So were the tides and the comets, and the fact that the Earth is a little flat.
+
+The Royal Society was supposed to pay for the printing. It had just spent its money on a History of Fishes, which nobody would buy. Halley paid instead. Later on, when the Society couldn’t manage his salary, it gave him the leftover copies of the History of Fishes.
+
+Hooke said that the part about the square had been his idea, and asked for a mention. Newton was furious. He went through the manuscript and took Hooke’s name out wherever he found it.
+
+It was in Latin, and it was extremely hard. Newton said that he had done that on purpose, so as not to be bothered by people who knew a little. A student is supposed to have seen him in the street and said, “There goes the man who has written a book that neither he nor anybody else understands.” But everybody had heard the main point. There was one set of rules for heaven and earth, and a man could work them out. For the next hundred years people kept wondering what else had rules.
+
+=== sanssouci1750
+@meta 1750.55|1750年7月|July 1750|e|伏尔泰住进无忧宫|Voltaire moves in with Frederick|启蒙运动|The Enlightenment|13.04,52.40|PR FR
+@zb 欧洲最会写的人和欧洲最会打仗的国王做了十几年笔友，后来住到一起，就吵翻了。
+@eb The best writer in Europe and its best soldier had been writing to each other for years. Then they tried living in the same place.
+@key Kingdom of Prussia|1750
+@who voltaire|伏尔泰/Voltaire|作家/Writer;frederick2|腓特烈二世/Frederick II|普鲁士国王/King of Prussia;maupertuis|莫佩尔蒂/Maupertuis|柏林科学院院长/President of the Berlin Academy
+@zh
+腓特烈当王子的时候就给伏尔泰写信，写了十四年，信里叫他“当代最伟大的人”。伏尔泰回信叫他“北方的所罗门”。两个人都很会写，也都知道这些信将来要印出来。
+
+1750 年，伏尔泰的情人死了，路易十五又不喜欢他，他就去了波茨坦。国王给他一枚勋章、一把金钥匙、一年两万里弗，差事只有一件：替国王改法文诗。晚上在无忧宫吃饭，一张圆桌，国王坐着，大家随便说话，专讲宗教的坏话。普鲁士国王不许女人上桌。
+
+伏尔泰手头总不闲着。他托一个放债的去买一种不许买卖的债券，亏了钱，跟人打起了官司，全柏林都在看。国王写信说，你的事情像一个坏心眼的滑稽戏。又有人传话，国王说过：橘子榨干了汁，就把皮扔掉。伏尔泰这边也有话传过去：国王又送脏衣服来给我洗了。说的是那些诗。
+
+后来科学院院长莫佩尔蒂欺负一个小教授，伏尔泰写了本小册子，把院长写成一个要挖洞挖到地心、要解剖巨人脑子的疯子。国王看稿的时候笑得很厉害，然后下令不许印。伏尔泰还是印了。1752 年圣诞节前一天，刽子手在柏林的广场上把书烧了，伏尔泰在窗户里看着。
+
+第二年他走了，走的时候带着一本国王的私人诗集。国王怕他拿去给人看，在法兰克福派人把他扣住，关在旅馆里一个多月，翻箱子找书。
+
+分开以后，两个人又开始写信，一直写到伏尔泰死，写得跟从前一样好。
+@en
+Frederick had started writing to Voltaire when he was still a prince, and he kept it up for fourteen years. He called him the greatest man of the age. Voltaire called him the Solomon of the North. They both wrote very well, and they both knew that the letters would be printed some day.
+
+By 1750 Voltaire’s mistress was dead and Louis XV didn’t like him, and he went to Potsdam. The King gave him a decoration, a gold key and twenty thousand livres a year. There was only one duty, which was to correct the King’s French poetry. In the evenings they dined at Sanssouci at a round table, and everybody could say what he liked, mostly about religion. No women were invited.
+
+Voltaire couldn’t leave money alone. He got a moneylender to buy some bonds that nobody was allowed to deal in, and lost by it, and went to law, with all Berlin looking on. The King wrote that it was a nasty business. Then somebody repeated something that the King had said. One squeezes the orange, and throws away the peel. Something that Voltaire had said was repeated too. The King had sent him his dirty washing again. He meant the poems.
+
+The President of the Academy, Maupertuis, had been bullying a professor. Voltaire wrote a pamphlet in which Maupertuis wanted to dig a hole to the middle of the earth and cut up the brains of giants. The King read it in manuscript and laughed until he cried, and told him not to publish it. Voltaire published it. On Christmas Eve 1752 the public executioner burned it in a square in Berlin. Voltaire watched from a window.
+
+He left the next year, and took with him a volume of the King’s private poems. The King was afraid that people would see them. He had him stopped at Frankfurt and kept at an inn for over a month, while they went through his luggage.
+
+Once they were well apart they began writing to each other again. They went on until Voltaire died, and the letters were as good as ever.
+
+=== encyclopedie1751
+@meta 1751.5|1751年7月1日|1 July 1751|e|《百科全书》第一卷|The first volume of the Encyclopédie|启蒙运动|The Enlightenment|2.345,48.853|FR
+@zb 本来是翻译一套英国辞典，最后写成二十八大本，国王禁了两回。藏稿子的是管禁书的官。
+@eb It was supposed to be a translation of an English dictionary. It grew to twenty-eight volumes and was banned twice, and the censor hid the manuscripts in his own house.
+@key Kingdom of France|1751
+@who diderot|狄德罗/Denis Diderot|主编/Editor;dalembert|达朗贝尔/Jean d’Alembert|数学家，另一位主编/Mathematician and co-editor;malesherbes|马尔泽布/Malesherbes|管出版审查的官/Director of the book trade;jaucourt|若古/Louis de Jaucourt|写了一万七千条的人/Author of seventeen thousand articles
+@zh
+书商想找人翻译一套英国的两卷本辞典，找来找去找到狄德罗。狄德罗是刀匠的儿子，什么活都接，缺钱。他看了看说，不如写一部新的，把人知道的事情全写进去。
+
+第一卷 1751 年夏天出来。里头不光有哲学，还有怎么织袜子、怎么铸钟、怎么做别针。他一个作坊一个作坊去看，把机器拆开画图。从前没有人觉得这些事情值得写进大书里。
+
+真正要紧的话藏在条目后面的“参见”里。“吃人”那一条很正经，末尾写着：参见圣餐。
+
+教士们很生气，1752 年国王下令查禁，说它毁坏王权和宗教。管书的官叫马尔泽布，得派人去抄稿子。他先派人给狄德罗送信：明天要来抄你的稿子。狄德罗说，这么多东西，一夜之间我藏到哪儿去？马尔泽布说，送到我家来吧，没有人会到我家来搜。
+
+过了几个月又准出了。1759 年又禁了一次，连教宗也禁了，达朗贝尔不干了，卢梭跟大家闹翻了。狄德罗关着门接着编。最勤快的是一位骑士若古，家里很有钱，雇了四个秘书，一天写十几个钟头，一个人写了一万七千条，占全书四分之一，自己卖掉一栋房子付秘书的工钱，买房子的人是出版商。
+
+最后十卷快印完，狄德罗才发现，书商怕惹事，背着他把厉害的话都删了，原稿也烧了。他说气得哭了。
+
+前后二十一年，二十八大本，七万多条，订了四千多套，这个价钱普通人买不起，买的多数是贵族、官员和教士。
+@en
+A bookseller wanted an English dictionary in two volumes put into French, and after trying several people he came to Diderot. Diderot was a cutler’s son who took any work that was going, because he needed the money. He looked at it, and said that it would be better to write a new one, and put in everything that anybody knew.
+
+The first volume came out in the summer of 1751. It wasn’t only philosophy. It told you how to knit a stocking and cast a bell and make a pin. He had gone round the workshops, and had machines taken to pieces so that they could be drawn. Nobody had thought before that such things belonged in a large book.
+
+The dangerous parts were in the cross-references. The article on cannibals was perfectly serious, and at the end it said, “See Eucharist.”
+
+The clergy were angry, and in 1752 the King forbade it, as harmful to his authority and to religion. The official in charge of books was Malesherbes, and it was his duty to seize the manuscripts. He sent Diderot a message the day before to say that he was going to. Diderot said that he couldn’t possibly hide all that in one night. “Send it to me,” said Malesherbes. “Nobody will look for it in my house.”
+
+A few months later it was allowed again. In 1759 it was banned a second time, and the Pope banned it as well. D’Alembert gave up, and Rousseau quarrelled with everybody. Diderot shut his door and carried on. The hardest worker was a nobleman called Jaucourt. He had four secretaries, and wrote for a dozen hours a day, and did seventeen thousand articles, which is about a quarter of the whole. He sold a house to pay the secretaries. The publisher bought it.
+
+When the last ten volumes were nearly done Diderot found that the printer had lost his nerve. He had been cutting out the strong passages, without telling him, and had burned the originals. Diderot said that he wept with rage.
+
+It took twenty-one years. There were twenty-eight volumes and more than seventy thousand articles, and over four thousand people subscribed. Ordinary people couldn’t afford it. The buyers were mostly noblemen, officials and priests.
+
+=== calas1762
+@meta 1762.19|1762年3月10日|10 March 1762|e|卡拉斯案|The Calas affair|启蒙运动|The Enlightenment|1.444,43.605|FR
+@zb 图卢兹一个新教徒布商被车裂处死，罪名是杀了自己儿子。伏尔泰为他打了三年官司。
+@eb A Protestant shopkeeper in Toulouse was broken on the wheel for murdering his son. Voltaire spent three years proving that he hadn’t.
+@key Kingdom of France|1762
+@who calas|让·卡拉斯/Jean Calas|布商，六十三岁/Cloth merchant, aged sixty-three;voltaire|伏尔泰/Voltaire|作家，六十七岁/Writer, aged sixty-seven
+@zh
+1761 年 10 月的一天晚上，图卢兹布商卡拉斯家吃完晚饭，大儿子下楼去了。后来别人在店铺里发现他死了，脖子上有勒痕。年轻人爱念书，想当律师，可是新教徒不许当律师。
+
+门口很快围了一圈人。有个声音喊：是他爹杀的，他要改信天主教！卡拉斯一家是新教徒，这在当时等于没有合法身份。家里人开头说是强盗干的，后来才承认是上吊。他们是怕丢脸，那时候自杀的人要拖着游街。前后说法不同，法官就不信了。教堂给那个年轻人办了隆重的葬礼，当成殉教者。
+
+六十三岁的老头，据说勒死了二十九岁的壮小伙子。法院八比五判了死刑。1762 年 3 月 10 日，先上刑，要他供出同伙，他说没有罪，哪来的同伙。然后绑在轮子上打断四肢，躺了两个钟头，才勒死。他到最后都说自己是清白的。
+
+伏尔泰住在瑞士边上，听说以后，头一个反应是编了句笑话。过了几天他见到了死者的小儿子，问了又问，就睡不着了。他写信给大臣、公爵夫人、外国国王，把寡妇送到巴黎去见人，找律师，募捐，自己出钱，写了一本《论宽容》。他说，这三年里他每笑一次，都觉得自己有罪。
+
+三年以后的同一天，1765 年 3 月 9 日，巴黎的法官四十个人全体一致，判卡拉斯无罪。国王给了寡妇一笔钱。
+
+人已经死了。但是大家发现，一个写书的人坐在家里，用信件和小册子，可以让一家最高法院认错。这在从前是没有过的。
+@en
+One evening in October 1761 a cloth merchant’s family in Toulouse had finished supper, and the eldest son went downstairs. Later he was found dead in the shop with a mark round his neck. He had been a bookish young man who wanted to be a lawyer. Protestants weren’t allowed to be lawyers.
+
+There was soon a crowd at the door. A voice called out that his father had done it, because the boy was going to turn Catholic. The Calas family were Protestants, which in France at that time meant that legally they hardly existed. At first they said that it must have been a robber. Then they admitted that he had hanged himself. They had been afraid of the disgrace, since a suicide’s body was dragged through the streets. But they had changed their story, and the judges didn’t believe the second one. The Church gave the young man a splendid funeral, as a martyr.
+
+So a man of sixty-three was supposed to have strangled a strong man of twenty-nine. The court voted eight to five for death. On 10 March 1762 he was tortured first, to make him name his accomplices. Where there was no crime, he said, there were no accomplices. Then they broke his limbs on the wheel, and after two hours they strangled him. He had said to the end that he was innocent.
+
+Voltaire was living near the Swiss border. When he heard about it he made a joke. A few days later he met the youngest son. He questioned him over and over again, and after that he couldn’t sleep. He wrote to ministers and duchesses and foreign kings. He sent the widow to Paris so that people could see her. He found lawyers and collected money, a good deal of it his own, and he wrote a Treatise on Tolerance. In those three years, he said, he never smiled without feeling that it was a crime.
+
+On 9 March 1765, three years later almost to the day, forty judges in Paris found unanimously that Calas was innocent. The King gave the widow some money.
+
+He was still dead. But something had been noticed. A man who wrote books could sit at home and make a high court admit that it had been wrong, and he had done it with letters.
+
+=== diderot1773
+@meta 1773.77|1773年10月|October 1773|e|狄德罗见叶卡捷琳娜|Diderot calls on Catherine the Great|启蒙运动|The Enlightenment|30.314,59.941|RU FR
+@zb 哲学家说话爱拍人大腿。女皇在两人中间放了一张桌子。
+@eb When the philosopher got excited he slapped people on the thigh. The Empress had a table put between them.
+@key Russian Empire|1773
+@who diderot|狄德罗/Denis Diderot|六十岁/Aged sixty;catherine2|叶卡捷琳娜二世/Catherine II|俄国女皇/Empress of Russia
+@zh
+狄德罗编了二十年《百科全书》，没有存下钱，女儿要出嫁，他打算卖掉自己的书。俄国女皇叶卡捷琳娜听说了，出一万五千里弗买下来，条件是书先放在他家，请他当图书管理员，每年给一千，一次预付五十年。这事传遍了欧洲，都说她是位了不起的君主，这大概也是目的之一。
+
+人情欠下了，总得去道谢。1773 年秋天，六十岁的狄德罗坐了四个月马车到彼得堡，路上病得要死，箱子里只有一身黑衣服，就穿着黑衣服进宫。女皇叫人另外做了一件给他，免得他太扎眼。
+
+几乎每天下午三点到五点，两个人单独谈话。狄德罗一讲到高兴处，忘了对面是谁，抓住她的手，拍她的大腿。女皇写信告诉朋友：跟狄德罗谈完，我腿上全是青的，只好在中间放一张桌子。
+
+他给她出了几十条主意：开议会、办学校、废除农奴、把首都搬回莫斯科。她听得津津有味，一条也没有照办。狄德罗问为什么。后来她告诉别人，她是这样回答的：狄德罗先生，您在纸上做事，纸又平又软，什么都肯受。我这个可怜的女皇，是在人的皮上写字，人皮怕痒，脾气大得多。
+
+他谈了五个月，1774 年春天回家。那年南边哥萨克普加乔夫正在造反，半个伏尔加河都反了，农奴在杀地主。这件事女皇跟他只提过几句。
+
+回去以后他给她的法律草案写了一份批注，说俄国的女皇毫无疑问是个专制君主。她等他死了才看到，说这是胡说八道，然后把它收了起来。他的书也都运去了彼得堡，今天还在那里。
+@en
+Diderot had spent twenty years on the Encyclopédie and saved nothing. His daughter was getting married, and he decided to sell his books. Catherine of Russia heard of it. She bought them for fifteen thousand livres, on condition that they stayed in his house and that he was the librarian, at a thousand a year. She paid fifty years in advance. All Europe talked about it and said what a remarkable monarch she was, and she may have thought of that.
+
+He had to go and say thank you. In the autumn of 1773, at the age of sixty, he arrived in St Petersburg after four months on the road, during which he had nearly died. He had one black suit and he went to court in it. The Empress had another one made for him, so that he shouldn’t look so odd.
+
+Most afternoons from three to five they talked by themselves. When Diderot got interested he forgot who was opposite him. He took hold of her hands, and he slapped her on the thigh. She wrote to a friend that she came away from these conversations black and blue, and that she had had to put a table between them.
+
+He gave her dozens of pieces of advice. She should have a parliament and schools, and free the serfs, and move the capital back to Moscow. She thought it was fascinating, and did none of it. He asked her why. She told somebody afterwards what she had answered. “Monsieur Diderot, you work on paper. Paper is smooth and lets you do anything. I am only a poor empress, and I work on human skin, which is a good deal more ticklish.”
+
+He stayed for five months, and went home in the spring of 1774. That winter a Cossack called Pugachev was leading a rising in the south, and half the Volga had joined him, and serfs were killing their masters. She hardly mentioned it.
+
+At home Diderot wrote some notes on her plan for a code of laws. There was no doubt, he said, that the Empress of Russia was a despot. She didn’t see it until he was dead. She said that it was babble, and put it away. His books were sent to St Petersburg, and they are there still.
+
+=== smith1776
+@meta 1776.19|1776年3月9日|9 March 1776|e|亚当·斯密出版《国富论》|The Wealth of Nations|启蒙运动|The Enlightenment|-0.10,51.514|EN SC
+@zb 写自利的人，自己跟妈妈住了一辈子，把钱悄悄送掉了。
+@eb The man who explained self-interest lived with his mother and quietly gave his money away.
+@key Kingdom of Great Britain|1776
+@who smith_a|亚当·斯密/Adam Smith|前格拉斯哥大学教授/Formerly professor at Glasgow;hume|大卫·休谟/David Hume|哲学家，老朋友/Philosopher and old friend
+@zh
+亚当·斯密是个很出名的心不在焉的人。有一次他跟人讲分工讲得入迷，一脚走进了制革厂的石灰坑。还有一次穿着睡袍出门散步，想着事情，走了十几公里，听见别的镇上教堂敲钟才醒过来。他把面包和黄油放进茶壶里，喝了一口，说这是我喝过的最差的茶。
+
+他在格拉斯哥教道德哲学，后来给一位公爵当家教，去法国住了两年，觉得图卢兹很无聊，写信告诉休谟：“为了打发时间，我开始写一本书。”打发了十年，1776 年 3 月 9 日，《国富论》出版，两大本。
+
+开头讲做别针。一个人自己做，一天做不出二十枚；十个人分开干，抽丝的抽丝，磨尖的磨尖，一天做四万八千枚。往后是大家背得最多的那句：我们能吃上晚饭，不是因为屠夫、酿酒的和面包师心好，是因为他们为自己打算。
+
+这话后来成了生意人的座右铭。书里还有很多话他们不大背。他说同行的人凑在一起，哪怕是吃喝玩乐，最后也总是商量怎么抬价坑大家；说主人们随时随地都在串通压工钱，不过没有人提。他也不喜欢殖民地，说大英帝国只存在于想象里，花钱多，赚钱少，不如好好散伙。过了四个月，美洲人宣布散伙了。
+
+休谟那时候快死了，写信来说写得真好，不过要费脑子，卖不快。头版半年卖完。首相后来照着书里的主意加了两种税。
+
+再后来斯密当了海关委员，管抓走私。上任的时候他查了一下禁止进口的货单，回家一看，自己的领结、袖口、手帕差不多都在单子上，就一把火烧了，写信劝朋友也看一看自己的衣柜。
+
+他没有结婚，跟妈妈住在一起，妈妈活到九十岁。死后大家才知道，他挣的钱大半早就悄悄送人了。
+@en
+Adam Smith was famous for not looking where he was going. He was once explaining the division of labour to somebody and walked into a tanning pit. Another time he went out in his dressing-gown to think, and was a dozen miles down the road before some church bells woke him up. He put bread and butter into a teapot, poured in the water, and remarked that it was the worst cup of tea he had ever had.
+
+He taught moral philosophy at Glasgow, and then went to France for two years as tutor to a duke. Toulouse was dull. “I have begun to write a book,” he told Hume, “in order to pass away the time.” It passed ten years. The Wealth of Nations was published on 9 March 1776, in two volumes.
+
+It begins with pins. One man by himself couldn’t make twenty in a day. Ten men, with one drawing the wire and another pointing it, and so on, could make forty-eight thousand. After that comes the sentence that everybody knows. We don’t owe our dinner to the kindness of the butcher, the brewer and the baker, but to their regard for their own interest.
+
+Businessmen have been fond of that ever since. There are other sentences that they quote less. He says that people in the same trade seldom meet, even for fun, without its ending in some plan to raise prices. He says that masters are always and everywhere combined to keep wages down, only nobody mentions it. He didn’t care for colonies either. The British empire existed only in the imagination, it cost more than it brought in, and it might be best to part as friends. Four months later the Americans parted.
+
+Hume was dying. He wrote that it was very good, but that it needed so much attention that it wouldn’t sell fast. It was sold out in six months. The Prime Minister took two new taxes out of it.
+
+Afterwards Smith was made a commissioner of customs, and his business was to stop smuggling. When he took up the post he read the list of forbidden goods. Then he looked at his own clothes, and found that hardly any of his neckties, ruffles or handkerchiefs ought to have been in the country. He burned them, and wrote to a friend advising him to look in his wardrobe.
+
+He never married. He lived with his mother until she was ninety. After he died it turned out that he had been giving away most of what he earned, and hadn’t told anyone.
+
+=== kant1784
+@meta 1784.92|1784年12月|December 1784|e|康德回答什么是启蒙|Kant explains what enlightenment is|启蒙运动|The Enlightenment|20.512,54.706|PR
+@zb 杂志登了一个问题：到底什么叫启蒙？回信的人里，有一位从来没有出过远门。
+@eb A magazine asked what enlightenment actually was. One of the answers came from a man who never went anywhere.
+@key Kingdom of Prussia|1784
+@who kant|伊曼努尔·康德/Immanuel Kant|柯尼斯堡大学教授/Professor at Königsberg;frederick2|腓特烈二世/Frederick II|普鲁士国王/King of Prussia
+@zh
+柏林有本月刊，1783 年登了一篇文章，讲结婚要不要请牧师，脚注里有人发牢骚：到处都在说启蒙，什么是启蒙？这个问题差不多跟“什么是真理”一样要紧，还没有人回答过呢！第二年来了好些回答，十二月那一期，登的是柯尼斯堡的康德教授。
+
+康德六十岁，一辈子没有离开过柯尼斯堡附近一百多公里的地方，可是讲自然地理很受欢迎，他能把伦敦的桥一颗钉子一颗钉子地讲出来。他每天早上五点由仆人叫醒，下午出门散步，据说街坊拿他对表。只有一次没有出来，因为在看卢梭的《爱弥儿》，看忘了。
+
+他的回答第一句就说完了：启蒙，就是人从自己造成的不成熟里走出来。不成熟的意思是，没有别人指点就不会用自己的脑子。毛病不在脑子，在懒和怕。有一本书替我懂道理，有一位牧师替我有良心，有一位医生替我管饮食，我只要付钱就行了，多舒服。他给大家一句口号，拉丁文的：敢于知道！
+
+怎么个敢法，他说得很小心。写文章的时候，什么都可以说；当差的时候，照章办事。军官接了命令不能争，下了班可以写文章说这命令糊涂。他还夸了当今的国王，说只有这位国王敢讲：你们尽管争论，争什么都行，但是要服从！
+
+腓特烈两年以后死了。他的侄子接了位，迷信通灵，后来写信警告康德不要再谈宗教。康德答应了，说，作为陛下最忠实的臣民，我不谈了。等这个国王死了，他马上又谈起来，解释说，当初答应的是这位陛下，不是下一位。
+@en
+In 1783 a Berlin monthly had an article on whether one needed a clergyman to get married. Somebody complained in a footnote. Everyone went on about enlightenment. What was it? The question was nearly as important as “What is truth?”, and nobody had answered it. Next year several people did. In the December number it was Professor Kant of Königsberg.
+
+Kant was sixty. He had never been more than about a hundred miles from Königsberg, though his lectures on geography were very popular, and he could describe Westminster Bridge so well that people asked when he had lived there. His servant woke him at five every morning. In the afternoon he went for a walk, and the neighbours are said to have set their clocks by it. Once he didn’t come out. He was reading Rousseau’s Émile, and had forgotten.
+
+He gave the whole answer in his first sentence. Enlightenment is a man’s coming out of a childhood that is his own fault. By childhood he meant not being able to use your head unless somebody tells you how. There is nothing wrong with the head. People are lazy, and they are afraid. If I have a book to understand things for me, and a clergyman to be my conscience, and a doctor to tell me what to eat, I needn’t trouble at all. I need only pay. He offered a motto, in Latin. Dare to know!
+
+As to how much one should dare, he was careful. When you are writing for the public you may say anything. When you are at your post you do what the post requires. An officer who is given an order mustn’t argue, but when he is off duty he can publish an article to say that it was a stupid order. And he paid a compliment to the King. Only this king, he said, could say to people: argue as much as you like, and about whatever you like, but obey!
+
+Frederick died two years later. His nephew believed in ghosts, and in time he wrote to Kant and told him to stop discussing religion. Kant promised, “as Your Majesty’s most faithful subject”. When that king was dead he started again at once. He had made the promise to that Majesty, he explained, and not to the next one.
+
+=== jenner1796
+@meta 1796.37|1796年5月14日|14 May 1796|e|琴纳接种牛痘|Jenner tries cowpox|启蒙运动|The Enlightenment|-2.458,51.689|EN
+@zb 乡下医生听挤奶女工说，得过牛痘就不会得天花。他在园丁的儿子身上试了一下。
+@eb A country doctor had heard milkmaids say that if you had had cowpox you couldn’t get smallpox. He tried it on the gardener’s boy.
+@key Kingdom of Great Britain|1796
+@who jenner|爱德华·琴纳/Edward Jenner|乡村医生/Country doctor
+@zh
+那时候在欧洲，天花一年要死几十万人，活下来的脸上留着麻子，不少人瞎了眼。国王也一样得。办法有一个，是从东方学来的：从病人身上取一点痘浆种到好人身上，得一场轻的。一百个人里头要死一两个，而且那场轻的也传染别人。琴纳八岁的时候种过，先饿了几个星期，放了血，跟别的孩子一起关在马棚里，一辈子没有忘记。
+
+他在格洛斯特郡伯克利镇当医生，业余研究杜鹃，第一个写明白杜鹃的雏鸟怎样把别人的蛋拱出窝去。当地挤奶的人都说，手上生过牛痘，就不会得天花。大家都知道，没有医生当回事。
+
+1796 年 5 月 14 日，他从挤奶女工萨拉手上的疱里取了一点东西，划在詹姆斯·菲普斯胳膊上。詹姆斯八岁，是他家园丁的儿子。孩子有点发冷，过几天就好了。七月，琴纳给他种了真的天花。什么也没有发生。放在今天，这个试验没有人敢批准。
+
+他写信给皇家学会，学会退了稿，劝他不要拿跟公认的知识不合的东西来坏自己的名声。他自己花钱印了一本小册子。那头牛叫花朵，拉丁文的“母牛”是 vacca，英文、法文里“疫苗”这个词就是从牛那里来的。
+
+有人反对，画了漫画，画里的人种完以后身上长出小牛来。可是几年里就传遍了欧洲。拿破仑正跟英国打仗，给全军都种了，琴纳写信替英国俘虏求情，他说，这个人求我，我不能不答应。西班牙国王派船去美洲，船上带着二十二个孤儿，十天轮着种两个，好让痘浆活着过海。
+
+琴纳没有申请专利，在自家花园里搭了间草屋，给穷人免费种。1980 年，世界卫生组织宣布天花没有了。人得的病里，到今天只消灭了这一种。
+@en
+Smallpox was killing several hundred thousand people a year in Europe. The ones who lived had pitted faces, and many of them were blind. Kings had it too. There was one thing that could be done, and it had come from the East. You took a little matter from someone who was ill, and scratched it into someone who wasn’t, and he had it mildly. One or two in a hundred died, and the mild kind was just as catching. Jenner had it done when he was eight. First they starved and bled him for some weeks, and then they shut him in a stable with other children. He never forgot it.
+
+He was a doctor at Berkeley, in Gloucestershire. In his spare time he studied cuckoos, and he was the first to describe how a young cuckoo heaves the other eggs out of the nest. The dairy people there all said that if you had had cowpox on your hands you wouldn’t get smallpox. Everybody knew it, and no doctor paid any attention.
+
+On 14 May 1796 he took some matter from a sore on the hand of a milkmaid called Sarah Nelmes, and scratched it into the arm of James Phipps. James was eight, and he was the gardener’s son. He was a bit shivery and then he was well. In July Jenner gave him real smallpox. Nothing happened. No committee would pass that experiment today.
+
+He wrote to the Royal Society. They sent it back, and advised him not to risk his reputation on something so much at variance with established knowledge. He had it printed himself. The cow was called Blossom. The Latin for a cow is vacca, and that is where vaccination comes from.
+
+There were people who objected, and a cartoon of patients with small cows growing out of them. All the same, it was all over Europe within a few years. Napoleon was at war with Britain, and he had his whole army done. When Jenner wrote to ask him to let some English prisoners go, he said that he could refuse that man nothing. The King of Spain sent a ship to America with twenty-two orphans on board. They were vaccinated two at a time, every ten days, one from another, and that was how it crossed the ocean.
+
+Jenner took out no patent. He had a hut in his garden, and did the poor for nothing. In 1980 the World Health Organization announced that there was no more smallpox. It is still the only human disease that anybody has got rid of.

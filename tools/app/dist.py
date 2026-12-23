@@ -29,10 +29,11 @@ for f in glob.glob(A+'ter/*.bin'):
         z,x,y=map(int,k[1:].split('/')); G.setdefault('w' if z<4 else f'{z}_{x>>3}_{y>>3}',[]).append((k,d))
 for n,v in G.items(): pk(f'ter/{n}.bin',v)
 P=re.search(r'window.PATCH=(\{.*?\});\n',open(A+'data/patches.js').read(),re.S).group(1)
+LT=set(json.load(open(A+'ter/lite.json'))) if EXT=='json' and os.path.exists(A+'ter/lite.json') else set()
 for f in glob.glob(A+'ter/p/*_l.webp'):
-    k=os.path.basename(f)[:-7]; it=[('l',open(A+f'ter/a/{k}_l.avif','rb').read())]
+    k=os.path.basename(f)[:-7]; q='b' if k in LT else 'a'; it=[('l',open(A+f'ter/{q}/{k}_l.avif','rb').read())]
     s=f.replace('_l.webp','_s.webp')
-    if os.path.exists(s): it.append(('s',open(A+f'ter/a/{k}_s.avif','rb').read()))
+    if os.path.exists(s): it.append(('s',open(A+f'ter/{q}/{k}_s.avif','rb').read()))
     c=A+f'data/con/{k}.json'
     if os.path.exists(c): it.append(('c',enc(open(c,'rb').read())))
     pk(f'ter/p_{k}.bin',it)

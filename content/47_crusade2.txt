@@ -1,0 +1,186 @@
+=== clermont1095
+@meta 1095.905|1095年11月27日|27 November 1095|e|乌尔班二世在克莱芒演说|Urban II speaks at Clermont|十字军东征|The Crusades|3.087,45.777|PO FR CR
+@zb 教宗在城外的田里讲了一次话，本来只想找几千个骑士，结果来了十万人。
+@eb The Pope made a speech in a field. He was hoping for a few thousand knights, and got something nearer a hundred thousand people.
+@key Kingdom of France|1095
+@who urban2|乌尔班二世/Urban II|教宗/Pope;adhemar|勒皮的阿德马尔/Adhemar of Le Puy|主教，第一个报名/Bishop, the first to volunteer;alexios1|阿莱克修斯一世/Alexios I|东罗马皇帝/Eastern Roman Emperor;peterhermit|隐修士彼得/Peter the Hermit|传道的人/Preacher
+@zh
+事情是从一封信开始的。东罗马皇帝阿莱克修斯被突厥人打得只剩半个小亚细亚都不到，写信给教宗，想雇几百个西边的骑士，要付钱的那种。
+
+教宗乌尔班二世是法国人，1095 年正好在法国出差，顺便在克莱芒开会。会上谈的大多是修士能不能结婚、国王该不该离婚这类事。倒数第二天，听说有大事要宣布，来的人太多，教堂装不下，就搬到了东门外的田里。
+
+他到底说了什么，没有人当场记下来。流传的有四五个版本，都是几年以后写的，写的人已经知道后来的结果，所以每个版本都很精彩。大意相同：东边的弟兄在受苦，耶路撒冷在别人手里，你们在家里互相杀来杀去，不如到那边去打，去了的人罪过一笔勾销。底下喊起来：“这是上帝的意思！”勒皮的主教第一个走上来跪下。很多人怀疑是事先说好的。
+
+愿意去的人在衣服上缝一个十字。布不够，有人当场撕了斗篷。乌尔班的意思是骑士去，老人、病人、女人、修士不要去。这句话大家没有听进去。几个月里，法国和莱茵河一带卖地、卖牛、卖锅，东西都不值钱，只有马和铁贵得要命。
+
+第一批出发的没有等教宗定的日子。领头的是个瘦小的修士，叫隐修士彼得，骑一头驴，跟着他的人把驴毛都拔下来当圣物。这一路有几万人，路过莱茵河的几座城时，另外几伙人先在那里杀了犹太人，沃尔姆斯和美因茨死了一千多。主教们有的把人藏进自己家里，没有藏住。
+
+皇帝阿莱克修斯在君士坦丁堡等他那几百个雇佣兵。1096 年夏天，有人来报告说，西边来了很多人，非常多。
+@en
+It began with a letter. The Turks had taken more than half of Asia Minor from Alexios, the Eastern Roman Emperor, and he wrote to the Pope to ask whether he could hire a few hundred western knights. He meant to pay them.
+
+The Pope, Urban II, was a Frenchman, and in 1095 he was travelling in France. He held a council at Clermont, and most of it was about whether priests could marry and whether kings could stop being married. On the last day but one there was to be an important announcement. So many people came that they wouldn’t fit in the cathedral, and it was moved to a field outside the east gate.
+
+Nobody wrote down what he said. There are four or five versions, all from some years later, by people who knew what had come of it, and they are all magnificent. They agree on the main points. Our brothers in the East are suffering, and Jerusalem is in other people’s hands. You spend your time killing one another at home. Go and fight there, and your sins will be forgiven. The crowd shouted “God wills it!” The Bishop of Le Puy was the first to come forward and kneel. A good many people have thought that this was arranged beforehand.
+
+Anyone who was going sewed a cross on his clothes. They ran out of cloth, and some of them tore up their cloaks. Urban had said that it was for knights, and that the old and the sick, women and monks were to stay at home. This was the part that nobody heard. Over the winter people in France and along the Rhine sold their land and their oxen and their pots. Everything was cheap except horses and iron.
+
+The first of them didn’t wait for the date that the Pope had fixed. Their leader was a small thin monk called Peter the Hermit, who rode a donkey, and his followers pulled out its hairs for relics. There were tens of thousands of them. On the Rhine other bands had set to work on the Jews. In Worms and Mainz more than a thousand were killed. Some of the bishops hid people in their own houses, and it wasn’t enough.
+
+In Constantinople the Emperor Alexios was waiting for his few hundred knights. In the summer of 1096 somebody came to tell him that a lot of people were on their way from the West. A very great many.
+
+=== damascus1148
+@meta 1148.56|1148年7月24–28日|24–28 July 1148|b|大马士革之围|Siege of Damascus|十字军东征|The Crusades|36.306,33.511|CR FR HR,Zengid Dynasty
+@zb 第二次十字军来了两位国王，走了一年多，最后围城围了四天。打的还是盟友。
+@eb The Second Crusade brought two kings on a journey of more than a year. The siege at the end of it lasted four days, and it was the siege of an ally.
+@key Kingdom of Jerusalem|1148
+@st 占住果园/Into the orchards|7月24–26日/24–26 July|1148.56|1148年7月24日/24 July 1148
+@st 搬到没水的那边/Round to the dry side|7月27–28日/27–28 July|1148.57|1148年7月27日/27 July 1148
+@col X=#a5342a D=#2f6f4a
+w|X|8|0|36.19,33.42 36.22,33.45 36.255,33.485|十字军三路/The three armies|e d=-10,16 k=f:jer i=crusader,34,.5,-40,4
+b|X|0|x1|36.268,33.498|16,70|45|康拉德三世/Conrad III|e d=-16,-10
+b|D|*|d1|36.306,33.511|22,60|0|大马士革守军/The garrison|s d=16,-8 k=f:grn
+w|D|5|0|36.30,33.545 36.285,33.525 36.272,33.512|援军从北门进城/Reinforcements by the north gate|m d=0,-22 i=horse_arch,50,.3,46,-6
+w|X|7|1|36.262,33.49 36.29,33.465 36.34,33.475 36.35,33.495|移到东边/The move to the east side|m d=-60,40
+b|X|1|x1|36.352,33.503|16,60|0|十字军营地/The crusader camp|s d=16,0
+w|X|6|1|36.36,33.485 36.33,33.44 36.25,33.40|撤回/The retreat|s d=8,24 dash
+w|D|5|1|36.32,33.51 36.335,33.505||
+x|0|36.278,33.503|
+g|果园/Orchards|16|*|36.235,33.515|
+g|巴拉达河/Barada|13|*|36.20,33.535|dk
+p|达拉雅/Darayya|*|36.24,33.458|s
+c|conrad3|X|hre|0|36.16,33.47|康拉德三世/Conrad III|德意志国王/King of Germany
+c|unur|D|grn|*|36.37,33.555|乌努尔/Unur|大马士革的主事人/Governor of Damascus
+@tags 战役/Battle,十字军/Crusade
+@res 十字军撤退/The crusaders withdraw
+@A jer 十字军/The crusaders;conrad3|康拉德三世/Conrad III|德意志国王/King of Germany;louis7|路易七世/Louis VII|法国国王/King of France;baldwin3|鲍德温三世/Baldwin III|耶路撒冷国王/King of Jerusalem
+@B grn 大马士革/Damascus;unur|乌努尔/Unur|城里的主事人/Governor;nuraddin|努尔丁/Nur ad-Din|阿勒颇之主，正在赶来/Lord of Aleppo, on his way
+@u crusader|约 5 万，多数是步兵/About 50,000, mostly on foot|撤退路上损失不少/Heavy losses on the retreat|军队/Army|人数不详/Numbers not recorded|伤亡不详/Losses not recorded|horse_arch
+@zh
+1144 年，埃德萨丢了，教宗号召再来一次。这一回去的是真国王：法国的路易七世带着王后埃莉诺，德意志的康拉德三世带着一大帮诸侯。两路人在小亚细亚各自被突厥人打得很惨，到圣地的时候，剩的人不多了，脾气倒还在。
+
+1148 年 6 月，大家在阿克开会，商量打哪里。最该打的是阿勒颇的努尔丁，埃德萨就是他们家拿走的。会上决定去打大马士革。大马士革跟耶路撒冷是盟友，两边都怕努尔丁。不过大马士革很有名，圣经里有，刚从欧洲来的人听说过，没听说过阿勒颇。
+
+7 月 24 日到了城西。那边全是果园，泥墙一道接一道，墙后面有人拿长矛往外捅。康拉德的骑士下马步战，一路打到河边，占住了水。据说他一剑把一个披甲的突厥人从肩膀劈成了两半。城里人开始在街上堆木头，准备巷战。主事的乌努尔没有办法，写信去请努尔丁。
+--
+7 月 27 日，十字军忽然从果园里搬走，搬到城东去扎营。那边是平地，好打骑兵仗，城墙据说也矮。可是那边没有水，没有树，也没有吃的。等他们发现，西边的果园已经又堵上了。
+
+为什么要搬，当时就吵，吵了八百多年。欧洲来的人说，本地的男爵收了大马士革的钱。钱确实有人提过，还说后来一数，是镀金的铜。本地人说，打下来以后归谁，几位国王已经先分好了，没有我们的份，我们凭什么出力。
+
+乌努尔也派人去问本地的男爵：努尔丁要来了，他要是进了大马士革，下一个是谁？
+
+7 月 28 日天亮，两个国王拔营回家，一路上被射了一路。围城一共四天。康拉德气得直接回国，写信说我们是给最信得过的人骗了。路易又住了几个月，跟王后已经不大说话，回去以后离了婚。王后马上嫁给了英格兰的亨利，嫁妆是半个法国，后来的百年战争跟这个很有关系。
+
+过了六年，大马士革开了城门，把努尔丁请了进去。
+@en
+Edessa fell in 1144 and the Pope called for another crusade. This time there were real kings. Louis VII of France brought his queen, Eleanor, and Conrad III of Germany brought a great many princes. The Turks caught both armies in Asia Minor, one after the other. Not very many men got to the Holy Land, but they were as proud as ever.
+
+In June 1148 they all met at Acre to decide whom to attack. The obvious person was Nur ad-Din of Aleppo, whose father had taken Edessa. They settled on Damascus. Damascus was an ally of Jerusalem, because both of them were afraid of Nur ad-Din. But it was famous. It was in the Bible, and people who had just come from Europe had heard of it. They hadn’t heard of Aleppo.
+
+On 24 July they reached the west side of the city. It was all orchards, with one mud wall after another, and men behind the walls poking spears through. Conrad’s knights got off their horses and fought their way on foot to the river, so that they had the water. He is said to have cut an armoured Turk in two from the shoulder. In the city they began piling timber across the streets. The governor, Unur, saw nothing else for it, and wrote to Nur ad-Din.
+--
+On 27 July the crusaders packed up, left the orchards, and camped on the east side. It was flat there, which suited cavalry, and the wall was supposed to be low. There was also no water, no shade and nothing to eat. By the time they had noticed this the orchards behind them had been blocked again.
+
+They were arguing over whose idea it had been before they had even left, and people have gone on arguing for more than eight hundred years. The visitors said that the local barons had been bribed by Damascus. There does seem to have been some money, and according to the story it turned out to be copper with gilt on it. The local barons said that the kings had already decided who was to have the city, and it wasn’t one of them, so why should they exert themselves?
+
+Unur had also sent the local barons a question. Nur ad-Din was coming. If he once got into Damascus, who did they think would be next?
+
+At dawn on 28 July the kings went home, and were shot at all the way. The siege had lasted four days. Conrad was so angry that he left the country, and wrote that they had been betrayed by the people they trusted most. Louis stayed some months longer. He and the Queen were hardly speaking, and after they got back they were divorced. She married Henry of England almost at once, and took nearly half of France with her. The Hundred Years’ War had a good deal to do with that.
+
+Six years later Damascus opened its gates, and asked Nur ad-Din to come in.
+
+=== damietta1219
+@meta 1219.85|1218年5月–1219年11月|May 1218 – November 1219|b|达米埃塔之围|Siege of Damietta|十字军东征|The Crusades|31.815,31.417|CR AY PO
+@zb 苏丹说，把耶路撒冷还给你们，你们走。教宗的代表说不行。
+@eb The Sultan offered to give Jerusalem back if they would only go away. The Pope’s legate said no.
+@key Ayyubid Sultanate|1219
+@st 打下铁链塔/The chain tower|1218年8月/August 1218|1218.65|1218年8月24日/24 August 1218
+@st 过河围城/Across the river|1219年2–11月/February–November 1219|1219.4|1219年/1219
+@col X=#a5342a S=#b8860b
+b|X|0|x1|31.795,31.425|16,80|0|十字军营地/The crusader camp|e d=-14,0 k=f:jer
+w|X|7|0|31.78,31.52 31.798,31.475 31.802,31.435|十字军舰队/The crusader fleet|e d=-12,-6
+b|S|*|s1|31.818,31.417|20,60|0|达米埃塔/Damietta|s d=14,-4 k=f:yel
+x|0|31.806,31.42|
+b|S|0|s2|31.825,31.375|14,60|0|卡米勒的军营/Al-Kamil’s camp|s d=14,6
+w|X|7|1|31.79,31.40 31.808,31.375 31.832,31.385 31.842,31.41|渡河，把城围上/Over the river and round the city|e d=-14,14 i=crusader,34,.2,-30,-6
+b|X|1|x1|31.848,31.42|16,70|0|约翰国王的营/King John’s camp|s d=14,-4 k=f:jer
+b|S|1|s2|31.86,31.345|14,60|20|卡米勒/Al-Kamil|s d=14,8
+w|S|5|1|31.865,31.36 31.86,31.385 31.852,31.405||
+x|1|31.835,31.422|
+g|尼罗河/Nile|15|*|31.79,31.36|dk
+g|地中海/Mediterranean|17|*|31.72,31.53|dk
+g|曼宰莱湖/Lake Manzala|14|*|31.93,31.38|dk
+c|johnbrienne|X|jer|*|31.70,31.42|布里恩的约翰/John of Brienne|耶路撒冷国王/King of Jerusalem
+c|alkamil|S|yel|*|31.95,31.31|卡米勒/Al-Kamil|埃及苏丹/Sultan of Egypt
+@tags 战役/Battle,十字军/Crusade
+@res 十字军攻下，两年后交还/Taken, and handed back two years later
+@A jer 十字军/The crusaders;johnbrienne|布里恩的约翰/John of Brienne|耶路撒冷国王/King of Jerusalem;pelagius|佩拉吉乌斯/Pelagius|教宗的代表/Papal legate;francis|方济各/Francis of Assisi|来劝和的修士/A friar who came to make peace
+@B yel 阿尤布王朝/The Ayyubids;alkamil|卡米勒/Al-Kamil|埃及苏丹，萨拉丁的侄子/Sultan of Egypt, Saladin’s nephew
+@u crusader|约 3 万，来来去去/About 30,000, coming and going|病死的比战死的多/More died of sickness than in battle|军队/Army|人数相近/Much the same|城里大半人死于饥饿和疫病/Most of the townspeople died of hunger and disease|mamluk
+@zh
+这一回他们想通了一件事：耶路撒冷的钥匙在埃及。先打下尼罗河口的达米埃塔，再拿它去换。
+
+城在河东岸，河中间有座塔，塔和城之间拉着大铁链，船过不去。1218 年夏天打了几次都没打下来。有位科隆来的神父叫奥利弗，会画图。他把两条船绑在一起，上面立四根桅杆，搭了一座带吊桥的塔，外面蒙上生牛皮，让船漂过去靠上。8 月 24 日，一个列日来的年轻人第一个跳了上去。第二天塔里的人投降。
+
+消息送到萨拉丁的弟弟、老苏丹阿迪勒那里，据说他捶着胸口，几天以后死了。卡米勒接了位。
+--
+1219 年 2 月，对面营里闹政变，卡米勒半夜跑了，十字军过了河，把城整个围住。
+
+卡米勒开了条件：耶路撒冷给你们，从前丢的地方差不多都给你们，你们离开埃及。国王约翰说，快答应，我们来不就是为了这个吗？教宗的代表佩拉吉乌斯不答应。他是西班牙来的枢机主教，觉得钱和援兵都在路上，再等等，连开罗都是我们的。
+
+9 月，营里来了个又瘦又小的意大利修士，光着脚，叫方济各。他先劝自己人别打，没有人听。然后他带着一个同伴，走到对面去了。哨兵抓住他，他喊“苏丹！苏丹！”卡米勒见了他，听他讲了几天道理，据说很喜欢他，送他许多礼物，他不要，只收下一只召唤人祷告的号角。苏丹没有改信，方济各也没有当成殉道者，客客气气给送了回来。
+
+11 月 5 日夜里，有人发现一座城楼上没有人。爬上去一看，城里也差不多没有人了。围城以前住着几万人，剩下几千，大多病着，街上躺着没有埋的。
+
+佩拉吉乌斯在里头又等了一年半，等皇帝腓特烈二世来。皇帝没有来。1221 年 7 月，大军朝开罗出发，正赶上尼罗河涨水。埃及人打开水闸，他们站在水里投降了。达米埃塔交了出去，耶路撒冷没有换到。
+
+八年以后，那位没有来的皇帝自己来了一趟，跟卡米勒谈了几个月，没打仗，把耶路撒冷谈了回去。
+@en
+They had worked something out by this time, which was that the key to Jerusalem was in Egypt. They would take Damietta, at the mouth of the Nile, and exchange it.
+
+The town was on the east bank. There was a tower in the middle of the river, and from the tower to the town ran a great iron chain, which kept ships out. In the summer of 1218 they attacked the tower several times and got nowhere. There was a priest from Cologne called Oliver, who could draw plans. He had two ships tied together, with four masts and a tower on top, and a drawbridge on the tower, and raw hides over the whole thing, and they floated it alongside. On 24 August a young man from Liège was the first to jump across. The garrison surrendered the next day.
+
+When the news got to the old Sultan, Saladin’s brother al-Adil, he is said to have beaten his breast. He was dead within days. His son al-Kamil took over.
+--
+In February 1219 there was a plot in the Egyptian camp and al-Kamil bolted in the middle of the night. The crusaders crossed the river and closed the ring.
+
+Al-Kamil made an offer. They could have Jerusalem, and nearly everything else that they had lost, and they were to leave Egypt. King John said that they should take it at once. Wasn’t that what they had come for? The Pope’s legate, Pelagius, wouldn’t hear of it. He was a Spanish cardinal, and he believed that money and men were on the way, and that if they waited they might have Cairo as well.
+
+In September a small thin Italian friar turned up in the camp with bare feet. His name was Francis. He began by asking his own side not to fight, and nobody listened. So he took one companion and walked across to the other side. The sentries got hold of him and he shouted “Sultan! Sultan!” Al-Kamil had him in, and let him talk for some days, and is said to have liked him very much. He offered him a great many presents. Francis would take only a horn, the kind that was used for calling people to prayer. The Sultan wasn’t converted and Francis wasn’t martyred. He was sent back with every politeness.
+
+On the night of 5 November somebody noticed that there was nobody on one of the towers. They climbed up. There was hardly anybody in the town either. Tens of thousands had lived there, and a few thousand were left, most of them ill, and the dead were lying in the streets.
+
+Pelagius sat there for another year and a half, waiting for the Emperor Frederick II. The Emperor didn’t come. In July 1221 the army set off for Cairo, just as the Nile was rising. The Egyptians opened the sluices, and the crusaders surrendered standing in the water. They gave up Damietta, and got nothing for it.
+
+Eight years later the Emperor who hadn’t come did come. He talked to al-Kamil for some months, and went home with Jerusalem, and there was no fighting at all.
+
+=== tunis1270
+@meta 1270.65|1270年8月25日|25 August 1270|e|圣路易死在突尼斯|St Louis dies at Tunis|十字军东征|The Crusades|10.32,36.855|FR,Hafsid Dynasty
+@zb 路易九世第二次出征，不知道为什么去了突尼斯。上岸一个月就病死了。
+@eb Louis IX went on crusade a second time, and for reasons nobody has quite explained he went to Tunis. He was dead in just over a month.
+@key Kingdom of France|1270
+@who louis9|路易九世/Louis IX|法国国王/King of France;charlesanjou|安茹的查理/Charles of Anjou|西西里国王，他的弟弟/King of Sicily, his brother;philip3|腓力三世/Philip III|跟着去的儿子/The son who went with him;joinville|茹安维尔/Joinville|这回没去的老朋友/The old friend who stayed at home
+@zh
+路易九世第一次出征，在埃及被俘，赎金花了一年多的收入。他觉得那次失败是因为自己罪过太重，回国以后不穿艳色衣服，周五不笑，亲手给穷人洗脚，坐在橡树底下给老百姓断案。他五十多岁了，身体很差，心里还是惦记着这件事。
+
+老朋友茹安维尔上回跟他去过埃及，这回国王请他，他不去。他说，上次我走了，家里的佃户被你的官和纳瓦拉国王的官折腾得半死，我要是真想替上帝做事，就该留在家里保护他们。他还写道，国王虚弱得要我抱着他从一家走到另一家，劝他去的人都犯了大罪。
+
+1270 年 7 月，船队没有往东去，去了突尼斯。原因有好几种说法：有人告诉他，突尼斯的君主愿意改信；有人以为从那里去埃及很近；还有人看着他弟弟查理，查理是西西里国王，突尼斯欠他的贡。
+
+7 月 18 日上岸，扎营在古城迦太基的废墟里。天热，水坏，苍蝇多，痢疾来了。先死的是他的一个儿子，就是上次在达米埃塔围城的时候出生的那个，名字里带着“忧愁”两个字。8 月 25 日下午，国王叫人把自己放在撒了灰的地上，两手交叉。据说他最后念的是：“耶路撒冷，耶路撒冷。”当天，弟弟查理的船到了。
+
+查理谈了个不错的条件，拿了一笔钱，贡也涨了，全军回家。回家的船队又遇上风暴，沉了四十条。
+
+天热，遗体带不回去，照当时的办法用酒和水煮过，骨头带回法国，内脏归了查理。二十七年以后教廷封他为圣人。以后去东方的还有几次小的，像样的十字军，这是最后一次。
+@en
+On his first crusade Louis IX had been captured in Egypt, and it had cost more than a year’s income to get him back. He thought that it had failed because of his sins. After he came home he wore no bright colours, and didn’t laugh on Fridays, and washed the feet of the poor. He sat under an oak tree and settled his subjects’ quarrels. By now he was past fifty and in very poor health, and it was still on his mind.
+
+His old friend Joinville had been in Egypt with him. The King asked him to come again, and he said no. The last time that he had gone away, he said, the King’s officers and the King of Navarre’s officers had nearly ruined his tenants. If he wanted to do what God wished he had better stay at home and look after them. He wrote that the King was so weak that he had had to be carried in Joinville’s arms from one house to another, and that whoever had advised him to go had committed a mortal sin.
+
+In July 1270 the fleet sailed, but not to the East. It went to Tunis. There are several explanations. Somebody had told the King that the ruler there was ready to become a Christian. Somebody may have thought that it was close to Egypt. Other people looked at his brother Charles, who was King of Sicily, and to whom Tunis owed money.
+
+They landed on 18 July and camped in the ruins of Carthage. It was hot, the water was bad, there were flies, and then there was dysentery. One of his sons died first, the one who had been born at Damietta during the last crusade and had been given the name of Sorrow. On the afternoon of 25 August the King had himself laid on a bed of ashes with his arms crossed. His last words are said to have been “Jerusalem, Jerusalem.” His brother’s ships came in the same day.
+
+Charles made quite a good bargain. There was a large payment, and the tribute went up, and everybody went home. On the way there was a storm, and forty ships were lost.
+
+They couldn’t carry a body home in that heat. They did what was usually done, and boiled it in wine and water. The bones went to France, and Charles had the rest. Twenty-seven years later the Church made Louis a saint. People went out to the East again after that, in small parties. This was the last time that a king led an army there.

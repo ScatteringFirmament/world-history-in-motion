@@ -1,0 +1,148 @@
+=== alma1854
+@meta 1854.72|1854年9月20日|20 September 1854|b|阿尔马河战役|Battle of the Alma|克里米亚战争|The Crimean War|33.67,44.83|RU EN FR OT
+@zb 俄军司令很有把握，还请了塞瓦斯托波尔的太太们来山上看打仗。
+@eb The Russian commander was so confident that he had invited ladies from Sevastopol to come and watch from the hill.
+@key Russian Empire|1854
+@st 法国人爬悬崖/The French climb the cliffs|9月20日中午/20 September, noon|1854.72|1854年9月20日/20 September 1854
+@st 英国人走上坡/The British walk up the slope|下午三点前后/About 3 p.m.|1854.721|1854年9月20日下午/20 September 1854, afternoon
+@col F=#24458f E=#b3262e R=#2f6b4a
+w|F|8|0|33.60,44.875 33.615,44.85 33.625,44.832|博斯凯的师/Bosquet’s division|e d=-14,-10 k=f:fr i=line_nap,24,.3,-30,6
+w|F|7|0|33.645,44.88 33.65,44.86 33.655,44.845|法军中路/French centre|m d=0,-16 k=f:fr
+b|R|*|r1|33.70,44.818|16,130|90|缅希科夫/Menshikov|m d=60,30 k=f:ru
+b|E|0|e1|33.71,44.862|16,110|90|英军等着/The British wait|m d=10,-22 k=f:uk
+w|E|9|1|33.705,44.865 33.71,44.845 33.715,44.828|英军正面过河/The British cross in line|s d=14,-14 k=f:uk i=line18,54,.3,44,4
+w|F|7|1|33.63,44.835 33.65,44.825 33.67,44.82|法军上了高地/The French on the heights|e d=-14,6 k=f:fr
+w|R|7|1|33.70,44.812 33.71,44.795 33.72,44.775|退向塞瓦斯托波尔/Retreat to Sevastopol|s d=14,8 dash
+x|1|33.714,44.825|
+g|阿尔马河/Alma|14|*|33.76,44.842|dk
+g|黑海/Black Sea|17|*|33.57,44.85|dk
+c|menshikov|R|ru|*|33.80,44.80|缅希科夫/Aleksandr Menshikov|俄军司令/Russian commander
+c|raglan|E|uk|*|33.78,44.88|拉格伦/Lord Raglan|英军司令/British commander
+@tags 战役/Battle,克里米亚战争/Crimean War
+@res 联军胜/Allied victory
+@A uk 英国、法国与奥斯曼/Britain, France and the Ottomans;raglan|拉格伦/Lord Raglan|英军司令，老叫法国人是敌人/British commander, who kept calling the French the enemy;saintarnaud|圣阿尔诺/Saint-Arnaud|法军司令，重病/French commander, dying
+@B ru 俄国/Russia;menshikov|缅希科夫/Aleksandr Menshikov|司令/Commander
+@u line_nap|约 6 万/About 60,000|约 3,300/About 3,300|军队/Army|约 3.5 万/About 35,000|约 5,000/About 5,000|line18
+@zh
+起因是伯利恒教堂的钥匙归谁拿，归天主教的修士还是东正教的修士。沙皇说奥斯曼的东正教徒都该由他保护，派兵进了多瑙河。英国和法国不愿意俄国人走到君士坦丁堡，就跟奥斯曼站到了一起。这两个国家打了几百年，这是头一回一起打别人。英军司令拉格伦六十五岁，胳膊丢在滑铁卢，开会的时候老说顺了嘴，把俄国人叫成“法国人”。
+
+1854 年 9 月，六万人在克里米亚西岸上了岸。为什么去那里，《泰晤士报》天天讲要打掉塞瓦斯托波尔的舰队，内阁就在一次晚饭以后决定了，据说好几位大臣念文件的时候睡着了。地图也没有带够。
+
+俄国人守在阿尔马河南边的高地上。靠海那段是悬崖，缅希科夫觉得没有人上得来，没有放兵。法国的朱阿夫兵在非洲爬惯了山，顺着小路就上去了，还拖了几门炮。
+--
+法国人上去以后孤零零的，催英国人快来。拉格伦叫大家起立，排成两行，整整齐齐蹚过齐胸的河，往坡上走。对面是一座大炮台，霰弹打过来，一倒一片。冲进去，又给赶出来，近卫军和苏格兰兵再上，枪用的是新式的米尼步枪，三百米外就能打中，俄国人的滑膛枪只打得到一百来米，密密的方阵成了靶子。
+
+拉格伦自己骑马走迷了路，走到了俄国人后面的一个小丘上，在那里看完了整场仗。
+
+三个钟头就赢了，山上的太太们坐车走了，丢下几把阳伞和一盒没有吃完的鸡。通往塞瓦斯托波尔的路空着，城的北面几乎没有工事。法国人说背包还在河边，得先回去拿。圣阿尔诺元帅九天以后病死了。
+
+他们等了三个星期才开始围城。本来几天的事情，后来打了将近一年。
+@en
+It began with a key. Who was to have the one to the church at Bethlehem, the Catholic monks or the Orthodox ones? The Tsar said that all the Orthodox in the Ottoman Empire were under his protection, and sent an army to the Danube. The British and French didn’t want him in Constantinople, and joined the Ottomans. The two of them had been fighting each other for centuries, and it was the first time that they had fought somebody else together. Lord Raglan, who commanded the British, was sixty-five and had left an arm at Waterloo. At meetings he kept calling the Russians “the French”.
+
+In September 1854 sixty thousand men landed on the west coast of the Crimea. As for why it was there, The Times had been saying every day that the fleet at Sevastopol must be destroyed, and the Cabinet agreed to it one evening after dinner. Several ministers are said to have been asleep while the paper was read out. There weren’t enough maps.
+
+The Russians were on the high ground behind the river Alma. Near the sea it was a cliff. Menshikov thought that nobody could get up it, and hadn’t put any men there. The French Zouaves had learned to climb in Africa. They found a path, and went up, and took some guns with them.
+--
+Once they were up there the French were rather lonely, and sent to ask the British to hurry. Raglan told his men to stand up. They formed two lines, waded through the river up to their chests, and walked up the slope as if it were Hyde Park. There was a big battery at the top, and grapeshot knocked them down in rows. They got in, and were pushed out, and then the Guards and the Highlanders went up. They had the new Minié rifle, which could hit a man at three hundred yards. The Russian muskets reached about a hundred, and their columns were very hard to miss.
+
+Raglan himself had lost his way. He ended up on a small hill behind the Russian front, and watched the rest of the battle from there.
+
+It was won in three hours. The ladies on the hill had driven off, and left some parasols and a half-eaten chicken. The road to Sevastopol was open, and on the north side the town had hardly any defences. The French said that their packs were still down by the river and that they would have to go back for them. Marshal Saint-Arnaud was dead of illness nine days later.
+
+It was three weeks before the siege began. It might have been a matter of days, and it took nearly a year.
+
+=== nightingale1854
+@meta 1854.84|1854年11月4日|4 November 1854|e|南丁格尔到斯库塔里|Florence Nightingale at Scutari|克里米亚战争|The Crimean War|29.018,41.007|EN OT
+@zb 医院底下是堵住的下水道。她最厉害的武器不是那盏灯，是统计图。
+@eb The hospital had been built on top of a blocked sewer. The lamp was all very well, but her real weapon was statistics.
+@key Ottoman Empire|1854
+@who nightingale|弗洛伦斯·南丁格尔/Florence Nightingale|护士长，三十四岁/Superintendent of nurses, aged 34;russell|威廉·拉塞尔/William Howard Russell|《泰晤士报》记者/Correspondent of The Times;seacole|玛丽·西科尔/Mary Seacole|牙买加来的护士和店主/Nurse and shopkeeper from Jamaica
+@zh
+这是第一场有记者、有电报的战争。《泰晤士报》的拉塞尔在前线写道，伤兵躺在地上没有人管，连绷带都没有。英国人吃早饭的时候读到了，气得要命。
+
+陆军大臣写信给一位朋友，南丁格尔小姐。她家很有钱，二十几岁的时候说要去当护士，妈妈哭了一场，因为那时候的护士多半是喝酒的老太太。这时候她已经在伦敦管着一家小医院。两封信在路上错过了，她也正写信给他。
+
+1854 年 11 月 4 日，她带着三十八个护士到了斯库塔里，在君士坦丁堡对岸，一座借来的大兵营。走廊里躺着的人排了六公里多。军医们不高兴，不许她们进病房。她也不闹，就在厨房里做饭，过几天因克尔曼的伤员一船一船运来，军医们只好来请她。
+
+她先买了三百把刷子。手里有《泰晤士报》读者捐的钱，公家要签七道字才肯发的衬衫、刀叉、洗澡桶，她自己上街去买。晚上她提着灯走一遍，士兵们说，她的影子经过的时候，我们亲一亲墙。
+
+可是那个冬天，死的人越来越多，二月里送进来的人死了四成多。第二年三月，伦敦派来几个管卫生的人，掀开地板，底下是堵死的下水道，水管里泡着一匹死马。挖通以后，死亡率一路掉到了百分之二。
+
+她回国以后把数字一个一个算出来，才明白死的人里，大多数不是死于伤，是死于脏。她画了一种像玫瑰花的图，好让不爱看表格的女王和大臣一眼就看明白。她在床上躺了大半辈子，写了两百多份报告，改掉了军队的营房、医院和印度的下水道。皇家统计学会收的第一位女会员，就是她。
+
+那几年前线还有一位玛丽·西科尔，牙买加人，自己报名去当护士，没有人要，就自己买了票去，在离战壕几公里的地方开了家小馆子，炮火里给人包扎。
+@en
+It was the first war with newspaper correspondents and a telegraph. Russell of The Times wrote that the wounded were lying on the ground with nobody to look after them, and that there weren’t even any bandages. People read it at breakfast, and were beside themselves.
+
+The Secretary at War wrote to a friend of his, Miss Nightingale. She came from a rich family. When she was in her twenties she had said that she wanted to be a nurse, and her mother had cried, because nurses in those days were mostly old women who drank. By now she was running a small hospital in London. Their letters crossed. She had been writing to him.
+
+On 4 November 1854 she arrived at Scutari, across the water from Constantinople, with thirty-eight nurses. The hospital was an enormous borrowed barracks. There were four miles of men lying in the corridors. The army doctors weren’t pleased, and wouldn’t have the women in the wards. She didn’t make a fuss. She cooked. A few days later the wounded from Inkerman started coming in by the shipload, and the doctors asked her to help.
+
+The first thing that she bought was three hundred scrubbing-brushes. Readers of The Times had sent money. The army needed seven signatures to issue a shirt or a fork or a bath, and she went out and bought them. At night she walked round with a lamp. One soldier wrote that they kissed her shadow as it went by.
+
+But that winter more and more of them died. In February it was over four in ten. In March some sanitary officers came out from London and had the floor up. The drains underneath were completely blocked, and there was a dead horse in the water supply. When they had cleared it, the figure went down month by month until it was two in a hundred.
+
+After she got home she worked through the numbers, and only then saw what they meant. Most of those men hadn’t died of their wounds. They had died of dirt. She drew a new kind of diagram, rather like a rose, for the benefit of the Queen and any ministers who didn’t read tables. She spent most of the rest of her life in bed, and wrote two hundred reports there, and changed barracks and hospitals and the drains of India. She was the first woman to be elected to the Statistical Society.
+
+There was another nurse out there. Mary Seacole, from Jamaica, had volunteered, and nobody would have her. She bought her own ticket, opened a small restaurant a few miles from the trenches, and bandaged people under fire.
+
+=== sevastopol1855
+@meta 1855.69|1854年10月–1855年9月|October 1854 – September 1855|b|塞瓦斯托波尔围城|Siege of Sevastopol|克里米亚战争|The Crimean War|33.54,44.60|RU EN FR OT IT
+@zb 围了十一个月。俄国人把自己的舰队沉在港口，再把水手和大炮搬上了墙。
+@eb It took eleven months. The Russians sank their own fleet across the harbour mouth, and put the sailors and the guns on the walls.
+@key Russian Empire|1855
+@st 沉船封港/The fleet at the bottom of the harbour|1854年10月–1855年春/October 1854 – spring 1855|1854.8|1854年10月17日/17 October 1854
+@st 马拉霍夫/The Malakoff|1855年9月8日/8 September 1855|1855.69|1855年9月8日/8 September 1855
+@col F=#24458f E=#b3262e R=#2f6b4a
+b|R|*|r1|33.53,44.602|18,120|-20|塞瓦斯托波尔/Sevastopol|m d=-30,-40 k=f:ru
+i|gun_siege|56|0|33.555,44.612|
+w|F|7|0|33.47,44.575 33.49,44.585 33.505,44.593|法军/The French|e d=-12,10 k=f:fr i=line_nap,24,.2,-20,-30
+w|E|7|0|33.575,44.565 33.565,44.578 33.555,44.59|英军/The British|s d=14,10 k=f:uk
+f|R|*|33.478,44.622 33.482,44.614|chain
+w|F|9|1|33.585,44.598 33.572,44.602 33.56,44.605|法军冲马拉霍夫/The French storm the Malakoff|s d=14,-14 k=f:fr i=line_nap,24,.2,20,-34
+w|E|7|1|33.565,44.58 33.557,44.588 33.55,44.594|英军冲大凸角堡，没有成功/The British at the Redan fail|s d=14,16 k=f:uk
+w|R|6|1|33.53,44.612 33.535,44.622 33.54,44.632|从浮桥撤到北岸/Over the pontoon bridge to the north side|m d=0,-14 dash
+x|1|33.557,44.604|
+g|锚地/The Roads|14|*|33.505,44.622|dk
+g|黑海/Black Sea|17|*|33.40,44.61|dk
+g|因克尔曼/Inkerman|13|*|33.61,44.608|
+c|nakhimov|R|ru|*|33.47,44.66|纳希莫夫/Pavel Nakhimov|海军上将/Admiral
+c|pelissier|F|fr|1|33.63,44.57|佩利西耶/Aimable Pélissier|法军司令/French commander
+@tags 围城/Siege,克里米亚战争/Crimean War
+@res 联军胜/Allied victory
+@A fr 法国、英国、奥斯曼与撒丁/France, Britain, the Ottomans and Sardinia;pelissier|佩利西耶/Aimable Pélissier|法军司令/French commander;macmahon|麦克马洪/Patrice de MacMahon|攻下马拉霍夫的师长/Took the Malakoff
+@B ru 俄国/Russia;nakhimov|纳希莫夫/Pavel Nakhimov|海军上将，阵亡/Admiral, killed;totleben|托特列边/Eduard Totleben|修工事的上校/The engineer;tolstoy|列夫·托尔斯泰/Leo Tolstoy|炮兵少尉，二十六岁/Artillery officer, aged 26
+@u line_nap|先后约 17.5 万/About 175,000 in all|约 13 万，多数死于病/About 130,000, mostly from disease|军队/Army|约 8.5 万，不断补充/About 85,000, constantly replaced|约 10 万/About 100,000|line18
+@zh
+联军慢吞吞绕到城南的时候，俄国人已经想好了。舰队全是帆船，打不过对方的蒸汽船，就在港口把七条军舰凿沉，桅杆露在水面上，谁也进不来。一万八千个水兵和船上的炮上了岸。工程师托特列边带着全城的人挖土，太太和犯人也来，几个星期堆出一圈土墙。土墙比石头墙好，炮弹打进去就陷住了，晚上再用铲子补上。
+
+10 月 17 日第一次总炮击，守将科尔尼洛夫给打死了，墙没有垮。然后冬天来了。
+
+11 月一场暴风把港口的运输船打沉了二十多条，船上是全军的棉衣和药。英国人住在泥里，军靴只有左脚的，咖啡发的是生豆子。后来伦敦来的承包商七个星期修了一条铁路，才把东西运上去。
+--
+俄国人也每天要死几百人。纳希莫夫穿着有肩章的礼服在墙上走来走去，人家劝他换一件，他说，不是每颗子弹都打得中，后来有一颗打中了。二十六岁的炮兵少尉托尔斯泰在第四棱堡待着，白天打炮，晚上打牌，把家里的房子输掉了。他写了几篇前线来信，沙皇看了，下令把这个人调到安全的地方去。
+
+1855 年 9 月 8 日中午，法国人算准了俄国人换岗的时间，二十五步的距离，十分钟冲进马拉霍夫。上头派人来说那里埋了地雷，劝麦克马洪退下来，据说他回答：我在这儿，我就待在这儿。英国人同时冲旁边的大凸角堡，没有冲进去，这件事他们后来不太爱提。
+
+马拉霍夫一丢，城就守不住了。俄国人当夜从浮桥撤到北岸，把仓库都点着了，烧了两天。
+
+第二年在巴黎讲和，俄国不许在黑海留军舰。新沙皇亚历山大二世从这场仗里看明白了，靠农奴打不过有铁路和步枪的国家。五年以后，他废除了农奴制。
+
+这场仗死了六十来万人，大约三分之二是病死的。谁拿伯利恒教堂的钥匙，条约里没有提。
+@en
+The Allies took their time coming round to the south of the town, and by then the Russians had thought of something. They had only sailing ships, which were no match for steam. So they sank seven of them across the harbour mouth, with the masts sticking out of the water, and nobody could get in. Eighteen thousand sailors came ashore with their guns. An engineer called Totleben had the whole town digging, ladies and convicts included, and in a few weeks there was an earth wall all the way round. Earth is better than stone. A cannon-ball just sinks into it, and you can mend it at night with a shovel.
+
+The first great bombardment was on 17 October. Admiral Kornilov, who was in charge, was killed, and the wall held. Then it was winter.
+
+In November a gale sank more than twenty transports, with all the warm clothing and most of the medicine. The British lived in mud. There was a consignment of boots that were all for the left foot, and their coffee was issued to them green. In the end some contractors came out from England and built a railway in seven weeks, and things began to arrive.
+--
+The Russians were losing men by the hundred every day too. Nakhimov walked about on the ramparts in his gold epaulettes. When he was asked to wear something else he said that not every bullet found its mark, and later one did. A sub-lieutenant of twenty-six called Tolstoy was in the Fourth Bastion. He served his guns by day and played cards at night, and lost his house. He also wrote some sketches of the siege. The Tsar read them, and ordered that this young man was to be sent somewhere safer.
+
+On 8 September 1855 the French attacked at noon, because they had worked out that the Russians changed guard then. They had twenty-five yards to go, and in ten minutes they were inside the Malakoff. General MacMahon was sent word that it was mined and that he had better come away. He is said to have answered, “Here I am, and here I stay.” The British attacked the Redan, next to it, at the same time, and didn’t get in. They haven’t talked about that so much.
+
+Without the Malakoff the town couldn’t be held. That night the Russians crossed to the north side by a bridge of boats and set fire to the stores, and it burned for two days.
+
+Peace was made in Paris the next year. Russia was to have no warships on the Black Sea. The new Tsar, Alexander II, had seen that you can’t beat people with railways and rifles by means of serfs. Five years later he abolished serfdom.
+
+About six hundred thousand people died in that war, and some two-thirds of them died of disease. The treaty doesn’t mention the key to the church at Bethlehem.

@@ -1,0 +1,310 @@
+=== claim1337
+@meta 1337.8|1337年10月|October 1337|e|爱德华三世要当法国国王|Edward III claims the French crown|百年战争|The Hundred Years’ War|-0.127,51.499|EN FR
+@zb 法国人开会得出结论，王位不能从女人那边传。这条规矩很古老，是刚刚想起来的。
+@eb The French held a meeting and concluded that the crown couldn’t come down through a woman. It was a very ancient rule that they had just remembered.
+@key Kingdom of England|1337
+@who edward3|爱德华三世/Edward III|英格兰国王/King of England;philip6v|腓力六世/Philip VI|法国国王/King of France;isabellaf|伊莎贝拉/Isabella of France|爱德华的母亲/Edward’s mother
+@zh
+法国的卡佩家有三百多年好运气，每一代国王都有儿子。然后运气用完了。十四年里，三兄弟一个接一个当国王，一个接一个死了，留下来的全是女儿。
+
+血缘最近的男人是他们的外甥，英格兰国王爱德华三世，1328 年他十五岁。法国人不想要。大学的先生和贵族们开会，结论是：女人不能继承王位，所以也不能把王位传给儿子。这话有个漏洞，写得好像上帝一开始就知道爱德华要来。王位给了堂兄瓦卢瓦的腓力。
+
+爱德华认了，第二年还渡海去亚眠给腓力行礼，因为他在法国西南有一大块地，波尔多一带，算起来是法国国王的家臣。那边每年产的葡萄酒，税钱跟整个英格兰差不多。
+
+两个国王又为了苏格兰、为了弗兰德的羊毛、为了收留对方的逃犯吵了几年。1337 年 5 月，腓力宣布没收波尔多那块地。家臣的地可以没收，国王的地就不行。爱德华的律师一想，那不如当国王。秋天，英格兰的信送到巴黎，信上称呼腓力“自称法国国王的人”。
+
+1340 年，爱德华在根特把百合花缝到自己的盾牌上，跟英格兰的狮子并排，百合花放在前面。法国人说，他把那块地放在英格兰前头，这倒是很懂事。
+
+这场官司打了一百一十六年，中间歇了好几回，换了十个国王。英格兰国王的盾牌上一直有百合花，到 1801 年才拿掉。
+@en
+The Capetian kings of France had been lucky for more than three hundred years. Every one of them had had a son. Then the luck ran out. In fourteen years three brothers were kings, one after another, and died, one after another, and all that they left was daughters.
+
+The nearest man was their sister’s son. In 1328 he was fifteen, and he was Edward III of England. The French didn’t want him. The learned men and the barons held a meeting, and the conclusion was that a woman couldn’t inherit the crown, and that therefore she couldn’t pass it on to her son either. It might have been written with somebody in mind. They gave it to a cousin, Philip of Valois.
+
+Edward put up with this. The next year he even crossed the Channel and did homage to Philip at Amiens. He had to, because he owned a large piece of south-western France, round Bordeaux, and for that he was the King of France’s vassal. The duties on its wine brought in about as much as the whole of England.
+
+For some years the two kings quarrelled over Scotland, and over Flemish wool, and over who was sheltering whose criminals. In May 1337 Philip announced that he was confiscating Bordeaux. You can confiscate things from a vassal. You can’t confiscate them from a king, and it struck Edward’s lawyers that he had better be one. In the autumn a letter reached Paris from England. It was addressed to Philip, “who calls himself King of France”.
+
+In 1340, at Ghent, Edward had the French lilies put on his shield with the English lions. He put the lilies in the better place. Philip said that this at least was correct.
+
+It took a hundred and sixteen years and ten kings to settle, with long rests in between. The lilies stayed on the English arms until 1801.
+
+=== sluys1340
+@meta 1340.48|1340年6月24日|24 June 1340|b|斯鲁伊斯海战|Battle of Sluys|百年战争|The Hundred Years’ War|3.36,51.35|EN FR,County of Flanders
+@zb 法国舰队用铁链把船拴在一起，像一堵墙。墙不会躲。
+@eb The French chained their ships together, so that they would be as good as a wall. A wall can’t get out of the way.
+@key County of Flanders|1340
+@st 等太阳和潮水/Waiting for the sun and the tide|6月24日上午/Morning|1340.48|1340年6月24日/24 June 1340
+@st 一排一排打过去/One line after another|下午到夜里/Afternoon and night|1340.481|1340年6月24日下午/24 June 1340, afternoon
+@col E=#b3262e F=#24458f
+w|E|8|0|3.22,51.44 3.25,51.40 3.28,51.375|爱德华三世的舰队/Edward III’s fleet|s d=14,-6 k=f:en
+b|F|01|f1|3.335,51.365|18,90|35|第一排/First line|e d=-16,16 k=f:fra0
+b|F|01|f2|3.355,51.35|18,90|35||
+b|F|01|f3|3.375,51.335|18,90|35|第三排/Third line|s d=16,8
+w|E|8|1|3.29,51.41 3.315,51.39 3.335,51.37|顺风，背着太阳/With the wind, and the sun behind|s d=12,-14 k=f:en i=longbow,26,.3,40,-6
+w|E|6|1|3.27,51.375 3.30,51.365 3.325,51.358||
+w|F|5|1|3.375,51.328 3.355,51.36 3.33,51.40|少数法国船夜里逃走/A few get away in the night|m d=64,26 dash
+x|1|3.34,51.363|
+p|斯鲁伊斯/Sluis|*|3.386,51.308|s
+g|当年的兹温湾/The Zwin, as it was|14|*|3.42,51.345|dk
+g|北海/North Sea|17|*|3.30,51.44|dk
+c|edward3|E|en|*|3.18,51.36|爱德华三世/Edward III|英格兰国王/King of England
+c|quieret|F|fra0|*|3.47,51.40|于格·基耶雷/Hugues Quiéret|法国海军上将/Admiral of France
+@tags 海战/Naval battle,百年战争/Hundred Years’ War
+@res 英格兰胜/English victory
+@A en 英格兰/England;edward3|爱德华三世/Edward III|国王，亲自上船/The King, on board
+@B fra0 法兰西/France;quieret|于格·基耶雷/Hugues Quiéret|海军上将/Admiral;behuchet|尼古拉·贝于谢/Nicolas Béhuchet|另一位上将，会计出身/The other admiral, a tax official
+@u longbow|约 120–160 条船/120–160 ships|2 条沉没/2 sunk|船/Ships|约 210 条/About 210|约 190 条被俘或沉没/About 190 taken or sunk|xbow
+@note 兹温湾后来淤成了陆地，今天的海岸线跟当年不同。|The Zwin has since silted up. The coastline is not where it was.
+@zh
+法国国王在弗兰德的兹温湾口集中了两百多条船，准备运兵去打英格兰。一起来的热那亚老水手巴尔巴韦拉说，到外海去，别窝在这儿。法国的两位上将不听，其中一位从前是管税的。他们把船一条挨一条拴上铁链，排成三排，船头堆着石头和木桶。
+
+爱德华三世带着一批商船赶来，船里还坐着一群贵妇人，是送去陪王后的。他的首席大臣劝他别去，说会送命。他说，害怕的人可以待在家里。
+
+上午太阳正对着英格兰人的脸，潮水也不对，他先掉头出去绕了一圈。法国人以为他要跑，开始解铁链。
+--
+过了中午，英格兰人顺着风、背着太阳回来了。
+
+海战那时候跟陆战差不多，船贴上去，人跳过去砍。差别在贴上去以前：英格兰船上站着长弓手，对着挤成一团的人放箭，一分钟十来箭。热那亚的弩一分钟两箭。第一排完了轮到第二排，拴在一起的船没有地方可去。打到天黑，又打到半夜。岸上的弗兰德人原来在看热闹，后来拿着棍子等在滩上，谁游上来就打谁。
+
+法国人死了一万六千到两万，这是当时的数字，可能多报了。两位上将，一位战死，一位吊死在自己的桅杆上。爱德华大腿上中了一箭。英格兰人说，那儿的鱼要是会说话，现在说的是法语。
+
+没有人敢告诉腓力六世。据说最后推了宫里的弄臣去。弄臣说：陛下，英格兰人真是胆小鬼。国王问为什么。弄臣说，他们不敢像我们勇敢的法国人那样往海里跳。
+
+法国从此没有船打到英格兰去，仗以后都在法国打。
+@en
+The King of France had more than two hundred ships at the mouth of the Zwin, in Flanders, ready to carry an army to England. With them was an old Genoese sailor called Barbavera. He told them to get out to sea and not sit there in a bay. The two French admirals took no notice. One of them had been a tax official. They chained the ships side by side, in three lines, and piled the bows with stones and barrels.
+
+Edward III was on his way with whatever merchant ships he could get. Some of them were full of ladies who were going out to keep the Queen company. His chief minister had begged him not to go, and said that he would be killed. Those who were afraid, said the King, could stay at home.
+
+In the morning the sun was in the Englishmen’s eyes and the tide was wrong, so he turned round and went out again. The French thought that he was running away, and started to undo the chains.
+--
+After noon the English came back, with the wind, and with the sun behind them.
+
+A sea battle in those days was much like any other. You brought your ship alongside, and jumped across, and hit people. The difference was in what came before that. The English had longbowmen on board, shooting ten arrows or so a minute into a crowd. The Genoese crossbows managed two. When the first line was finished they went on to the second, and the ships that were chained together had nowhere to go. It lasted until dark, and then until midnight. The Flemings had come down to the beach to watch. Later on they waited there with clubs for anyone who swam ashore.
+
+The French lost sixteen to twenty thousand men. That is what people said at the time, and it may be too many. One admiral was killed, and the other was hanged from his own mast. Edward had an arrow in his thigh. In England they said that if the fish there could talk, they would be talking French.
+
+Nobody wanted to tell Philip VI. In the end, it is said, they sent the court fool. “Sire,” he said, “the English are dreadful cowards.” The King asked why. “They hadn’t the courage to jump into the sea, like our brave Frenchmen.”
+
+After that no French fleet was in a state to carry an army to England, and the war was fought in France.
+
+=== calais1347
+@meta 1347.59|1347年8月4日|4 August 1347|e|加来六义民|The Burghers of Calais|百年战争|The Hundred Years’ War|1.858,50.951|EN FR
+@zb 城里饿了十一个月。爱德华三世要六个市民光着脚、脖子上套着绳子出来。
+@eb The town had been starved for eleven months. Edward III wanted six citizens to come out barefoot, with ropes round their necks.
+@key Kingdom of France|1347
+@who edward3|爱德华三世/Edward III|英格兰国王/King of England;philippa|菲利帕/Philippa of Hainault|王后/The Queen;eustache|厄斯塔什·德·圣皮埃尔/Eustache de Saint-Pierre|城里最有钱的人/The richest man in Calais;vienne|让·德·维埃纳/Jean de Vienne|守将/Governor
+@zh
+克雷西打完八天，爱德华三世到了加来城下。加来四面是沙子、沼泽和两道壕沟，大炮推不过去，挖地道一挖就是水。他说，那就等。
+
+他在城外盖了一座镇子，有街、有集市，每周三和周六赶集，还给镇子起了名字，王后也搬来住。国王守了十一个月，这是他一辈子围得最久的一座城。
+
+城里先把一千七百个没有用处的人送了出来，老人、女人和孩子。爱德华让他们吃了一顿饭，放过去了。后来城里又送出来五百人，这回没有放，那些人就死在两道防线中间。守将给法国国王写信：马吃完了，狗和老鼠也吃完了，再没有东西，只好吃人了。信给英格兰人截住，爱德华看完，盖上自己的印，替他转寄了过去。
+
+腓力六世带着大军来了，在南边的山上看了几天，没有路可以走，半夜拔营回去了。城里人看着营火灭掉，挂出白旗。
+
+爱德华在这里死了很多人，气还没有消。他说，要六个头面人物，光着头、光着脚，只穿衬衣，脖子上套绳子，手里拿着城门钥匙来见我，这六个归我处置，别人可以活。广场上没有人出声。最有钱的厄斯塔什·德·圣皮埃尔先站起来，后面跟了五个。
+
+国王看见他们，叫人去喊刽子手。身边的将军劝了一圈，没有用。王后菲利帕怀着孩子，跪下来说，我渡海来看你，从来没有求过你什么。国王站了半天，说，你今天要是在别处就好了。人归你了。王后给他们换衣服，吃饭，每人送了几个金币，放走了。
+
+这是编年史家傅华萨写的，他很会写。也有历史学家觉得，光脚和绳子是当时投降的一套礼节，谁都知道最后会饶。
+
+城里人大半给赶了出去，换了英格兰人进来住，一住两百一十一年。1889 年，罗丹给他们做了一组像，市政府本来想要英雄，看见六个又瘦又怕的人，不大高兴。罗丹说，就该是这样的。
+@en
+Eight days after Crécy Edward III arrived at Calais. There was sand all round it, and marsh, and a double ditch. Guns sank, and mines filled with water. Very well, he said, he would wait.
+
+He built a town outside the town. It had streets, and a market on Wednesdays and Saturdays, and a name, and the Queen came to live in it. He was there for eleven months. He never sat so long in front of any other place.
+
+Early on the garrison sent out seventeen hundred people who weren’t any use, the old and the women and children. Edward gave them a meal and let them through. Later they sent out five hundred more, and those he didn’t let through. They died between the lines. The governor wrote to the King of France that the horses had been eaten, and the dogs and the rats, and that there was nothing left now except one another. The English caught the messenger. Edward read the letter, put his own seal on it, and sent it on.
+
+Philip VI came with a large army, and looked at it for some days from the hills to the south. There was no way in. He left during the night. From the walls they watched the camp fires go out, and hung out a white flag.
+
+Edward had lost a great many men there and he was still angry. He wanted six of the leading citizens, he said, with bare heads and bare feet, in their shirts, with ropes round their necks and the keys of the town in their hands. He would do as he liked with those six, and the rest might live. There was silence in the market square. The richest man in Calais, Eustache de Saint-Pierre, got up first, and five others got up after him.
+
+When the King saw them he sent for the executioner. All his captains spoke to him, one after another, and it made no difference. Queen Philippa was expecting a child. She knelt down and said that she had crossed the sea to be with him, and had never asked him for anything. He stood there for some time. “I wish you had been somewhere else today,” he said. “They’re yours.” She had them given clothes and dinner and a few gold coins, and let them go.
+
+That is how Froissart tells it, and he was a very good writer. Some historians think that the bare feet and the ropes were simply the way that a surrender was done, and that everybody knew how it would end.
+
+Most of the people were turned out, and Englishmen came to live there, and stayed for two hundred and eleven years. In 1889 Rodin finished a group of the six. The council had been hoping for heroes. What they got was six thin, frightened men, and they weren’t pleased. Rodin said that that was how it would have been.
+
+=== poitiers1356
+@meta 1356.72|1356年9月19日|19 September 1356|b|普瓦捷战役|Battle of Poitiers|百年战争|The Hundred Years’ War|0.415,46.51|EN FR
+@zb 法国国王吸取了克雷西的教训，结果自己被抓走了。赎金是三百万金币。
+@eb The King of France had learned the lesson of Crécy, and was taken prisoner anyway. The price was three million gold crowns.
+@key Kingdom of France|1356
+@st 下马走过去/On foot this time|上午/Morning|1356.72|1356年9月19日/19 September 1356
+@st 从背后来的人/Somebody behind them|中午前后/Around noon|1356.721|1356年9月19日中午/19 September 1356, noon
+@col E=#b3262e F=#24458f
+b|E|*|e1|0.408,46.508|18,110|-30|黑太子/The Black Prince|m d=-70,34 k=f:en
+w|F|6|0|0.375,46.555 0.385,46.54 0.395,46.522|先锋骑兵/Mounted vanguard|e d=-12,-8 i=knight15,56,.3,-46,-4
+w|F|8|0|0.40,46.585 0.405,46.56 0.41,46.53|太子的一队，步行/The Dauphin, on foot|s d=14,-6 k=f:fra0 i=manarms,28,.4,34,0
+b|F|0|f3|0.40,46.60|16,80|-10|约翰二世/John II|e d=-14,-10
+w|F|8|1|0.40,46.58 0.405,46.555 0.412,46.527|约翰二世带最后一队上/John II with the last division|e d=-14,-6 k=f:fra0 i=manarms,28,.4,-34,0
+w|E|7|1|0.43,46.505 0.46,46.525 0.45,46.55 0.42,46.55|加斯科涅人绕到背后/The Gascons ride round|s d=14,6 i=knight15,56,.4,44,14
+w|E|7|1|0.412,46.515 0.414,46.525 0.413,46.535|全线下坡/Down the slope|e d=-24,24
+w|F|5|1|0.385,46.56 0.36,46.575 0.342,46.58|逃往普瓦捷/Flight to Poitiers|m d=0,-16 dash
+x|*|0.408,46.525|
+p|普瓦捷/Poitiers|*|0.34,46.58|e d=-10,-4
+p|努瓦耶修院/Nouaillé Abbey|*|0.415,46.507|s d=14,14
+g|米奥松河/Miosson|13|*|0.44,46.492|dk
+c|blackprince|E|en|*|0.50,46.47|黑太子爱德华/The Black Prince|威尔士亲王/Prince of Wales
+c|john2|F|fra0|*|0.50,46.60|约翰二世/John II|法国国王/King of France
+@tags 战役/Battle,百年战争/Hundred Years’ War
+@res 英格兰胜，法王被俘/English victory; the King of France captured
+@A en 英格兰与加斯科涅/England and Gascony;blackprince|黑太子爱德华/The Black Prince|威尔士亲王/Prince of Wales;captal|比什的让·德·格拉伊/Jean de Grailly|加斯科涅骑士/Gascon knight
+@B fra0 法兰西/France;john2|约翰二世/John II|国王/King;philipbold|腓力/Philip|十四岁的小儿子/His youngest son, fourteen
+@u longbow|约 6,000–8,000/6,000–8,000|不多/Few|军队/Army|约 1.1–1.6 万/11,000–16,000|约 2,500 阵亡，近 2,000 骑士被俘/About 2,500 killed, nearly 2,000 knights taken|knight15
+@zh
+英格兰国王的长子叫爱德华，后人叫他黑太子，为什么黑，没有人说得准。1356 年夏天，他从波尔多出发，在法国中部一路抢，大车装得满满的，走不快，在普瓦捷南边给约翰二世截住了。
+
+有位枢机主教两头跑，想劝和。黑太子愿意把抢的东西和俘虏都还回去，保证七年不打仗。约翰要他本人投降。于是又过了一天，这一天英格兰人用来挖沟了。
+
+约翰吸取了克雷西的教训：长弓专射马，那就不骑马。除了几百个骑兵先冲，别的骑士一律下马，把靴子的长尖头割掉，矛截短，穿着几十斤的铠甲，走上坡，穿过葡萄园和树篱。先冲的那几百骑兵，马还是给射倒了。接着太子那队走到了跟前，打了两个钟头，退了下来。第二队是国王的弟弟带的，看见前面退，他们也退了，还没有打。
+--
+剩下国王自己那队，人最多，也最能打。英格兰人箭都射光了，有的跑到前头，从死人身上往外拔箭。
+
+黑太子叫大家上马。一个加斯科涅骑士带了一百六十来人，从矮山后面绕过去，到了法国人背后，竖起圣乔治旗。法国人看见后面有旗子，不知道有多少人。
+
+约翰拿着战斧打到最后，十四岁的小儿子站在旁边喊：父亲，看右边！父亲，看左边！头盔打掉了，脸上在流血。十几个人围着他抢，都说是我抓的，差一点把他扯坏。他把手套给了一个说法语的骑士，那人是犯了事逃到英格兰那边去的法国人。
+
+晚上黑太子亲自给他端菜，不肯同桌坐下，说陛下今天打得比谁都好。
+
+赎金讲定三百万金币，够英格兰王室好几年的开销。约翰放回来筹钱，留下几个儿子当人质，有一个想老婆，跑了。约翰说，信用要是在别处都找不到了，也该在国王嘴里找得到。他自己回了伦敦，几个月以后死在那里，据说一直宴会不断，伦敦人很喜欢他。
+
+喊“看右边”的那个小儿子，父亲给了他勃艮第。他的孙子后来开门把英格兰人放了进来。
+@en
+The King of England’s eldest son was called Edward, and people since have called him the Black Prince. Nobody is sure why black. In the summer of 1356 he left Bordeaux and robbed his way across the middle of France. His wagons were so full that he couldn’t go fast, and south of Poitiers John II got in front of him.
+
+A cardinal rode up and down between them, trying to make peace. The Prince offered to give back the plunder and the prisoners, and not to fight for seven years. John wanted the Prince. That took up a day, and the English spent it digging.
+
+John had thought about Crécy. The archers shot the horses; very well, there would be no horses. A few hundred riders were to go first, and all the other knights were to walk. They cut the long points off their shoes, and shortened their lances, and went uphill in full armour, through vines and hedges. The few hundred went first, and their horses were shot. Then the Dauphin’s division got there on foot, fought for about two hours, and fell back. The next was led by the King’s brother. They saw the others coming back, and went back too, without having fought at all.
+--
+That left the King’s own division, which was the largest and the best. The English had no arrows left. Some of them ran out in front, and pulled them out of the dead.
+
+The Prince told everyone to get on their horses. A Gascon knight took about a hundred and sixty men round behind a low hill, came out at the back of the French, and put up the flag of St George. The French saw a flag behind them, and couldn’t tell how many people were under it.
+
+John fought to the end with a battle-axe. His youngest son was beside him, who was fourteen, calling out, “Father, look right! Father, look left!” His helmet was gone and his face was bleeding. A dozen men had hold of him, each shouting that the King was his, and they came near to doing him an injury. He gave his glove to a knight who spoke French. The man was a Frenchman, who had killed somebody at home and gone over to the English.
+
+That evening the Black Prince waited on him at supper and wouldn’t sit down at his table. Nobody, he said, had fought better that day.
+
+The ransom was fixed at three million gold crowns, which was several years’ income for the King of England. John was let out to raise it, and left some of his sons as security. One of them missed his wife, and ran away. If good faith couldn’t be found anywhere else, said John, it ought still to be found in the mouth of a king. He went back to London by himself, and died there a few months later. There had been a great many dinners, and the Londoners had liked him.
+
+The boy who had shouted “look right” was given Burgundy. It was his grandson who let the English in.
+
+=== troyes1420
+@meta 1420.385|1420年5月21日|21 May 1420|e|《特鲁瓦条约》|The Treaty of Troyes|百年战争|The Hundred Years’ War|4.074,48.297|EN FR,Duchy of Burgundy
+@zb 发疯的法国国王签了字，把王位给英格兰国王，把亲儿子叫作“所谓的太子”。
+@eb The mad King of France signed his crown over to the King of England, and referred to his own son as “the so-called Dauphin”.
+@key Kingdom of France|1420
+@who henry5|亨利五世/Henry V|英格兰国王/King of England;charles6|查理六世/Charles VI|法国国王，神志不清/King of France, not in his right mind;isabeau|伊萨博/Isabeau of Bavaria|王后/The Queen;philipgood|好人腓力/Philip the Good|勃艮第公爵/Duke of Burgundy;catherinev|凯瑟琳/Catherine|公主，新娘/Princess, and the bride
+@zh
+查理六世当太子的时候挺好的。二十三岁那年夏天，他骑马穿过树林，一个侍从打瞌睡，长矛碰到了别人的头盔，当的一声。国王拔出剑来，砍死了自己的好几个随从。从那以后他时好时坏，坏的时候不认识王后，不肯洗澡，还觉得自己是玻璃做的，叫人在衣服里缝铁条，怕碰碎。这样过了三十年。
+
+国王管不了事，叔叔和堂兄弟抢着管，分成两派，互相暗杀。1419 年两派在一座桥上见面讲和，太子的人当场一斧头劈死了勃艮第公爵。勃艮第人气得投了英格兰。一百年以后，有个修士拿着公爵的头骨给法国国王看，指着上面的窟窿说：陛下，英格兰人就是从这个洞里进来的。
+
+英格兰的亨利五世这时候已经拿下了诺曼底。1420 年 5 月 21 日，大家在特鲁瓦的大教堂里签字：亨利娶公主凯瑟琳，老国王活着的时候还是国王，死了以后王位归亨利和他的子孙。太子呢，条约里叫“所谓的太子”，不许任何人跟他来往。这句话是他亲爹盖的印，他亲妈在旁边。太子后来一直为这件事睡不好，不知道自己是不是亲生的。
+
+十二天以后结了婚。骑士们准备比武庆祝，新郎说，明天去围桑斯，在那里可以比个够。公主的蜜月是在一座又一座被围的城外头过的，据说亨利每天给她安排一小时音乐。
+
+眼看就成了。亨利三十五岁，查理五十多，还疯着。1422 年 8 月，亨利得痢疾死了。不到两个月，查理六世也死了。只要再撑五十几天，他就是法国国王。
+
+两顶王冠一起落在他儿子头上。这孩子九个月大，后来发现，外公的病也传给了他。
+@en
+Charles VI had been a perfectly good king to begin with. One hot day, when he was twenty-three, he was riding through a wood when a page nodded off, and the page’s lance knocked against somebody’s helmet. It rang. The King drew his sword and killed several of his own people. After that he was sometimes well and sometimes not. When he wasn’t, he didn’t know the Queen, and wouldn’t be washed. He believed that he was made of glass, and had iron rods sewn into his clothes in case he broke. This went on for thirty years.
+
+Since the King couldn’t govern, his uncles and cousins competed to do it for him. There were two parties, and they murdered each other. In 1419 the two sides met on a bridge to make peace, and one of the Dauphin’s men put an axe into the Duke of Burgundy’s head. The Burgundians were so angry that they joined the English. A hundred years later a monk showed the Duke’s skull to a king of France. “Sire,” he said, “that is the hole by which the English came into France.”
+
+By then Henry V had Normandy. On 21 May 1420 they signed the treaty in Troyes cathedral. Henry was to marry the Princess Catherine. The old king would go on being king as long as he lived, and after that the crown would go to Henry and his children. As for the Dauphin, the treaty called him “the so-called Dauphin”, and nobody was to have anything to do with him. His father had put his seal to that, with his mother standing by. It kept the young man awake for years. He was never sure whose son he was.
+
+The wedding was twelve days later. The knights were getting ready for a tournament. Tomorrow, said the bridegroom, they were going to besiege Sens, and they could all do as much jousting there as they liked. Catherine spent her honeymoon outside one besieged town after another. Henry is said to have arranged for her to have an hour of music every day.
+
+It had very nearly worked. Henry was in his thirties and Charles was past fifty and mad. In August 1422 Henry died of dysentery. Charles died too, not two months later. If Henry had lasted another fifty-odd days he would have been King of France.
+
+Both crowns went to his son, who was nine months old. It turned out later that he had inherited his grandfather’s illness as well.
+
+=== rouen1431
+@meta 1431.41|1431年5月30日|30 May 1431|e|贞德被烧死|The burning of Joan of Arc|百年战争|The Hundred Years’ War|1.094,49.443|EN FR
+@zb 六十来个神学家审一个十九岁的农家姑娘，审了几个月。定罪的理由里有一条是她穿男人衣服。
+@eb Some sixty learned men spent months questioning a farmer’s daughter of nineteen. One of the charges was that she wore trousers.
+@key Kingdom of France|1431
+@who joan|贞德/Joan of Arc|十九岁/Aged nineteen;cauchon|皮埃尔·科雄/Pierre Cauchon|博韦主教，主审/Bishop of Beauvais, presiding;charles7|查理七世/Charles VII|法国国王/King of France;bedford|贝德福德公爵/Duke of Bedford|英格兰摄政/Regent for the English
+@zh
+1430 年 5 月，贞德在贡比涅城外给勃艮第人抓住了。她出城冲了一阵，退回来的时候，吊桥已经拉起来了。勃艮第人问有没有人要买。法国国王查理七世的王冠是她陪着去戴上的，他没有出声。英格兰人出了一万镑。
+
+英格兰人不能说她是打仗赢的，那就只能说她是跟魔鬼勾结。审判放在鲁昂，主审是博韦主教科雄，他自己的教区已经给法军收了回去，心里很不痛快。旁边坐着六十来个神学家和法学家，多数从巴黎大学请来。贞德没有律师，关在城堡里，脚上锁着链子，看守是英格兰兵，照规矩本来应该由修女看管。
+
+她不识字，可是很会答话。有人问：你觉得自己蒙受天恩吗？这是个圈套，说是，就是狂妄；说不是，就是认罪。她说：要是没有，求上帝给我；要是有，求上帝让我留着。在场的书记说，问的人都愣住了。又有人问，圣米迦勒向你显现的时候，有没有穿衣服？她说：你以为上帝没有东西给他穿吗？
+
+问了几个月。5 月 24 日，把她带到墓地，刽子手的车停在旁边，她在一张纸上画了个圈，认了错，改判终身监禁，换回女装。过了几天，她又穿上了男装。有人说，是看守把女装拿走了；她自己说，在一群男人中间，这样穿妥当些。穿回去就算重犯，重犯要烧死。
+
+5 月 30 日上午，在老市场。她要一个十字架，一个英格兰兵用两根小木棍给她绑了一个。有位修士从教堂里拿来长柄的十字架，举着让她看，一直举到最后。骨灰扔进了塞纳河。国王的一位秘书回去的路上说：我们完了，我们烧死了一个圣人。
+
+二十五年以后，法国打赢了，国王觉得自己的王冠不能是女巫给的，重新审了一遍，请来一百多个证人，判她无罪。1920 年教廷封她为圣人。
+@en
+In May 1430 Joan was captured by the Burgundians outside Compiègne. She had led a sally, and when she got back to the bridge it had been pulled up. The Burgundians asked whether anybody wanted to buy her. Charles VII of France had been crowned with her standing beside him. He said nothing. The English paid ten thousand pounds.
+
+The English couldn’t very well say that she had won. They had to say that she had been helped by the devil. The trial was at Rouen, and the judge was Pierre Cauchon, Bishop of Beauvais. The French had taken back his diocese and he felt strongly about it. About sixty theologians and lawyers sat with him, most of them from the University of Paris. Joan had no lawyer. She was kept in the castle, in leg-irons, with English soldiers to guard her. By the rules it should have been nuns.
+
+She couldn’t read, but she could answer. Did she believe that she was in God’s grace? It was a trap. If she said yes, that was presumption, and if she said no, that was a confession. “If I am not,” she said, “may God put me there, and if I am, may God keep me there.” One of the clerks said that the people who had asked were dumbfounded. Somebody else wanted to know whether St Michael had been wearing any clothes when he appeared to her. “Do you think,” she said, “that God has nothing to dress him in?”
+
+It went on for months. On 24 May they took her to a cemetery, with the executioner’s cart standing by. She put a mark on a piece of paper and took it all back. The sentence was prison for life, and she was to dress as a woman. A few days later she was wearing men’s clothes again. Some said that the guards had taken the dress away. She said that it was more suitable when one was living among men. It counted as a relapse, and for a relapse the penalty was burning.
+
+It was done on the morning of 30 May in the Old Market. She asked for a cross, and an English soldier made her one out of two bits of stick. A friar fetched the crucifix from the church and held it up where she could see it, until the end. The ashes were thrown into the Seine. One of the King of England’s secretaries said, on his way home, “We are lost. We have burned a saint.”
+
+Twenty-five years later the French had won, and it didn’t suit the King to have got his crown from a witch. There was a second trial, with more than a hundred witnesses, and she was found innocent. In 1920 the Church made her a saint.
+
+=== castillon1453
+@meta 1453.54|1453年7月17日|17 July 1453|b|卡斯蒂永战役|Battle of Castillon|百年战争|The Hundred Years’ War|-0.02,44.85|EN FR
+@zb 百年战争的最后一仗。一位七十来岁的英格兰老将，没穿铠甲，冲向三百门炮。
+@eb The last battle of the Hundred Years’ War. An English commander of about seventy charged three hundred guns without any armour on.
+@key Kingdom of France|1453
+@st 尘土是马扬起来的/It was only the horses|7月17日清晨/Early morning|1453.54|1453年7月17日/17 July 1453
+@st 冲向炮口/Up to the guns|上午/Later that morning|1453.541|1453年7月17日上午/17 July 1453
+@col E=#b3262e F=#24458f
+w|E|7|0|-0.24,44.915 -0.17,44.90 -0.10,44.875 -0.055,44.862|塔尔博特从利布尔讷连夜赶来/Talbot marches through the night from Libourne|m d=20,-22 k=f:en i=knight15,56,.35,0,30
+b|F|*|f1|-0.012,44.848|22,70|80|比罗兄弟的炮营/The Bureau brothers’ camp|s d=16,14 k=f:fra
+w|F|4|0|-0.005,44.843 0.02,44.842 0.05,44.846|把马赶出营去/The horses are sent away|s d=10,16 dash
+w|E|8|1|-0.055,44.856 -0.04,44.849 -0.022,44.848|塔尔博特冲壕沟/Talbot at the ditch|e d=-14,16 k=f:en
+i|gun_siege|58|1|-0.012,44.858|
+w|F|6|1|0.02,44.875 0.0,44.862 -0.022,44.853|布列塔尼骑兵/Breton cavalry|s d=12,-8 i=knight15,56,.3,40,-6
+x|1|-0.024,44.849|
+p|卡斯蒂永/Castillon|*|-0.043,44.853|m d=-20,-12
+p|利布尔讷/Libourne|*|-0.243,44.915|m d=0,-12
+g|多尔多涅河/Dordogne|15|*|-0.10,44.838|dk
+c|talbot|E|en|*|-0.17,44.83|塔尔博特/John Talbot|什鲁斯伯里伯爵/Earl of Shrewsbury
+c|bureau|F|fra|*|0.05,44.80|让·比罗/Jean Bureau|炮兵总管/Master of the King’s guns
+@tags 战役/Battle,百年战争/Hundred Years’ War
+@res 法兰西胜/French victory
+@A fra 法兰西/France;bureau|让·比罗/Jean Bureau|炮兵总管，律师出身/Master of the guns, once a lawyer
+@B en 英格兰/England;talbot|约翰·塔尔博特/John Talbot|什鲁斯伯里伯爵/Earl of Shrewsbury;lisle|莱尔子爵/Viscount Lisle|他的儿子/His son
+@u gun_siege|约 300 门/About 300|未受损/None lost|火炮/Guns|没有带来/Left behind|0|0
+@u knight15|约 7,000–1 万/7,000–10,000|约 100/About 100|军队/Army|约 6,000–9,000/6,000–9,000|约 4,000 伤亡被俘/About 4,000 killed, wounded or taken|longbow
+@zh
+贞德死后，查理七世慢慢学会了当国王。他养了一支常年领饷的军队，又把大炮交给一对姓比罗的兄弟管。哥哥让·比罗从前是巴黎的律师兼收税的，懂算术。英格兰人占的那些城堡，以前围一座要半年，现在几天轰开一座，一年里收回了诺曼底。
+
+波尔多那边归英格兰国王三百年了，酒都卖到伦敦去，不愿意当法国人，写信来请塔尔博特。塔尔博特七十岁上下，跟法国打了一辈子，法国妈妈拿他的名字吓小孩。他从前被俘过，放回来的条件是发誓不再披甲跟法国国王打仗。
+
+1453 年 7 月，比罗去围卡斯蒂永，先不管城，花四天挖了一座营，壕沟弯弯曲曲，后面摆了三百门炮。塔尔博特夜里走了三十公里来解围，天亮前打掉了外面的一队弓箭手，叫人开几桶酒，准备休息。这时候城里有人来报信：法国人跑了，看，尘土！
+--
+那是比罗叫马夫把马赶出去，营里太挤。
+
+塔尔博特没有等步兵到齐，骑一匹白马就去了，大家下马，他不下，年纪大了。他身上是件红丝绒袍子，没有铠甲，说话算话。走近了才看见有壕沟，有土墙，有那么多炮口。有人劝他等一等。他说，打。
+
+一炮能打穿五六个人。英格兰人冲了一个钟头，还真有人把旗子插上了土墙。后来布列塔尼骑兵从侧面出来，塔尔博特的马给炮打中，压住了他的腿，一个法国弓箭手拿斧子砍死了他，不知道是谁。儿子莱尔不肯自己走，也死在旁边。第二天传令官来认人，脸认不出来，伸手到他嘴里摸，摸到少了一颗后牙，才知道是他。
+
+一百年前在克雷西，是骑士往长弓上冲；这回轮到长弓手往炮口上冲。十月波尔多投降。仗就这么停了，没有签和约，也没有人宣布结束。英格兰只剩下加来。法国人在他死的地方立了个小碑，今天还在田里。
+@en
+After Joan died Charles VII learned, slowly, how to be a king. He kept an army that was paid all the year round. He gave the guns to two brothers called Bureau, and the elder, Jean, had been a lawyer and tax-collector in Paris, and could do sums. An English castle used to take six months. Now it took a few days, and they had Normandy back in a year.
+
+Bordeaux had belonged to the kings of England for three hundred years. It sold its wine to London, and didn’t want to be French, and it wrote to ask for Talbot. Talbot was about seventy. He had fought the French all his life, and French mothers frightened their children with him. They had captured him once, and before they let him go he had sworn never again to put on armour against the King of France.
+
+In July 1453 Bureau went to besiege Castillon. He took no notice of the town at first. He spent four days digging a camp, with a ditch that went in and out, and he put three hundred guns behind it. Talbot marched twenty miles through the night. Before it was light he had chased off some archers, and he had a few barrels opened and told everybody to rest. Then someone came from the town. The French were running away. Look at the dust!
+--
+It was the grooms. The camp was crowded, and Bureau had told them to take the horses somewhere else.
+
+Talbot didn’t wait for the rest of the infantry. He went on a white horse. Everyone else got down to fight, but he was too old for that and stayed in the saddle. He was wearing a red velvet gown and no armour, because he had promised. When they were near enough they could see a ditch and a bank, and a great many guns. Somebody suggested that they wait. He said no.
+
+One shot could go through five or six men. The English kept at it for an hour, and somebody actually got a flag on to the bank. Then the Breton cavalry came in from the side. A cannon-ball hit Talbot’s horse and it fell on his leg, and a French archer killed him with an axe without knowing who he was. His son Lisle wouldn’t leave him, and died there too. The next day a herald came to look for him. He couldn’t tell by the face. He put a finger into the mouth and felt for a missing tooth, and then he knew.
+
+At Crécy, a century before, it had been knights riding at archers. Now it was archers running at cannon. Bordeaux surrendered in October, and after that the war just stopped. Nobody signed anything and nobody said that it was over. The English had Calais, and nothing else. The French put up a small monument where Talbot died. It is still there, in a field.

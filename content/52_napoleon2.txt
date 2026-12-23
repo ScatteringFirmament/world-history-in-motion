@@ -1,0 +1,415 @@
+=== toulon1793
+@meta 1793.95|1793年9–12月|September–December 1793|b|土伦之围|Siege of Toulon|拿破仑战争|Napoleon|5.93,43.10|FR EN SP
+@zb 炮兵上尉波拿巴二十四岁，指着地图说，打这个小岬角，不用打城。
+@eb Captain Bonaparte of the artillery was twenty-four. He pointed at a small headland on the map. Take that, he said, and never mind the town.
+@key French First Republic|1793
+@st 没有恐惧的炮台/The battery of the men without fear|9–12月/September–December|1793.85|1793年11月/November 1793
+@st 夺下小直布罗陀/Little Gibraltar|12月17日夜/Night of 17 December|1793.96|1793年12月17日/17 December 1793
+@col F=#1f3b82 E=#b3262e
+b|E|*|e1|5.93,43.122|18,90|0|联军占着的土伦/Toulon, held by the Allies|m d=0,-24 k=f:uk1
+b|E|0|e2|5.905,43.088|16,60|60|马尔格雷夫堡（小直布罗陀）/Fort Mulgrave, “Little Gibraltar”|s d=16,14
+i|galleon|62|*|5.945,43.092|
+w|F|7|0|5.85,43.125 5.87,43.115 5.885,43.10|波拿巴的炮/Bonaparte’s guns|m d=0,-24 k=f:fr i=gun18,54,.6,-44,0
+w|F|8|1|5.875,43.085 5.89,43.086 5.905,43.089|雨夜强攻/The assault in the rain|e d=-14,14 k=f:fr i=line_nap,24,.3,-10,-30
+w|E|7|1|5.925,43.105 5.945,43.09 5.965,43.065|舰队撤走/The fleet leaves|s d=14,14 k=f:uk1 dash
+x|1|5.907,43.09|
+g|内港/Inner harbour|14|*|5.915,43.105|dk
+g|地中海/Mediterranean|17|*|5.98,43.055|dk
+c|napoleon|F|fr|*|5.84,43.07|波拿巴/Bonaparte|炮兵上尉，二十四岁/Captain of artillery, aged 24
+c|hood|E|uk1|*|5.99,43.12|胡德/Lord Hood|英国舰队司令/British admiral
+@tags 围城/Siege,法国大革命/French Revolution
+@res 共和军胜/Republican victory
+@A fr 法兰西共和国/French Republic;napoleon|拿破仑·波拿巴/Napoleon Bonaparte|炮兵/Artillery;dugommier|迪戈米耶/Dugommier|第三任司令/The third commander
+@B uk1 英国、西班牙与保王党/Britain, Spain and French royalists;hood|胡德/Samuel Hood|海军上将/Admiral;ohara|奥哈拉/Charles O’Hara|总督，被俘/Governor, captured
+@u line_nap|约 3.2 万/About 32,000|约 2,000/About 2,000|军队/Army|约 1.7–1.8 万/17,000–18,000|约 4,000/About 4,000|line18
+@zh
+1793 年夏天，土伦的居民受不了巴黎的断头台，把港口和法国地中海舰队一起交给了英国人。
+
+来围城的共和军先后换了三位司令，第一位从前是画家，第二位是医生，见了血就不舒服。炮兵的头受了伤，正好有个科西嘉上尉路过，就留下了。上尉把手按在地图上说，土伦在这儿。大家看了看，他指的是一个小岬角，离城好几里。画家对旁边的人说，这家伙地理不行。
+
+他的意思是，占了那里，炮就能打到港里的船，船一走，城就没有了。英国人也看出来了，在那里修了座堡，叫小直布罗陀。他到处找炮、找马、找火药，在堡对面修了一座炮台，离得太近，炮手死光了一批又一批，没有人肯去。他竖了块牌子：没有恐惧的人的炮台。从此总有人抢着去。
+
+11 月底一次突围，法国人抓到了总督奥哈拉。这位将军十二年前在约克镇替康沃利斯交过剑，这回轮到自己。
+--
+第三位司令听得进话。12 月 17 日夜里下着大雨，他问要不要改天，波拿巴说，下雨不碍事。打了三个钟头，拿下来了，波拿巴的马给打死，大腿上挨了英国兵一矛。天亮以后他说，明天，最迟后天，我们在土伦吃晚饭。
+
+胡德一看，当天下令撤。英国军官西德尼·史密斯放火烧法国的船，火药船炸了，烧掉十来条，大半没有来得及烧。码头上挤满了要跟着走的人，小船坐翻了好几条，走掉了一万多，更多的没有走成。
+
+共和军进城，把留下的人排成一排一排枪毙，死了七八百。报告里给这座城改了名字，叫山岳港。
+
+波拿巴升了准将，从上尉到将军，用了四个月。推荐他的信上写：这个人要是不提拔，他会自己提拔自己。
+@en
+In the summer of 1793 the people of Toulon had had enough of the guillotine in Paris, and handed the harbour to the British, with the whole of the French Mediterranean fleet in it.
+
+The army that came to get it back had three commanders in turn. The first had been a painter. The second was a doctor, and didn’t like the sight of blood. The head of the artillery had been wounded, and a captain from Corsica who was passing through was given the job. He put his finger on the map. “Toulon is there,” he said. It was a small headland some way from the town. The painter remarked to somebody that the fellow didn’t know much geography.
+
+What he meant was that guns on that headland could hit the ships. If the ships left, the town was finished. The British saw it too, and built a fort there, which they called Little Gibraltar. He collected guns and horses and powder from all over the south, and put a battery opposite the fort. It was so near that one set of gunners after another was killed, and nobody would go. He had a notice put up: The Battery of the Men Without Fear. After that there were always volunteers.
+
+At the end of November there was a sortie, and the French caught the Governor, General O’Hara. Twelve years earlier he had handed over the sword at Yorktown on behalf of Cornwallis. Now it was his own.
+--
+The third commander was willing to listen. On the night of 17 December it was pouring, and he asked whether they shouldn’t wait. Bonaparte said that the rain would do no harm. It took three hours. His horse was killed, and an English soldier put a pike into his thigh. In the morning he told them that they would have supper in Toulon the next day, or the day after that at the latest.
+
+Hood saw how it was and gave the order to leave the same day. Sidney Smith was sent to burn the French ships. A powder-ship blew up. About ten were destroyed, but there wasn’t time for most of them. The quays were full of people who wanted to go too, and boats turned over with the weight. More than ten thousand got away, and more than that didn’t.
+
+The Republicans came in, and lined up people who had stayed, and shot seven or eight hundred of them. In the reports the town was given a new name, Port-la-Montagne.
+
+Bonaparte was made a brigadier-general. He had been a captain four months before. “Promote this man,” somebody wrote to Paris, “or he’ll promote himself.”
+
+=== lodi1796
+@meta 1796.355|1796年5月10日|10 May 1796|b|洛迪战役|Battle of Lodi|拿破仑战争|Napoleon|9.503,45.314|FR AT
+@zb 一座两百米的木桥，对面架着大炮。士兵给二十六岁的将军起了个外号：小班长。
+@eb A wooden bridge two hundred yards long, with guns at the other end. Afterwards the soldiers gave their general, who was twenty-six, a nickname: the Little Corporal.
+@key French First Republic|1796
+@st 隔河打炮/Guns across the river|5月10日中午/Midday|1796.355|1796年5月10日/10 May 1796
+@st 冲过桥去/Over the bridge|傍晚/Early evening|1796.356|1796年5月10日傍晚/10 May 1796, evening
+@col F=#1f3b82 A=#c08a1e
+w|F|7|0|9.455,45.285 9.475,45.298 9.492,45.308|波拿巴追到洛迪/Bonaparte follows them to Lodi|e d=-12,10 k=f:fr i=line_nap,24,.3,-14,-30
+b|F|0|f1|9.496,45.312|14,50|60|法军的炮/French guns|m d=-36,-22
+b|A|01|a1|9.518,45.319|18,80|60|奥军后卫/Austrian rearguard|s d=16,4 k=f:hab
+w|F|5|0|9.49,45.322 9.505,45.335 9.525,45.34|骑兵去上游找浅滩/The cavalry look for a ford|m d=0,-16 i=cuirass,56,.5,40,-10
+w|F|8|1|9.497,45.312 9.503,45.3145 9.514,45.318|掷弹兵冲桥/The grenadiers rush the bridge|e d=-16,16 k=f:fr i=grenadier,24,.1,-20,-30
+w|F|5|1|9.545,45.335 9.54,45.328 9.527,45.322|骑兵总算赶到/The cavalry arrive at last|s d=10,-14 i=cuirass,56,.3,44,6
+w|A|6|1|9.525,45.315 9.555,45.305 9.585,45.30|退向克雷马/Retreat towards Crema|m d=60,34 dash
+x|1|9.508,45.316|
+p|洛迪/Lodi|*|9.498,45.314|e d=-40,0
+g|阿达河/Adda|15|*|9.515,45.295|dk
+c|napoleon|F|fr|*|9.445,45.325|波拿巴/Bonaparte|意大利军团司令/Commander, Army of Italy
+c|sebottendorf|A|hab|*|9.57,45.335|泽博滕多夫/Sebottendorf|后卫司令/Rearguard commander
+@tags 战役/Battle,法国大革命战争/French Revolutionary Wars
+@res 法军胜/French victory
+@A fr 法兰西/France;napoleon|拿破仑·波拿巴/Napoleon Bonaparte|司令，二十六岁/Commander, aged 26;massena|马塞纳/André Masséna|师长/Divisional general
+@B hab 奥地利/Austria;sebottendorf|泽博滕多夫/Sebottendorf|将军/General
+@u line_nap|约 1.6 万/About 16,000|约 500–1,000/500–1,000|军队/Army|约 9,500/About 9,500|约 2,000，多数被俘/About 2,000, mostly prisoners|line18
+@zh
+1796 年春天，督政府把最穷的一支军队交给二十六岁的波拿巴，两天以后他结了婚，再过两天就上路了。意大利军团的士兵没有鞋，没有饷，三个人轮着穿一件大衣。老将军们看见来的是个小个子，见面先掏出老婆的画像给大家看，都觉得好笑。他把帽子一戴，开始问话，大家就不笑了。
+
+一个月里打了六仗，撒丁退出了战争。奥地利人往东退，波拿巴追，5 月 10 日追到洛迪。奥军主力已经走了，留下后卫守着阿达河上的一座木桥，两百来米长，桥那头架着十几门炮。两边隔河打了几个钟头，波拿巴自己跑到河边帮着瞄准炮口，那是班长干的活。
+--
+傍晚六点来钟，掷弹兵在城墙后面排好队，大鼓一敲，喊着“共和国万岁”冲上桥去。
+
+冲到一半给霰弹打停了。几位将军跑到最前面，才又往前推。有的兵看见河水不深，顺着桥桩滑下去，趟着水从底下放枪。去上游找浅滩的骑兵这时候也绕过来了。奥军丢下炮就走。
+
+其实这座桥不打也行，奥军第二天自己就撤了，主力一个也没有抓到。不过士兵们回到营里，商量了一下，把他从新兵升成了班长。以后就叫“小班长”，一直叫到滑铁卢。
+
+五天以后他进了米兰。很多年以后他在岛上说，洛迪那天晚上，我第一次觉得自己不是个普通的将军，看见世界在我脚底下跑，好像我给带到了天上。
+@en
+In the spring of 1796 the government gave the poorest army it had to Bonaparte, who was twenty-six. He got married a week later, and left two days after that. The soldiers in Italy had no shoes and no pay, and there was one overcoat to three men. The older generals saw a small man come in who began by showing them his wife’s portrait, and they thought that he was funny. Then he put his hat on and asked them some questions, and they stopped thinking so.
+
+In a month he fought six battles and knocked Sardinia out of the war. The Austrians drew back to the east and he went after them. On 10 May he came to Lodi. Their main army had already left. The rearguard was holding a wooden bridge over the Adda, some two hundred yards long, with a dozen or more guns at the far end. They fired across the river at each other for several hours. Bonaparte went down to the bank himself and helped to aim the guns. That was a corporal’s job.
+--
+About six o’clock the grenadiers formed up behind the town wall. The drums began, and they shouted “Vive la République!” and ran on to the bridge.
+
+Halfway across the grapeshot stopped them. Several generals pushed through to the front, and then they got going again. Some of the men saw that the water wasn’t deep. They slid down the piles, and stood in it and fired from there. By then the cavalry had found a ford upstream and come round. The Austrians left their guns and went.
+
+He needn’t have done it. The Austrians would have been gone the next day, and he didn’t catch their army. But when the soldiers got back to camp they talked it over, and promoted him from recruit to corporal. They called him the Little Corporal right up to Waterloo.
+
+He was in Milan five days later. Many years afterwards, on an island, he said that it was on the evening of Lodi that he had first thought of himself as something out of the ordinary. He had seen the world rushing away under his feet, as if he were being carried up into the sky.
+
+=== marengo1800
+@meta 1800.45|1800年6月14日|14 June 1800|b|马伦哥战役|Battle of Marengo|拿破仑战争|Napoleon|8.69,44.89|FR AT
+@zb 下午三点输了，五点赢了。那个说“还来得及再打赢一仗”的人，开打就死了。
+@eb It was lost at three and won at five. The man who said that there was still time to win another battle was killed at the start of it.
+@key French First Republic|1800
+@st 早上输掉的那一仗/The battle he lost|上午九点到下午三点/9 a.m. to 3 p.m.|1800.45|1800年6月14日/14 June 1800
+@st 下午赢回来的那一仗/The battle he won|下午五点以后/After 5 p.m.|1800.451|1800年6月14日傍晚/14 June 1800, evening
+@col F=#1f3b82 A=#c08a1e
+w|A|8|0|8.625,44.91 8.65,44.90 8.675,44.893|梅拉斯过河/Melas crosses the river|m d=-10,-26 k=f:hab i=line18,54,.3,0,34
+w|A|6|0|8.63,44.92 8.68,44.935 8.72,44.92|奥特的侧翼/Ott on the flank|m d=20,-44
+b|F|0|f1|8.69,44.893|14,90|15|维克托与拉纳/Victor and Lannes|s d=16,-10 k=f:fr
+w|F|6|0|8.70,44.888 8.74,44.882 8.775,44.88|且战且退/A fighting retreat|m d=50,34 dash
+w|F|8|1|8.82,44.87 8.79,44.876 8.765,44.88|德塞赶回来/Desaix comes back|s d=14,8 k=f:fr i=line_nap,24,.3,10,-30
+w|F|7|1|8.775,44.90 8.758,44.892 8.752,44.884|凯勒曼的骑兵/Kellermann’s cavalry|s d=12,-10 i=cuirass,58,.2,44,8
+b|A|1|a2|8.745,44.883|14,60|15|扎赫的纵队/Zach’s column|e d=-16,14
+w|A|6|1|8.73,44.886 8.68,44.895 8.635,44.908|逃回亚历山德里亚/Flight to Alessandria|m d=0,-22 dash
+x|*|8.755,44.882|
+p|马伦哥/Marengo|0|8.677,44.892|m d=0,26
+p|亚历山德里亚/Alessandria|*|8.615,44.913|e d=-10,-6
+p|圣朱利亚诺/San Giuliano|*|8.762,44.878|m d=20,30
+g|博尔米达河/Bormida|14|*|8.635,44.885|dk
+c|napoleon|F|fr|*|8.88,44.84|波拿巴/Bonaparte|第一执政/First Consul
+c|desaix|F|fr|1|8.86,44.92|德塞/Desaix|将军，当天阵亡/General, killed that day
+c|melas|A|hab|*|8.575,44.87|梅拉斯/Melas|奥军司令，七十一岁/Austrian commander, aged 71
+@tags 战役/Battle,第二次反法同盟/Second Coalition
+@res 法军胜/French victory
+@A fr 法兰西/France;napoleon|拿破仑·波拿巴/Napoleon Bonaparte|第一执政/First Consul;desaix|德塞/Louis Desaix|将军/General;kellermannf|凯勒曼（小）/Kellermann the younger|骑兵/Cavalry
+@B hab 奥地利/Austria;melas|梅拉斯/Michael von Melas|司令/Commander;zach|扎赫/Anton von Zach|参谋长，被俘/Chief of staff, captured
+@u line_nap|约 2.8 万/About 28,000|约 5,800/About 5,800|军队/Army|约 3.1 万/About 31,000|约 9,400/About 9,400|line18
+@zh
+当上第一执政以后，波拿巴要亲自去意大利走一趟。五月他带人翻过大圣伯纳德山口，雪还没有化，炮管塞在掏空的树干里拖上去。画家大卫画的是他骑着一匹前蹄腾空的白马，实际上骑的是一头骡子，有个当地人牵着，还滑了一跤。
+
+他断定奥地利老将梅拉斯要跑，就把部队分头派出去堵路。6 月 14 日早上，梅拉斯没有跑，三万多人从亚历山德里亚出来，过河直接打过来了。波拿巴手里只有两万多，开头还以为是假的。
+
+打到下午三点，法军退了六七公里。梅拉斯七十一岁，摔了两次马，胳膊受了伤，觉得已经赢了，叫参谋长扎赫去追，自己回城，派人往维也纳送捷报。
+--
+早上派出去的人里有德塞，刚从埃及回来的，听见炮声，自己掉头往回走。五点钟左右到了，浑身是泥。波拿巴问他怎么看。他看看表说：这一仗输光了，不过才五点钟，还来得及再打赢一仗。
+
+他带着一个师迎上去，刚一接火，一颗子弹打穿胸口，当场就死了，身边的兵都没有注意到。这时候法军一辆弹药车炸了，扎赫的纵队愣了一下，凯勒曼的四百多骑兵正好从侧面冲进去。十几分钟，两千多人放下了枪，扎赫也在里头，后面的人掉头就跑，跑过河去。
+
+第一封捷报已经在去维也纳的路上了。第二天梅拉斯签了停战，把半个北意大利交了出来。
+
+波拿巴后来把报告改了三遍，一遍比一遍显得早有安排，德塞的迟到也变成了计划。那天晚上他说，要是能在战场上抱一抱德塞，今天该多好。
+
+据说那晚厨子什么也找不到，拿一只鸡、几个番茄、几只虾炒了炒，就是马伦哥鸡。多半是后来巴黎的饭馆编的，不过挺好吃。
+@en
+Now that he was First Consul Bonaparte wanted to see to Italy himself. In May he took an army over the Great St Bernard, while it was still deep in snow. The gun-barrels were dragged up in hollowed-out tree trunks. In David’s painting he is on a white horse with its front legs in the air. He was really on a mule, with a local man leading it, and it slipped.
+
+He was sure that Melas, the old Austrian commander, was going to run away, and he sent off his troops in several directions to stop him. On the morning of 14 June Melas didn’t run away. He came out of Alessandria with more than thirty thousand men, crossed the river, and attacked. Bonaparte had some twenty thousand to hand. At first he thought that it couldn’t be serious.
+
+By three in the afternoon the French had been pushed back about four miles. Melas was seventy-one. He had had two horses killed under him, and had hurt his arm. He considered that he had won. He left the pursuit to his chief of staff, Zach, and went back to town to send the news to Vienna.
+--
+One of the generals who had been sent away that morning was Desaix, only just back from Egypt. He had heard the guns and turned round without being told. He got there about five, covered with mud. Bonaparte asked him what he thought. Desaix looked at his watch. “This battle is completely lost,” he said. “But it’s only five o’clock. There’s time to win another.”
+
+He led a division forward, and almost at once a bullet went through his chest. The men beside him didn’t even notice. Then a French ammunition wagon blew up. Zach’s column stood still for a moment, and in that moment Kellermann came in from the side with some four hundred horsemen. In a quarter of an hour more than two thousand men had thrown down their muskets, and Zach was one of them. The rest ran, all the way back over the river.
+
+The good news was already on the road to Vienna. The next day Melas signed an armistice, and gave up half of northern Italy.
+
+Bonaparte rewrote the report three times. Each time it had gone more according to plan, until in the end even Desaix had been late on purpose. That evening he said what a day it would have been, if he could have embraced Desaix on the battlefield.
+
+They say that the cook couldn’t find anything that night but a chicken, some tomatoes and a few crayfish, and that this was chicken Marengo. It was most likely made up by a restaurant in Paris. It’s quite good.
+
+=== code1804
+@meta 1804.218|1804年3月21日|21 March 1804|e|《拿破仑法典》|The Napoleonic Code|拿破仑战争|Napoleon|2.337,48.856|FR
+@zb 同一天早上，他在城外沟里枪毙了一位亲王，在城里公布了一部民法典。
+@eb Early that morning a prince was shot in a ditch, on his orders. Later the same day he gave France a civil code.
+@key French First Republic|1804
+@who napoleon|拿破仑·波拿巴/Napoleon Bonaparte|第一执政/First Consul;cambaceres|康巴塞雷斯/Cambacérès|第二执政，法学家/Second Consul, a lawyer;portalis|波塔利斯/Portalis|起草人/Draftsman
+@zh
+大革命以前，伏尔泰说过，在法国旅行，换法律比换马还勤。南边用罗马法，北边用习惯法，全国三百多种。大革命又加上了一万四千多条，互相打架。
+
+第一执政波拿巴找了四位老法学家，说，给你们几个月。草稿拿出来，在参政院逐条讨论，开了一百零二次会，他自己主持了五十七次，常常开到半夜，看见有人打瞌睡就说，醒醒，才两点钟，我们得对得起国民给的工资。他在军队里关过禁闭，手边只有一本罗马法，翻熟了，这时候引出来，把专家吓了一跳。
+
+1804 年 3 月 21 日公布，两千两百八十一条。人人在法律面前平等，长子不能独吞家产，结婚归市政厅管，买了革命时候没收的地，就是你的。句子写得又短又清楚，作家司汤达说他写小说的时候，每天早上读两页，好找找调子。
+
+也有写得很清楚的坏处。第两百一十三条：丈夫保护妻子，妻子服从丈夫。太太不经丈夫同意不能卖自己的东西，不能打官司，丈夫可以为通奸离婚，太太要等他把情妇领回家来才行。这些条文多半是照他的意思写的，法国改了一百六十年才改干净。
+
+也是 3 月 21 日，凌晨三点，樊尚城堡的壕沟里，波旁家的当甘公爵被枪毙了。人是从外国绑来的，坟在审判以前就挖好了。有人评论说：这比犯罪还糟，这是个错误。
+
+他后来在岛上说：我真正的光荣，不是打赢了四十仗，滑铁卢会把那些都抹掉。有一样东西什么也抹不掉，就是我的民法典。它到今天还在用。
+@en
+Before the Revolution Voltaire said that a traveller in France changed his laws more often than his horses. The south had Roman law, the north had its customs, and there were over three hundred kinds. The Revolution had added more than fourteen thousand decrees, and a good many of them contradicted one another.
+
+Bonaparte got four elderly lawyers and gave them a few months. Then the draft was gone through, clause by clause, in a hundred and two meetings. He took the chair at fifty-seven of them. They often went on until after midnight. “Wake up, gentlemen,” he said when he saw people nodding. “It’s only two o’clock. We must earn our salaries.” He had once been locked up as a young officer with nothing to read but a volume of Roman law, and now he quoted it, which astonished the experts.
+
+It was published on 21 March 1804, and had 2,281 articles. Everyone was equal before the law. The eldest son didn’t get everything. You were married at the town hall. If you had bought land that the Revolution had confiscated, it was yours. The sentences were short and clear. When Stendhal was writing a novel he read a page or two every morning to get the tone right.
+
+The bad parts are clear as well. Article 213: the husband owes protection to his wife, and the wife obedience to her husband. She couldn’t sell anything or go to law unless he agreed. He could divorce her for adultery. She could divorce him only if he brought the woman home to live with them. A good deal of this was his own idea, and it took France a hundred and sixty years to get rid of the last of it.
+
+At about three in the morning on that same 21 March, the Duke of Enghien, who was a Bourbon, was shot in the moat of the castle of Vincennes. He had been kidnapped abroad, and his grave had been dug before the trial. “It’s worse than a crime,” somebody said. “It’s a mistake.”
+
+Years later, on his island, he said that his real glory wasn’t the forty battles he had won. Waterloo would wipe those out. What nothing would wipe out was his Civil Code. It is still in use.
+
+=== eylau1807
+@meta 1807.104|1807年2月7–8日|7–8 February 1807|b|埃劳战役|Battle of Eylau|拿破仑战争|Napoleon|20.65,54.385|FR RU PR
+@zb 暴风雪里打了十四个钟头，谁也没有赢。内伊看着雪地说：杀了这么多人，什么结果也没有。
+@eb They fought for fourteen hours in a snowstorm and nobody won. “What a massacre,” said Ney, looking at the snow, “and all for nothing.”
+@key Kingdom of Prussia|1807
+@st 奥热罗走错了路/Augereau loses his way|2月8日上午/Morning, 8 February|1807.105|1807年2月8日/8 February 1807
+@st 缪拉的一万骑兵/Murat’s ten thousand|中午到夜里/Noon to night|1807.106|1807年2月8日下午/8 February 1807, afternoon
+@col F=#1f3b82 R=#2f6b4a P=#5c666e
+b|R|*|r1|20.675,54.40|20,130|20|本尼希森/Bennigsen|s d=18,-22 k=f:ru
+i|gun18|58|*|20.66,54.415|
+b|F|01|f1|20.635,54.388|16,110|20|拿破仑，墓地/Napoleon, by the churchyard|e d=-24,46 k=f:fr
+w|F|7|0|20.625,54.395 20.64,54.40 20.66,54.402|奥热罗的军/Augereau’s corps|m d=-60,-20 i=line_nap,24,.3,-30,-10
+w|F|6|0|20.72,54.345 20.705,54.36 20.695,54.375|达武从南面来/Davout from the south|s d=12,10
+w|F|9|1|20.64,54.392 20.66,54.396 20.68,54.402|缪拉的冲锋/Murat’s charge|m d=-60,-26 k=f:fr i=cuirass,62,.1,-10,34
+w|F|6|1|20.72,54.35 20.71,54.37 20.70,54.385|达武/Davout|s d=12,10
+w|P|7|1|20.66,54.44 20.71,54.42 20.715,54.395|莱斯托克，普鲁士军/Lestocq’s Prussians|m d=0,-16 k=f:pru i=line18,54,.3,44,0
+w|F|5|1|20.60,54.44 20.62,54.425 20.64,54.415|内伊，天黑才到/Ney, after dark|e d=-10,-4
+x|*|20.665,54.398|
+p|埃劳/Eylau|*|20.638,54.386|m d=-10,38
+c|napoleon|F|fr|*|20.56,54.36|拿破仑/Napoleon|皇帝/Emperor
+c|bennigsen|R|ru|*|20.79,54.425|本尼希森/Bennigsen|俄军司令/Russian commander
+@tags 战役/Battle,第四次反法同盟/Fourth Coalition
+@res 不分胜负/Indecisive
+@A fr 法兰西/France;napoleon|拿破仑/Napoleon|皇帝/Emperor;murat|缪拉/Joachim Murat|骑兵/Cavalry;augereau|奥热罗/Augereau|元帅，发着烧/Marshal, running a fever
+@B ru 俄国与普鲁士/Russia and Prussia;bennigsen|本尼希森/Levin August von Bennigsen|司令/Commander;lestocq|莱斯托克/Lestocq|普军/Prussian corps
+@u line_nap|约 7.5 万/About 75,000|约 1.5–2.5 万/15,000–25,000|军队/Army|约 7.6 万/About 76,000|约 1.5–2.5 万/15,000–25,000|line18
+@zh
+普鲁士垮了，俄国人还在。1807 年 2 月，两边在东普鲁士的雪地里撞上了，晚上为了抢几间有屋顶的房子，在埃劳镇打了半夜。没有抢到的人睡在雪里，零下十几度。
+
+第二天早上，俄国人四百门炮，法国人两百门，面对面轰。拿破仑等达武从南面来，叫奥热罗先上去顶一阵。奥热罗发高烧，脸上包着围巾，叫人把自己绑在马上。刚走出去，大雪对着脸刮过来，看不见路，全军走斜了，走到七十门俄国大炮跟前。雪停的时候，他们离炮口只有几百步。半个钟头，一个军差不多没有了。
+
+有个团给围在小丘上，不肯退。拿破仑的传令官骑一匹会咬人的母马去接他们的鹰旗，回来的时候只剩他一个。
+--
+俄国人冲到了镇边的墓地，离拿破仑只有几十米，他站着不动，说，胆子真大。然后对缪拉说：你就让我们给这些人吃掉吗？
+
+缪拉带着八十个中队，一万多骑兵，排在雪地里冲过去，冲穿了两道俄国步兵，冲到头，转个身，又冲回来。这是历史上最大的骑兵冲锋之一，换来的是时间。
+
+下午达武把俄国人的左边压弯了，眼看要赢，八千普鲁士人从北面绕过来，又把它顶直了。这是普鲁士剩下的全部家当。天黑以后内伊才到，两边都打不动了。半夜俄国人先走，所以拿破仑说自己赢了。
+
+雪地里躺着四万人左右。内伊骑马走过去，说了那句话。拿破仑平时看过战场就走，这回留了八天，写信给皇后说，这个地方盖满了死人和伤员，看着叫人难受。画家来画这个场面，他点名要画上他伸出手来的样子。
+@en
+Prussia had collapsed, but the Russians were still there. In February 1807 the two armies ran into each other in the snow in East Prussia. On the first evening they fought half the night for the town of Eylau, because it had roofs. The rest slept in the open, in a dozen degrees of frost.
+
+In the morning the Russians had four hundred guns and the French had two hundred, and they stood and fired at each other. Napoleon was waiting for Davout, who was coming up from the south. He told Augereau to attack in the meantime. Augereau had a high fever. He had a scarf round his head, and had to be tied on to his horse. As soon as they set off a snowstorm blew into their faces. They couldn’t see, and they drifted to one side, and when the snow cleared they were a few hundred paces from seventy Russian guns. In half an hour there was hardly any corps left.
+
+One regiment was cut off on a mound and wouldn’t retreat. An officer went to bring away its eagle, on a mare that was known for biting people. He came back, and it didn’t.
+--
+The Russians got as far as the churchyard, only yards from Napoleon. He stood where he was. “What audacity,” he said. Then he turned to Murat. “Are you going to let those people eat us up?”
+
+Murat had eighty squadrons, more than ten thousand horsemen. They went across the snow and through two lines of Russian infantry, and when they got to the end they turned round and came back through them again. It was one of the largest cavalry charges there has ever been. What it won was time.
+
+In the afternoon Davout bent the Russian left right back, and it looked like a victory. Then eight thousand Prussians came round from the north and pushed it straight again. They were all that Prussia had left. Ney arrived after dark, and by then nobody could do any more. In the middle of the night the Russians went away first. That was why Napoleon said that he had won.
+
+There were about forty thousand men lying in the snow. Ney rode past them and said what he said. As a rule Napoleon looked at a battlefield and moved on. This time he stayed for eight days. The place was covered with dead and wounded, he wrote to the Empress, and it weighed on one. When a painter was sent for he said how he was to be shown. He was to be stretching out his hand.
+
+=== tilsit1807
+@meta 1807.52|1807年6月25日–7月9日|25 June – 9 July 1807|e|木筏上的《提尔西特和约》|The raft at Tilsit|拿破仑战争|Napoleon|21.888,55.083|FR RU PR
+@zb 两位皇帝在河中间的木筏上见面，普鲁士国王在岸上淋雨。
+@eb Two emperors met on a raft in the middle of a river. The King of Prussia stood on the bank in the rain.
+@key Kingdom of Prussia|1807
+@who napoleon|拿破仑/Napoleon|法国皇帝/Emperor of the French;alexanderi|亚历山大一世/Alexander I|俄国沙皇/Emperor of Russia;fw3|腓特烈·威廉三世/Frederick William III|普鲁士国王/King of Prussia;louise|路易丝王后/Queen Louise|普鲁士王后/Queen of Prussia
+@zh
+1807 年 6 月，拿破仑在弗里德兰把俄军压在河湾里打垮了，沙皇亚历山大决定讲和。两军中间隔着涅曼河，谁也不肯先到对岸去，法国工兵就在河中央扎了一个大木筏，上面搭了间小屋，挂着两位皇帝名字的头一个字母，朝着普鲁士这边的，没有挂普鲁士国王的。
+
+6 月 25 日中午，两条小船同时划出去，拿破仑先到，站在筏子上扶了沙皇一把。据说亚历山大头一句话是：陛下，我跟您一样恨英国人。拿破仑说，那和平就算成了。两个人在里头谈了两个钟头。普鲁士国王腓特烈·威廉三世裹着一件俄国大衣，骑马在岸上来回走，走到水没过马的膝盖。
+
+后来十几天，两位皇帝一起阅兵、骑马、吃饭，互相换勋章，拿破仑在信里说，他要是个女人，我想我会爱上他。普鲁士国王跟在后面，拿破仑问他衣服上那么多扣子怎么扣。
+
+普鲁士人请出了王后路易丝。她最恨拿破仑，还是穿上白裙子来了，求他把马格德堡留下。拿破仑夸她的裙子，问是不是意大利的料子。晚饭的时候他递给她一朵玫瑰，她说，那得连马格德堡一起。他说，夫人，递玫瑰的是我，接的是您。
+
+7 月签约：普鲁士丢掉一半土地和人口，波兰那块变成华沙公国，俄国答应跟着封锁英国。地图上的欧洲，从此分成两个人的。
+
+过了五年，也是六月，拿破仑又到了涅曼河边，这回他带着四十五万人过了河。
+@en
+In June 1807 Napoleon trapped the Russians in a bend of the river at Friedland, and the Emperor Alexander decided to make peace. The two armies were on opposite sides of the Niemen, and neither emperor could very well be the first to cross. So the French engineers built a raft and anchored it in the middle. There was a little house on it, with the initials of both emperors. Nobody had put up the King of Prussia’s.
+
+At midday on 25 June two boats set off. Napoleon got there first, and gave the Tsar a hand up. Alexander is supposed to have begun by saying, “Sire, I hate the English as much as you do.” “In that case,” said Napoleon, “peace is made.” They were inside for two hours. Frederick William III of Prussia had borrowed a Russian overcoat. He rode up and down the bank, and at one point into the water, until it was over the horse’s knees.
+
+For the next fortnight the two emperors reviewed troops and went riding and dined together, and gave each other medals. If Alexander had been a woman, Napoleon wrote, he thought that he would have fallen in love with him. The King of Prussia followed along behind. Napoleon asked him how he managed all those buttons.
+
+The Prussians sent for Queen Louise. Nobody hated Napoleon more than she did. She put on a white dress and came, and asked him to leave them Magdeburg. He admired the dress, and wanted to know whether it was Italian. At dinner he offered her a rose. She would take it, she said, if Magdeburg came with it. “Madame,” he said, “I am the one who is offering it, and you are the one who is accepting.”
+
+By the treaties, in July, Prussia lost half its land and half its people. The Polish part became the Duchy of Warsaw. Russia promised to help shut the English out of Europe. The Continent now belonged to two people.
+
+Five years later, in June again, Napoleon was back at the Niemen. That time he went across it, with four hundred and fifty thousand men.
+
+=== berezina1812
+@meta 1812.905|1812年11月26–29日|26–29 November 1812|b|别列津纳河渡河|Crossing the Berezina|拿破仑战争|Napoleon|28.35,54.32|FR RU
+@zb 桥给俄国人烧了，河水刚刚化冻。四百个荷兰工兵下到冰水里去搭桥，活着回家的没有几个。
+@eb The Russians had burned the bridge and the river had just thawed. Four hundred engineers, most of them Dutch, stood in the icy water and built two more. Hardly any of them got home.
+@key Russian Empire|1812
+@st 骗过对岸/A feint to the south|11月25–26日/25–26 November|1812.903|1812年11月26日/26 November 1812
+@st 桥上/The bridges|11月27–29日/27–29 November|1812.91|1812年11月28日/28 November 1812
+@col F=#1f3b82 R=#2f6b4a
+w|F|7|0|28.62,54.27 28.52,54.30 28.40,54.325|拿破仑主力/Napoleon’s main body|m d=30,-20 k=f:fr i=line_nap,24,.3,30,12
+w|F|4|0|28.50,54.225 28.47,54.18 28.44,54.15|佯装往南/A pretence of going south|s d=12,10 dash
+b|R|0|r1|28.46,54.215|14,70|20|奇恰戈夫守着对岸/Chichagov on the far bank|e d=-16,0 k=f:ru
+w|R|5|0|28.44,54.20 28.41,54.175 28.40,54.155|被引到南边去/Drawn off southwards|e d=-12,0 dash
+w|F|7|1|28.37,54.325 28.345,54.32 28.31,54.30 28.25,54.28|过桥往西/Over the bridges and west|e d=-10,-14 k=f:fr
+b|F|1|f1|28.385,54.33|14,80|0|维克托挡住后面/Victor holds the rear|m d=-110,-76
+w|R|7|1|28.46,54.355 28.43,54.345 28.40,54.335|维特根施泰因/Wittgenstein|s d=12,-8 k=f:ru i=cossack,54,.3,40,6
+w|R|6|1|28.42,54.24 28.37,54.265 28.33,54.29|奇恰戈夫赶回来/Chichagov comes back|s d=12,10 k=f:ru
+x|1|28.355,54.322|
+p|斯图江卡/Studyanka|*|28.365,54.322|s d=10,18
+p|鲍里索夫/Borisov|*|28.50,54.23|s
+g|别列津纳河/Berezina|15|*|28.33,54.345|dk
+c|eble|F|fr|*|28.25,54.36|埃布莱/Jean Baptiste Eblé|管架桥的将军/General of the bridging train
+c|chichagov|R|ru|*|28.30,54.20|奇恰戈夫/Chichagov|海军上将/Admiral
+@tags 战役/Battle,远征俄国/Invasion of Russia
+@res 法军突围，损失惨重/The French get away, at a terrible price
+@A fr 法军残部/What was left of the French army;napoleon|拿破仑/Napoleon|皇帝/Emperor;eble|埃布莱/Jean Baptiste Eblé|工兵/Engineers;victor|维克托/Claude Victor|后卫/Rearguard
+@B ru 俄国/Russia;chichagov|奇恰戈夫/Pavel Chichagov|西岸/West bank;wittgenstein|维特根施泰因/Wittgenstein|东岸/East bank
+@u line_nap|能打的约 3–4 万，掉队的约 4 万/30,000–40,000 fit to fight, about 40,000 stragglers|约 2.5 万，另有上万平民和掉队的人/About 25,000, and ten thousand or more stragglers and civilians|军队/Army|约 6 万参战/About 60,000 engaged|约 1 万/About 10,000|cossack
+@zh
+从莫斯科往回走了五个星期。六月过涅曼河的时候有四十多万人，现在能拿枪的只有三四万，后面跟着差不多一样多的掉队的、伤的、当兵的家眷。前面是别列津纳河，唯一的桥给俄国人烧了。平时这时候河早该冻上，偏偏化了冻，河面一百来米宽，漂着冰块。两边各有一支俄国军队。
+
+皇帝几天前下令把架桥的船烧掉，好让马去拉炮。管架桥的老将军埃布莱没有全听，偷偷留下了两座铁匠炉、几车煤和六箱工具。
+
+11 月 25 日，拿破仑派人在下游大张旗鼓地打听渡口，砍木头，对岸的奇恰戈夫果然往南去了。二十多公里以北的斯图江卡村，工兵们拆房子做桥架。26 日早上，四百来个工兵脱了衣服下水，水到肩膀，一次只能站十五分钟。埃布莱五十四岁，跟着下去了好几回。一杯热酒也没有。下午一点，第一座桥通了。三个钟头以后，走炮车的那座也通了。
+--
+头两天，有编制的部队排着队过去了，拿破仑也过去了。桥断了三次，工兵下水修了三次。
+
+晚上桥是空的。埃布莱叫岸边的几万人赶快走，他们围着火，太累了，说明天再走。
+
+28 日，俄国人到了，两岸一起打。炮弹落到人堆里，所有人同时往桥上挤，车翻了，后面的踩着前面的走。维克托带着后卫，多半是德意志人和波兰人，从早上顶到晚上，半夜最后过河。
+
+埃布莱接到命令，29 日早上七点烧桥。他等到将近九点，火点起来的时候，对岸还有一万多人，有的往火里跑，有的往冰上跳。哥萨克来了。
+
+皇帝脱身了，将军和军官也大都脱身了，第二年靠他们又拉起一支军队。那四百个工兵，活到最后的不到几十个。埃布莱一个月以后死在柯尼斯堡，升官的命令送到的时候，人已经埋了。法语里到现在还拿“别列津纳”这个词，说一败涂地。
+@en
+They had been walking back from Moscow for five weeks. More than four hundred thousand of them had crossed the Niemen in June. Now there were thirty or forty thousand who could still hold a gun, and behind them about as many again, stragglers and wounded and soldiers’ families. In front was the Berezina, and the Russians had burned the only bridge. It ought to have been frozen by then. It had just thawed, and was a hundred yards wide, with ice floating in it. There was a Russian army on each side.
+
+A few days earlier the Emperor had ordered the bridging train to be burned, so that the horses could pull guns. Old General Eblé, who was in charge of it, hadn’t quite done as he was told. He had kept two field forges, some wagons of coal, and six cases of tools.
+
+On 25 November Napoleon had people go downstream, asking about fords in loud voices and chopping down trees. Admiral Chichagov, on the other side, marched off to the south. Some miles upstream, at the village of Studyanka, the engineers were taking the houses to pieces to make trestles. On the morning of the twenty-sixth about four hundred of them undressed and got into the water. It came up to their shoulders, and nobody could stand more than a quarter of an hour of it. Eblé was fifty-four, and he went in too, several times. There wasn’t so much as a glass of brandy. The first bridge was open at one o’clock. The one for the guns was ready three hours later.
+--
+For two days the regular troops marched over in order, and Napoleon with them. The bridge broke three times, and three times the engineers went back in and mended it.
+
+At night there was nobody on it. Eblé begged the thousands of people on the bank to cross while they could. They were sitting round their fires. They were tired, and said that they would go tomorrow.
+
+On the twenty-eighth the Russians arrived on both sides. Shells fell in the crowd, and everybody rushed for the bridges at once. Wagons turned over, and people climbed over other people. Victor held the rear from morning until dark. Most of his men were Germans and Poles. They crossed last, in the middle of the night.
+
+Eblé’s orders were to burn the bridges at seven the next morning. He waited until nearly nine. When they were set alight there were still more than ten thousand people on the other side. Some ran into the flames, and some jumped on to the ice. Then the Cossacks came.
+
+The Emperor had got away, and so had most of the generals and officers, and the next year he built another army round them. Of the four hundred engineers a few dozen at most lived to see the end of it. Eblé died in Königsberg a month later. When his promotion arrived he had already been buried. In French, a bérézina is still the word for a complete disaster.
+
+=== elba1814
+@meta 1814.31|1814年4月20日|20 April 1814|e|拿破仑去厄尔巴岛|Napoleon goes to Elba|拿破仑战争|Napoleon|10.33,42.813|FR AT RU PR EN
+@zb 欧洲给了他一座小岛。他在岛上修路、种橄榄、管垃圾，十个月以后觉得太小了。
+@eb Europe gave him a small island. He mended its roads, planted olives and saw to the rubbish, and after ten months it was too small.
+@key First French Empire|1814
+@who napoleon|拿破仑/Napoleon|退位的皇帝/Emperor, retired;louis18|路易十八/Louis XVIII|新国王/The new king;campbell|坎贝尔/Neil Campbell|英国来的看守/British commissioner
+@zh
+1814 年 3 月底，联军进了巴黎。拿破仑在枫丹白露，还想打，元帅们不肯了。内伊说，军队听将军的。4 月 6 日他签了退位书。
+
+联军很大方：皇帝的称号保留，厄尔巴岛归他当国王，每年两百万法郎。4 月 12 日夜里，他吞了一包毒药，是从俄国撤退的时候就挂在脖子上的，放了两年，药性过了，吐了一夜，没有死成。他说，连死也不要我。
+
+20 日，他在宫门口跟老近卫军告别，吻了军旗，老兵们都哭了。往南走的路上，老百姓的情绪很不一样，在普罗旺斯有人往车上扔石头，他换上俄国军官的大衣和白帽徽，一路装成别人。
+
+岛上一万两千人，他从早上五点开始管：修路，挖下水道，种桑树橄榄树，规定每家要有厕所，设计了一面有三只蜜蜂的旗子，还检阅一支有十六条小船的海军。妈妈和妹妹来了，情人来住了两天，皇后没有来，她跟一位奥地利军官去游山玩水了。
+
+答应的两百万一个法郎也没有给。维也纳那边在商量，要把他搬到更远的岛上去。
+
+1815 年 2 月 26 日，看守他的英国人坎贝尔去佛罗伦萨看医生，也看朋友。他带着一千来人上船走了。3 月 1 日上岸，往巴黎走，派来抓他的军队在拉弗雷的山口拦住了他。他一个人走到枪口前面，解开大衣说：第五团的弟兄，你们要是有谁想杀自己的皇帝，我在这儿。没有人开枪。内伊答应国王，要把他装在铁笼子里带回来，后来带着人投了过去。
+
+3 月 20 日晚上他睡在巴黎的宫里。据说巴黎的报纸二十天里换了几个叫法：先是吃人的恶魔登陆，然后是科西嘉的妖怪，然后是波拿巴，最后是皇帝陛下。这多半是后来编的笑话。
+@en
+The Allies entered Paris at the end of March 1814. Napoleon was at Fontainebleau and still wanted to fight, but the marshals had had enough. The army, said Ney, would obey its generals. On 6 April he signed.
+
+The Allies were generous. He could go on calling himself Emperor. He would have the island of Elba to rule, and two million francs a year. On the night of the twelfth he took poison. He had worn it round his neck ever since the retreat from Russia. It was two years old and had gone off. He was sick all night, and in the morning he was alive. Even death didn’t want him, he said.
+
+On the twentieth he said goodbye to the Old Guard in front of the palace, and kissed the flag, and the old soldiers cried. People felt differently further south. In Provence they threw stones at the carriage. He put on a Russian officer’s coat and a white cockade, and pretended to be somebody else.
+
+There were twelve thousand people on Elba, and he began governing them at five in the morning. He mended roads, and dug drains, and planted mulberries and olives. Every house was to have a lavatory. He designed a flag with three bees on it, and inspected his navy, which had sixteen small boats. His mother came, and one of his sisters, and a lady whom he had known in Poland came for two days. The Empress didn’t come. She was seeing the lakes with an Austrian officer.
+
+Not one franc of the two million was paid. In Vienna they were talking of moving him to some island further off.
+
+In February 1815 Campbell, the Englishman who was supposed to be watching him, went to Florence to see his doctor, and also a friend. On the twenty-sixth Napoleon sailed with about a thousand men. He landed on 1 March and set off for Paris. At Laffrey the troops that had been sent to stop him were drawn up across the road. He walked up to them by himself and opened his coat. “Soldiers of the Fifth,” he said, “if there is one of you who wants to kill his Emperor, here I am.” Nobody fired. Ney had promised the King to bring him back in an iron cage. He went over to him with all his men.
+
+On the night of 20 March he slept in the palace in Paris. They say that the newspapers went through several names for him in those three weeks. First the cannibal had left his lair, and then it was the Corsican ogre, and then Bonaparte, and finally His Majesty the Emperor. It is probably a joke that somebody made up afterwards.
+
+=== sthelena1821
+@meta 1821.34|1821年5月5日|5 May 1821|e|拿破仑死在圣赫勒拿岛|Napoleon dies on St Helena|拿破仑战争|Napoleon|-5.683,-15.95|EN FR
+@zb 最近的陆地在一千九百公里以外。他在那里打完了最后一仗，对手是个管伙食的总督。
+@eb The nearest land was twelve hundred miles away. He fought his last campaign there, against a governor who counted the bottles.
+@key British Colonial Empire|1821
+@who napoleon|拿破仑/Napoleon|囚徒/Prisoner;lowe|哈德森·洛/Sir Hudson Lowe|总督/Governor;lascases|拉斯卡斯/Las Cases|记录的人/The man who took notes;betsy|贝琪·巴尔科姆/Betsy Balcombe|十三岁的邻居/A neighbour, aged thirteen
+@zh
+滑铁卢以后，他想去美国，英国军舰堵着港口。他索性上了英国船，说来投靠英国的法律。英国的法律不知道该拿他怎么办，内阁把他送到了圣赫勒拿岛。船走了十个星期。那座岛在大西洋正中间，拿破仑念书的时候在笔记本上抄过它的名字，后面只写了三个字：小岛屿。
+
+头两个月他住在一户英国人家的凉亭里，跟他家十三岁的女儿贝琪玩。贝琪拿他的剑指着他，问他是不是真的吃小孩。那是他过得最好的一段。
+
+后来搬进了山上的朗伍德，木头房子，潮湿，老鼠多到在餐桌底下跑，据说有一只从他帽子里跳了出来。总督哈德森·洛是个很怕出事的人，派了两千多兵、好几条军舰守着，每天要军官亲眼看见他两回，信要拆，酒瓶要数。信封上写“拿破仑皇帝”，他就退回去，因为英国只承认波拿巴将军。拿破仑躲在百叶窗后面，在上面挖了两个洞，拿望远镜看外面的人。两个人一共见过六次面，最后一次他当面把对方骂了一顿，再也不见了。
+
+剩下的事是说话。每天口述，几个随从轮流记，一仗一仗重打一遍，这回都打得很好，输的那些都怪别人。拉斯卡斯记的那本后来成了十九世纪最畅销的书之一。滑铁卢没有打完的仗，在这里打赢了。
+
+他的胃越来越疼，父亲也是这个病死的。1821 年 5 月 5 日，下着暴雨，傍晚五点四十九分断气，五十一岁。听见的最后几个词是：法兰西，军队，军队的头，约瑟芬。
+
+墓碑上刻什么，两边谈不拢，法国人要“拿破仑”，总督要加上“波拿巴”。最后一个字也没有刻。
+
+十九年以后法国来接他，棺材打开，人差不多还是原来的样子。
+@en
+After Waterloo he meant to go to America, but there were British ships outside the harbour. So he went on board one of them, and announced that he put himself under the protection of British law. British law didn’t know what to do with him. The Cabinet sent him to St Helena, and it took ten weeks to get there. It is in the middle of the Atlantic. When he was a schoolboy he had copied its name into an exercise book. All that he had written after it was “small island”.
+
+For the first two months he lived in a summer-house belonging to an English family, and played with their daughter Betsy, who was thirteen. She held him up with his own sword, and asked whether it was true that he ate children. He was never so happy there again.
+
+Then he was moved up the hill to Longwood. It was a damp wooden house, with so many rats that they ran about under the dinner table, and one is said to have jumped out of his hat. The Governor, Sir Hudson Lowe, was a man who lived in terror of something going wrong. He had more than two thousand soldiers, and warships going round and round. An officer had to set eyes on the prisoner twice a day. Letters were opened, and the bottles were counted. If anything came addressed to the Emperor Napoleon he sent it back, since the British had heard only of a General Bonaparte. Napoleon stayed behind his shutters. He cut two holes in them, and watched people through a telescope. The two men met six times. At the last meeting he told Lowe exactly what he thought of him, and he never saw him again.
+
+What was left was talking. He dictated every day, and the gentlemen who had come with him took turns to write it down. He fought all his battles again. They went very well this time, and where they hadn’t it was somebody else’s fault. Las Cases’s book of it was one of the best-sellers of the century. The battle that he had lost at Waterloo he won there.
+
+The pain in his stomach got worse. It was what his father had died of. On 5 May 1821 there was a storm, and at eleven minutes to six in the evening he died. He was fifty-one. The last words that anybody could make out were “France, the army, head of the army, Josephine.”
+
+They couldn’t agree what to put on the stone. The French wanted “Napoleon”, and the Governor wanted “Bonaparte” after it. In the end nothing was put on it at all.
+
+Nineteen years later the French came to fetch him. They opened the coffin, and he looked very much as he had before.

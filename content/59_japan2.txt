@@ -1,0 +1,321 @@
+=== taika645
+@meta 645.53|645年7月10日|10 July 645|e|大化改新|The Taika coup|日本古代|Old Japan|135.82,34.475|JP
+@zb 有人在给天皇念外国来的贺表，念着念着手抖起来。旁边的柱子后面站着拿剑的人。
+@eb Somebody was reading a letter from abroad to the Empress, and his hands began to shake. There were men with swords behind the pillars.
+@key Asuka Japan|645
+@who nakanooe|中大兄皇子/Prince Naka no Ōe|二十岁，后来的天智天皇/Aged 19, later Emperor Tenji;kamatari|中臣镰足/Nakatomi no Kamatari|同谋，藤原家的祖先/Conspirator, and ancestor of the Fujiwara;iruka|苏我入鹿/Soga no Iruka|权臣/The man in power
+@zh
+那时候的日本，天皇坐在上面，说了算的是苏我家。苏我家信佛，修寺庙，也修自己的坟，叫老百姓来修，叫“陵”，这个字本来只有天皇能用。苏我入鹿还逼死了圣德太子的全家。
+
+中臣镰足想扳倒他，要找一位皇子出头。据说有一回踢球，中大兄皇子的鞋飞了出去，镰足捡起来，跪着递上，两个人就认识了。为了说话方便，他们一起去听一位从唐朝留学回来的先生讲课，在路上商量。
+
+645 年 7 月 10 日，宫里举行仪式，说是朝鲜三国的使者来进贡。入鹿疑心重，剑从不离身，请了个逗趣的人哄他解了下来。一位同谋的大臣念贺表，刺客躲在柱子后面，吓得把刚吃的饭都吐了，不敢出来。念表的人快念完了，汗流下来，声音发抖。入鹿问他抖什么，他说，离天皇太近，害怕。中大兄大喊一声冲了出去，一剑砍在入鹿肩上。入鹿爬到女天皇脚下说，我有什么罪？天皇站起来，走进里屋去了。外面下着大雨，尸体盖着席子扔在院子里。
+
+第二天入鹿的父亲放火烧了自己家，据说很多史书也烧在里面。
+
+然后照唐朝的样子改：头一回用年号，叫大化；土地和人都归国家，按户口分田、收税；设官，修路，定首都。真正做成用了五十年，不少诏书是后人写漂亮了补上去的。
+
+镰足临死的时候，天皇赐他一个姓，叫藤原。以后几百年，日本说了算的换成了藤原家。
+@en
+In those days Japan had a sovereign, and the people who decided things were the Soga. The Soga were great Buddhists and built temples. They also built tombs for themselves, with conscripted labour, and used a word for them that belonged to the imperial family. Soga no Iruka had driven the whole of Prince Shōtoku’s family to their deaths.
+
+Nakatomi no Kamatari wanted to be rid of him, and needed a prince. The story is that they were playing football one day when Prince Naka no Ōe’s shoe flew off. Kamatari picked it up and gave it back to him on his knees, and that was how they met. So as to be able to talk, they both took lessons from a scholar who had been in China, and plotted on the way there.
+
+On 10 July 645 there was a ceremony at the palace. It was given out that envoys had come from the three Korean kingdoms. Iruka was suspicious and never went without his sword. An entertainer made him laugh, and got him to take it off. One of the conspirators was to read the address. The swordsmen were behind the pillars, and so frightened that they had brought up their breakfast. They didn’t come out. The reader was getting near the end. He was sweating, and his voice shook. Iruka asked him what was the matter. He said that it was being so close to the Empress. Then the Prince gave a shout and ran out himself, and cut Iruka across the shoulder. Iruka crawled to the Empress’s feet and asked what he had done. She got up and went into the next room. It was pouring outside. They put the body in the courtyard with a mat over it.
+
+The next day his father set fire to his own house, and it is said that a good many chronicles were burned with it.
+
+Then they did everything as it was done in Tang China. For the first time there was an era name, Taika, which means Great Change. The land and the people were to belong to the state. There would be a census, and fields given out by household, and taxes, and officials, and roads, and a capital. It really took fifty years, and some of the edicts were written up afterwards by people who wrote better.
+
+When Kamatari was dying the Emperor gave him a new surname, Fujiwara. For the next few centuries the people who decided things in Japan were the Fujiwara.
+
+=== genji1008
+@meta 1008.9|1008年11月|November 1008|e|紫式部写《源氏物语》|Murasaki Shikibu and The Tale of Genji|日本古代|Old Japan|135.76,35.02|JP
+@zb 世界上最早的长篇小说之一，写它的人连名字都没有留下来。
+@eb It’s one of the first novels in the world. We don’t know the author’s name.
+@key Heian Japan|1008
+@who murasaki|紫式部/Murasaki Shikibu|宫里的女官/Lady-in-waiting;michinaga|藤原道长/Fujiwara no Michinaga|掌权的人/The man in power;shonagon|清少纳言/Sei Shōnagon|《枕草子》的作者/Author of The Pillow Book
+@zh
+平安京的贵族不打仗，也不太管事，时间都花在写诗、配香、挑衣服上。袖口露出几层颜色，配错一层，别人能讲一个月。
+
+有个学问很好的小官教儿子念汉文，女儿在旁边听，儿子还没有背下来，她先会了。父亲叹气说，可惜你不是男孩子。女人是不该懂汉字的，所以她后来在宫里连屏风上的字都装作不认识。她丈夫死得早，留下一个女儿，她就开始写故事，写一个叫光源氏的皇子，长得好看，多情，心里总不踏实。
+
+这时候掌权的是藤原道长，他有好几个女儿，一个一个嫁给天皇。大女儿彰子的宫里要有些会写文章的女官，把天皇引过来，就请了她去。隔壁皇后宫里从前有清少纳言，写《枕草子》，嘴很厉害。紫式部在日记里写她：总是一副自以为是的样子，汉字写得满篇都是，仔细看，毛病很多。
+
+纸是道长给的，那时候纸很贵。1008 年 11 月，彰子生了皇子，大家喝酒庆祝，有位大臣走过来问：不好意思，这里有没有小紫？小紫是书里的人物。这是历史上头一回有人提到这本书。她心想，这里又没有源氏，哪儿来的紫，没有搭理他。后来大家就叫她紫式部了，“式部”是她父亲的官名。
+
+书有五十四回，四百多个人，写了七十年里的事。男主角在三分之二的地方死了，那一回只有题目，叫《云隐》，没有正文。后面接着写他名义上的儿子，写到半路就停了，停在一个人没有回信的地方。
+
+道长后来写了首诗，说这个世界就是我的世界，像满月一样没有缺。那天晚上确实是满月。
+@en
+The nobles of the capital didn’t fight and didn’t govern very much. They spent their time on poetry, and mixing incense, and choosing clothes. Several layers of colour showed at the sleeve, and if one of them was wrong people talked about it for a month.
+
+There was a minor official, a good scholar, who was teaching his son Chinese. His daughter sat by and listened, and had it by heart before the boy did. What a pity, said her father, that she hadn’t been a son. Women weren’t supposed to know Chinese. Later on, at court, she pretended that she couldn’t read the writing on a screen. Her husband died early and left her with a little girl, and she began to write stories about a prince called the Shining Genji. He was handsome and was always in love, and he was never quite easy in his mind.
+
+The man in power was Fujiwara no Michinaga. He had several daughters, and married them one after another to emperors. The eldest, Shōshi, needed some ladies who could write, so that the Emperor would like coming there, and he sent for this one. Another empress had had Sei Shōnagon, who wrote The Pillow Book and had a sharp tongue. “She is dreadfully conceited,” our author wrote in her diary. “She litters her writing with Chinese characters, and if you look closely there is a great deal wrong with them.”
+
+Michinaga supplied the paper, which was very expensive. In November 1008 Shōshi had a son, and there was a party. A minister who had been drinking came along the gallery. “Excuse me,” he said. “Would little Murasaki be here?” Murasaki is somebody in the book. It is the first time that anyone is known to have mentioned it. She thought that there was nobody there in the least like Genji, so how could there be a Murasaki? She didn’t answer. But the name stuck. “Shikibu” was the office that her father had worked in.
+
+There are fifty-four chapters, with more than four hundred people in them, and it covers seventy years. The hero dies two-thirds of the way through. That chapter has a title, “Vanished into the Clouds”, and nothing else. Then it goes on with his supposed son, and stops in the middle, when somebody has sent a letter and hasn’t had an answer.
+
+Michinaga once wrote a poem to say that this world was his world, and lacked nothing, like the full moon. It was in fact a full moon that night.
+
+=== dannoura1185
+@meta 1185.31|1185年4月25日|25 April 1185|b|坛之浦海战|Battle of Dan-no-ura|日本古代|Old Japan|130.95,33.96|JP
+@zb 潮水转了向。外婆抱着八岁的天皇说，浪底下也有京城，然后跳了下去。
+@eb The tide turned. The Emperor’s grandmother told him that there was a capital under the waves too, and took him in her arms, and jumped.
+@key Heian Japan|1185
+@st 顺潮/With the tide|4月25日上午/Morning|1185.31|1185年4月25日/25 April 1185
+@st 潮水转向/The tide turns|下午/Afternoon|1185.311|1185年4月25日下午/25 April 1185, afternoon
+@col T=#a5342a M=#2f5a8a
+w|T|9|0|130.90,33.925 130.925,33.94 130.95,33.955|平家，五百条船/The Taira, five hundred ships|e d=-14,8
+b|M|0|m1|130.99,33.965|18,90|30|源义经，八百多条船/Minamoto no Yoshitsune, over eight hundred ships|s d=20,16 k=f:wht
+w|M|9|1|130.99,33.965 130.965,33.958 130.94,33.948|源氏顺着潮水压回来/The Minamoto come back with the current|s d=14,8 k=f:wht
+w|M|6|1|130.97,33.99 130.95,33.975 130.94,33.962|岸上的弓箭手/Archers on the shore|m d=0,-16
+w|T|5|1|130.92,33.97 130.932,33.962 130.945,33.955|四国的船倒戈/The Shikoku ships change sides|e d=-12,-6
+x|1|130.942,33.952|
+g|关门海峡/Kanmon Strait|14|*|130.90,33.90|dk
+g|周防滩/Suō Sea|15|*|131.05,33.93|dk
+g|长门/Nagato|13|*|130.92,34.02|
+c|yoshitsune|M|wht|*|131.06,34.01|源义经/Minamoto no Yoshitsune|源氏主将，二十六岁/Minamoto commander, aged 26
+c|tomomori|T|0|*|130.84,33.99|平知盛/Taira no Tomomori|平家主将/Taira commander
+@tags 海战/Naval battle,源平合战/Genpei War
+@res 源氏胜/Minamoto victory
+@A wht 源氏/Minamoto;yoshitsune|源义经/Minamoto no Yoshitsune|主将/Commander;yoritomo|源赖朝/Minamoto no Yoritomo|哥哥，在镰仓/His brother, at Kamakura
+@B 0 平氏/Taira;tomomori|平知盛/Taira no Tomomori|主将/Commander;antoku|安德天皇/Emperor Antoku|八岁/Aged seven;tokiko|平时子/Taira no Tokiko|外婆/His grandmother
+@u 0|约 800 条船/About 800 ships|不详/Not recorded|船/Ships|约 500 条船/About 500 ships|几乎全军覆没/Nearly all destroyed|0
+@zh
+平家得势的时候，有人说过：不姓平的，都不算人。他们家的外孙三岁当了天皇。五年以后源氏起兵，把平家赶出京城，平家带着小天皇和三件神器，沿着内海一路往西退，退到本州的尽头。
+
+源氏的主将义经二十六岁，前两仗一次带人骑马从悬崖上冲下来，一次趁暴风雨过海，都把平家从背后端了。最后只剩下海峡里这一仗，平家是水上人家，他们愿意在水上打。
+
+4 月 25 日早上，潮水往东流，平家顺着水，箭射得又远又准，源氏往后退。平知盛早就觉得手下有个首领靠不住，想杀他，上头没有答应。
+--
+中午以后，潮水转了向，掉过头来往西流。义经叫人专射对方划船的和掌舵的，船打起转来。靠不住的那位带着三百条船倒了戈，还告诉源氏，天皇不在大船上，在小船上。
+
+知盛看了看，到天皇船上去打扫，把不好看的东西扔掉。女官们问怎么样了，他说，各位马上可以见到新鲜的东国男人了。小天皇的外婆穿上深灰的丧服，把神剑插在腰里，抱起他。孩子八岁，头发披到背上，问：外婆，带我去哪儿？她说，这个世界太苦了，我带你去极乐净土，浪底下也有京城。
+
+知盛说，该看的都看完了，穿上两层铠甲，好沉得快些。神镜捞了回来，剑再也没有找到。
+
+义经打赢以后，哥哥赖朝嫌他名气太大，派人追杀他，他逃到东北，四年以后自杀。赖朝在镰仓开了幕府，从此七百年，管日本的是武士。
+
+那个海峡里有一种螃蟹，壳上的花纹像一张生气的人脸，渔民说那是平家的武士，捞上来就放回去。
+@en
+When the Taira were at their height, somebody said that if you weren’t a Taira you weren’t a person. A grandson of the family was made emperor at the age of two. Five years later the Minamoto had driven them out of the capital. They took the little Emperor and the three sacred treasures with them, and retreated westwards along the Inland Sea to the very end of Honshū.
+
+Yoshitsune, who commanded the Minamoto, was twenty-six. He had beaten them twice already, once by riding down a cliff, and once by crossing the sea in a storm, and each time he had come from behind. Now there was only the strait. The Taira were seafaring people, and were glad that it would be on the water.
+
+On the morning of 25 April the tide was running east. The Taira had it with them, and their arrows went further, and the Minamoto fell back. Tomomori, who commanded the Taira, had thought for some time that one of his captains couldn’t be trusted. He had asked to have him killed, and been refused.
+--
+After noon the tide turned and ran the other way. Yoshitsune told his men to shoot at the rowers and the helmsmen, and the ships began to drift. The captain who couldn’t be trusted went over with three hundred of them. He also told the Minamoto that the Emperor wasn’t on the big ship. He was on a small one.
+
+Tomomori looked at it, and went across to the Emperor’s ship, and started tidying up, and threw the unsightly things overboard. The ladies asked him how it was going. They would very soon be meeting some men from the East, he said. The Emperor’s grandmother put on her dark mourning clothes, and tucked the sacred sword into her belt, and picked him up. He was seven, and his hair came down his back. He asked where they were going. This world was a sad place, she said, and she was taking him to a happier one. There was a capital under the waves as well.
+
+Tomomori said that he had seen everything that he needed to see. He put on two suits of armour, so as to sink faster. The mirror was fished out. The sword was never found.
+
+Yoshitsune’s brother Yoritomo thought that he had become too famous, and hunted him. He got away to the north, and killed himself there four years later. Yoritomo set up a government of his own at Kamakura, and for the next seven hundred years Japan was run by warriors.
+
+There is a crab in that strait with a pattern on its shell like an angry face. The fishermen say that they are the Taira, and put them back.
+
+=== mongol1281
+@meta 1281.62|1281年6–8月|June–August 1281|b|弘安之役（第二次蒙古袭来）|The second Mongol invasion of Japan|日本古代|Old Japan|130.0,33.6|JP MO YU KO SO
+@zb 忽必烈派了十四万人、四千多条船。海边等着他们的是一道石墙，还有八月的台风。
+@eb Kublai sent a hundred and forty thousand men in more than four thousand ships. A stone wall was waiting for them, and so was August.
+@key Kamakura Shogunate|1281
+@st 博多湾的石墙/The wall at Hakata|6–7月/June–July|1281.48|1281年6月23日/23 June 1281
+@st 台风/The typhoon|8月15日/15 August|1281.62|1281年8月15日/15 August 1281
+@col M=#4a6a8a J=#a5342a
+w|M|8|0|129.3,34.4 129.7,34.0 130.2,33.75|东路军，四万人/Eastern army, forty thousand|e d=-14,-8 k=f:mong
+f|J|*|130.22,33.59 130.28,33.60 130.35,33.60 130.40,33.62 130.42,33.66|wall
+b|J|*|j1|130.42,33.55|16,90|0|九州的武士/The warriors of Kyūshū|m d=0,28 k=f:kiri
+w|J|5|0|130.35,33.62 130.3,33.66 130.25,33.69|夜里划小船去砍/Small boats at night|s d=34,-14
+w|M|9|1|128.9,33.2 129.3,33.3 129.65,33.42|江南军，十万人/Southern army, a hundred thousand|s d=10,30 k=f:mong
+w|M|6|1|130.05,33.75 129.9,33.6 129.75,33.5|东路军来会合/The eastern army joins them|m d=0,-18
+b|M|1|m2|129.72,33.42|18,70|30|鹰岛海面/Off Takashima|s d=20,14
+x|1|129.72,33.45|船队沉没/The fleet goes down
+p|博多/Hakata|*|130.41,33.6|s d=14,-6
+g|壹岐/Iki|13|*|129.71,33.8|
+g|对马/Tsushima|13|0|129.35,34.35|
+g|九州/Kyūshū|17|*|130.2,33.3|
+g|玄界滩/Genkai Sea|14|*|129.95,33.95|dk
+c|kublai|M|mong|*|128.95,33.75|忽必烈/Kublai Khan|在大都/In Peking
+c|tokimune|J|kiri|*|130.75,33.4|北条时宗/Hōjō Tokimune|执权，三十岁/Regent, aged 30
+@tags 战役/Battle,蒙古袭来/Mongol invasions
+@res 日本守住了/The invasion fails
+@A kiri 日本/Japan;tokimune|北条时宗/Hōjō Tokimune|镰仓幕府执权/Regent at Kamakura;suenaga|竹崎季长/Takezaki Suenaga|武士，请人把自己画了下来/A warrior who had himself painted
+@B mong 元朝/The Yuan;kublai|忽必烈/Kublai Khan|大汗/Great Khan;fanwenhu|范文虎/Fan Wenhu|江南军主将，宋朝降将/Southern army, formerly a Song general;honggaku|洪茶丘/Hong Dagu|东路军/Eastern army
+@u 0|约 4 万/About 40,000|不详/Not recorded|军队/Army|约 14 万，船 4,400 条/About 140,000 in 4,400 ships|十之七八没有回去/Seven or eight in ten never came back|0
+@zh
+忽必烈给日本国王写过好几封信，客气里带着威胁：谁愿意动兵呢？镰仓幕府没有回信。1274 年来过一次，带着毒箭和会炸的铁炮，日本武士还照老规矩一个人骑马出来报自己的姓名和祖上，对方一阵乱箭。打了一天，元军上船过夜，走了。
+
+第二年使者又来，北条时宗把五个人都砍了头。他知道他们还要来，叫九州的武士沿着博多湾修一道石墙，高两三米，长二十公里，每家分一段。修了五年。
+
+1281 年，忽必烈灭了南宋，手里多出来一大批降兵和船。两路出发：东路四万从朝鲜来，江南军十万从宁波来，说好六月在壹岐会合。东路先到，看见石墙，上不了岸，停在海湾里的小岛旁边。日本人夜里划着小船去，爬上去砍了就走。船上天热，吃的坏了，得病死了三千人。
+--
+江南军换了主将，晚了一个多月。八月，两路在鹰岛会合，四千多条船铺满了海面，准备上岸。15 日夜里，台风来了。
+
+船是赶造的，有的是河船，平底；很多拴在一起，互相撞碎。将领们挑了好船先走，把十来万人丢在岛上。他们推了个姓张的百户当头，砍树造船想回家，日本武士过海来了，杀了几天，剩下两三万抓到博多，蒙古人、高丽人、北方汉人杀掉，南方汉人当了奴隶。《元史》上写，十万人，回来的有三个。
+
+日本人把那场风叫“神风”。武士们出了力，来要赏赐，可是打的是外国人，没有抢到地，幕府拿不出东西来给。有个叫竹崎季长的武士，走路去镰仓告状，讨到了封赏，请人把自己打仗的样子画成两卷画，画里他的马正在流血。幕府从此越来越穷，五十年以后倒了。
+
+忽必烈还想再来一次，后来死了。二十世纪八十年代，潜水的人在鹰岛海底捞起了船锚、头盔和铁炮，铁炮里真的装着火药。
+@en
+Kublai had written to the King of Japan several times. The letters were polite, with something behind it. Who would wish to resort to arms? Kamakura didn’t answer. In 1274 there was a first invasion, with poisoned arrows, and iron bombs that exploded. The samurai still rode out one at a time and announced their names and their ancestors, and got a volley of arrows. After a day of it the Mongols went back on board for the night, and left.
+
+The next year there were envoys again. Hōjō Tokimune, the Regent, had all five of them beheaded. He knew what would follow, and told the warriors of Kyūshū to build a wall round Hakata Bay. It was six to ten feet high and twelve miles long, with a stretch for each family. It took five years.
+
+By 1281 Kublai had conquered the Song, and had a great many spare soldiers and ships. There were two fleets. Forty thousand men were to come from Korea and a hundred thousand from Ningbo, and they would meet at Iki in June. The Koreans came first, saw the wall, and couldn’t land. They lay off an island in the bay. At night the Japanese rowed out in small boats, climbed on board, cut down whoever they met, and went home again. It was hot on the ships and the food went bad. Three thousand men died of sickness.
+--
+The southern fleet had changed commanders and was more than a month late. In August the two met off Takashima. There were over four thousand ships, and the sea was covered with them. They were getting ready to land. On the night of the fifteenth came the typhoon.
+
+The ships had been built in a hurry. Some were river boats with flat bottoms. Many had been tied together, and smashed each other up. The generals picked out the good ones and sailed away, and left a hundred thousand men on the island. These chose a Captain Zhang to lead them, and began cutting down trees to make boats. Then the samurai came over. It went on for days. Twenty or thirty thousand prisoners were taken to Hakata. The Mongols, Koreans and northern Chinese were killed, and the southern Chinese were made slaves. The Yuan history says that of a hundred thousand men three came home.
+
+The Japanese called the wind kamikaze, the wind of the gods. The warriors wanted their reward. But they had been fighting foreigners, and nobody had won any land, and there was nothing to give them. A man called Takezaki Suenaga walked all the way to Kamakura to complain, and got something. He had himself painted in the thick of it, on two long scrolls, with his horse bleeding. The government got poorer and poorer, and fell fifty years later.
+
+Kublai meant to try again, and then he died. In the 1980s divers off Takashima brought up anchors, helmets and iron bombs. The bombs really did have gunpowder in them.
+
+=== nagashino1575
+@meta 1575.49|1575年6月28日|28 June 1575|b|长篠之战|Battle of Nagashino|日本古代|Old Japan|137.56,34.93|JP
+@zb 信长在田里钉了一道木栅栏，后面站着三千支火枪。
+@eb Nobunaga put up a wooden fence across the fields, and stood three thousand guns behind it.
+@key Warring States Japan|1575
+@st 围住长篠城/The castle|6月/June|1575.47|1575年6月/June 1575
+@st 设乐原/The fence at Shitaragahara|6月28日/28 June|1575.49|1575年6月28日/28 June 1575
+@col T=#a5342a O=#3a4a6a
+b|O|*|o1|137.559,34.923|14,50|0|长篠城，五百人/Nagashino castle, five hundred men|s d=16,14
+w|T|8|0|137.60,34.97 137.58,34.95 137.565,34.932|武田胜赖/Takeda Katsuyori|s d=12,-6
+w|T|6|0|137.53,34.965 137.54,34.95 137.55,34.935|
+w|O|7|0|137.45,34.90 137.47,34.91 137.49,34.918|信长与家康的援军/Nobunaga and Ieyasu come to help|e d=-10,14
+f|O|1|137.522,34.955 137.52,34.94 137.52,34.925 137.523,34.91|way
+b|O|1|o2|137.515,34.932|16,150|0|三千支火枪/Three thousand guns|e d=-20,-6
+w|T|7|1|137.555,34.95 137.54,34.948 137.527,34.946||
+w|T|8|1|137.555,34.938 137.54,34.936 137.527,34.934|武田军冲栅栏/The Takeda charge the fence|s d=16,-10
+w|T|7|1|137.553,34.918 137.54,34.918 137.527,34.92|
+x|1|137.527,34.935|
+g|设乐原/Shitaragahara|13|1|137.535,34.96|
+g|丰川/Toyokawa|13|*|137.54,34.905|dk
+c|nobunaga|O|0|*|137.46,34.955|织田信长/Oda Nobunaga|尾张出身的大名/Warlord from Owari
+c|katsuyori|T|0|*|137.62,34.93|武田胜赖/Takeda Katsuyori|信玄的儿子/Shingen’s son
+@tags 战役/Battle,战国时代/Warring States Japan
+@res 织田、德川联军胜/Victory for Oda and Tokugawa
+@A 0 织田、德川联军/Oda and Tokugawa;nobunaga|织田信长/Oda Nobunaga|主帅/Commander;ieyasu|德川家康/Tokugawa Ieyasu|盟友/His ally;suneemon|鸟居强右卫门/Torii Suneemon|送信的小兵/A foot-soldier with a message
+@B 0 武田军/Takeda;katsuyori|武田胜赖/Takeda Katsuyori|主帅/Commander;yamagata_m|山县昌景/Yamagata Masakage|老将，阵亡/Veteran, killed
+@u 0|约 3.8 万，火枪约 3,000 支/About 38,000, with about 3,000 guns|不详/Not recorded|军队/Army|约 1.5 万/About 15,000|约 1 万，说法不一/About 10,000, accounts differ|0
+@zh
+1543 年，一条中国船漂到日本南边的小岛，船上有葡萄牙人，带着两支火枪。岛主花大价钱买下来，叫铁匠照着做，枪管尾巴上的螺丝不会做，据说铁匠拿女儿跟葡萄牙人换了这门手艺。三十年以后，日本的火枪大概比哪个欧洲国家都多。
+
+武田家的骑马武士是全国最有名的。老主人信玄死了，儿子胜赖急着让人看看自己不比父亲差，1575 年围了长篠城。城里五百人，粮仓给烧了，只够吃几天。有个小兵叫鸟居强右卫门，夜里从水底下游出去，割断了水里的铃铛绳，跑了五十公里，见到家康和信长，说援军明天就来。他本来可以歇着，他说要回去告诉大家。
+
+回去的时候给抓住了。武田的人叫他对城里喊：没有援军，投降吧，就给你封地。把他绑在架子上举起来。他喊：三天之内，援军必到！当场给长矛捅死了。
+--
+信长带了三万多人，每个兵扛一根木头、一捆绳子。到了设乐原，隔着一条小河，一个晚上钉起两公里长的栅栏。天下过雨，武田的老将说别打了，回去吧。胜赖不听。老将们前一天晚上一起喝了一杯水，当作告别。
+
+早上六点开始冲，田里全是泥，过了河还有坡。栅栏后面三千支火枪，据说分三排轮着放，这一条后来的历史学家不大信，不过枪确实没有停过。冲了八个钟头，武田信玄留下来的二十四位名将，死了八位。
+
+以后打仗，会放枪的农民能打死练了一辈子的武士。武田家撑了七年就没有了。信长又过了七年，在庙里给自己的部将杀了。
+@en
+In 1543 a Chinese ship drifted to a small island in the south of Japan. There were some Portuguese on board, with two guns. The lord of the island paid a fortune for them and told his smith to copy them. He couldn’t manage the screw at the end of the barrel. They say that he gave his daughter to one of the Portuguese in return for the secret. Thirty years later there were probably more guns in Japan than in any country in Europe.
+
+The horsemen of the Takeda were the most famous in the country. The old lord, Shingen, was dead, and his son Katsuyori was anxious to show that he was as good. In 1575 he besieged Nagashino. There were five hundred men in the castle. Their storehouse had been burned, and they had food for a few days. A foot-soldier called Torii Suneemon swam out at night under the nets, and cut through the cords with the bells on them. He ran thirty miles to Ieyasu and Nobunaga. They said that they would be there tomorrow. He might have stayed and had a rest. He said that he must go and tell the others.
+
+He was caught on the way back. The Takeda offered him an estate if he would shout to the castle that nobody was coming. They tied him to a cross and lifted him up. “They’ll be here in three days!” he shouted. They killed him with spears.
+--
+Nobunaga brought more than thirty thousand men, and each of them carried a stake and some rope. At Shitaragahara, behind a stream, they put up more than a mile of fence in one night. It had been raining. The older Takeda generals wanted to go home. Katsuyori wouldn’t listen. The evening before, they had drunk a cup of water together, to say goodbye.
+
+They charged from six in the morning. The fields were all mud, and beyond the stream there was a slope. Behind the fence were three thousand guns. The story is that they fired by turns in three ranks. Historians aren’t so sure of that now, but the firing didn’t stop. It went on for eight hours. Shingen had left twenty-four famous generals, and eight of them died there.
+
+After that a farmer with a gun could kill a man who had been training all his life. The Takeda lasted seven more years. So did Nobunaga. He was in a temple when one of his own generals came for him.
+
+=== sekigahara1600
+@meta 1600.81|1600年10月21日|21 October 1600|b|关原之战|Battle of Sekigahara|日本古代|Old Japan|136.47,35.37|JP
+@zb 十六万人打了六个小时，关键在山上那位一直不动的年轻人。家康朝他开了几枪。
+@eb A hundred and sixty thousand men fought for six hours, and it all depended on a young man on a hill who wouldn’t move. Ieyasu had some shots fired at him.
+@key Warring States Japan|1600
+@st 雾散了/The fog lifts|早上八点到中午/8 a.m. to noon|1600.81|1600年10月21日/21 October 1600
+@st 小早川下山/Kobayakawa comes down the hill|中午到下午两点/Noon to 2 p.m.|1600.811|1600年10月21日中午/21 October 1600, noon
+@col E=#b8860b W=#5a3b6b K=#7a7f86
+b|W|01|w1|136.452,35.378|14,50|0|石田三成/Ishida Mitsunari|e d=-14,-14
+b|W|01|w2|136.452,35.364|14,60|0|宇喜多、小西/Ukita and Konishi|e d=-14,2
+b|W|0|w3|136.447,35.352|14,40|0|大谷吉继/Ōtani Yoshitsugu|e d=-14,10
+w|E|8|0|136.49,35.377 136.478,35.377 136.465,35.377|黑田、细川/Kuroda and Hosokawa|s d=14,-14
+w|E|8|0|136.49,35.362 136.478,35.363 136.465,35.364|福岛正则/Fukushima Masanori|s d=14,16
+b|E|*|e1|136.525,35.366|16,80|0|德川家康/Tokugawa Ieyasu|s d=18,0
+b|K|0|k1|136.462,35.338|14,60|20|小早川秀秋，按兵不动/Kobayakawa Hideaki, not moving|s d=20,18
+b|W|*|w4|136.55,35.352|14,70|0|毛利军，也不动/The Mōri, not moving either|s d=16,14
+w|K|9|1|136.46,35.34 136.453,35.346 136.448,35.352|小早川倒戈/Kobayakawa changes sides|s d=24,20
+w|E|8|1|136.51,35.368 136.485,35.369 136.462,35.369|全线压上/The general advance|m d=60,-26
+w|W|6|1|136.448,35.384 136.435,35.40 136.42,35.41|三成逃进山里/Mitsunari escapes into the hills|m d=0,-14 dash
+x|*|136.46,35.367|
+g|松尾山/Mt Matsuo|13|*|136.47,35.327|
+g|南宫山/Mt Nangū|13|*|136.56,35.34|
+g|关原/Sekigahara|14|*|136.49,35.392|
+c|ieyasu|E|0|*|136.545,35.395|德川家康/Tokugawa Ieyasu|东军/The East
+c|mitsunari|W|0|*|136.405,35.375|石田三成/Ishida Mitsunari|西军/The West
+@tags 战役/Battle,战国时代/Warring States Japan
+@res 东军胜/Victory for the East
+@A 0 东军/The East;ieyasu|德川家康/Tokugawa Ieyasu|主帅，五十八岁/Commander, aged 57;fukushimam|福岛正则/Fukushima Masanori|先锋/Vanguard
+@B 0 西军/The West;mitsunari|石田三成/Ishida Mitsunari|实际主事的人/Who had organised it;otani|大谷吉继/Ōtani Yoshitsugu|得了麻风病，坐轿子指挥/A leper, commanding from a litter;hideaki|小早川秀秋/Kobayakawa Hideaki|十九岁，中途倒戈/Aged 18, who changed sides
+@u 0|约 7.4–8.9 万/74,000–89,000|约 4,000–1 万/4,000–10,000|军队/Army|约 8 万，一半没有动手/About 80,000, half of whom never fought|约 8,000–3 万/8,000–30,000|0
+@zh
+丰臣秀吉死的时候，儿子才五岁。他让五位大老发誓好好辅佐孩子，发了一遍又一遍。最有势力的是德川家康，发过誓以后就到处结亲、拉人。文官石田三成看不下去，联络了西边的大名，要除掉他。三成很能干，也很不会做人，自己这边好些人就是因为讨厌他才去了家康那边。
+
+1600 年 10 月 21 日，两边十六万人挤在关原，一个四面是山的小盆地。下了一夜雨，早上大雾，两军近得看不见对方。八点雾散了，打了起来。
+
+照地图看，三成赢定了：山头都是他的，家康走进了口袋。可是南宫山上的毛利军不动，山下的人派人来催，带队的说，我的兵正在吃便当。松尾山上的小早川秀秋一万五千人也不动，两边都给他写过信，许过官。三成点了烽火催他，没有动静。
+--
+家康咬着指甲。中午他叫火枪手朝松尾山上打了几枪。十九岁的秀秋吓了一跳，下令：目标，大谷！
+
+大谷吉继跟三成是多年的朋友。据说有一回茶会，大家传着喝一碗茶，他有麻风病，一滴脓掉进碗里，没有人敢喝，三成接过来一口喝干了。他早就料到秀秋会反，留了人防着，挡住了三回，后来旁边又有四家跟着倒戈，他就切了腹，叫人把头藏好。
+
+下午两点就完了。三成躲进山洞，几天以后给抓到，押去砍头的路上口渴，要热水，人家说没有，给他一个柿子，他说柿子生痰，不吃。押送的人笑他，马上要死了还怕这个。他说，做大事的人，到最后一刻都要保重自己。
+
+家康把输了的八十八家的地全收了，重新分过。1603 年他当了将军，在江户开幕府，两百六十多年没有大仗。站错队的长州和萨摩记在心里。1868 年来推翻幕府的，就是这两家。
+
+秀秋得了一大块地，两年以后死了，二十一岁，据说老看见大谷。
+@en
+When Toyotomi Hideyoshi died his son was five. He had made five great lords swear to look after the boy, and then made them swear it again. The most powerful was Tokugawa Ieyasu. When he had sworn he started arranging marriages and collecting friends. Ishida Mitsunari, who was an official, couldn’t bear it, and got the lords of the West together to stop him. Mitsunari was very able, and had no idea how to be liked. A good many people had joined Ieyasu simply because of him.
+
+On 21 October 1600 there were a hundred and sixty thousand men in Sekigahara, which is a small valley with hills all round. It had rained all night and there was a fog, and the two armies were so close that they couldn’t see each other. At eight o’clock it lifted, and they started.
+
+Anybody looking at a map would say that Mitsunari had won. He had the hills, and Ieyasu had walked into a bag. But the Mōri, on one of the hills, didn’t move. When someone was sent to hurry them the commander said that his men were having their lunch. On another hill was Kobayakawa Hideaki with fifteen thousand men. He didn’t move either. Both sides had written to him, and made him offers. Mitsunari lit a beacon to fetch him, and nothing happened.
+--
+Ieyasu was biting his nails. At noon he told some gunners to fire at Kobayakawa’s hill. Hideaki was eighteen, and it gave him a fright. He gave the order. They were to attack Ōtani.
+
+Ōtani Yoshitsugu had been Mitsunari’s friend for years. The story is that a bowl was once being passed round at a tea ceremony. He had leprosy, and something from his face fell into it, and nobody dared to drink after him. Mitsunari took the bowl and emptied it. Ōtani had always thought that Hideaki would change sides, and had kept men ready for it. He threw him back three times. Then four other lords changed sides as well. He cut his stomach open, and had his head hidden.
+
+By two o’clock it was over. Mitsunari was found a few days later in a cave. On the way to be beheaded he was thirsty, and asked for hot water. There wasn’t any. They offered him a persimmon. He said that persimmons were bad for his chest. The guards laughed. A man with great plans, he said, looks after himself up to the very last moment.
+
+Ieyasu took away the land of eighty-eight families, and dealt it out again. In 1603 he became shogun, and set up his government at Edo, and there was no serious war for more than two hundred and sixty years. Two of the families on the wrong side, Chōshū and Satsuma, didn’t forget it. They were the ones who overthrew the shogunate in 1868.
+
+Hideaki was given a great deal of land. Two years later he was dead, at twenty. They say that he kept seeing Ōtani.
+
+=== ronin1703
+@meta 1703.08|1703年1月30日|30 January 1703|e|赤穗四十七浪士|The forty-seven rōnin|日本古代|Old Japan|139.793,35.693|JP
+@zb 他们等了将近两年，假装喝酒、开店、忘了这回事。然后在一个下雪的夜里敲了门。
+@eb They waited for nearly two years, and pretended to have taken to drink, or gone into trade, or forgotten. Then, on a snowy night, they knocked at the gate.
+@key Tokugawa Shogunate|1703
+@who oishi|大石内藏助/Ōishi Kuranosuke|赤穗家老/Chief retainer of Akō;asano|浅野长矩/Asano Naganori|赤穗藩主/Lord of Akō;kira|吉良上野介/Kira Yoshinaka|管礼仪的官/Master of ceremonies
+@zh
+1701 年春天，江户城里接待天皇派来的使者，三十五岁的赤穗藩主浅野负责招呼，礼仪方面要听老臣吉良的。两个人为什么闹翻，没有人知道，都说是浅野没有送够礼，吉良就当众让他难看。那天在松之走廊，浅野拔出短刀砍了过去，砍伤了额头，给人抱住了。
+
+在将军的城里拔刀，当天切腹，藩没收，三百多家臣一夜之间都成了没有主人的浪士。吉良只受了点伤，没有处罚。照当时的规矩，打架两边都要罚，所以大家觉得不公平。
+
+带头的家老大石内藏助交出了城。吉良知道他们会来，加了守卫，派人盯着。大石搬到京都，天天逛窑子，醉倒在街上，有个萨摩武士路过，踢了他一脚，说你这种人也配叫武士。别人有的开米店，有的教书，有的跟吉良家的木匠套近乎，拿到了房子的图。
+
+1703 年 1 月 30 日半夜，地上有雪，四十七个人分前后两门打进去。先派人告诉左右邻居：我们不是强盗，是来替主人报仇的，请放心。邻居在墙头挂出了灯笼。搜了一个多钟头，在放炭的小屋里找到一个穿睡衣的老头，额头有疤。大石请他自己动手，他不出声，就把他的头砍了，走了十公里，送到主人墓前，在井里洗干净供上。然后去自首。
+
+幕府很为难。照道理他们尽了忠，照法律他们杀了人。学者们吵了几个星期，最后让他们体体面面地切腹，四十六个，有一个走掉了，至今不知道为什么。最小的是大石的儿子，十五岁。
+
+事情过去没有几天，就有人编成了戏。官府不许演，编戏的把时代改成三百年前接着演，到现在每年十二月还在演。踢人的萨摩武士据说后来到墓前切了腹。
+@en
+In the spring of 1701 envoys from the Emperor were being received at Edo castle. Lord Asano of Akō, who was thirty-four, had to look after them, and an elderly official called Kira was to show him the etiquette. Nobody knows why they quarrelled. People say that Asano hadn’t given him a big enough present, and that Kira humiliated him in public. In the Corridor of the Pines Asano drew his short sword and went for him. He cut him on the forehead before somebody held him back.
+
+Nobody was allowed to draw a sword in the Shogun’s castle. He had to cut his stomach open the same day. His domain was confiscated, and overnight more than three hundred samurai became rōnin, men without a master. Kira had a scratch and wasn’t punished at all. The custom was that when two people fought both were punished, and it was felt to be unfair.
+
+The chief retainer, Ōishi Kuranosuke, handed over the castle. Kira knew that they would come, and he had more guards put on, and had them watched. Ōishi moved to Kyoto and spent his time in brothels. One day he was lying drunk in the street when a samurai from Satsuma kicked him, and asked him whether he called himself a warrior. Some of the others sold rice, or taught. One of them made friends with Kira’s carpenter and got the plans of the house.
+
+In the middle of the night on 30 January 1703, with snow on the ground, forty-seven men went in by the front gate and the back. They had sent word to the neighbours. They weren’t robbers, they said. They had come to avenge their master, and nobody need worry. The neighbours hung lanterns on the wall. They searched for more than an hour, and in the charcoal shed they found an old man in night-clothes with a scar on his forehead. Ōishi invited him to do it himself. He said nothing. They cut off his head and walked six miles with it to their master’s grave, and washed it at the well, and put it there. Then they gave themselves up.
+
+The government was in difficulties. They had been loyal, and they had also committed murder. The scholars argued for weeks. In the end the men were allowed to die honourably by their own hands. There were forty-six. One had gone away, and nobody has ever found out why. The youngest was Ōishi’s son, who was fifteen.
+
+It was on the stage within a fortnight. That was forbidden, so they moved it back three centuries and went on. It is still done every December. The samurai from Satsuma is said to have killed himself in front of the grave.

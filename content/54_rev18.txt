@@ -1,0 +1,150 @@
+=== revolutions1918
+@meta 1918.85|1918年10–11月|October–November 1918|e|战败各国的革命|The crowns come down|一战末的革命|The revolutions of 1917–1919|16.366,48.208|DE AT HU CZ BG BO
+@zb 六个星期里，中欧的皇帝、国王和大公走了二十几位。大多数人是被人客客气气请走的。
+@eb In six weeks central Europe lost an emperor or two and more than twenty kings, dukes and princes. Most of them were asked quite politely.
+@key Austria-Hungary|1918
+@who charles1|卡尔一世/Charles I|奥匈皇帝/Emperor of Austria;ludwig3|路德维希三世/Ludwig III|巴伐利亚国王/King of Bavaria;eisner|库尔特·艾斯纳/Kurt Eisner|剧评人，新总理/Theatre critic, and the new prime minister;karolyi|卡罗伊·米哈伊/Mihály Károlyi|伯爵，匈牙利总理/A count, Prime Minister of Hungary
+@zh
+先倒的是保加利亚。九月底士兵们扔下阵地往首都走，国王让位给儿子，坐火车去了德国，后来一辈子研究蝴蝶和鸟。
+
+然后是奥匈。这个帝国有十几个民族，靠一个老皇帝拴着，老皇帝 1916 年死了。10 月 28 日，布拉格听说政府要停战，满街的人上来把双头鹰的牌子摘下来，换上白红旗，警察在旁边帮着扶梯子，没有打起来。三天以后布达佩斯的士兵把帽徽揪掉，换上一朵紫菀花。克罗地亚人、波兰人、罗马尼亚人各走各的。11 月 11 日，三十一岁的卡尔皇帝用铅笔签了一份声明，说放弃参与国事，他坚持这不叫退位。第二天维也纳宣布共和，有人把红白红的旗子中间那条白布撕了下来。
+
+德国从基尔开始。海军将领们想在停战以前出去死一次，保住荣誉，水兵不想陪着，把锅炉的火熄了。一个星期，红旗插到了每座大城市。11 月 7 日下午，巴伐利亚国王路德维希三世在公园里散步，一个骑自行车的工人对他说：陛下，您快回家吧，闹革命了。他带着四个女儿和一盒雪茄坐车走了，路上陷进了土豆地。当天晚上，写剧评的艾斯纳走进议会，宣布共和国成立。
+
+德意志二十二位君主两个星期里全退了。据说萨克森国王临走说的是：那你们就自己收拾这堆烂摊子吧。
+
+芬兰年初已经打完一场内战，死了三万多人，多半死在战俘营里。
+
+一开始大家很高兴。没有了皇帝，也没有了煤、面包和火车头。新国家有八九个，边界都还没有画。
+@en
+Bulgaria went first. At the end of September its soldiers left the line and started walking to the capital. The King handed over to his son, took a train to Germany, and devoted himself to birds and butterflies.
+
+Then it was Austria-Hungary. There were a dozen nations in it, and what had held them together was one very old emperor, and he had died in 1916. On 28 October people in Prague heard that the government was asking for an armistice. They came out into the streets, took down the double eagles, and hung up white and red flags, and the police held the ladders. Three days later soldiers in Budapest tore the badges off their caps and put asters there. The Croats, the Poles and the Romanians each went their own way. On 11 November the Emperor Charles, who was thirty-one, signed a paper in pencil. He gave up any part in the affairs of state. This was not, he insisted, an abdication. Vienna became a republic the next day. When they ran up the red, white and red flag, somebody had torn out the white.
+
+In Germany it began at Kiel. The admirals wanted to go out and be sunk before the armistice, for the honour of the navy. The sailors didn’t care to come, and put out the boilers. In a week there were red flags in every large town. On the afternoon of 7 November King Ludwig III of Bavaria was walking in the park in Munich when a workman stopped his bicycle. “Go home, Your Majesty,” he said. “There’s a revolution.” He left with four daughters and a box of cigars, and the car got stuck in a potato field. That night Kurt Eisner, who wrote about the theatre, walked into parliament and announced that Bavaria was a republic.
+
+There were twenty-two ruling princes in Germany, and within a fortnight there were none. The King of Saxony is supposed to have said, “Well, then you can clear up your own mess.”
+
+Finland had already had its civil war, earlier in the year. More than thirty thousand people died, and most of them died in prison camps.
+
+At first everybody was very happy. There were no more emperors. There was also no coal, no bread, and not enough locomotives. There were eight or nine new countries, and nobody had drawn the frontiers.
+
+=== spartacist1919
+@meta 1919.04|1919年1月5–15日|5–15 January 1919|e|柏林一月起义|The January rising in Berlin|一战末的革命|The revolutions of 1917–1919|13.35,52.508|DE
+@zb 罗莎·卢森堡觉得这次起义时机不对。她还是留在了柏林。
+@eb Rosa Luxemburg thought that it was the wrong moment. She stayed in Berlin all the same.
+@key Weimar Republic|1919
+@who luxemburg|罗莎·卢森堡/Rosa Luxemburg|革命家/Revolutionary;liebknecht|卡尔·李卜克内西/Karl Liebknecht|革命家/Revolutionary;ebert|弗里德里希·艾伯特/Friedrich Ebert|政府首脑，社会民主党/Head of government, Social Democrat;noske|古斯塔夫·诺斯克/Gustav Noske|管军队的部长/Minister in charge of the troops
+@zh
+德皇走了，政权到了社会民主党手里。党的主席艾伯特当过马具匠，说他恨革命像恨罪孽一样。他要尽快选议会，要面包，要秩序，跟军队的将军通了电话，说好互相帮忙。
+
+党的左边早就分了出去，叫斯巴达克同盟，新年那天改名共产党。领头的是李卜克内西和罗莎·卢森堡，战争里因为反战都坐了牢。卢森堡个子很小，腿有点瘸，波兰来的犹太人，是欧洲最会写文章的人之一。她在牢里写过一句话：自由，永远是跟你想法不同的人的自由。
+
+1919 年 1 月，政府要撤掉柏林的警察局长，他不走，几十万人上了街。领头的人开会开了一天一夜，决定推翻政府，怎么推翻没有说。街上的人在寒风里站到晚上，等不到消息，回家了。有人占了几家报社。卢森堡觉得时候不对，李卜克内西已经签了字，她就不再说反对的话，写文章支持他。
+
+艾伯特让诺斯克去办。诺斯克说：总得有人来当这条猎狗。他没有正规军可用，用的是自由军团，战场上下来的志愿兵，拿钱打仗。他们用大炮和火焰喷射器把报社一家一家打了下来。死了一百五六十人。
+
+1 月 15 日晚上，两个人在朋友家里给搜了出来，带到伊甸饭店。一个上尉下了命令。士兵拿枪托砸，然后拖上车，开枪。李卜克内西送到停尸房，说是无名氏。卢森堡给扔进了运河，五月才浮上来。官方说，一个是逃跑时打死的，一个是给群众抢走了。动手的人关了几个月。
+
+四天以后全国选举，妇女头一回投票。国会不敢在柏林开，去了魏玛。左边这两派以后再也没有和好，十四年后希特勒上台的时候，也没有。
+@en
+The Kaiser was gone and the Social Democrats were in charge. Their leader, Ebert, had been a saddler. He said that he hated revolution like sin. What he wanted was an election, and bread, and order. He telephoned the generals, and they agreed to help each other.
+
+The left of the party had broken away long before. They were called the Spartacists, and on New Year’s Day they became the Communist Party. Karl Liebknecht and Rosa Luxemburg led them. They had both been in prison for opposing the war. Luxemburg was very small, and limped. She was a Jew from Poland, and one of the best writers in Europe. In prison she had written that freedom is always the freedom of the person who thinks differently.
+
+In January 1919 the government tried to dismiss the head of the Berlin police, and he wouldn’t go. Several hundred thousand people came out into the streets. The leaders held a meeting that lasted a day and a night. They decided to overthrow the government, and didn’t say how. The crowd stood in the cold until evening, waiting to be told, and then went home. Some people had occupied newspaper offices. Luxemburg thought that it was the wrong moment. But Liebknecht had signed, and she said no more against it, and wrote articles in support.
+
+Ebert gave the job to Noske. “Somebody has to be the bloodhound,” said Noske. He had hardly any regular soldiers, so he used the Free Corps, who were volunteers back from the war and were paid by the day. They took the newspaper offices back, one after another, with artillery and flame-throwers. About a hundred and fifty people were killed.
+
+On the evening of 15 January the two of them were found in a friend’s flat and taken to the Eden Hotel. A captain gave the order. Soldiers hit them with rifle butts, dragged them into cars, and shot them. Liebknecht was left at a mortuary as an unknown man. Luxemburg was thrown into the canal, and wasn’t found until May. The official account was that he had been shot while escaping and that a mob had seized her. The men who did it got a few months.
+
+The election was four days later, and women voted for the first time. Parliament didn’t dare to meet in Berlin, and went to Weimar. The two parties of the left never made it up. They hadn’t made it up fourteen years later either, when Hitler came to power.
+
+=== kun1919
+@meta 1919.22|1919年3月21日–8月1日|21 March – 1 August 1919|e|匈牙利苏维埃共和国|The Hungarian Soviet Republic|一战末的革命|The revolutions of 1917–1919|19.04,47.498|HU,Kingdom of Romania CZ
+@zb 上午还在牢里，晚上就当了外交部长。库恩·贝拉管了匈牙利一百三十三天。
+@eb In the morning Béla Kun was in prison, and by the evening he was running foreign affairs. It lasted a hundred and thirty-three days.
+@key Kingdom of Hungary|1919
+@who kun|库恩·贝拉/Béla Kun|人民委员/People’s Commissar;karolyi|卡罗伊·米哈伊/Mihály Károlyi|下台的总统/President, until that day;horthy|霍尔蒂·米克洛什/Miklós Horthy|没有海的海军上将/An admiral without a sea
+@zh
+匈牙利独立以后，总统卡罗伊伯爵把自己的地分给农民，对协约国说好话，盼着人家客气一点。1919 年 3 月 20 日，一位法国中校送来一封信，要匈牙利再往后退一百公里，把地让给罗马尼亚。卡罗伊看完说，这样的字我不能签，政权交给社会民主党吧。社会民主党一个人不敢接，去监狱里找共产党商量。
+
+库恩·贝拉三十三岁，小职员、记者，在俄国当过俘虏，见过列宁，二月里刚在监狱给警察打破了头。第二天晚上他们宣布成立苏维埃共和国，靠的不是街上打仗，是大家指望俄国红军翻过喀尔巴阡山来救匈牙利。
+
+他们办事很快：工厂归公，大宅子分给没有房子的人住，每人每星期洗一次澡，剧院票发给工会，禁酒。地主的地不分，办成集体农庄，管事的往往还是原来的管家，农民就不肯卖粮了。还养了一队穿皮夹克的人，叫“列宁小子”，坐着火车到乡下去吊死反对的人，前后杀了几百。
+
+库恩的军队把捷克人打退过一百多公里，全国都高兴了一阵。巴黎发电报说，你们退回来，罗马尼亚人也退。他们退了，罗马尼亚人没有退。士兵们不想打了。8 月 1 日，库恩在会上哭了，说匈牙利的工人还不配这场革命，然后坐火车去了维也纳。罗马尼亚军队进了布达佩斯，连电话机都搬走了。
+
+十一月，霍尔蒂骑着白马进城。他是海军上将，可是匈牙利已经没有海了。以后两年白色恐怖，死的人更多，很多是犹太人。第二年签了特里亚农条约，匈牙利丢了三分之二的土地。霍尔蒂当摄政当了二十四年，替一个不许回来的国王看家。
+
+库恩去了莫斯科，1938 年给斯大林枪毙了。
+@en
+When Hungary became independent its President, Count Károlyi, shared out his own land among the peasants, and was as agreeable as he could be to the Allies, in the hope of being treated kindly. On 20 March 1919 a French colonel brought a letter. Hungary was to draw back another sixty miles and give the land to Romania. Károlyi said that he couldn’t sign that. The Social Democrats had better take over. The Social Democrats didn’t dare to do it alone, and they went to the prison to talk to the Communists.
+
+Béla Kun was thirty-three. He had been a clerk and a journalist, and a prisoner of war in Russia, where he had met Lenin. The police had broken his head for him in February. The next evening they announced a Soviet Republic. There had been no fighting. People were hoping that the Red Army would come over the Carpathians and save Hungary.
+
+They worked fast. Factories were nationalised. People with nowhere to live were put into large houses. Everyone was entitled to a bath once a week. Theatre tickets went to the unions, and alcohol was banned. They didn’t divide up the big estates but made them into collective farms, often with the same bailiff, and the peasants stopped selling food. There was also a gang in leather jackets called the Lenin Boys. They went round the country in a train, hanging people who objected. Several hundred were killed.
+
+Kun’s army drove the Czechs back a long way, and for a time the whole country was delighted. A telegram came from Paris. If they withdrew, the Romanians would withdraw too. They did, and the Romanians didn’t. The soldiers had had enough. On 1 August Kun wept at a meeting, and said that the Hungarian workers hadn’t deserved the revolution. Then he took a train to Vienna. The Romanians marched into Budapest, and when they left they took even the telephones.
+
+In November Horthy rode in on a white horse. He was an admiral, though Hungary no longer had any sea. There were two years of White terror, and more people died in it than in the Red, and many of them were Jews. By the treaty of Trianon, the next year, the country lost two-thirds of its land. Horthy was Regent for twenty-four years, on behalf of a king who wasn’t allowed to come back.
+
+Kun went to Moscow. Stalin had him shot in 1938.
+
+=== inflation1923
+@meta 1923.87|1923年11月|November 1923|e|魏玛德国的恶性通货膨胀|The great inflation in Germany|走向第二次世界大战|The road to the Second World War|13.40,52.517|DE FR
+@zb 一美元换四万二千亿马克。有人把一筐钱放在店门口，回来的时候，钱还在，筐没有了。
+@eb A dollar was worth 4.2 trillion marks. A woman left a basket of money outside a shop. When she came out the money was still there, and the basket was gone.
+@key Weimar Republic|1923
+@who havenstein|鲁道夫·哈芬施泰因/Rudolf Havenstein|国家银行行长/President of the Reichsbank;stresemann|古斯塔夫·施特雷泽曼/Gustav Stresemann|总理/Chancellor;schacht|亚尔马·沙赫特/Hjalmar Schacht|货币专员/Currency Commissioner
+@zh
+德国打仗的钱是借的，打算赢了叫别人还。输了以后，债还在，加上战胜国要的赔款。政府不敢加税，就印钱。战前四个多马克换一美元，1922 年夏天是几百，外交部长拉特瑙遇刺以后，一天一个样。
+
+1923 年 1 月，德国欠了些煤和电线杆没有交，法国和比利时的军队开进鲁尔去自己拿。政府号召工人罢工，工资由国家发。没有东西出产，钱照发，一百三十多家印刷厂日夜开工，有的票子只来得及印一面。国家银行行长在议会上很得意地说，不久以后，一天就能印出现有总数的三分之二。
+
+工资一天发两次，领到就往外跑，家属在厂门口等着，拿了钱跑去买东西，买什么都行。进咖啡馆的时候一杯五千，喝完了八千。看戏收鸡蛋。小孩拿一捆一捆的票子搭积木，有人拿它糊墙、生炉子，因为比柴便宜。最大的一张面值一百万亿。
+
+存了一辈子钱的人，本息加起来不够买一张邮票，银行写信来说，寄信的钱比你的存款多，户头给您销了。欠债的人还清了债。政府打仗欠的一千五百多亿，按战前的价钱算，剩下一毛五分钱。
+
+11 月 15 日，换了一种新钱，叫地产抵押马克，说是拿全国的土地作担保。土地当然不能拿去兑换，可是大家太想相信了，就灵了。一万亿旧马克换一个新的。管这事的沙赫特只有一间从前放扫帚的屋子和一位女秘书。原来那位行长 11 月 20 日死了，心脏病，正好是汇率停下来的那天。
+
+钱好了，可是有几百万本本分分的人从此觉得，老实存钱的都是傻子，国家说话也不算数。
+@en
+Germany had borrowed the money for the war, and meant to win and send somebody else the bill. After it lost, the debts were still there, and the reparations on top of them. No government dared to put up the taxes, and so they printed. Before the war a dollar had been four marks and a bit. In the summer of 1922 it was several hundred. Then the foreign minister, Rathenau, was murdered, and after that it changed every day.
+
+In January 1923 the Germans were behind with some coal and some telegraph poles, and French and Belgian troops marched into the Ruhr to fetch them. The government told the workers there to strike, and said that it would pay them. Nothing was being made, and the wages went out just the same. More than a hundred and thirty printing works ran day and night, and some notes were printed on one side only, to save time. The President of the Reichsbank told Parliament with some pride that before long he would be able to print two-thirds of all the money there was in a single day.
+
+People were paid twice a day. Their families waited at the factory gate, and ran to the shops with it, and bought anything. A cup of coffee was five thousand marks when you ordered it and eight thousand when you had drunk it. Theatres took eggs. Children built castles out of bundles of notes. People papered walls with them, and lit stoves with them, because wood cost more. The largest was for a hundred trillion.
+
+People who had saved all their lives couldn’t buy a stamp with it. Banks wrote to say that the postage came to more than the balance, and that they were closing the account. Anyone who had owed money didn’t any more. What the government had borrowed for the war, over a hundred and fifty thousand million marks, was now worth fifteen pfennigs.
+
+On 15 November there was a new kind of money. It was guaranteed, they said, by all the land in Germany. Of course you couldn’t go and ask for a piece. But everybody wanted so much to believe in it that it worked. One new mark was a trillion old ones. Schacht, who was in charge, had a room where the brooms used to be kept, and one secretary. The old President of the Reichsbank died of a heart attack on 20 November. It was the day that the rate stopped moving.
+
+The money was cured. But there were several million decent people who had learned that only fools save, and that the state doesn’t keep its word.
+
+=== putsch1923
+@meta 1923.855|1923年11月8–9日|8–9 November 1923|e|啤酒馆政变|The Beer Hall Putsch|走向第二次世界大战|The road to the Second World War|11.577,48.141|DE
+@zb 希特勒在慕尼黑一家啤酒馆朝天花板开了一枪，说革命开始了。第二天中午就结束了。
+@eb Hitler fired a shot into the ceiling of a Munich beer hall and announced a revolution. It was over by lunchtime the next day.
+@key Weimar Republic|1923
+@who hitler|阿道夫·希特勒/Adolf Hitler|纳粹党头目/Leader of the Nazi Party;ludendorff|鲁登道夫/Erich Ludendorff|退休将军/Retired general;kahr|古斯塔夫·冯·卡尔/Gustav von Kahr|巴伐利亚专员/State Commissioner of Bavaria
+@zh
+1923 年 11 月，一杯啤酒十亿马克。8 日晚上，巴伐利亚的头头卡尔在贝格勃劳凯勒啤酒馆演讲，三千人坐着听。八点半，大门撞开，一队冲锋队员架起机枪，希特勒踩上一把椅子，朝天花板开了一枪，喊：国民革命开始了，这里已经包围！
+
+他把卡尔和管军队、管警察的两位请进里屋，举着手枪说，跟我干，枪里有四颗子弹，三颗给你们，一颗给我自己。三个人答应了。大家出来，握手，唱国歌。希特勒去别处处理一点事情，把人交给鲁登道夫看着。三个人说，我们以军官的名誉担保，不跑。鲁登道夫就放他们走了。三个人一出门就打电话调兵。
+
+第二天早上谁都不知道该干什么。鲁登道夫说，我们上街走走。两千来人往市中心走，路上顺便抢了两家印钞厂。到了音乐厅广场，警察拦着，不知道哪边先开的枪，半分钟。死了十六个纳粹、四个警察、一个过路的。跟希特勒挽着胳膊的那个人中弹倒下，把他肩膀拽脱了臼，他坐车跑了，两天以后在朋友家衣柜旁边给抓到。鲁登道夫笔直地往前走，穿过警察的队伍，走到了对面。
+
+审判开了二十几天，法官让他想讲多久就讲多久，他把叛国罪讲成了竞选演说，报纸天天登。判五年，坐了不到九个月，房间朝阳，天天有人送火腿和鲜花。他在里面口述了一本书，还想明白了一件事：下回要从大门进去，用选票。
+
+卡尔 1934 年给人拖到沼泽里砍死了。希特勒记性很好。
+@en
+In November 1923 a glass of beer cost a thousand million marks. On the evening of the eighth Kahr, who was running Bavaria, was making a speech at the Bürgerbräukeller, and three thousand people were sitting there listening to it. At half past eight the doors burst open and storm troopers set up a machine-gun. Hitler got on a chair and fired into the ceiling. The national revolution had begun, he shouted, and the hall was surrounded.
+
+He took Kahr into a side room, with the heads of the army and the police. He waved his pistol. There were four bullets in it, he said, three for them if they let him down, and one for himself. They agreed to join. Everyone came out again and shook hands and sang the national anthem. Then there was something that Hitler had to see to elsewhere, and he left them with General Ludendorff. They gave their word of honour as officers that they wouldn’t run away. So Ludendorff let them go, and they went straight to the telephone and sent for troops.
+
+In the morning nobody knew what to do. Ludendorff said that they would march. About two thousand of them set off for the middle of the city. On the way somebody had robbed two of the works where they printed money. At the Odeonsplatz the police were across the street. It isn’t known who fired first. It lasted half a minute. Sixteen Nazis were killed, and four policemen and a passer-by. The man who had linked arms with Hitler was shot, and pulled him down and put his shoulder out. He got away by car, and was found two days later in a friend’s house. Ludendorff kept walking, bolt upright, through the line of police and out at the other side.
+
+The trial went on for weeks. The judges let him talk for as long as he liked. He turned a charge of treason into an election speech, and it was in the papers every day. He got five years and served less than nine months, in a sunny room, with hams and flowers. He dictated a book there. He had also worked something out. Next time he would go in by the front door, with votes.
+
+In 1934 Kahr was dragged out to a marsh and hacked to death. Hitler had a very good memory.

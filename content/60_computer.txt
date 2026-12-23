@@ -1,0 +1,119 @@
+=== babbage1843
+@meta 1843.65|1843年8月|August 1843|e|爱达·洛夫莱斯的注释|Ada Lovelace’s notes|计算机的诞生|The birth of the computer|-0.15,51.52|EN
+@zb 第一篇写给计算机的程序，写在一篇翻译的脚注里。那台计算机始终没有造出来。
+@eb The first program for a computer was in the notes to a translation. The computer was never built.
+@key United Kingdom|1843
+@who lovelace|爱达·洛夫莱斯/Ada Lovelace|数学爱好者，拜伦的女儿/Mathematician, and Byron’s daughter;babbage|查尔斯·巴贝奇/Charles Babbage|发明家/Inventor
+@zh
+那时候“计算员”是一种职业，坐在屋里算航海表的人。巴贝奇核对一份表，错误一个接一个，他说，老天，要是蒸汽能算就好了。政府给了他一万七千英镑，相当于两条军舰的钱，让他造一台会算表的机器。做了十年，做出七分之一，工匠跟他闹翻了。
+
+这时候他又想出了更好的，叫分析机：有一个“仓库”放数字，有一个“工厂”做运算，用打了孔的卡片告诉它干什么，还会根据算出来的结果决定下一步。这就是计算机，不过是铜齿轮做的，要用蒸汽机带。政府问，头一台呢？
+
+他晚会上常来一位年轻的伯爵夫人，爱达·洛夫莱斯，诗人拜伦的女儿。妈妈怕她像父亲，从小叫她学数学。1843 年，她把一篇法文写的分析机介绍译成英文，巴贝奇说，你怎么不自己写一篇？她就在后面加了注释，注释比原文长两倍多。
+
+里面有一张表，一步一步写着机器怎样算出一串叫伯努利数的东西，这是印出来的第一个计算机程序。她还写了一句谁都没有想到的话：这台机器处理的不一定是数目，要是音高和和声也能照规矩写下来，它也可以作曲。她又提醒大家，机器自己不会想出什么新东西，只会做我们知道怎么吩咐它做的事。这话后来的人争论到今天。
+
+她三十六岁得癌症死了，因为赌马欠了很多钱。巴贝奇晚年最出名的事，是跟街上摇手风琴的人打官司，嫌他们吵。他死的时候机器只有一小部分。一百年以后，人们才重新读到那些注释。
+@en
+In those days a computer was a person. It was somebody who sat in a room and worked out tables for navigators. Babbage was checking some of them and found one mistake after another. He wished to God, he said, that it could be done by steam. The government gave him seventeen thousand pounds to build a machine for it, which would have bought two warships. After ten years about a seventh of it was finished, and he had fallen out with his engineer.
+
+By then he had thought of a better one. He called it the Analytical Engine. It had a “store” for numbers and a “mill” that worked on them. It was told what to do by cards with holes in them, and it could decide what to do next from what it had just worked out. That is a computer. It would have been made of brass wheels and driven by steam. The government asked what had happened to the first one.
+
+One of the people who came to his parties was a young countess, Ada Lovelace. She was Lord Byron’s daughter. Her mother was afraid that she would take after her father, and had had her taught mathematics. In 1843 she translated an article about the Engine from French. Babbage asked why she hadn’t written one of her own. So she added some notes, and they were nearly three times as long as the article.
+
+In them is a table that shows, step by step, how the machine would calculate the Bernoulli numbers. It is the first computer program ever published. She also said something that had occurred to nobody else. It needn’t only be numbers. If the relations between musical sounds could be written down according to rules, the machine might compose music. But it had no pretensions to originate anything, she warned. It could do whatever we knew how to order it to perform. People are still arguing about that.
+
+She died of cancer at thirty-six, with large debts from betting on horses. In his old age Babbage was best known for prosecuting organ-grinders, because he couldn’t stand the noise. When he died there was only a small piece of the machine. It was about a hundred years before anyone read the notes again.
+
+=== z31941
+@meta 1941.36|1941年5月12日|12 May 1941|e|楚泽的 Z3 计算机|Konrad Zuse’s Z3|计算机的诞生|The birth of the computer|13.38,52.49|DE
+@zb 世界上第一台能编程的全自动计算机，用两千个电话继电器拼成，摆在柏林一间公寓楼里。
+@eb The first programmable computer that worked was made of two thousand telephone relays, and stood in a flat in Berlin.
+@key Nazi Germany|1941
+@who zuse|康拉德·楚泽/Konrad Zuse|工程师/Engineer
+@zh
+楚泽是个学土木的学生，成天要算同样的方程，算得不耐烦。他自己说，我太懒了，不想算，所以发明了计算机。
+
+1936 年他辞了飞机厂的工作，把父母家的客厅占了。钱是家里人和同学凑的，零件是朋友们拿线锯一片一片锯出来的，几千片铁皮。头一台叫 Z1，用的是二进制，零和一，因为开关只有开和关，这样最省事。铁片老是卡住。第三台换成电话局拆下来的旧继电器，两千来个，程序打在废电影胶片上，打孔的，因为纸不好找。
+
+1941 年 5 月 12 日，他给几位科学家看。算一次加法不到一秒，乘法三秒。来的人觉得挺有意思，没有别的了。他向上面申请经费，要用电子管造一台快一千倍的，问他要多久，他说两年。人家说，两年以内我们早就打赢了。
+
+1943 年 12 月，Z3 在空袭里炸成了碎片。第四台 1945 年春天拆开装上卡车，从柏林往南逃，藏在阿尔卑斯山一个村子的面粉仓库里。美国人和英国人来看过，没有看懂。楚泽在山里没有零件，画木刻卖给美国兵过日子，顺便想出了第一种高级编程语言，用来下棋。
+
+他不知道英国和美国也有人在做同样的事，他们也不知道他。等大家见了面，“谁是第一台”就吵不清楚了，因为要先说好什么才算计算机。
+@en
+Zuse was a student of civil engineering. He had to solve the same kind of equation over and over again, and was sick of it. He was too lazy to calculate, he said, and so he invented the computer.
+
+In 1936 he gave up his job at an aircraft factory and took over his parents’ sitting-room. His family and friends lent him the money. They also cut out the parts for him, thousands of bits of sheet metal, with fretsaws. The first one was called the Z1. It used only noughts and ones, because a switch is either on or off, and that was simplest. The metal kept jamming. For the third he used old relays from the telephone exchange, about two thousand of them. The program was punched into used cinema film, since paper tape was hard to get.
+
+On 12 May 1941 he showed it to some scientists. It could add in under a second and multiply in three. They thought that it was quite interesting, and that was all. He asked for money to build one with valves, which would have been a thousand times faster. They asked how long it would take. About two years, he said. In two years, they told him, the war would have been won.
+
+In December 1943 the Z3 was blown to pieces in an air raid. In the spring of 1945 he took the fourth one apart, put it on a lorry, and drove south. It was hidden in a flour store in a village in the Alps. Some British and American officers came to look at it, and couldn’t make out what it was. Zuse had no spare parts. He lived by selling woodcuts to American soldiers, and in the evenings he worked out the first high-level programming language, so that he could play chess with it.
+
+He didn’t know that people in Britain and America were doing the same thing, and they had never heard of him. When they all found out about one another there was an argument about whose was first. It has never been settled, because you have to agree beforehand what counts as a computer.
+
+=== colossus1944
+@meta 1944.1|1944年2月5日|5 February 1944|e|“巨人”计算机破译密码|Colossus at Bletchley Park|计算机的诞生|The birth of the computer|-0.741,51.997|EN DE
+@zb 邮局的工程师用一千六百个电子管造了一台机器，读希特勒的电报。打完仗，丘吉尔叫人把它砸了。
+@eb A Post Office engineer built a machine out of sixteen hundred valves, and it read Hitler’s telegrams. After the war they were told to break it up.
+@key United Kingdom|1944
+@who turing|艾伦·图灵/Alan Turing|数学家/Mathematician;flowers|汤米·弗劳尔斯/Tommy Flowers|邮局工程师/Post Office engineer;tutte|比尔·塔特/Bill Tutte|化学转数学的年轻人/A young chemist turned mathematician
+@zh
+伦敦西北八十公里有座难看的大宅子，叫布莱切利园。战争里那儿挤了九千来人，多数是姑娘，还有数学家、下棋的、填字填得快的。她们对外只说在做文书。
+
+德国陆海空军用的是恩尼格玛机，波兰人先摸到了门道，图灵设计了一台叫“炸弹”的机器来对付。图灵二十七岁，骑车上班的时候戴防毒面具，因为花粉过敏；把喝水的杯子用铁链锁在暖气管上。
+
+希特勒跟元帅们用的是另一种，更复杂，十二个轮子。英国人谁也没有见过那台机器，只截到了电报。1941 年，一个德国报务员发了一条四千字的电报，对方没有收清，他偷懒，不换密钥又发了一遍，还省略了几个字。年轻的塔特就靠这一次，硬把整台机器的构造推了出来。
+
+知道了怎么解，靠人算得几个星期。邮局的工程师弗劳尔斯说，用电子管造一台机器，全自动的。大家不信，说电子管老烧。他说，烧是因为老开关，一直开着就不烧。他用了自己的钱，十一个月做成。1944 年 2 月 5 日，“巨人”读出了第一封电报，每秒读五千个字，纸带转得快，断了会割人。
+
+六月，诺曼底登陆前，艾森豪威尔拿到一张纸条：希特勒认为诺曼底是佯攻，不许调兵。他说，明天就走。
+
+战后有十台。八台砸成了不比手掌大的碎片，图纸烧掉，所有人签字，不许说。弗劳尔斯把图纸放进炉子里，自己去银行申请贷款造计算机，银行说这种东西造不出来，他又不能告诉人家，他已经造过了。这个秘密守了三十年。
+
+图灵 1952 年因为是同性恋被判了罪，两年以后去世，才四十一岁。2013 年女王赦免了他。他的头像现在印在五十英镑的钞票上。
+@en
+Fifty miles north-west of London there is an ugly country house called Bletchley Park. By the end of the war there were about nine thousand people working there, most of them young women, with some mathematicians and chess players and people who were quick at crosswords. If anybody asked, they did clerical work.
+
+The German forces used the Enigma machine. The Poles had made a start on it, and Turing designed a machine to deal with it. He was twenty-seven. He had hay fever, and bicycled to work in a gas mask. He kept his mug chained to the radiator.
+
+Hitler and his field marshals used something else, with twelve wheels. Nobody in Britain had ever seen one. They had only the messages. In 1941 a German operator sent a telegram four thousand characters long, and the other end hadn’t got it all. He was lazy. He sent it again without changing the setting, and shortened a few words. From that one mistake a young man called Bill Tutte worked out how the whole machine was built.
+
+So they knew how to break it, but by hand it took weeks. Tommy Flowers, an engineer from the Post Office, said that he could do it with valves. Nobody believed him, because valves were always burning out. That was only when you kept switching them off, he said. He put in his own money, and had it ready in eleven months. On 5 February 1944 Colossus read its first message. It took in five thousand characters a second. When the paper tape broke at that speed it could cut you.
+
+In June, just before D-Day, Eisenhower was handed a slip of paper. Hitler believed that Normandy was a feint, and wouldn’t let anybody be moved. “We go tomorrow,” said Eisenhower.
+
+There were ten of them at the end of the war. Eight were broken into pieces no bigger than a hand, the drawings were burned, and everybody signed a paper. Flowers put the plans in the boiler himself. Afterwards he asked a bank for a loan to build a computer. The bank told him that such a machine wouldn’t work, and he wasn’t allowed to say that he had already made one. It was kept secret for thirty years.
+
+In 1952 Turing was convicted for being homosexual. Two years later he was dead, at forty-one. The Queen pardoned him in 2013, and his face is now on the fifty-pound note.
+
+=== eniac1946
+@meta 1946.12|1946年2月14日|14 February 1946|e|第一台通用电子计算机 ENIAC|ENIAC, the first general-purpose electronic computer|计算机的诞生|The birth of the computer|-75.19,39.952|US
+@zb 三十吨重，一万八千个电子管。给它编程序的六位女士，发布会那天被人当成了模特。
+@eb It weighed thirty tons and had eighteen thousand valves. Six women programmed it. On the day it was unveiled people took them for models.
+@key United States of America|1946
+@who mauchly|约翰·莫奇利/John Mauchly|物理学家/Physicist;eckert|普雷斯珀·埃克特/Presper Eckert|工程师，二十六岁/Engineer, aged 26;neumann|约翰·冯·诺伊曼/John von Neumann|数学家/Mathematician;jennings|琼·詹宁斯/Jean Jennings|程序员/Programmer
+@zh
+美国陆军每造一种炮，就要一本射表：什么角度，什么风，炮弹落在哪里。一条弹道要一位小姐拿手摇计算器算四十个小时，一本表要几千条。宾夕法尼亚大学雇了近两百位数学系毕业的姑娘，还是算不过来。
+
+教授莫奇利和二十四岁的工程师埃克特说，用电子的，几秒钟一条。1943 年陆军给了钱。造好的时候，仗已经打完了。
+
+它占满一间一百六十多平方米的屋子，一万七千四百六十八个电子管，一百五十千瓦，据说一开机半个费城的灯都暗一下，这多半是编的。加法一秒五千次。专家们说，这么多管子，平均几分钟就得坏一个，根本开不起来。埃克特叫人把每个管子只用到四分之一的力气，结果两天坏一个。他还拿老鼠做过试验，看它们爱吃哪种电线的皮，挑了它们不爱吃的。
+
+它没有键盘，没有屏幕。换一道题，要重新拔插几百根电线、拨三千个开关，花好几天。做这件事的是六位姑娘，开头连机器都不让看，只给图纸，她们自己琢磨出了怎么编程序。
+
+1946 年 2 月 14 日对外公开，算一条弹道二十秒，炮弹飞到地要三十秒，算得比炮弹还快。记者拍了照片。晚上的庆功宴没有请她们。以后几十年，照片底下都没有写她们的名字，有人问起，说大概是站在冰箱旁边的那种模特。
+
+真正的第一道题早几个月就算过了，是给氢弹算的，不许说。数学家冯·诺伊曼来看了以后写了一份报告，说程序也应当存在机器里头。以后的计算机，包括你手里这个，都是照他这份报告的样子造的。
+@en
+Every time that the US Army had a new gun it needed a book of tables, to say where the shell would land at each angle and in each wind. One trajectory took a young woman with a desk calculator forty hours, and a book had thousands of them. The University of Pennsylvania had hired nearly two hundred women with degrees in mathematics, and they were falling behind.
+
+A professor called Mauchly and an engineer called Eckert, who was twenty-four, said that electronics could do it in seconds. The Army gave them the money in 1943. By the time it was ready the war was over.
+
+It filled a room of eighteen hundred square feet. It had 17,468 valves and used a hundred and fifty kilowatts. People say that when they switched it on the lights went dim all over Philadelphia, which is probably not true. It did five thousand additions a second. Experts had said that with so many valves one would fail every few minutes, and the thing would never run. Eckert used every valve at a quarter of its strength, and lost one every two days. He also starved some mice, to find out which kind of insulation they liked to eat, and bought another kind.
+
+There was no keyboard and no screen. For a new problem they had to move hundreds of cables and set three thousand switches, and it took days. Six women did that. At first they weren’t allowed to see the machine, only the diagrams, and from those they worked out how to program it.
+
+It was shown to the public on 14 February 1946. It calculated a trajectory in twenty seconds, and the shell itself would have taken thirty. There were photographs. The women weren’t asked to the dinner that evening. For decades nobody put their names under the pictures. When somebody finally asked, she was told that they were probably models, like the ones who stand next to refrigerators.
+
+Its real first problem had been done some months before. It was for the hydrogen bomb, and wasn’t to be mentioned. The mathematician von Neumann had come to look at the machine, and then he wrote a report. The program, he said, ought to be kept inside the machine too. Computers since then have been built like that, including the one that you are looking at.
