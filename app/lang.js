@@ -33,6 +33,6 @@ function date(L,s){const l=D[L];if(!l||!s)return s;const X=window.I18N?.[L]?.s;i
  const o=one(s);return o?(l.cjk?east(l,o):west(l,o,!/\b[A-Z][a-z]{4,}\b/.test(s))):s}
 const NR=/\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?/g;
 const num=(L,s)=>{const n=D[L]?.n;return n&&n[0]!==','?s.replace(/[,.]/g,c=>c===','?n[0]:n[1]):s};
-function text(L,s){const X=window.I18N?.[L]?.s;if(!X)return s;if(X[s]!==undefined)return X[s];const v=[],t=s.replace(NR,q=>(v.push(q),'#')),r=X[t];if(r!==undefined){let i=0;return r.replace(/#(\d)?/g,(_,k)=>num(L,v[k?+k-1:i++]??''))}const d=date(L,s);return d}
+function text(L,s){const X=window.I18N?.[L]?.s;if(!X||typeof s!=='string')return s;if(X[s]!==undefined)return X[s].replace(/#0/g,'');if(/^[^A-Za-z]*$/.test(s)||/^\d[\d,.–\- ]*(mm|km|cm)?$/.test(s))return s.replace(NR,q=>num(L,q));const v=[],t=s.replace(NR,q=>(v.push(q),'#')),r=X[t];if(r!==undefined){let i=0;const q=r.replace(/#(\d)?/g,(_,k)=>k==='0'?'':num(L,v[k?+k-1:i++]??''));return L==='fr'?q.replace(/\b(\d+)(?:re|er)\b/g,(m,n)=>n==='1'?m:n+'e'):q}const d=date(L,s);return d}
 const got={};function load(L,part){const k=L+(part||'');if(L==='zh'||L==='en')return Promise.resolve();return got[k]??=new Promise((r,j)=>{const e=document.createElement('script');e.src=`data/i18n/${L}${part?'-'+part:''}.js`;e.onload=()=>r();e.onerror=()=>{delete got[k];r()};document.head.appendChild(e)})}
 window.LANG={date,text,load,cjk:L=>L==='zh'||L==='ja'||L==='ko',D}})();

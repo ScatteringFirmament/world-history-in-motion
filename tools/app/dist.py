@@ -1,5 +1,5 @@
 # 把应用打成发布用的目录：小图、地形瓦片、战场图合并成少量二进制包
-import os,json,struct,shutil,glob,re,sys,base64
+import os,json,struct,shutil,glob,re,sys
 EXT=sys.argv[2] if len(sys.argv)>2 else 'json'
 R=__import__('os').environ.get('WHM_WORK','work')+'/'; A=R+os.environ.get('WAPP','app')+'/'; O=R+(sys.argv[3] if len(sys.argv)>3 else 'dist')+'/'; shutil.rmtree(O,ignore_errors=True); os.makedirs(O+'ter'); os.makedirs(O+'data'); os.makedirs(O+'lib')
 def enc(d):   # 等高线：坐标取五位小数，做差分，写成短字符串（Google polyline 的写法）
@@ -15,9 +15,13 @@ def enc(d):   # 等高线：坐标取五位小数，做差分，写成短字符�
             px,py=X,Y
         o.append([f['properties']['m'],''.join(r)])
     return json.dumps(o,separators=(',',':')).encode()
+AB=''.join(chr(c) for c in range(33,127) if chr(c) not in '"\\<')   # 91 个字符，13 位一组写成两个，比 base64 省 8%
+def b91(b):
+    import numpy as np
+    x=np.unpackbits(np.frombuffer(b,np.uint8)); x=np.concatenate([x,np.zeros(-len(x)%13,np.uint8)]).reshape(-1,13).dot(1<<np.arange(12,-1,-1)); T=np.frombuffer(AB.encode(),np.uint8); return str(len(b))+' '+np.stack([T[x//91],T[x%91]],1).tobytes().decode()
 def pk(p,items):
     p=p[:-3]+EXT
-    if EXT=='json': json.dump({k:(json.loads(d) if k=='c' else base64.b64encode(d).decode()) for k,d in items},open(O+p,'w'),separators=(',',':')); return
+    if EXT=='json': json.dump({k:(json.loads(d) if k[-1]=='c' and (k=='c' or k[-2]==':') else b91(d)) for k,d in items},open(O+p,'w'),separators=(',',':')); return
     ix={};b=b''
     for k,d in items: ix[k]=[len(b),len(d)]; b+=d
     h=json.dumps(ix,separators=(',',':')).encode(); open(O+p,'wb').write(struct.pack('<I',len(h))+h+b)
@@ -31,7 +35,20 @@ for n,v in G.items(): pk(f'ter/{n}.bin',v)
 P=re.search(r'window.PATCH=(\{.*?\});\n',open(A+'data/patches.js').read(),re.S).group(1)
 USED={v.get('src',k) for k,v in json.loads(P).items()}
 LT=set(json.load(open(A+'ter/lite.json'))) if EXT=='json' and os.path.exists(A+'ter/lite.json') else set()
-for f in glob.glob(A+'ter/p/*_l.webp'):
+GR={}   # 文字打包时：同一场战役各阶段的地形并进一个文件（托管环境限制文件数）
+if EXT=='json':
+    import subprocess
+    SC=json.loads(subprocess.run(['node','-e',"const d=require('./bld/dump.js');const o={};for(const k in d.SCENES)o[k]=[...new Set(d.SCENES[k].st.map(s=>s.pid||k))].filter(p=>d.PATCH[p]).map(p=>d.PATCH[p].src||p);console.log(JSON.stringify(o))"],cwd=R,capture_output=True,text=True,env={**os.environ}).stdout)
+    own={}
+    for k,v in SC.items():
+        for p in v: own.setdefault(p,set()).add(k)
+    for k,v in SC.items():
+        v=list(dict.fromkeys(v))
+        if len(v)>1:
+            for p in v[1:]:
+                if len(own[p])==1 and p not in GR.values() and v[0] not in GR: GR[p]=v[0]
+BK={}
+for f in sorted(glob.glob(A+'ter/p/*_l.webp')):
     k=os.path.basename(f)[:-7]
     if k not in USED: continue
     q='b' if k in LT else 'a'; it=[('l',open(A+f'ter/{q}/{k}_l.avif','rb').read())]
@@ -39,8 +56,9 @@ for f in glob.glob(A+'ter/p/*_l.webp'):
     if os.path.exists(s): it.append(('s',open(A+f'ter/{q}/{k}_s.avif','rb').read()))
     c=A+f'data/con/{k}.json'
     if os.path.exists(c): it.append(('c',enc(open(c,'rb').read())))
-    pk(f'ter/p_{k}.bin',it)
-open(O+'data/patches.js','w').write('window.PATCH='+P+';\nwindow.PACKS='+json.dumps(sorted(G))+';\nwindow.PKX="'+EXT+'";\n')
+    BK.setdefault(GR.get(k,k),[]).extend((n if k not in GR else k+':'+n,x) for n,x in it)
+for g,it in BK.items(): pk(f'ter/p_{g}.bin',it)
+open(O+'data/patches.js','w').write('window.PATCH='+P+';\nwindow.PACKS='+json.dumps(sorted(G))+';\nwindow.PKX="'+EXT+'";\n'+('window.PGRP='+json.dumps(GR)+';\n' if GR else ''))
 deny=set(sys.argv[1].split(',')) if len(sys.argv)>1 and sys.argv[1] else set()
 img=[('f/'+os.path.basename(f)[:-5],open(f,'rb').read()) for f in sorted(glob.glob(A+'flags/*.webp'))]+[('m/'+os.path.basename(f)[:-5],open(f,'rb').read()) for f in sorted(glob.glob(A+'marks/*.webp'))]+[('p/'+os.path.basename(f)[:-4],open(f,'rb').read()) for f in sorted(glob.glob((sys.argv[4]+'/' if len(sys.argv)>4 else A+'faces/')+'*.jpg')) if os.path.basename(f)[:-4] not in deny]
 pk('data/images.bin',img)
@@ -52,4 +70,8 @@ for f in glob.glob(A+'data/*'):
 for l in re.findall(r"\['(\w\w)','[^']+',1\]",open(A+'main.js').read()):   # 只带菜单里已开放的语言
     for f in glob.glob(A+f'data/i18n/{l}*'): os.makedirs(O+'data/i18n',exist_ok=True); shutil.copy(f,O+'data/i18n/')
 shutil.copy(A+'data/con/world.json',O+'data/contours.json')
+if EXT=='json':   # 数据脚本合成一个文件
+    h=open(O+'index.html').read(); js=re.findall(r'<script src="(data/[\w.]+\.js)"></script>',h); open(O+'data/app.js','w').write('\n;\n'.join(open(O+x).read() for x in js))
+    for x in js: os.remove(O+x)
+    open(O+'index.html','w').write(re.sub(r'(<script src="data/[\w.]+\.js"></script>)+','<script src="data/app.js"></script>',h,count=1))
 L=[os.path.relpath(os.path.join(d,x),O) for d,_,f in os.walk(O) for x in f]; print(len(L),'个文件',sum(os.path.getsize(O+x) for x in L)>>20,'MB',len(img),'图')

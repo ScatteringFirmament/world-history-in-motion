@@ -5,6 +5,16 @@
 @font-face{font-family:'Noto Serif SC';font-weight:900;font-style:normal;font-display:swap;src:url(fonts/serif-sc-900.woff2) format('woff2')}
 @font-face{font-family:'LXGW WenKai';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/wenkai-regular.woff2) format('woff2')}
 @font-face{font-family:'LXGW WenKai';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/wenkai-bold.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans JP';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/noto-sans-jp-400.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans JP';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/noto-sans-jp-500.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans JP';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/noto-sans-jp-700.woff2) format('woff2')}
+@font-face{font-family:'Noto Serif JP';font-weight:900;font-style:normal;font-display:swap;src:url(fonts/noto-serif-jp-900.woff2) format('woff2')}
+@font-face{font-family:'Klee One';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/klee-one-600.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans KR';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/noto-sans-kr-400.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans KR';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/noto-sans-kr-500.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans KR';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/noto-sans-kr-700.woff2) format('woff2')}
+@font-face{font-family:'Noto Serif KR';font-weight:900;font-style:normal;font-display:swap;src:url(fonts/noto-serif-kr-900.woff2) format('woff2')}
+@font-face{font-family:'Gowun Batang';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/gowun-batang-700.woff2) format('woff2')}
 @font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/source-sans-3-latin-ext-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Source Sans 3';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/source-sans-3-latin-ext-500-normal.woff2) format('woff2')}
