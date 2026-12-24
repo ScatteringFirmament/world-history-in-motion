@@ -73,6 +73,8 @@ Northern Zhou>Sui Dynasty>Tang Dynasty
 Yuan Dynasty>Northern Yuan
 Asuka Japan>Nara Japan>Heian Japan>Kamakura Shogunate>Kenmu Restoration>Ashikaga Shogunate>Warring States Japan>Tokugawa Shogunate>Empire of Japan>Japan
 Unified Silla>Goryeo>Joseon>Korean Empire
+Empire of Brazil>Brazilian Republic
+Río de la Plata>Argentine Confederation>Argentine Republic
 Đại Việt>Nguyễn Dynasty
 Rashidun Caliphate>Umayyad Caliphate>Abbasid Caliphate
 Emirate of Córdoba>Caliphate of Córdoba

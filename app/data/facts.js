@@ -28,7 +28,6 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 605 隋炀帝开大运河|Work on the Grand Canal|Sui Dynasty
 618 李渊称帝，唐朝建立|Tang dynasty founded|TA
 622 穆罕默德迁往麦地那|The Hijra|RA
-663 白江口之战|Battle of Baekgang|TA KO JP
 690 武则天称帝|Wu Zetian takes the throne|TA
 762 巴格达奠基|Baghdad founded|AB
 794 日本迁都平安京|Japan moves its capital to Heian|JP
@@ -47,7 +46,6 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 1368 朱元璋称帝|Ming dynasty founded|MI YU
 1378 天主教有了两个教宗|There are now two popes|PO FR
 1420 紫禁城建成|The Forbidden City completed|MI
-1446 世宗颁布训民正音|King Sejong publishes Hangul|KO
 1467 应仁之乱|Ōnin War|JP
 1503 达·芬奇动笔画《蒙娜丽莎》|Leonardo starts the Mona Lisa|FL
 1519 科尔特斯登陆墨西哥|Cortés lands in Mexico|SP AZ

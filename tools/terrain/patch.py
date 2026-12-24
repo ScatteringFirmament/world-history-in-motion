@@ -75,6 +75,7 @@ def make(k):
     L=np.maximum(E[24:-24,24:-24],-5); gy,gx=np.gradient(G(L,2)); sl=np.sqrt(gx*gx+gy*gy)/mpp; sl=np.percentile(sl[m>128],80) if (m>128).any() else .05; ex=float(np.clip((.50 if Z>9 else .36)/max(sl,1e-4),1.1,26)); ex=1.1+(ex-1.1)*.33 if Z>10.4 and ex>4 else ex   # 平原战场别画成山地
     if k=='berlin2': ex=min(ex,1.6); E=G(E,6)
     if k=='stalcity': ex*=.45
+    if k in('mayo1810','caseros1852'): ex*=.3; E=G(E,5)   # 潘帕斯草原是平的
     if k=='chapul2': ex=1.0; E=G(E,9)   # 墨西哥城市区的高程噪声大
     if m.min()<128 and fine:      # 近海没有水深数据，按离岸远近给深浅
         dist=cv2.distanceTransform((m<128).astype(np.uint8),cv2.DIST_L2,5); dist=np.pad(dist,24,mode='edge'); E=np.where(np.pad(m,24,mode='edge')<128,np.minimum(np.minimum(E,-1),-2-1500*(1-np.exp(-dist/520))),np.maximum(E,0 if B[1]<30 else -6))

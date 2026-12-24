@@ -95,3 +95,8 @@ cajamarca1532|off|01
 leiden1574|off|01
 breda1625|off|01
 mongol1281|off|01
+salsu612|off|0
+chacabuco1817|off|0
+caseros1852|on|01
+canudos1897|off|01
+castello1945|off|01

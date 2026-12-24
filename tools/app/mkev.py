@@ -34,6 +34,8 @@ def rl(s):
 EV=[];SC={};ST={};KEY={};BR={};REL={};WHO={}
 def parse(txt,fn):
     for blk in re.split(r'^=== ',txt,flags=re.M)[1:]:
+        my=re.search(r'^@meta ([^|]*)\|',blk,re.M)
+        if (bool(my) and eval(my[1])>=1946)!=bool(OVL): continue
         L=blk.split('\n'); id=L[0].strip(); s=dict(o=[],st=[]); b={}; C={}; lang=None; T={}; P0=id; b_={}
         for n,l in enumerate(L[1:]):
             try:
@@ -116,7 +118,7 @@ def parse(txt,fn):
         if KEY.get(id) and KEY[id] not in KEYS: err.append(f'{id}: 无国家 {KEY[id]}')
 X=bool(OVL); OD=PD_; SFX=OVL[2] if X else '2'
 if X: KEYS|={k[0] for k in json.load(open(PD_+'polities.json'))['keys']}
-for f in sorted(glob.glob(R+(OVL[0]+'/[0-9]*.txt' if X else 'ev/*.txt'))): parse(open(f).read(),f.split('/')[-1])
+for f in sorted(glob.glob(R+'ev/*.txt')+(glob.glob(R+OVL[0]+'/[0-9]*.txt') if X else [])): parse(open(f).read(),f.split('/')[-1])
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
 EV.sort(key=lambda e:e[1])
 open(OD+'events'+SFX+'.js','w').write('// 由 content/*.txt 生成\nwindow.EVENTS.push(...'+J(EV)+".map(([id,y,dz,de,k,tz,te,sz,se,p,xz,xe])=>({id,y,k,p,zh:{d:dz,t:tz,s:sz,x:xz},en:{d:de,t:te,s:se,x:xe}})));\n"+

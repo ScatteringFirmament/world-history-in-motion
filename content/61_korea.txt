@@ -1,0 +1,291 @@
+=== salsu612
+@meta 612.62|612年夏|Summer 612|b|萨水之战|The battle of the Salsu|||125.62,39.6|KO,Sui Dynasty
+@zb 隋炀帝带了一百多万人去打高句丽，光出门就走了四十天。三十万人冲到平壤城外，回去了两千七百。
+@eb The Emperor of China took more than a million men to Goguryeo, and it was forty days before the last of them had set out. Three hundred thousand got as far as Pyongyang. Two thousand seven hundred came back.
+@key Goguryeo|608
+@st 引向平壤/Drawn on to Pyongyang|六月/Early summer|612.52|612年夏/Summer 612
+@st 半渡萨水/Half across the river|七月/Late summer|612.62|612年夏/Summer 612
+@col S=#b3201f G=#2f6b4a
+w|S|10|0|124.15,40.35 124.6,40.12 125.1,39.85 125.55,39.62 125.72,39.25|宇文述、于仲文，三十万人/Yuwen Shu and Yu Zhongwen, three hundred thousand men|s d=14,-12 k=b:隋:#b3201f:#f3e6c4 i=han_cav,54,.35,34,34,n
+w|G|7|0|125.45,39.7 125.6,39.45 125.72,39.18|乙支文德边打边退/Eulji Mundeok fights and falls back|s d=16,-4 k=b:高:#2f6b4a:#f6dc8a dash
+w|S|8|1|125.72,39.25 125.68,39.45 125.58,39.63 125.1,39.88 124.55,40.15|隋军撤退/The Sui army falls back|s d=14,14 k=b:隋:#b3201f:#f3e6c4
+w|G|9|1|125.95,39.2 125.85,39.42 125.68,39.57|高句丽军从背后追上/Goguryeo strikes from behind|s d=12,8 k=b:高:#2f6b4a:#f6dc8a i=horse_arch,54,.2,44,6,f
+w|G|6|1|126.15,39.75 125.9,39.68 125.68,39.62||
+x|1|125.6,39.6|
+p|平壤/Pyongyang|*|125.75,39.02|s d=9,6
+p|安州/Anju|1|125.66,39.63|s d=10,-8
+g|萨水（清川江）/The Salsu (Cheongchon)|14|*|126.25,39.93|r=-38
+g|鸭绿江/Yalu River|14|*|124.85,40.42|r=-35
+g|黄海/Yellow Sea|18|*|124.2,39.2|dk
+c|eulji|G|b:高:#2f6b4a:#f6dc8a|*|126.6,39.35|乙支文德/Eulji Mundeok|高句丽大将/Goguryeo general
+c|yuwenshu|S|b:隋:#b3201f:#f3e6c4|*|123.75,39.95|宇文述/Yuwen Shu|隋军将领/Sui general
+@tags 战役/Battle,隋朝东征/Sui campaigns
+@res 高句丽胜/Goguryeo victory
+@A b:高:#2f6b4a:#f6dc8a 高句丽/Goguryeo;eulji|乙支文德/Eulji Mundeok|大将/Commander
+@B b:隋:#b3201f:#f3e6c4 隋朝/Sui China;yangguang|隋炀帝/Emperor Yang|皇帝，在辽东/Emperor, at the frontier;yuwenshu|宇文述/Yuwen Shu|将军/General;yuzw|于仲文/Yu Zhongwen|将军/General
+@u horse_arch|不详/Unknown|不详/Unknown|军队/Army|约 30.5 万/c. 305,000|据载仅 2,700 人返回/2,700 said to have returned|han_cav
+@note 史书的数字历来有人怀疑偏大。筑坝放水淹敌的故事是后来才有的。|The figures in the chronicles have long been thought too high. The story of a dam and a flood was added later.
+@zh
+隋炀帝什么都有了，就缺高句丽来磕头。国王高元不来，他就在北京那一带点兵，据说作战的有一百一十三万，运粮的还要多一倍。一天出发一军，走了四十天才走完，队伍有一千来里长，史书说，自古出兵，没有这么盛大的。
+
+到了辽东城下，打不动。因为皇帝有一条规矩：什么事都要先问过我，城里要是投降，不许再打。高句丽人就在城快破的时候喊投降，将军们停手，写信去问皇帝，信一来一回，城墙又修好了。这样来了三次，皇帝还是没有明白过来。
+
+他等不及，挑了三十万人直扑平壤。每个人背一百天的粮食，加上铠甲、兵器、帐篷，谁也背不动。上头说，扔粮食的砍头。士兵就在帐篷里挖坑，悄悄埋了。刚走到半路，就快没有吃的了。
+
+高句丽的大将乙支文德跑到隋营来谈投降，其实是来看看他们饿不饿。于仲文手里有密令，见了他就抓，旁边一位文官说这样不好，就放走了，刚走又后悔，派人去喊他回来再谈谈。他头也没有回。
+
+他一天跟隋军打了七仗，输了七仗，每次都往南跑一点，把他们带到离平壤三十里的地方。然后送来一首诗，夸对面将军上知天文下知地理，功劳已经很高了，末一句是：知足愿云止。意思是，差不多就回家吧。
+--
+平壤的城墙又高又结实，人又都饿着。乙支文德再派人来说，你们退兵，我们国王就去见皇帝。宇文述知道多半是假的，可是有了台阶，就下了。
+
+往北走，走到萨水，就是今天的清川江。过了一半人，后面的高句丽军压上来了。先打没有过河的，领后军的将军辛世雄战死。前面的听见了，全跑，一天一夜跑了四百五十里，跑到鸭绿江。
+
+三十万五千人过去，回到辽东城的两千七百。皇帝大怒，把宇文述用铁链锁着带回家。
+
+第二年他又来，打到一半，后方有人造反，扔下满营的粮食走了。第三年还来，这回两边都累了，高句丽把一个叛逃的人还给他，他就算是赢了。这时候国内已经到处在造反，山东那边唱着一首歌，叫《无向辽东浪死歌》。
+
+618 年，他在扬州让自己的卫队勒死。领头的叫宇文化及，是宇文述的儿子。同一年隋朝没了。首尔市中心有一条大路叫乙支路，从市政厅往东走，一站一站都是他的姓。
+@en
+Emperor Yang of the Sui had everything except the King of Goguryeo at his feet. The King wouldn’t come. So the Emperor gathered an army near what is now Beijing. The chronicle gives it 1,130,000 fighting men, and twice as many to carry the food. One division set out each day, and it took forty days, and the column was some three hundred miles long. There had never been anything so splendid, says the chronicle.
+
+They came to the fortress of Liaodong and couldn’t take it. The Emperor had a rule. Everything had to be referred to him, and if the town offered to surrender, the attack must stop. So whenever the wall was about to go the garrison shouted that they surrendered. The generals stopped and wrote to the Emperor, and by the time they had an answer the wall was mended. It happened three times, and he still didn’t see it.
+
+He got impatient and sent three hundred thousand men straight at Pyongyang. Each had to carry food for a hundred days, as well as armour, weapons and tents, and nobody could. Anybody who threw food away would be beheaded. So the men dug holes inside their tents and buried it. They were hardly half-way when they began to run out.
+
+Eulji Mundeok, who commanded for Goguryeo, came to their camp to discuss a surrender. What he wanted to know was whether they were hungry. General Yu Zhongwen had secret orders to arrest him, but a civilian said that it wouldn’t be right, and he let him go. Then he was sorry and sent after him to say that there was something else to talk about. Eulji Mundeok didn’t look round.
+
+In one day he fought them seven times and lost seven times, and each time he ran a little farther south. That brought them to within ten miles of Pyongyang. Then he sent the General a poem. It praised his knowledge of the heavens and the earth, and said that he had won glory enough. The last line suggested that he might be content with that and stop.
+--
+The walls of Pyongyang were high, and everybody was hungry. Eulji Mundeok sent word again. If they went home his King would go and see the Emperor. Yuwen Shu didn’t much believe it, but it was a way out, and he took it.
+
+They marched north and came to the Salsu, which is now the Cheongchon. When half of them were over, the army of Goguryeo came up behind. It fell on those who weren’t across, and killed the general of the rearguard. The ones in front heard it and ran. They ran a hundred and fifty miles in a day and a night, as far as the Yalu.
+
+Three hundred and five thousand had gone out, and 2,700 came back to the fortress. The Emperor took Yuwen Shu home in chains.
+
+He came again the next year, and had to leave in the middle, with all his stores still in the camp, because somebody was in revolt behind him. He came again the year after. By then both sides were tired. Goguryeo handed over a man who had deserted to it, and he called that a victory. There were risings all over China. In Shandong they were singing a song called “Don’t Go and Die for Nothing in Liaodong”.
+
+In 618 his own guards strangled him at Yangzhou. The man who led them, Yuwen Huaji, was Yuwen Shu’s son. The Sui dynasty was over the same year. In the middle of Seoul there is a long street called Euljiro, and the underground has a row of stations along it with his name on.
+
+=== baekgang663
+@meta 663.76|663年10月4–5日|4–5 October 663|b|白江口之战|The battle of Baekgang|||126.66,36.0|KO JP TA
+@zb 日本人派了四百条船去救百济。史书说，我们争着往前，对面自己就会退。对面没有退。
+@eb Japan sent four hundred ships to save the kingdom of Baekje. If we all rush at them, said the Japanese captains, they will go away. They didn’t.
+@key Unified Silla|663
+@st 初战不利/The first attack fails|10月4日/4 October|663.759|663年10月4日/4 October 663
+@st 合围焚船/Surrounded and burned|10月5日/5 October|663.762|663年10月5日/5 October 663
+@note 白江口的确切位置还有争论，多数说是锦江口。沿岸有近代填海的地方。|Where Baekgang was is still argued about; most say the mouth of the Geum. Some of the coast is modern reclaimed land.
+@col T=#b8621f J=#5c5470 L=#c49a2c
+b|T|0|t1|126.705,35.998|12,64|10|唐朝水军，170 艘/The Tang fleet, 170 ships|s d=14,-18 k=b:唐:#b8322c:#f7dc86
+w|J|9|0|126.36,35.93 126.47,35.965 126.58,35.99 126.66,35.998|日本船队，约 400 艘/The Japanese, some 400 ships|m d=0,30 k=f:sun
+b|T|1|t1|126.695,36.012|56,10|25|
+b|T|1|t2|126.66,35.985|56,10|5|
+w|J|8|1|126.42,35.95 126.54,35.985 126.65,36.0|再次抢着往里冲/They rush in again|m d=0,30 k=f:sun
+w|T|7|1|126.73,36.02 126.68,36.03 126.61,36.02|唐军左翼包抄/The Tang left closes in|s d=14,-14 k=b:唐:#b8322c:#f7dc86
+w|T|7|1|126.72,35.985 126.66,35.97 126.59,35.972|右翼/The right|s d=12,16 k=b:唐:#b8322c:#f7dc86
+w|L|6|*|126.98,35.95 126.88,35.9 126.78,35.86|新罗与唐朝陆军/Silla and Tang on land|s d=8,-12 k=b:罗:#c49a2c:#3a1d12
+x|1|126.64,36.0|
+p|泗沘（扶余）/Sabi|*|126.91,36.275|s d=10,4
+p|熊津方向/To Ungjin|*|126.99,36.3|s d=10,-8
+g|锦江/Geum River|14|*|126.87,36.11|r=-58
+g|黄海/Yellow Sea|18|*|126.42,36.16|dk
+c|liurengui|T|b:唐:#b8322c:#f7dc86|*|126.83,36.13|刘仁轨/Liu Rengui|唐朝水军将领/Tang fleet commander
+c|buyeopung|J|0|*|126.42,35.87|扶余丰/Buyeo Pung|百济王子/Prince of Baekje
+@tags 海战/Naval battle,百济复国/The Baekje revival
+@res 唐朝与新罗胜/Tang and Silla victory
+@A b:唐:#b8322c:#f7dc86 唐朝与新罗/Tang China and Silla;liurengui|刘仁轨/Liu Rengui|水军将领，六十二岁/Fleet commander, aged 62;munmu|文武王/King Munmu|新罗国王/King of Silla
+@B sun 日本与百济遗民/Japan and Baekje loyalists;buyeopung|扶余丰/Buyeo Pung|王子/Prince;nakanooe|中大兄皇子/Prince Naka no Ōe|在九州主持/In charge, in Kyushu
+@u 0|170 艘/170|不详/Unknown|船/Ships|约 400 艘以上/400 or more|约 400 艘被焚/c. 400 burned|0
+@zh
+朝鲜半岛那时候三个国家，高句丽、百济、新罗，打了几百年。新罗想了个办法，去请唐朝帮忙。660 年，唐朝从海上来十三万人，新罗从陆上来，十天就把百济灭了，国王带到长安去了。
+
+百济人不服，和尚也起来打。他们想起来还有一位王子扶余丰，三十年前送到日本去当人质，就去要回来当国王。日本朝廷跟百济交情好，佛经佛像都是从那边来的，女天皇六十多岁，亲自搬到九州去造船练兵，还没有出发，病死了。儿子中大兄接着干。
+
+王子回来以后，领头的两个人先吵起来，将军福信杀了和尚道琛。后来王子疑心福信也要杀他，先动了手，把他的头用盐腌了。这样，会打仗的都没有了。他派人去日本，说，快来。
+
+唐朝这边的将军刘仁轨，六十二岁，原来是文官，得罪了宰相，让他坏天气里押船运粮，船翻了，差点砍头，罚他当小兵，跟着来的。他出发前去要了一本唐朝的历书，人家问干什么用，他说，等平定了那边，好让他们用我们的日子。
+
+663 年秋天，他带着一百七十条船，在白江口排好了队。日本船来了，多得多，可是小。第一天碰了碰，没有讨到便宜，退了。
+--
+晚上日本的将军们跟王子商量，也没有看看风向，说，我们大家抢着往前，他们自己就会退的。
+
+第二天一早，没有排队，就往唐军中间冲。唐朝的船大，不动，等他们进来，左右两边慢慢夹过来。船挤在一起，掉不了头，然后火箭就下来了。《旧唐书》写了十几个字：四战捷，焚其舟四百艘，烟焰涨天，海水皆赤。日本的书上写，将军朴市秦田来津抬头对天发誓，咬着牙，杀了几十个人，战死了。
+
+扶余丰坐上一条船跑了，跑到高句丽，后来就没有人知道了，只留下一把宝剑。百济的人说，百济的名字，今天算完了，祖先的坟再也去不成了。好几千人跟着日本船走，在那边住下来，教他们盖山城。
+
+日本吓坏了，在九州挖水沟、垒土墙，一路修了好些城，把都城搬到了湖边，等唐朝打过来。唐朝没有来。第二年来的是使者，客客气气的。过了几年，日本又派人到长安去学习，跟打败自己的人学，学了两百年。
+
+那边，唐朝跟新罗接着灭了高句丽，然后两家打了一仗，因为新罗发现，请来帮忙的客人不打算走。676 年客人走了。
+@en
+There were three kingdoms in Korea then, Goguryeo, Baekje and Silla, and they had been fighting for hundreds of years. Silla thought of asking the Chinese. In 660 a hundred and thirty thousand Tang troops came by sea, and Silla came by land, and in ten days Baekje was gone. Its King was taken to China.
+
+The people of Baekje didn’t accept it, and even the monks fought. They remembered that there was still a prince, Buyeo Pung, who had been sent to Japan thirty years before as a hostage. They asked to have him back. The Japanese court was fond of Baekje, which was where its sutras and its Buddhas had come from. The Empress was in her sixties. She moved to Kyushu to see to the ships herself, and died before they sailed. Her son, Prince Naka no Ōe, went on with it.
+
+When the Prince got home the two men who led the revolt quarrelled, and General Boksin killed the monk Dochim. Then the Prince suspected that Boksin was going to kill him, and got in first, and had the head put in salt. That was the end of everybody who knew how to fight. He sent to Japan and asked them to hurry.
+
+Liu Rengui, on the Tang side, was sixty-two, and had been a civil servant. He had offended a minister, who made him sail with a grain fleet in bad weather. The ships were lost. He was nearly executed, and was sent to Korea as a common soldier. Before he left he asked for a copy of the Tang calendar. Whatever for? When the place was pacified, he said, they would need to know our dates.
+
+In the autumn of 663 he had a hundred and seventy ships drawn up in the mouth of the river. The Japanese came, and they had many more, but theirs were small. They tried it on the first day and got nowhere, and went back.
+--
+That night the Japanese captains talked it over with the Prince. They didn’t look at the wind. If we all race to be first, they said, the others will retreat of their own accord.
+
+In the morning they went for the middle of the Tang line in no sort of order. The big ships stayed where they were and let them in, and then both ends of the line came round. The Japanese were packed so close that they couldn’t turn. Then came the fire arrows. The Old Book of Tang takes one sentence over it. They won four times and burned four hundred ships, and the smoke filled the sky, and the sea was red. A Japanese chronicle says that one of their commanders, Echi no Takutsu, looked up and swore to heaven, and ground his teeth, and killed dozens before he was killed.
+
+Buyeo Pung got away in a boat to Goguryeo. After that nobody knows. He left a precious sword behind. The name of Baekje ends today, said his people, and we shall never visit the graves of our ancestors again. Thousands of them went with the Japanese ships, and settled there, and showed them how to build hill forts.
+
+Japan was terrified. It dug a moat and raised a great bank of earth in Kyushu, built castles all the way up the coast, moved the capital to the side of a lake, and waited for the Tang to come. What came the next year was an envoy, who was perfectly polite. Before long the Japanese were sending people to China to study. They went on learning from the men who had beaten them for two hundred years.
+
+In Korea Tang and Silla went on to destroy Goguryeo. Then they fought each other, because Silla noticed that the guests whom it had invited weren’t thinking of going home. In 676 they went.
+
+=== wihwa1388
+@meta 1388.48|1388年6月|June 1388|e|威化岛回军|The army turns back at Wihwa Island|||124.45,40.09|KO MI
+@zb 国王叫将军过江去打明朝。将军在江心的岛上淋了几天雨，想了想，掉头去打国王。
+@eb The King told his general to cross the river and attack China. The general sat on an island in the rain and thought about it, and then went back and attacked the King.
+@key Goryeo|1388
+@who yiseonggye|李成桂/Yi Seong-gye|右军都统使/Commander of the right wing;choeyeong|崔莹/Choe Yeong|高丽老将/The old general of Goryeo;uwang|禑王/King U|高丽国王/King of Goryeo
+@zh
+高丽到这时候四百七十年了，后面一百年是给蒙古人当女婿过的。元朝倒了，明朝来了，朱元璋派人来说，铁岭以北那块地，原来是元朝的，现在归我。
+
+国王二十三岁，喜欢骑马打猎。朝里说了算的是老将军崔莹，七十多了，一辈子跟海盗跟红巾军打，没有输过，家里很穷，他爸爸教过他一句话：看见金子，要当石头看。他说，那就去打辽东。
+
+另一位大将李成桂不同意，写了四条理由：小国打大国，不行；夏天出兵，不行；大军走了，海盗会从南边来；现在是雨季，弓上的胶要化开，还会闹瘟疫。四条都对。国王说，已经定了，再说就砍头。
+
+1388 年夏天，将近四万人到了鸭绿江，在江心的威化岛上扎了营。果然下雨，江水涨起来，过河淹死好几百，弓果然软了，逃走的人一路都是。李成桂写信请求回去，不准。再写，还是不准，派来一个太监，催他快走。
+
+他跟另一位将军说，去打大国，百姓要遭殃的，不如回去，把国王身边的坏人清一清。士兵一听回家，高兴极了。传说最后一个人刚离开，大水就把岛淹没了。去的时候走了二十天，慢吞吞的，回来十天就到了。
+
+开京打了一仗，崔莹手里没有几个人。他从花园里走出来，跟国王哭着告别。李成桂对他说，这不是我的本意，好好走吧。两个人都掉了眼泪。崔莹后来砍了头，临死说，我这辈子要是贪过一点，坟上就长草。传说他的坟真的一直光着。
+
+李成桂没有马上当国王。先换了一位，又换了一位。还剩一位有名望的大臣郑梦周不肯。李成桂的五儿子李芳远请他喝酒，念了首诗，说，这样也好，那样也好，像山上的葛藤缠在一块儿活一百年，多好。郑梦周回了一首，说我就是死一百回，骨头变成灰，对主人的心也不会变。回家路上走到一座石桥，有人拿铁锤等着他。桥上有块红的，人家说是血。
+
+1392 年李成桂当了国王，派人去南京，请明朝皇帝在两个名字里挑一个，朱元璋挑了“朝鲜”。这个王朝过了五百一十八年。他自己过得不好，几个儿子为了接班杀起来，李芳远杀了两个弟弟。老头子灰了心，搬回老家去住，儿子派人去请他，去一个，不见一个回来，都说是让他一箭射死了。现在韩国人叫谁去办事、去了就没有消息，还说他是“咸兴差使”。
+@en
+Goryeo was four hundred and seventy years old, and had spent the last hundred as a son-in-law of the Mongols. Now the Mongols had lost China, and the Ming had it. The new Emperor sent to say that the country north of Cheolryeong had been the Mongols’, and so it was his.
+
+The King was twenty-three and liked hunting. The man who decided things was old General Choe Yeong. He was over seventy, and had fought pirates and rebels all his life and never lost. He was poor. His father had taught him to look at gold as if it were a stone. Very well, he said, they would attack China.
+
+The other great general, Yi Seong-gye, was against it. He wrote down four reasons. A small country shouldn’t attack a large one. One shouldn’t go to war in summer. The pirates would come from the south as soon as the army had gone. And it was the rainy season. The glue in the bows would melt, and there would be sickness. He was right on all four. It was settled, said the King, and the next man to bring it up would lose his head.
+
+In the summer of 1388 almost forty thousand men came to the Yalu and camped on Wihwa Island in the middle. It rained. The river rose, and hundreds were drowned in the crossing. The bows went soft. There were deserters all along the road. Yi Seong-gye wrote and asked to come back. No. He wrote again. No, and this time the King sent a eunuch to hurry him up.
+
+He talked to the other commander. If they attacked China, he said, it was the people who would pay for it. Wouldn’t it be better to go home, and rid the King of bad advisers? When the soldiers heard “home” they were delighted. The story goes that the last man had hardly left when the island was under water. They had taken twenty days to get there. They were back in ten.
+
+There was a fight in the capital, and Choe Yeong had only a handful of men. He came out of the palace garden, where he had taken leave of the King in tears. “I never meant it to come to this,” said Yi Seong-gye. “Go in peace.” Both of them wept. Later Choe Yeong was beheaded. If he had ever been greedy, he said, let grass grow on his grave. People say that it stayed bare.
+
+Yi Seong-gye didn’t make himself king at once. He tried another king first, and then one more. There was a minister whom everybody respected, Jeong Mong-ju, and he wouldn’t have it. Yi’s fifth son asked him to dinner and recited a poem. What did it matter, this way or that? Couldn’t they live entwined for a hundred years, like the vines on the hill? Jeong Mong-ju answered with another. Though he died a hundred times, and his bones were dust, his heart would still be his lord’s. On the way home he came to a stone bridge, where there were men waiting with iron clubs. There is a red stain on the bridge, and they say that it is his blood.
+
+In 1392 Yi Seong-gye became king. He sent the Ming Emperor two names for the country and asked him to choose, and the Emperor chose Joseon. The dynasty lasted five hundred and eighteen years. He wasn’t happy himself. His sons fought over the succession, and the fifth killed two of the others. The old man had had enough and went home to Hamhung. His son sent messengers to ask him back, and none of them returned. He was said to shoot them. In Korea they still call somebody who is sent on an errand and never heard of again “an envoy to Hamhung”.
+
+=== sejong1446
+@meta 1446.77|1446年10月9日|9 October 1446|e|《训民正音》颁布|King Sejong publishes Hangul|||126.977,37.579|KO
+@zb 国王自己动手造了一套字母，说聪明人一个早上学会，笨的十天。大臣们说，不行，太好学了。
+@eb The King made an alphabet with his own hands. A clever man could learn it in a morning, it was said, and a stupid one in ten days. The scholars objected. It was too easy.
+@key Joseon|1446
+@who sejong|世宗/King Sejong|朝鲜国王/King of Joseon;choemanri|崔万里/Choe Malli|集贤殿副提学，反对/Scholar, against it;jeonginji|郑麟趾/Jeong In-ji|集贤殿学士，写了序/Scholar, wrote the postscript
+@zh
+朝鲜人说朝鲜话，写汉字。两样东西不是一家的，汉字要学十几年，学会的只有两班人家的男孩。老百姓打官司，状子上写了什么自己都不知道，判了就判了。
+
+国王世宗，李成桂的孙子，排行第三，大哥不像话，二哥出了家，就轮到了他。爱吃肉，爱看书，一本书看一百遍，父亲怕他把眼睛看坏了，把书都收走，剩了一本在屏风后面，他又看了一千多遍。他造过雨量计，改过历法，手下有个很会造钟的发明家，原来是官奴。
+
+他还想造字。知道大家要反对，就没有说。1443 年底，史官忽然写了一句：这个月，主上亲自造了谚文二十八个字。造得很聪明。辅音是照着嘴巴的样子画的：ㄱ 是舌根抵住喉咙，ㅁ 是嘴，ㅅ 是牙齿，ㅇ 是喉咙。音加重一点，就多添一笔。世界上别的字母都是慢慢长出来的，这一套知道是谁造的，也知道是怎么想的。
+
+集贤殿的大学者崔万里上书说，自古以来，只有蒙古人、西夏人、女真人、日本人才自己有字，那是蛮夷。再说，要是二十七个字就能做官，谁还肯苦读圣贤书？国王问他，你懂音韵吗？四声七音，字母有几个？我不来改正，谁来？说完把他关进牢里，关了一天，放出来了。
+
+1446 年秋天颁布，书名叫《训民正音》，教百姓正确的声音。开头是他自己写的：我国的话跟中国不一样，跟汉字对不上，所以愚民心里有话，好些到底说不出来，我可怜他们，新造二十八个字，只想让人人容易学，每天用着方便。书后头说，聪明的人，不到一个早上就懂了；笨的，十天也学会了。连风声、鹤唳、鸡叫、狗叫，都写得出来。
+
+读书人叫它谚文，就是土话字，女人用的。女人真的用了，写信，写小说，宫里的事也写。五十多年后有人用它贴大字报骂暴君燕山君，他就下令禁止学，烧书。禁不掉，太好学了。
+
+造字的道理写在另一本书里，早就丢了，有人猜这套字是照着窗格子造的。1940 年，有位收藏家听说安东有一本，那边要一千块，够买一栋房子，他给了一万，说，这样的宝贝，该是这个价，另外一千给介绍人。当时日本人不许学校教朝鲜话，他就藏着，不说。打仗逃难的时候，睡觉枕在头底下。
+
+现在韩国每年 10 月 9 日放假一天，庆祝字母的生日。
+@en
+Koreans spoke Korean and wrote Chinese. The two weren’t related. It took ten years or more to learn the characters, and the only people who did were boys of good family. An ordinary man who went to law didn’t know what the papers said, and that was that.
+
+King Sejong was a grandson of Yi Seong-gye. He was the third son. The eldest misbehaved and the second became a monk, and so it came to him. He liked meat, and he liked books, and would read one a hundred times. His father was afraid for his eyes and had all the books taken away. One was left behind a screen, and he read it more than a thousand times. Under him they made a rain gauge and corrected the calendar, and his best inventor, who built the clocks, had been born a slave.
+
+He wanted to make a script as well. He knew that everybody would be against it, and told nobody. At the end of 1443 the court record suddenly has one line. This month His Majesty himself made twenty-eight letters. They were very well thought out. The consonants are drawings of the mouth. ㄱ is the back of the tongue against the throat, ㅁ is the lips, ㅅ is a tooth, and ㅇ is the throat. For a stronger sound you add a stroke. The other alphabets of the world just grew. This is one where we know who made it, and what he was thinking.
+
+Choe Malli, a great scholar at the royal academy, sent in a protest. Only Mongols and Tanguts and Jurchens and Japanese had letters of their own, and they were barbarians. And if a man could rise in the service with twenty-seven letters, who would trouble to study the sages? Did he know anything about phonetics? asked the King. How many initials were there? If I don’t put this right, who will? Then he had him locked up, and let him out the next day.
+
+It was published in the autumn of 1446, and called “The Correct Sounds for the Instruction of the People”. The King wrote the preface. Our language is different from Chinese and doesn’t fit the characters. So there are many among the simple people who have something to say, and can’t get it said. I am sorry for them, and have made twenty-eight new letters. I only want everybody to learn them easily and find them handy every day. A clever man will have them before the morning is over, it says at the end, and even a stupid one in ten days. You can write the wind with them, and the cry of a crane, and a cock crowing, and a dog.
+
+The educated called it the vulgar script. It was for women. And women did use it, for letters and novels and what went on in the palace. Some fifty years later somebody put up posters in it that insulted a tyrant, King Yeonsan. He banned it and burned the books. It couldn’t be done. It was too easy.
+
+The King’s reasons were in another book, which was lost. Some people thought that he had got the shapes from the lattice of a window. In 1940 a collector heard that there was a copy in Andong. The owner wanted a thousand won, which would have bought a house. He gave him ten thousand, because that was what such a thing was worth, and a thousand to the man who had told him. The Japanese had forbidden Korean in the schools, and he kept it quiet. When he fled in the war he slept with it under his pillow.
+
+On 9 October South Korea has a day off for the alphabet’s birthday.
+
+=== myeongnyang1597
+@meta 1597.82|1597年10月26日|26 October 1597|b|鸣梁海战|The battle of Myeongnyang|||126.307,34.572|KO JP
+@zb 国王想干脆把水军撤了。李舜臣回信说：臣还有十二条船。对面来了一百三十多条。
+@eb The King thought of doing away with the navy. “Your servant still has twelve ships,” wrote Yi Sun-sin. The enemy came with more than a hundred and thirty.
+@key Joseon|1597
+@st 独船挡海峡/One ship in the strait|上午/Morning|1597.816|1597年10月26日/26 October 1597
+@st 潮水转向/The tide turns|午后/Afternoon|1597.818|1597年10月26日/26 October 1597
+@col K=#2b478f J=#a8322d
+w|J|10|0|126.415,34.548 126.37,34.55 126.335,34.558 126.316,34.568|日军，一百三十多艘/The Japanese, more than 130 ships|s d=10,20 k=f:0
+b|K|0|k1|126.303,34.578|10,14|-45|李舜臣的座船/Yi Sun-sin’s ship|m d=-60,24 k=b:朝:#2b478f:#f6dc8a
+b|K|0|k2|126.287,34.589|12,52|-50|其余十二艘落在后面/The other twelve hang back|e d=-22,-14 k=b:朝:#2b478f:#f6dc8a
+w|K|10|1|126.29,34.588 126.303,34.577 126.32,34.565 126.34,34.557|十三艘一起压上/All thirteen attack|e d=-14,-14 k=b:朝:#2b478f:#f6dc8a
+w|J|7|1|126.345,34.55 126.38,34.548 126.42,34.54|日军撞成一团，顺水退走/The Japanese collide and drift back|s d=30,-16
+x|1|126.322,34.564|
+p|右水营/Usuyeong|*|126.306,34.591|s d=10,-8
+p|碧波津/Byeokpajin|*|126.342,34.54|m d=0,20
+g|鸣梁海峡/Myeongnyang Strait|13|*|126.283,34.562|r=38
+g|珍岛/Jindo|17|*|126.27,34.548|
+g|海南/Haenam|16|*|126.35,34.6|
+c|yisunsin|K|b:朝:#2b478f:#f6dc8a|*|126.255,34.605|李舜臣/Yi Sun-sin|三道水军统制使/Naval commander
+c|kurushima|J|0|*|126.4,34.578|来岛通总/Kurushima Michifusa|日军先锋/Led the Japanese van
+@tags 海战/Naval battle,壬辰战争/The Imjin War
+@res 朝鲜胜/Korean victory
+@A b:朝:#2b478f:#f6dc8a 朝鲜/Joseon;yisunsin|李舜臣/Yi Sun-sin|三道水军统制使/Naval commander;anwi|安卫/An Wi|巨济县令/Magistrate of Geoje
+@B 0 日本/Japan;todo|藤堂高虎/Tōdō Takatora|船队将领/Commander;kurushima|来岛通总/Kurushima Michifusa|先锋，战死/Led the van, killed
+@u 0|13 艘/13|没有沉船/None sunk|船/Ships|约 133 艘进入海峡/c. 133 in the strait|约 31 艘/c. 31|0
+@zh
+丰臣秀吉统一了日本，想去北京坐坐，叫朝鲜让路。朝鲜不肯，1592 年他就打了过来，三个星期进了汉城，国王跑到鸭绿江边。陆上一路输，海上却一次也没有赢过，因为南边有个水军将领叫李舜臣，四十七岁，考武举从马上摔下来过，断了腿，自己剥了柳树皮绑上，接着骑。他一年打了十几仗，全赢，粮食运不上去，日本人只好退回南边。
+
+歇了几年又打。日本人派了个两面间谍，告诉朝鲜，某天某位大将要从某处过海，快去截。李舜臣觉得是圈套，不去。朝里原本就有人嫌他，说他抗命，抓到汉城，打了一顿，差点杀了，贬去当小兵。母亲坐船来看他，死在路上，他连葬礼都没有能好好办。
+
+接他班的是一直说他坏话的元均。元均带着全部一百六七十条船出去，1597 年 8 月，一夜之间全没了，自己也死了。国王只好写信去道歉，请李舜臣再来，说，没有话说，没有话说。
+
+他到任一看，剩十二条，还是一位逃跑的将军带出来的。国王想，水军算了吧，上岸去打。他回信：现在臣还有十二条船，拼死去挡，还是有办法的。船虽然少，只要我不死，他们就不敢小看我们。
+
+他挑了鸣梁。陆地跟珍岛中间一条水道，最窄三百来米，潮水一急，像在哭，本地人叫它“哭的海峡”。头天晚上他对大家说，想着死就能活，想着活就会死。一个人守住路口，一千个人也怕。
+
+10 月 26 日早上，日军趁着潮水进来，一百三十多条。朝鲜十三条，后来又凑了一条。李舜臣的船在最前面抛了锚，放炮。回头一看，另外十二条都停在老远的地方，有一条已经漂到一里外去了。
+--
+他一条船挡了好一阵。船上的人脸都白了，他说，他们船再多，也不敢直接来碰我们，别管，只管射。
+
+他吹号，竖旗，叫后面的上来。安卫的船先来了。他站在船边喊：安卫，你想死在军法上吗？你想死在军法上吗？你跑，跑到哪里去活？安卫慌慌张张冲进去了。又骂另一个，也进去了。
+
+过了中午，潮水转了。原来推着日本船往前的水，这下推着它们往后，前面的撞上后面的，海峡又窄，掉不了头。船上有个投降过来的日本人，指着水里漂过的一个穿红锦袍的说，那是来岛通总，他们的将军。捞上来，头挂在桅杆上。朝鲜船小炮大，一起压上去，打坏了三十一条。自己一条没有沉。他在日记里写：这真是天幸。
+
+日本人的船队没有能绕到西海去，又退回了南边。他们知道是谁干的，派人到他老家，把村子烧了，小儿子战死，二十一岁。他收到信，写了几行，说，应该我死你活，你死我活，天理怎么这样。
+
+第二年秀吉死了，日本人要回家。1598 年 12 月，李舜臣在露梁海上截他们，天快亮的时候中了一枪。他说，仗打得正急，不要说我死了。侄子穿上他的盔甲，接着擂鼓，打完了，大家才知道。
+
+有个故事说，日俄战争以后有人把日本的东乡元帅比作李舜臣，他说，比纳尔逊还行，比李舜臣，我只配给他当个小军官。多半是后人编的，韩国人很爱讲，日本人也讲。
+@en
+Hideyoshi had united Japan and thought that he would like to sit in Peking. He told Korea to let him through. Korea refused, and in 1592 he invaded. He was in Seoul in three weeks, and the King was on the Yalu. On land the Koreans lost all the way. At sea the Japanese didn’t win once, and that was because of an admiral in the south called Yi Sun-sin. He was forty-seven. At his military examination he had fallen off his horse and broken his leg, and peeled a willow to make a splint, and gone on. In a year he fought more than a dozen battles and won them all. No supplies got through, and the Japanese had to go back to the south coast.
+
+After a few years’ rest it began again. A double agent told the Koreans that such and such a general would be crossing on such and such a day. Yi Sun-sin thought that it was a trap and wouldn’t go. He had enemies at court. They said that he had disobeyed, and he was taken to Seoul, beaten, almost executed, and sent back as a common soldier. His mother came by boat to see him and died on the way. He wasn’t even allowed to bury her properly.
+
+Won Gyun, who had always spoken ill of him, got his command. Won Gyun took out the whole fleet, a hundred and sixty ships or more, and in one night in August 1597 lost it and his life. The King had to write and apologise. I have nothing to say, he wrote. I have nothing to say.
+
+There were twelve ships left, and only because one captain had run away with them. The King thought that they might give up the navy and fight on land. Your servant still has twelve ships, wrote Yi Sun-sin. If we fight with all we have it can be done. We are few, but as long as I am alive they won’t dare to look down on us.
+
+He chose Myeongnyang. It is the channel between the mainland and the island of Jindo, about three hundred yards wide at the narrowest. When the tide runs it makes a noise like weeping, and the local name for it is the Crying Strait. If you look for death you will live, he told his captains the night before, and if you look for life you will die. One man in a narrow place can frighten a thousand.
+
+On the morning of 26 October the Japanese came in on the tide, more than a hundred and thirty of them. The Koreans had found one more and had thirteen. Yi Sun-sin anchored his ship in front and opened fire. Then he looked round. The other twelve were a long way back, and one of them had drifted off by the best part of a mile.
+--
+For a good while his ship held the strait alone. His men had gone white. However many they had, he told them, they wouldn’t dare to come straight at us. Take no notice and keep shooting.
+
+He sounded the horn and ran up the flag for the others. An Wi’s ship came first. Yi Sun-sin stood at the side and shouted. “An Wi, do you want to die by martial law? Do you want to die by martial law? If you run, where will you go and live?” An Wi went in, in a great hurry. Then he shouted at the next, and he went in too.
+
+After midday the tide turned. The water that had pushed the Japanese forward now pushed them back, and those in front ran into those behind, and there was no room to go about. There was a Japanese deserter on board. He pointed to a man in red brocade who was floating past. That was Kurushima Michifusa, he said, their general. They fished him out and hung his head from the mast. The Koreans had few ships but heavy guns, and they all came on together and wrecked thirty-one. They didn’t lose one. It was truly the grace of heaven, he wrote in his diary.
+
+The Japanese fleet never got round into the Yellow Sea, and went back to the south coast. They knew who had done it. They sent men to his village and burned it, and his youngest son was killed fighting them, at twenty. When the letter came he wrote a few lines. I ought to have died and you to have lived. You are dead and I am alive. How can heaven have got it so wrong?
+
+The next year Hideyoshi died, and the Japanese wanted to go home. In December 1598 Yi Sun-sin caught them in the strait of Noryang, and towards dawn he was hit by a bullet. The battle was at its height, he said. They weren’t to say that he was dead. His nephew put on his armour and went on beating the drum, and nobody knew until it was over.
+
+There is a story that after the war with Russia somebody compared Admiral Tōgō to him. Nelson, if you like, said Tōgō, but beside Yi Sun-sin I am hardly a petty officer. Most likely somebody made it up. The Koreans are very fond of it, and the Japanese tell it too.
+
