@@ -1,6 +1,7 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # ser/series.txt -> app/data/series.js（只收已存在的条目；少于两条的系列不显示）
 import json,re,subprocess,os
-R=__import__('os').environ.get('WHM_WORK','work')+'/'; APP=os.environ.get('WAPP','app')
+R=ROOT; APP=os.environ.get('WAPP','app')
 ids=set(subprocess.run(['node','-e',"global.window=global;const fs=require('fs');for(const f of ['conf','rel','events','events2','rel3','events3'])if(fs.existsSync('"+APP+"/data/'+f+'.js'))eval(fs.readFileSync('"+APP+"/data/'+f+'.js','utf8'));console.log(EVENTS.map(e=>e.id).join(' '))"],cwd=R,capture_output=True,text=True).stdout.split())
 o=[];miss=set();used=set()
 # 另一份应用可以带自己的 series_more.txt：同名的替换，其余排在后面

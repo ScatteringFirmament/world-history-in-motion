@@ -1,8 +1,9 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 1946–1952 年：Cliopatria 把波兰算进苏联。用 1953 年的波兰国界补回去，并从苏联里挖掉
 import json
 from shapely.geometry import shape,mapping
 from shapely.validation import make_valid
-P=__import__('os').environ.get('WHM_WORK','work')+'/bld/pol.geojson'
+P=(ROOT+'bld/pol.geojson')
 L=open(P).read().split('\n'); pl=None
 for l in L:
     if '"n":"Republic of Poland"' in l[:200]: f=json.loads(l.rstrip(',')); pl=f; print('波兰',f['properties'])

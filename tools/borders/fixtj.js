@@ -1,5 +1,6 @@
+const ROOT=(process.env.WHM_WORK||'work')+'/';
 // 疆域数据里天津各国租界给放大成几十公里的方块：去掉这些小块，并进包着它们的那一国
-const fs=require('fs'),S=(process.env.WHM_WORK||'work')+'/',tj=require(S+'app/lib/topojson-client.min.js');
+const fs=require('fs'),S=ROOT,tj=require(S+'app/lib/topojson-client.min.js');
 const src=fs.existsSync(S+'bld/borders_before_tj.json')?S+'bld/borders_before_tj.json':S+'app/data/borders.json',T=JSON.parse(fs.readFileSync(src,'utf8')),P0=JSON.parse(fs.readFileSync(S+'app/data/polities.json','utf8')),K=P0.names.map(q=>P0.keys[q[2]]),G=T.objects.p.geometries;
 const [sx,sy]=T.transform.scale,[tx,ty]=T.transform.translate,BB={};
 const ab=i=>{i=i<0?~i:i;if(BB[i])return BB[i];let x=0,y=0,b=[1e9,1e9,-1e9,-1e9];for(const[a,c]of T.arcs[i]){x+=a;y+=c;const X=x*sx+tx,Y=y*sy+ty;b=[Math.min(b[0],X),Math.min(b[1],Y),Math.max(b[2],X),Math.max(b[3],Y)]}return BB[i]=b};

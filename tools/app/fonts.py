@@ -1,10 +1,11 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 把字体裁成只含应用里出现的字，放进 app/fonts/，并生成 app/fonts.css。用法：python3 fonts.py
 import glob,logging,os,re,shutil,tempfile
 from concurrent.futures import ProcessPoolExecutor
 from fontTools import subset,merge
 from fontTools.ttLib import TTFont
 logging.disable(logging.WARNING)
-SP=__import__('os').environ.get('WHM_WORK','work')+'/'
+SP=ROOT
 A=SP+os.environ.get('WAPP','app')+'/'; NM=SP+'npm/node_modules/'; FS=NM+'@fontsource/'; OUT=A+'fonts/'
 def chars():
     s=set()
@@ -14,7 +15,7 @@ def chars():
 C=chars()|set(range(32,127))
 def sub(font,cs,dst):
     o=subset.Options(); o.flavor='woff2'; o.layout_features=['*']; o.name_IDs=['*']; o.notdef_outline=True
-    s=subset.Subsetter(o); s.populate(unicodes=cs); s.subset(font); font.flavor='woff2'; font.save(dst); return os.path.getsize(dst)
+    s=subset.Subsetter(o); s.populate(unicodes=cs); s.subset(font); font.flavor='woff2'; font.recalcTimestamp=False; font['head'].created=font['head'].modified=3800000000; font.save(dst); return os.path.getsize(dst)
 def pick(css,base,need):  # 从 CSS 列出的分片里取出 need 里的字，合成一个字体
     T=tempfile.mkdtemp(); P=[]; got=set()
     def add(f,h):

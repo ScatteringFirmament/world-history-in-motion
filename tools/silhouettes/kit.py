@@ -1,5 +1,6 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 中世纪以后的兵种：同一套骨骼与动作，头盔、帽子、火枪、盾按史料形状用旋转体和薄板拼
-import sys; sys.path.insert(0,__import__('os').environ.get('WHM_WORK','work')+'/mdl')
+import sys; sys.path.insert(0,(ROOT+'mdl'))
 from units import *
 def lathe(P,sx=1.,sy=1.,n=28,cx=0,cy=0,tilt=0):
     """P=[(半径,高)…] 绕 z 轴"""

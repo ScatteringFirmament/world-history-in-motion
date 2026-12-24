@@ -1,5 +1,6 @@
+const ROOT=(process.env.WHM_WORK||'work')+'/';
 // 部队标志：只放查得到或公认的
-const fs=require('fs');const SP=(process.env.WHM_WORK||'work')+'/';const H=JSON.parse(fs.readFileSync(SP+'helm/helmets.json')).ger.n;
+const fs=require('fs');const SP=ROOT;const H=JSON.parse(fs.readFileSync(SP+'helm/helmets.json')).ger.n;
 const cur=P=>{const n=P.length,at=i=>P[(i+n)%n];let d=`M${P[0][0]} ${-P[0][1]}`;for(let i=0;i<n;i++){const b=at(i),c=at(i+1),a=b[2]?[2*b[0]-c[0],2*b[1]-c[1]]:at(i-1),e=c[2]?[2*c[0]-b[0],2*c[1]-b[1]]:at(i+2);d+=`C${b[0]+(c[0]-a[0])/6} ${-(b[1]+(c[1]-a[1])/6)} ${c[0]-(e[0]-b[0])/6} ${-(c[1]-(e[1]-b[1])/6)} ${c[0]} ${-c[1]}`}return d+'z'};
 const plate=(w,h,s)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w*3}" height="${h*3}"><rect x="1" y="1" width="${w-2}" height="${h-2}" rx="4" fill="#4a4f52" stroke="#fbf6ea" stroke-width="2"/>${s}</svg>`;
 const O={

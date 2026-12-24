@@ -1,4 +1,5 @@
-import sys; sys.path.insert(0,__import__('os').environ.get('WHM_WORK','work')+'/mdl')
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
+import sys; sys.path.insert(0,(ROOT+'mdl'))
 from gear import *
 import style as S_, inspect
 MAN=dict(dz=(.11,.06),dn=(-1,-1),lw=(6.5,3.4),ml=(46,24),fat=(2,1))

@@ -1,7 +1,8 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 部队标志：flagpng/m_*.png -> app/marks/*.webp；德军装甲师的标记原是漆在车身上的，垫一块车身灰
 import glob,os
 from PIL import Image,ImageDraw
-R=__import__('os').environ.get('WHM_WORK','work')+'/'
+R=ROOT
 for f in sorted(glob.glob(R+'flagpng/m_*.png')):
     k=os.path.basename(f)[2:-4]; im=Image.open(f).convert('RGBA'); im=im.crop(im.getchannel('A').getbbox())
     if k.startswith('pz'):

@@ -1,13 +1,18 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 地形渲染：墨卡托像素空间，任意缩放级。底色取 Natural Earth II（无人类影响的自然植被），明暗由高程算
 import math,os,glob,numpy as np,cv2,functools,shapefile
 import tifffile
-D=__import__('os').environ.get('WHM_WORK','work')+'/ter/'
-LC=tifffile.memmap(D+'ne/NE2_HR_LC/NE2_HR_LC.tif')
+D=(ROOT+'ter/')
+TIF=D+'ne/NE2_HR_LC/NE2_HR_LC.tif'; W0=21600
+if os.path.exists(TIF): LC=tifffile.memmap(TIF)
+else:   # 没有原始大图时，用随仓库带的半尺寸底色图
+    from PIL import Image; Image.MAX_IMAGE_PIXELS=None; LC=None
+    if not os.path.exists(D+'lc2.npy'): np.save(D+'lc2.npy',np.asarray(Image.open(D+'lc2.webp').convert('RGB')))
 cv2.setNumThreads(1)
-LV=[LC]
+LV=[LC if LC is not None else np.load(D+'lc2.npy',mmap_mode='r')]
 for q in(2,4,8,16):
     f=D+f'lc{q}.npy'
-    if not os.path.exists(f): np.save(f,cv2.resize(np.asarray(LC),(LC.shape[1]//q,LC.shape[0]//q),interpolation=cv2.INTER_AREA))
+    if not os.path.exists(f): _b=np.asarray(LV[0]); np.save(f,cv2.resize(_b,(W0//q,W0//2//q),interpolation=cv2.INTER_AREA))
     LV.append(np.load(f,mmap_mode='r'))
 @functools.lru_cache(maxsize=900)
 def tile(z,x,y):
@@ -40,7 +45,7 @@ def dem(S,x0,y0,w,h,d):
 def ll(S,x0,y0,w,h):
     lon=(np.arange(w)+.5+x0)/S*360-180; lat=np.degrees(np.arctan(np.sinh(np.pi*(1-2*(np.arange(h)+.5+y0)/S)))); return lon,lat
 def cover(lon,lat):
-    f=abs(lon[1]-lon[0])/360*LC.shape[1]; LC_=LV[min(4,max(0,int(math.log2(max(1,f)))))]; H,W=LC_.shape[:2]; u=(lon+180)/360*W-.5; v=(90-lat)/180*H-.5; a,b=int(math.floor(v.min()))-3,int(math.ceil(v.max()))+4; c0,c1=int(math.floor(u.min()))-3,int(math.ceil(u.max()))+4
+    f=abs(lon[1]-lon[0])/360*W0; LC_=LV[min(4,max(0,int(math.log2(max(1,f)))))]; H,W=LC_.shape[:2]; u=(lon+180)/360*W-.5; v=(90-lat)/180*H-.5; a,b=int(math.floor(v.min()))-3,int(math.ceil(v.max()))+4; c0,c1=int(math.floor(u.min()))-3,int(math.ceil(u.max()))+4
     a_,b_=max(0,a),min(H,b); cols=np.arange(c0,c1)%W; q=np.asarray(LC_[a_:b_])[:,cols].astype(np.float32); f=(u[1]-u[0])
     if f>1.3: q=cv2.GaussianBlur(q,(0,0),f*.5)
     return cv2.remap(q,*np.meshgrid((u-c0).astype(np.float32),(v-a_).astype(np.float32)),cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)

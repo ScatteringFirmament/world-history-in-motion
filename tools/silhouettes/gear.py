@@ -1,5 +1,6 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 帆船、桨帆船、野战炮、铁甲舰、一战坦克与双翼机：按侧视尺寸拼的分层薄板（单位米，舰艏朝右）
-import sys; sys.path.insert(0,__import__('os').environ.get('WHM_WORK','work')+'/mdl')
+import sys; sys.path.insert(0,(ROOT+'mdl'))
 from kit import *
 class G:
     def __init__(s): s.T=[]; s.S=[]

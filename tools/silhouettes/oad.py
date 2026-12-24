@@ -1,6 +1,7 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 0 A.D. / Millennium A.D. 模型（COLLADA）-> 摆好姿势的三角形 -> 剪影
 import sys,os,re,random,functools,xml.etree.ElementTree as ET
-sys.path.insert(0,__import__('os').environ.get('WHM_WORK','work')+'/mdl')
+sys.path.insert(0,(ROOT+'mdl'))
 from style import *
 N='{http://www.collada.org/2005/11/COLLADASchema}'
 BASE=R+'dl/0ad/base/binaries/data/mods/public/art/'; MILL=R+'dl/0ad/mill/art/'

@@ -1,6 +1,7 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 import glob,os,json,re
 from PIL import Image,ImageDraw
-R=__import__('os').environ.get('WHM_WORK','work')+'/'
+R=ROOT
 p=R+'app/data/flags.js'; s=open(p).read(); fx=set(json.loads(re.search(r'new Set\((\[.*?\])\)',s)[1]))
 for f in glob.glob(R+'app/flags/*.webp'):
     a=Image.open(f).convert('RGBA').getchannel('A'); w,h=a.size

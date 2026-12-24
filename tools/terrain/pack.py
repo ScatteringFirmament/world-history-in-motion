@@ -1,8 +1,9 @@
-import sys; sys.path.insert(0,__import__('os').environ.get('WHM_WORK','work')+'/ter')
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
+import sys; sys.path.insert(0,(ROOT+'ter'))
 from rl import *; import json,struct,time
 from multiprocessing import Pool
 from z6 import land,box,run,X,Y
-O=__import__('os').environ.get('WHM_WORK','work')+'/app/ter/'; os.makedirs(O,exist_ok=True)
+O=(ROOT+'app/ter/'); os.makedirs(O,exist_ok=True)
 REG=[(-13,27,52,63),(98,20,124,43),(124,30,147,46),(-93,27,-66,47),(66,6,92,36)]
 EX=lambda Z:28*1.72**(3-Z)
 def one(j):

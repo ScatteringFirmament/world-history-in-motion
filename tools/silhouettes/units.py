@@ -1,4 +1,5 @@
-import sys; sys.path.insert(0,__import__('os').environ.get('WHM_WORK','work')+'/mdl')
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
+import sys; sys.path.insert(0,(ROOT+'mdl'))
 from oad import *
 BI='biped/infantry/'; RC='biped/rider/cavalry/'
 def foot(a,an,t=.2,yaw=50,**k): return lambda:view(actor('units/'+a+'.xml',W=anim(find(BI+an+'.dae','animation'),t),skip='shadow|decal|selection|dust',**k),yaw)

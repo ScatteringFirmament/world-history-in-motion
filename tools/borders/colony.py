@@ -1,6 +1,7 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 殖民地与宗主国同色（重建疆域后要再跑一次）
 import json,re
-R=__import__('os').environ.get('WHM_WORK','work')+'/'
+R=ROOT
 M='''Kingdom of England|英格兰|England|English Colonial Empire
 United Kingdom|英国|Britain|British Colonial Empire,British Raj,British Africa,British Gold Coast,British East India Company,British Cape Colony,British Ceylon,Colony of Natal,Freetown Colony,North West Company
 Kingdom of France|法国|France|New France,French India,First French colonial empire,Saint-Domingue,France Antarctique,French Algeria

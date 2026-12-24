@@ -1,8 +1,9 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 战场地形图转成 AVIF（体积约为一半）：输出 app/ter/a/<名>.avif，已有且较新的跳过
 import glob,os,sys
 from PIL import Image
 from multiprocessing import Pool
-A=__import__('os').environ.get('WHM_WORK','work')+'/app/ter/'
+A=(ROOT+'app/ter/')
 def one(f):
     o=A+'a/'+os.path.basename(f)[:-5]+'.avif'
     if os.path.exists(o) and os.path.getmtime(o)>=os.path.getmtime(f): return 0

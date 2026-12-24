@@ -1,8 +1,9 @@
-import sys; sys.path.insert(0,__import__('os').environ.get('WHM_WORK','work')+'/ter')
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
+import sys; sys.path.insert(0,(ROOT+'ter'))
 from rl import *; from patch import V,geom,bbox,D as _D; import json
 from skimage.measure import find_contours,approximate_polygon
 from multiprocessing import Pool
-O=__import__('os').environ.get('WHM_WORK','work')+'/app/data/con/'
+O=(ROOT+'app/data/con/')
 def cont(E,S,x0,y0,st,levels,major,tol,mn,m=None,nd=4):
     F=[]
     for lv in levels:

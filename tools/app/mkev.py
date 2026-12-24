@@ -1,6 +1,7 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # ev/*.txt（紧凑格式）-> app/data/events2.js、scenes2.js、story2.js
 import re,glob,json,sys,math,os
-R=__import__('os').environ.get('WHM_WORK','work')+'/'
+R=ROOT
 OVL=sys.argv[1:4] if len(sys.argv)>3 else None   # 叠加的一份内容：文字目录 应用目录 后缀
 PD_=(R+OVL[1]+'/data/') if OVL else R+'app/data/'
 PATCH=json.loads(open(PD_+'patches.js').read().split('window.PATCH=')[1].split(';\n')[0]); SMK=set(json.loads(open(R+'app/data/sm.js').read().split('window.SM=')[1]))

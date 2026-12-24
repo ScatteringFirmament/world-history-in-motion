@@ -1,8 +1,9 @@
-import sys; sys.path.insert(0,__import__('os').environ.get('WHM_WORK','work')+'/ter')
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
+import sys; sys.path.insert(0,(ROOT+'ter'))
 from rl import *; import json,time,pickle,shapely,shapely.wkb
 from concurrent.futures import ThreadPoolExecutor
 from dl import run,box
-C=__import__('os').environ.get('WHM_WORK','work')+'/con/'; O=__import__('os').environ.get('WHM_WORK','work')+'/app/ter/p/'; os.makedirs(O,exist_ok=True)
+C=(ROOT+'con/'); O=(ROOT+'app/ter/p/'); os.makedirs(O,exist_ok=True)
 V=json.load(open(D+'views.json')); FW,FH=760.,700.; Q=1.75; OUT=(1640,1060)      # 适配框、每 CSS 像素的取样、铺满窗口的范围
 def geom(k):
     w,s,e,n=V[k]; a=px(np.array([[w,n],[e,s]],float),1.); sx=(a[1,0]-a[0,0]); sy=a[1,1]-a[0,1]; S=min(FW/sx,FH/sy); cx,cy=a.mean(0)*S

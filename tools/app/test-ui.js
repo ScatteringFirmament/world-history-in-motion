@@ -1,4 +1,5 @@
-const {go}=require('./shot.js');const O=(process.env.WHM_WORK||'work')+'/bld/';go(async(p,idle)=>{
+const ROOT=(process.env.WHM_WORK||'work')+'/';
+const {go}=require('./shot.js');const O=(ROOT+'bld/');go(async(p,idle)=>{
 await p.evaluate(()=>{window.__f=0;window.__y=new Set();const q=()=>{__f++;__y.add(Math.floor(APP.S.t));requestAnimationFrame(q)};q();APP.setT(1000);APP.S.sp=4;APP.play(true)});await p.waitForTimeout(6000);console.log('播放6秒',await p.evaluate(()=>[__f,__y.size,APP.S.t.toFixed(1)]));await p.screenshot({path:O+'e1.png'});await p.keyboard.press('Space');console.log('暂停',await p.evaluate(()=>APP.S.play));
 // 滚轮
 await p.mouse.move(900,420);const z0=await p.evaluate(()=>APP.map.getZoom());for(let i=0;i<6;i++){await p.mouse.wheel(0,-240);await p.waitForTimeout(120)}await p.waitForTimeout(700);console.log('滚轮缩放',z0.toFixed(2),'->',(await p.evaluate(()=>APP.map.getZoom())).toFixed(2));

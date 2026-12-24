@@ -1,7 +1,8 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 每场战役的陆地轮廓：给控制区和占领区裁边用。只收有大片水面的图；河不挖空
 import sys,json
 sys.argv=[sys.argv[0]]+sys.argv[1:]
-src=open(__import__('os').environ.get('WHM_WORK','work')+'/ter/patch.py').read(); i=src.index('def make('); exec(src[:i])
+src=open((ROOT+'ter/patch.py')).read(); i=src.index('def make('); exec(src[:i])
 import cv2
 def one(k):
     if k in ALIAS_: return None

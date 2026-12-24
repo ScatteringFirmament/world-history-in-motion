@@ -1,7 +1,8 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 把应用打成发布用的目录：小图、地形瓦片、战场图合并成少量二进制包
 import os,json,struct,shutil,glob,re,sys
 EXT=sys.argv[2] if len(sys.argv)>2 else 'json'
-R=__import__('os').environ.get('WHM_WORK','work')+'/'; A=R+os.environ.get('WAPP','app')+'/'; O=R+(sys.argv[3] if len(sys.argv)>3 else 'dist')+'/'; shutil.rmtree(O,ignore_errors=True); os.makedirs(O+'ter'); os.makedirs(O+'data'); os.makedirs(O+'lib')
+R=ROOT; A=R+os.environ.get('WAPP','app')+'/'; O=R+(sys.argv[3] if len(sys.argv)>3 else 'dist')+'/'; shutil.rmtree(O,ignore_errors=True); os.makedirs(O+'ter'); os.makedirs(O+'data'); os.makedirs(O+'lib')
 def enc(d):   # 等高线：坐标取五位小数，做差分，写成短字符串（Google polyline 的写法）
     J=json.loads(d); o=[]
     for f in J['features']:
@@ -48,15 +49,18 @@ if EXT=='json':
             for p in v[1:]:
                 if len(own[p])==1 and p not in GR.values() and v[0] not in GR: GR[p]=v[0]
 BK={}
-for f in sorted(glob.glob(A+'ter/p/*_l.webp')):
+for f in sorted(glob.glob(A+'ter/a/*_l.avif')):
     k=os.path.basename(f)[:-7]
     if k not in USED: continue
     q='b' if k in LT else 'a'; it=[('l',open(A+f'ter/{q}/{k}_l.avif','rb').read())]
-    s=f.replace('_l.webp','_s.webp')
+    s=f.replace('_l.avif','_s.avif')
     if os.path.exists(s): it.append(('s',open(A+f'ter/{q}/{k}_s.avif','rb').read()))
     c=A+f'data/con/{k}.json'
     if os.path.exists(c): it.append(('c',enc(open(c,'rb').read())))
     BK.setdefault(GR.get(k,k),[]).extend((n if k not in GR else k+':'+n,x) for n,x in it)
+if EXT=='json':   # 托管环境一个版本最多 512 个文件：最小的地形包两两并成一个
+    own=set(GR.values()); S1=sorted((sum(len(d) for _,d in it),g) for g,it in BK.items() if g not in own and not any(':' in n for n,_ in it))[:int(os.environ.get('PAIR','44'))]
+    for (_,a),(_,b) in zip(S1[::2],S1[1::2]): BK[a]+=[(b+':'+n,x) for n,x in BK.pop(b)]; GR[b]=a
 for g,it in BK.items(): pk(f'ter/p_{g}.bin',it)
 open(O+'data/patches.js','w').write('window.PATCH='+P+';\nwindow.PACKS='+json.dumps(sorted(G))+';\nwindow.PKX="'+EXT+'";\n'+('window.PGRP='+json.dumps(GR)+';\n' if GR else ''))
 deny=set(sys.argv[1].split(',')) if len(sys.argv)>1 and sys.argv[1] else set()
@@ -70,9 +74,12 @@ for f in glob.glob(A+'data/*'):
 for l in re.findall(r"\['(\w\w)','[^']+',1\]",open(A+'main.js').read()):   # 只带菜单里已开放的语言
     for f in glob.glob(A+f'data/i18n/{l}*'): os.makedirs(O+'data/i18n',exist_ok=True); shutil.copy(f,O+'data/i18n/')
 shutil.copy(A+'data/con/world.json',O+'data/contours.json')
-if EXT=='json':   # 疆域压缩后再写成文字，省约 7 MB
-    import gzip
-    z=json.dumps({'z':b91(gzip.compress(open(O+'data/borders.json','rb').read(),9,mtime=0))}); open(O+'data/borders.json','w').write(z); open(O+'data/patches.js','a').write(f'window.BSZ={len(z)};\n')
+if EXT=='json':   # 大的数据文件和译文压缩后再写成文字，省约 20 MB
+    import gzip,subprocess
+    gz=lambda b:json.dumps({'z':b91(gzip.compress(b,9,mtime=0))})
+    for f in glob.glob(O+'data/*.json'):
+        if os.path.getsize(f)>2e5 and not f.endswith('images.json'): z=gz(open(f,'rb').read()); open(f,'w').write(z); 'borders' in f and open(O+'data/patches.js','a').write(f'window.BSZ={len(z)};\n')
+    for f in glob.glob(O+'data/i18n/*.js'): j=subprocess.run(['node','-e',"global.window={};require(process.argv[1]);process.stdout.write(JSON.stringify(Object.values(Object.values(window)[0])[0]))",f],capture_output=True,check=True).stdout; os.remove(f); open(f+'on','w').write(gz(j))
 if EXT=='json':   # 数据脚本合成一个文件
     h=open(O+'index.html').read(); js=re.findall(r'<script src="(data/[\w.]+\.js)"></script>',h); open(O+'data/app.js','w').write('\n;\n'.join(open(O+x).read() for x in js))
     for x in js: os.remove(O+x)

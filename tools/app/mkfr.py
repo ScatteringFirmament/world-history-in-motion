@@ -1,8 +1,9 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # fr/fronts.txt + 海岸 + 阵营 -> app/data/zones.js（战线、占领区、控制区要用的数据）
 import json,re,subprocess,os,math
 from shapely.geometry import Polygon,MultiPolygon,Point,box
 from shapely.ops import unary_union
-R=__import__('os').environ.get('WHM_WORK','work')+'/'; APP=os.environ.get('WAPP','app')
+R=ROOT; APP=os.environ.get('WAPP','app')
 D=json.loads(subprocess.check_output(['node','-e',"const d=require('./bld/dump.js'),s=require('./bld/side.js');const o={};for(const k in d.SCENES){const c=d.SCENES[k];o[k]={st:c.st.map(q=>q.pid||k),n:c.st.length,cl:c.o.filter(x=>'way blk'.includes(x.k)).map(x=>x.c)}}console.log(JSON.stringify({s:o,side:s,P:d.PATCH}))"],cwd=R)); SC=D['s']; SIDE=D['side']; PAT=D['P']
 MAN=dict(plassey1757={'#8a7f2c':'B'},gallipoli1915={'#2b4f9e':'A'},solferino1859={'#3f7350':'A'},leipzig1813={'#3a3f45':'A','#3f7350':'A','#2f6ea5':'A'},chaeronea338={'#5b7f8c':'B'},milvian312={'#7b3a7e':'A','#a8322d':'B'},breitenfeld1631={'#3f7350':'A'},marchfeld1278={'#3f6b4c':'A'},avar626={'#7b3a7e':'A'},talas751={'#7a4a2a':'A'},levounion1091={'#b8860b':'A','#7a4a2a':'B'},kalka1223={'#b8860b':'B'},nicopolis1396={'#a5342a':'B'},siege718={'#7a4a2a':'B'},constantinople={'#8ea0e6':'B'},kursk={'#17191c':'A','#a3121b':'B'},yellow={'#5a6067':'A','#234a9c':'B','#17191c':'A'},singapore={'#8ea0e6':'B'},fourth={'#2f5a9e':'A'},hundred={'#7a4f86':'A'},orleans={'#7a4f86':'B'},frederick={'#3f7350':'B','#2f6ea5':'B'},somme={'#23408a':'A'},stalingrad={'#7d6a3a':'B'},chalons={'#3f6b4c':'A'},roncevaux={'#7a4a2a':'A'},bouvines={'#a83a2c':'B'},crecy={'#5b6b73':'B'},blenheim={'#8a6a1f':'A'})
 for k,v in MAN.items(): SIDE.setdefault(k,{}).update(v)

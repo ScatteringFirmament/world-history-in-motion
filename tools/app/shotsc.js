@@ -1,5 +1,6 @@
+const ROOT=(process.env.WHM_WORK||'work')+'/';
 // 用法：node shotsc.js 语言 id,id… → 每场各阶段截图拼图 sc_<id>_<lang>.png，并报告文字重叠/出界
-const {go}=require('./shot.js');const O=(process.env.WHM_WORK||'work')+'/bld/';const [,,l,ids]=process.argv;
+const {go}=require('./shot.js');const O=(ROOT+'bld/');const [,,l,ids]=process.argv;
 go(async(p,idle)=>{await p.evaluate(l=>APP.lang(l),l);for(const id of ids.split(',')){await p.evaluate(i=>APP.openEv(i),id);await idle(process.env.CALM?500:2600);const n=await p.evaluate(()=>document.querySelectorAll('#stg button').length);
  for(let i=0;i<Math.max(1,n);i++){if(i){await p.click(`#stg button >> nth=${i}`);await idle(process.env.CALM?450:2300)}await p.screenshot({path:O+`st_${id}_${l}_${i}.png`});
  const r=await p.evaluate(()=>{const R=e=>e.getBoundingClientRect(),L=[...document.querySelectorAll('.lb.o,.cmd')].filter(e=>e.offsetParent&&e.style.display!=='none').map(e=>({t:(e.innerText||'').trim().replace(/\n/g,' ').slice(0,16),r:R(e),c:e.className})).filter(e=>e.t);const ex=['card','sws','pn','stg','tl'].map(i=>document.getElementById(i)).filter(Boolean).map(e=>[e.id,R(e)]);const o=[];const hit=(a,b,m=3)=>Math.min(a.right,b.right)-Math.max(a.left,b.left)>m&&Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>m;

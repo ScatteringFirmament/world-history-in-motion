@@ -1,10 +1,11 @@
-import sys; sys.path.insert(0,__import__('os').environ.get('WHM_WORK','work')+'/ter')
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
+import sys; sys.path.insert(0,(ROOT+'ter'))
 from dl import *
 import shapefile,shapely.geometry as g,shapely
 from shapely.strtree import STRtree
 P=[]
 for n in('ne_10m_land','ne_10m_minor_islands'):
-    for s in shapefile.Reader(__import__('os').environ.get('WHM_WORK','work')+f'/ter/ne/{n}/{n}.shp').shapes():
+    for s in shapefile.Reader((ROOT+f'ter/ne/{n}/{n}.shp')).shapes():
         q=g.shape(s.__geo_interface__); P+=list(q.geoms) if q.geom_type=='MultiPolygon' else [q]
 P=[p if p.is_valid else p.buffer(0) for p in P]; T=STRtree(P)
 def lat(y,z): return math.degrees(math.atan(math.sinh(math.pi*(1-2*y/2**z))))

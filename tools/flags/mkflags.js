@@ -1,5 +1,6 @@
+const ROOT=(process.env.WHM_WORK||'work')+'/';
 // 按各旗的正式比例与尺寸作图，或取 Freeciv 的标准矢量图；统一渲染成小图。输出 flags/*.webp 与 data/flags.js
-const fs=require('fs');const SP=(process.env.WHM_WORK||'work')+'/',D=SP+'dl/flags/fcg/data/flags/';
+const fs=require('fs');const SP=ROOT,D=SP+'dl/flags/fcg/data/flags/';
 const uri=f=>'data:image/svg+xml;base64,'+fs.readFileSync(D+f+'.svg').toString('base64');
 const uri2=(f,m)=>'data:image/svg+xml;base64,'+Buffer.from(Object.entries(m).reduce((s,[a,b])=>s.replaceAll(a,b),fs.readFileSync(D+f+'.svg','utf8'))).toString('base64');
 // 沿用至今的旗：取 npm svg-country-flags（与维基共享同源，公有领域）

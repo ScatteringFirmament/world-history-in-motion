@@ -1,6 +1,7 @@
+ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 import math,os,sys,urllib.request,time
 from concurrent.futures import ThreadPoolExecutor
-D=__import__('os').environ.get('WHM_WORK','work')+'/ter/t/'
+D=(ROOT+'ter/t/')
 def get(j):
     z,x,y=j; p=f'{D}{z}_{x}_{y}.png'
     if os.path.exists(p): return 0
