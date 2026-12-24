@@ -151,7 +151,7 @@ c|wallenstein|I|hre|*|12.07,51.31|华伦斯坦/Albrecht von Wallenstein|帝国�
 @A se 瑞典与新教诸侯/Sweden and allies;gustavus|古斯塔夫·阿道夫/Gustavus Adolphus|国王/King;bernard|伯恩哈德/Bernard of Saxe-Weimar|接过指挥/Took command
 @B hre 神圣罗马帝国/Imperial army;wallenstein|华伦斯坦/Albrecht von Wallenstein|统帅/Commander;pappenheim|帕彭海姆/Gottfried zu Pappenheim|骑兵/Cavalry
 @u musk17|约 1.9 万/c. 19,000|约 6,000/c. 6,000|军队/Army|约 1.3 万，后来增至 1.9 万/c. 13,000, later 19,000|约 5,000–6,000/5,000–6,000|pike
-@u gun18|约 60 门/c. 60|0|火炮/Guns|约 24 门/c. 24|全部/All|gun18
+@u gun18|约 60 门/c. 60|0|火炮/Guns|约 24 门/c. 24|全部/All lost|gun18
 @zh
 三十年战争打到第十四年，瑞典国王古斯塔夫·阿道夫渡海过来帮新教徒，两年里从波罗的海一直打到慕尼黑，外号“北方的狮子”。他的兵走得快，放枪快，步兵、骑兵、大炮一起动，炮轻得几个人就推着跑。皇帝没有办法，把撤了职的华伦斯坦又请了回来，这个人什么都要算星象，怕吵，走到哪儿先把狗和公鸡都杀了，有痛风，出门坐轿子。
 

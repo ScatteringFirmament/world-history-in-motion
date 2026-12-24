@@ -34,7 +34,7 @@ At first everybody was very happy. There were no more emperors. There was also n
 @zb 罗莎·卢森堡觉得这次起义时机不对。她还是留在了柏林。
 @eb Rosa Luxemburg thought that it was the wrong moment. She stayed in Berlin all the same.
 @key Weimar Republic|1919
-@who luxemburg|罗莎·卢森堡/Rosa Luxemburg|革命家/Revolutionary;liebknecht|卡尔·李卜克内西/Karl Liebknecht|革命家/Revolutionary;ebert|弗里德里希·艾伯特/Friedrich Ebert|政府首脑，社会民主党/Head of government, Social Democrat;noske|古斯塔夫·诺斯克/Gustav Noske|管军队的部长/Minister in charge of the troops
+@who luxemburg|罗莎·卢森堡/Rosa Luxemburg|革命家/Revolutionary;liebknecht|卡尔·李卜克内西/Karl Liebknecht|共产党领导人/Communist leader;ebert|弗里德里希·艾伯特/Friedrich Ebert|政府首脑，社会民主党/Head of government, Social Democrat;noske|古斯塔夫·诺斯克/Gustav Noske|管军队的部长/Minister in charge of the troops
 @zh
 德皇走了，政权到了社会民主党手里。党的主席艾伯特当过马具匠，说他恨革命像恨罪孽一样。他要尽快选议会，要面包，要秩序，跟军队的将军通了电话，说好互相帮忙。
 

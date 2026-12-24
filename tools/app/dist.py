@@ -70,6 +70,9 @@ for f in glob.glob(A+'data/*'):
 for l in re.findall(r"\['(\w\w)','[^']+',1\]",open(A+'main.js').read()):   # 只带菜单里已开放的语言
     for f in glob.glob(A+f'data/i18n/{l}*'): os.makedirs(O+'data/i18n',exist_ok=True); shutil.copy(f,O+'data/i18n/')
 shutil.copy(A+'data/con/world.json',O+'data/contours.json')
+if EXT=='json':   # 疆域压缩后再写成文字，省约 7 MB
+    import gzip
+    z=json.dumps({'z':b91(gzip.compress(open(O+'data/borders.json','rb').read(),9,mtime=0))}); open(O+'data/borders.json','w').write(z); open(O+'data/patches.js','a').write(f'window.BSZ={len(z)};\n')
 if EXT=='json':   # 数据脚本合成一个文件
     h=open(O+'index.html').read(); js=re.findall(r'<script src="(data/[\w.]+\.js)"></script>',h); open(O+'data/app.js','w').write('\n;\n'.join(open(O+x).read() for x in js))
     for x in js: os.remove(O+x)

@@ -60,3 +60,5 @@ dialog{border:0;border-radius:10px;padding:0;width:min(760px,92vw);max-height:86
 .em .lb.rt,.em .lb.lf_,.em .lb.up{position:absolute}.em .lb.rt{left:calc(50% + 18px);top:3px}.em .lb.lf_{right:calc(50% + 18px);left:auto;top:3px}.em .lb.up{bottom:calc(100% + 2px);top:auto;left:50%;transform:translateX(-50%)}
 html[lang=ja] body,html[lang=ja] .story h3{font-family:"Noto Sans JP","Noto Sans SC",sans-serif}html[lang=ja] :is(.logo,h2,.cn,.yr b,.date,#ld b){font-family:"Noto Serif JP","Noto Serif SC",serif}html[lang=ja] .lb{font-family:"Klee One","LXGW WenKai",serif;-webkit-text-stroke:.35px currentColor}
 html[lang=ko] body,html[lang=ko] .story h3{font-family:"Noto Sans KR","Noto Sans SC",sans-serif}html[lang=ko] :is(.logo,h2,.cn,.yr b,.date,#ld b){font-family:"Noto Serif KR","Noto Serif SC",serif}html[lang=ko] .lb{font-family:"Gowun Batang","LXGW WenKai",serif}html[lang=ko] body{word-break:keep-all;overflow-wrap:anywhere}
+html:is([lang=ja],[lang^=zh]) :is(.cn,.hop span){word-break:keep-all}
+.row>.mut{white-space:nowrap}html:is([lang=es],[lang=pt]) .seg button[data-s]{padding:0 5.500px}

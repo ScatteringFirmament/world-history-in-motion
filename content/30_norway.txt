@@ -126,7 +126,7 @@ c|svein|D|dk|*|11.2,55.0|“八字胡”斯文/Svein Forkbeard|丹麦国王/King
 @res 丹麦与瑞典胜/Danish and Swedish victory
 @A 0 挪威/Norway;olaf1|奥拉夫·特吕格瓦松/Olaf Tryggvason|国王/King
 @B dk 丹麦、瑞典与埃里克/Denmark, Sweden and Earl Erik;svein|“八字胡”斯文/Svein Forkbeard|丹麦国王/King of Denmark;olofse|奥洛夫·舍特科农/Olof Skötkonung|瑞典国王/King of Sweden;erikjarl|埃里克伯爵/Earl Erik|挪威流亡贵族/Exiled Norwegian earl
-@u longship|11 艘/11|全部/All|战船/Ships|约 70 艘/c. 70|不明/Unknown|longship
+@u longship|11 艘/11|全部/All lost|战船/Ships|约 70 艘/c. 70|不明/Unknown|longship
 @note 海战的地点没有定论，一说在厄勒海峡，一说在吕根岛附近。/The site is unknown. Some put it in the Sound, others near Rügen.
 @zh
 “美发”哈拉尔的曾孙叫奥拉夫·特吕格瓦松。父亲给人杀了，母亲带着他坐船去罗斯，路上碰见海盗，他给卖了，换了一只公羊；又卖了一回，换了一件很好的斗篷。九岁那年他在诺夫哥罗德的市场上认出了杀养父的人，拿斧子砍在他头上。

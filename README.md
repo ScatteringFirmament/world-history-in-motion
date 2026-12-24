@@ -14,9 +14,9 @@ A map of world history that moves, from 500 BC to 1945: zoom from the globe to c
 
 ## Status · 进度
 
-**A playable trial is in `app/`.** All 2,445 years of borders, the timeline, the terrain and 459 battles and events, grouped into 46 series that you can search and open, each with its full story in English, German and Chinese. Most of the battles are told in stages on the map, with front lines, occupied areas, arrows, unit badges and silhouettes that all move together. Desktop only. French, Japanese, Korean, Spanish and Portuguese are being written.
+**A playable trial is in `app/`.** All 2,445 years of borders, the timeline, the terrain and 459 battles and events, grouped into 46 series that you can search and open, each with its full story in eight languages: English, German, French, Chinese, Japanese, Korean, Spanish and Portuguese. Most of the battles are told in stages on the map, with front lines, occupied areas, arrows, unit badges and silhouettes that all move together. Desktop only.
 
-**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形，加上 459 场战役和事件，归成 46 个能搜索、能点开的系列，每一篇都有英文、德文和中文正文；多数战役在地图上分阶段演示，战线、占领区、穿插箭头、部队标志和剪影会一起动。只适配电脑。法、日、韩、西、葡五种语言正在写。
+**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形，加上 459 场战役和事件，归成 46 个能搜索、能点开的系列，每一篇都有八种语言的正文（英、德、法、中、日、韩、西、葡）；多数战役在地图上分阶段演示，战线、占领区、穿插箭头、部队标志和剪影会一起动。只适配电脑。
 
 ## Run it · 运行
 
