@@ -487,7 +487,7 @@ Free French|fr`.split('\n');
 const two=s=>{const i=s.indexOf('/');return [s.slice(0,i),s.slice(i+1)]};
 for(const l of rows){const [k,f,c,t,r]=l.split('|'),o=I[k]={...(I[k]||{})};
  if(f==='0')delete o.f;else if(f){if(f[0]==='b')o.f=f;else if(/^-?\d/.test(f))o.f=f.split(',').map(x=>{const m=x.match(/^(-?[\d.]+)[:=](.+)$/);return [+m[1],m[2]==='0'?null:m[2]]});else o.f=f}
- if(c)o.c=/^\d+(\.\d+)?:/.test(c)?c.split(/,(?=\d)/).map(x=>{const i=x.indexOf(':');return [+x.slice(0,i),...two(x.slice(i+1))]}):two(c);
+ if(c)o.c=/^-?\d+(\.\d+)?:/.test(c)?c.split(/,(?=-?\d)/).map(x=>{const i=x.indexOf(':');return [+x.slice(0,i),...two(x.slice(i+1))]}):two(c);
  if(t)o.t=two(t);
  if(r){const add=r[0]==='+',v=r.slice(add?1:0).split(';').map(x=>{const i=x.indexOf(' ');return [+x.slice(0,i),...two(x.slice(i+1))]});o.r=add?[...(o.r||[]),...v]:v}}
 })();

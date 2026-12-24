@@ -46,7 +46,6 @@ zallaqa1086|on|01
 courtrai1302|on|01
 kleidion1014|on|01
 alcacer1578|on|01
-dienbienphu|on|12
 pavia1525|on|1
 changping|on|012
 dacia106|off|012

@@ -82,15 +82,4 @@ window.FACTS=`-479 孔子去世|Death of Confucius|Lu
 1933 罗斯福上任|Roosevelt takes office|US
 1937 卢沟桥事变|Marco Polo Bridge Incident|RC JP
 1942 芝加哥的第一座核反应堆|The first nuclear reactor, in Chicago|US
-1944 巴黎解放|Paris liberated|FR DE
-1948 以色列建国；《世界人权宣言》|Israel proclaimed; Universal Declaration of Human Rights|IS
-1949 北约成立；苏联试爆原子弹|NATO founded; the Soviets test an atomic bomb|US RU EN FR
-1950 朝鲜战争爆发|Korean War begins|KO
-1952 伦敦大雾|The Great Smog of London|EN
-1953 斯大林去世；DNA 双螺旋发表|Stalin dies; the double helix is published|RU EN
-1954 日内瓦会议|Geneva Conference|VN FR PC
-1955 万隆会议；华沙条约签订|Bandung Conference; Warsaw Pact|ID IN PC RU PL
-1956 匈牙利事件|The Hungarian uprising|HU RU
-1957 加纳独立；《罗马条约》|Ghana independent; Treaties of Rome|GH FR DE IT BE NL LX
-1959 卡斯特罗进入哈瓦那|Castro enters Havana|CU
-1960 非洲十七国独立|Seventeen African countries become independent|FR EN BE`.split('\n').map(l=>{const m=l.match(/^(-?\d+) ([^|]+)\|([^|]+)\|(.+)$/),n=[];let w='';for(const x of m[4].split(' '))if(/^[A-Z]{2}$/.test(x)){if(w)n.push(w);w='';n.push(x)}else w=w?w+' '+x:x;if(w)n.push(w);return {y:+m[1],zh:m[2],en:m[3],r:n}});
+1944 巴黎解放|Paris liberated|FR DE`.split('\n').map(l=>{const m=l.match(/^(-?\d+) ([^|]+)\|([^|]+)\|(.+)$/),n=[];let w='';for(const x of m[4].split(' '))if(/^[A-Z]{2}$/.test(x)){if(w)n.push(w);w='';n.push(x)}else w=w?w+' '+x:x;if(w)n.push(w);return {y:+m[1],zh:m[2],en:m[3],r:n}});

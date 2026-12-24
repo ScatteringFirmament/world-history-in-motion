@@ -1,9 +1,14 @@
 # ev/*.txt（紧凑格式）-> app/data/events2.js、scenes2.js、story2.js
-import re,glob,json,sys,math
+import re,glob,json,sys,math,os
 R=__import__('os').environ.get('WHM_WORK','work')+'/'
-PATCH=json.loads(open(R+'app/data/patches.js').read().split('window.PATCH=')[1].split(';\n')[0]); SMK=set(json.loads(open(R+'app/data/sm.js').read().split('window.SM=')[1]))
+OVL=sys.argv[1:4] if len(sys.argv)>3 else None   # 叠加的一份内容：文字目录 应用目录 后缀
+PD_=(R+OVL[1]+'/data/') if OVL else R+'app/data/'
+PATCH=json.loads(open(PD_+'patches.js').read().split('window.PATCH=')[1].split(';\n')[0]); SMK=set(json.loads(open(R+'app/data/sm.js').read().split('window.SM=')[1]))
 FL=set(json.loads(re.search(r'window.FR=(\{.*?\})',open(R+'app/data/flags.js').read())[1])); old=open(R+'app/data/events.js').read(); OLD=set(re.findall(r"^\['(\w+)',",old,re.M)); KEYS={k[0] for k in json.load(open(R+'app/data/polities.json'))['keys']}
 FAM=set(re.findall(r"[{,\n ]([A-Z]{2}):['\"]",open(R+'app/data/rel.js').read()))
+if OVL and os.path.exists(PD_+f'rel{OVL[2]}.js'): FAM|=set(re.findall(r"[{,\n ]([A-Z]{2}):['\"]",open(PD_+f'rel{OVL[2]}.js').read()))
+if OVL and os.path.exists(PD_+f'flags{OVL[2]}.js'): FL|=set(json.loads(re.search(r'FR,(\{.*?\})',open(PD_+f'flags{OVL[2]}.js').read())[1]))
+if OVL and os.path.exists(PD_+f'sm{OVL[2]}.js'): SMK|=set(json.loads(re.search(r'SM,(\{.*\})\);',open(PD_+f'sm{OVL[2]}.js').read(),re.S)[1]))
 err=[]
 def two(s): 
     a,_,b=s.partition('/'); a,b=a.strip(),b.strip(); return [a,b or a]
@@ -109,12 +114,14 @@ def parse(txt,fn):
             for lg in ST.get(id,{}): len(ST[id][lg])==len(s['st']) or err.append(f"{id}: {lg} 文案 {len(ST[id][lg])} 段，阶段 {len(s['st'])}")
             SC[id]=s
         if KEY.get(id) and KEY[id] not in KEYS: err.append(f'{id}: 无国家 {KEY[id]}')
-for f in sorted(glob.glob(R+'ev/*.txt')): parse(open(f).read(),f.split('/')[-1])
+X=bool(OVL); OD=PD_; SFX=OVL[2] if X else '2'
+if X: KEYS|={k[0] for k in json.load(open(PD_+'polities.json'))['keys']}
+for f in sorted(glob.glob(R+(OVL[0]+'/[0-9]*.txt' if X else 'ev/*.txt'))): parse(open(f).read(),f.split('/')[-1])
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
 EV.sort(key=lambda e:e[1])
-open(R+'app/data/events2.js','w').write('// 由 content/*.txt 生成\nwindow.EVENTS.push(...'+J(EV)+".map(([id,y,dz,de,k,tz,te,sz,se,p,xz,xe])=>({id,y,k,p,zh:{d:dz,t:tz,s:sz,x:xz},en:{d:de,t:te,s:se,x:xe}})));\n"+
+open(OD+'events'+SFX+'.js','w').write('// 由 content/*.txt 生成\nwindow.EVENTS.push(...'+J(EV)+".map(([id,y,dz,de,k,tz,te,sz,se,p,xz,xe])=>({id,y,k,p,zh:{d:dz,t:tz,s:sz,x:xz},en:{d:de,t:te,s:se,x:xe}})));\n"+
  'for(const [k,v] of Object.entries('+J(WHO)+'))window.EVENTS.find(e=>e.id===k).who=v;\nwindow.EVENTS.sort((a,b)=>a.y-b.y);\n'+
  'Object.assign(window.REL.ev,'+J({k:rl(v) for k,v in REL.items()})+');\n')
-open(R+'app/data/scenes2.js','w').write('// 由 content/*.txt 生成\nObject.assign(window.SCENES,'+J(SC)+');\nObject.assign(window.EVKEY,'+J({k:v for k,v in KEY.items()})+');\n')
-open(R+'app/data/story2.js','w').write('// 由 content/*.txt 生成\nObject.assign(window.STORY,'+J(ST)+');\n')
+open(OD+'scenes'+SFX+'.js','w').write('// 由 content/*.txt 生成\nObject.assign(window.SCENES,'+J(SC)+');\nObject.assign(window.EVKEY,'+J({k:v for k,v in KEY.items()})+');\n')
+open(OD+'story'+SFX+'.js','w').write('// 由 content/*.txt 生成\nObject.assign(window.STORY,'+J(ST)+');\n')
 print('条目',len(EV),'场景',len(SC),'正文',len(ST),'字',sum(len(p) for v in ST.values() for z in v.get('zh',[]) for p in z)); print('\n'.join(err[:40]))

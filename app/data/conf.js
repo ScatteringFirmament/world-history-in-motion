@@ -1,1 +1,1 @@
-window.CONF={end:1960};
+window.CONF={end:1945};

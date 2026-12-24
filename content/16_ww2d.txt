@@ -204,7 +204,7 @@ Nineteen thousand Americans had been killed. They had no bloodier battle in that
 @meta 1944.98|1944年12月26日–1945年2月13日|26 December 1944 – 13 February 1945|b|布达佩斯围城战|Siege of Budapest|第二次世界大战|Second World War|19.04,47.5|HU DE RU,Kingdom of Romania
 @zb 平安夜，布达佩斯人在买圣诞树，电车开到终点站，司机看见了苏联坦克。
 @eb On Christmas Eve people in Budapest were out buying trees. A tram got to the end of the line, and there were Soviet tanks.
-@key Hungary|1944
+@key Nazi Germany|1944
 @st 合围布达佩斯/The ring closes|1944年12月24–31日/24–31 Dec 1944|1944.985|1944年12月26日/26 December 1944|budapest2
 @st 佩斯巷战/The fight for Pest|1945年1月1–18日/1–18 Jan 1945|1945.04|1945年1月15日/15 January 1945
 @st 城堡山突围/Castle Hill|1月19日–2月13日/19 Jan – 13 Feb|1945.11|1945年2月11日/11 February 1945
@@ -371,42 +371,3 @@ There were Soviet field kitchens at the side of the road, giving soup to the peo
 
 It was signed late on 8 May in the dining room of an army school. In Moscow it was already the 9th, and so the two sides have their Victory Day a day apart.
 
-=== airlift
-@key Federal Republic of Germany|1950
-@who clay|克莱/Lucius D. Clay|美占区军事长官/US military governor;halvorsen|哈尔沃森/Gail Halvorsen|扔糖果的飞行员/The candy pilot;truman|杜鲁门/Harry S. Truman|美国总统/US President
-@zh
-战后德国分成四块，柏林在苏联那一块里头，也分成四块。1948 年 6 月，西边三家发了新马克，苏联人不高兴。24 日，通往西柏林的公路说在修，铁路说有技术故障，运河也不通了，电也停了。里面住着两百多万人，粮食够吃三十六天，煤够烧四十五天。
-
-美国的将军克莱想派坦克沿公路开进去，华盛顿说你冷静一下。剩下只有天上：三年前跟苏联签过字，有三条空中走廊，每条三十二公里宽。算了算，光是活着，一天要四千五百吨。当时最大的运输机，一架装十吨。空军的人说，这做不到。克莱打电话给管空军的李梅，你们的飞机能运煤吗？那边愣了一下说，我们什么都能运。
-
-第一天运了八十吨。
-
-后来来了一位滕纳将军，外号“吨位威利”，战时管过喜马拉雅山上那条线。他觉得乱哄哄的不行，飞机要像滴水一样，一滴接一滴，每三分钟一架，错过一次就原样带回去，不许在天上转圈。飞行员不准离开飞机，小吃车开到跟前来，他还专挑漂亮姑娘看车。落地到再起飞，从七十五分钟缩到三十分钟。土豆晒干了运，肉去了骨头运，面粉比面包轻，煤装在军队的旧行李袋里。
-
-跑道不够，在法国区再修一条，一万七千人，差不多一半是女人，穿着裙子和高跟鞋的也有，拿碎砖瓦铺，九十天修好了。旁边有两座苏联人的电台铁塔挡着，法国将军叫他们拆，不拆，有天早上他把美国同事请到办公室，锁上门，说喝一杯，然后外头轰的一声。苏联将军问你怎么做得出来，他说，用炸药。
-
-有个飞行员叫哈尔沃森，在机场铁丝网边上碰见一群孩子，没有一个伸手要东西。他兜里只有两片口香糖，掰成四块，没分到的孩子把糖纸撕开传着闻。他说，明天我给你们扔糖，我晃一晃翅膀你们就知道是我。他和机组用手绢做了小降落伞。后来全美国的小学生都在帮他扎手绢，一共扔了二十来吨糖果。柏林的孩子叫他晃翅膀叔叔。有个小姑娘来信说，您把我家的鸡吓着了，不过要是看见有白鸡的院子，请往那儿扔。
-
-12 月开始天气坏透了，雾，有时候一天只能进来十几架。柏林人把街上的树砍了烧。1949 年复活节那天，滕纳要创一个纪录，二十四小时飞了一千三百九十八架次，将近一万三千吨，全是煤，平均一分钟一架。苏联人看明白了，运得比原来火车还多。
-
-5 月 12 日零点，路障抬起来了。飞机又接着飞了几个月，怕他们反悔。十五个月，二十七万多架次，两百三十万吨，死了一百零一个人，有飞行员，有搬货的。四年前，同样是这些人，往这座城市里扔的是炸弹。
-
-那个月里，西边成了一个国家，秋天东边也成了一个。
-@en
-After the war Germany had been divided into four, and Berlin, which was in the middle of the Soviet part, had been divided into four as well. In June 1948 the three in the west brought in a new currency, and the Russians were annoyed. On the 24th the road to West Berlin was closed for repairs. The railway had technical difficulties. The canals were shut, and the electricity went off. There were more than two million people in there, with food for thirty-six days and coal for forty-five.
-
-General Clay, the American, wanted to send tanks up the road. Washington told him to calm down. That left the air. The Russians had signed a paper three years before that gave them three corridors, each twenty miles wide. Just to stay alive the city needed four and a half thousand tons a day. The largest transport plane held ten. It couldn’t be done, said the air force. Clay rang General LeMay. “Have you any planes that can carry coal?” he asked. There was a pause. “The Air Force can deliver anything,” said LeMay.
-
-On the first day they delivered eighty tons.
-
-Then General Tunner came, whom they called Willie the Whip. He had run the air route over the Himalayas in the war. He didn’t like the excitement. It ought to be like a tap dripping, he thought, one every three minutes. If you missed your landing you took it all home again, and nobody was to circle. The crews weren’t allowed to leave the aircraft. A snack van came to them, and he saw to it that the girls in it were pretty. The time on the ground went down from seventy-five minutes to thirty. Potatoes were dried, and meat was boned. Flour weighs less than bread. The coal came in old army kitbags.
-
-They needed another airport, and built one in the French sector out of rubble. Seventeen thousand people did it in ninety days. Nearly half of them were women, and some of them worked in heels. Two radio masts belonging to the Russians were in the way. The French general asked for them to be moved, and they weren’t. One morning he invited some American colleagues to his office, locked the door and gave them a drink. There was a bang outside. How could you do such a thing? asked the Russian general. “With dynamite,” he said.
-
-A pilot called Halvorsen met some children at the airport fence. They didn’t ask him for anything. All that he had was two sticks of gum. He broke them in half, and the ones who didn’t get any tore up the wrapper and passed it round to smell. He told them that he would drop them some sweets the next day, and that they’d know him because he would waggle his wings. He and his crew made parachutes out of handkerchiefs. Before long schoolchildren all over America were tying up handkerchiefs for him, and they dropped more than twenty tons. The children called him Uncle Wiggly Wings. One girl wrote that he was frightening her chickens, but that if he saw a garden with white chickens he should drop it there all the same.
-
-The winter was terrible, and there were days of fog when hardly anything got in. People cut down the trees in the streets to burn. At Easter 1949 Tunner decided to break the record. In twenty-four hours there were 1,398 flights and nearly thirteen thousand tons of coal. It was one landing a minute. More was coming in by air than used to come by train, and the Russians could see it.
-
-At one minute past midnight on 12 May the barriers went up. The planes went on for some months in case they came down again. In fifteen months there had been more than 277,000 flights and 2.3 million tons. A hundred and one people had died, some of them flying and some of them unloading. Four years earlier the same air forces had been dropping bombs on it.
-
-That same month the western part became a country, and in the autumn the eastern part did too.

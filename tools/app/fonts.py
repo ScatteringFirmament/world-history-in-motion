@@ -5,7 +5,7 @@ from fontTools import subset,merge
 from fontTools.ttLib import TTFont
 logging.disable(logging.WARNING)
 SP=__import__('os').environ.get('WHM_WORK','work')+'/'
-A=SP+'app/'; NM=SP+'npm/node_modules/'; FS=NM+'@fontsource/'; OUT=A+'fonts/'
+A=SP+os.environ.get('WAPP','app')+'/'; NM=SP+'npm/node_modules/'; FS=NM+'@fontsource/'; OUT=A+'fonts/'
 def chars():
     s=set()
     for f in glob.glob(A+'*.js')+glob.glob(A+'*.html')+glob.glob(A+'*.css')+glob.glob(A+'data/*.js')+glob.glob(A+'data/*.json'):
@@ -43,4 +43,4 @@ if __name__=='__main__':
             for s in ('latin-ext','latin'):
                 g=f'{k}-{s}-{v}.woff2'; shutil.copy(FS+f'{k}/files/{g}',OUT+g); t=open(FS+f'{k}/{s}-{w}'+('-italic' if st=='italic' else '')+'.css').read(); ur=re.search(r'unicode-range:\s*([^;}]+)',t); face(n,w,g,st,ur.group(1).strip() if ur else '')
     open(OUT+'OFL.txt','w').write('\n\n----\n\n'.join(open(f).read().strip() for f in (NM+'lxgw-wenkai-webfont/OFL.txt',*(FS+k+'/LICENSE' for k in ('noto-sans-sc','noto-serif-sc','source-sans-3','source-serif-4'))))+'\n')
-    open(A+'fonts.css','w').write('/* 由 tools/app/fonts.py 生成；字体许可见 fonts/OFL.txt */\n'+'\n'.join(css)+'\n'); print(len(C),'字符',sum(os.path.getsize(f) for f in glob.glob(OUT+'*'))//1024,'KB')
+    os.path.exists(A+'fonts.css') and os.remove(A+'fonts.css'); open(A+'fonts.css','w').write('/* 由 tools/app/fonts.py 生成；字体许可见 fonts/OFL.txt */\n'+'\n'.join(css)+'\n'); print(len(C),'字符',sum(os.path.getsize(f) for f in glob.glob(OUT+'*'))//1024,'KB')

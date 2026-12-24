@@ -87,33 +87,3 @@ There were ten of them at the end of the war. Eight were broken into pieces no b
 
 In 1952 Turing was convicted for being homosexual. Two years later he was dead, at forty-one. The Queen pardoned him in 2013, and his face is now on the fifty-pound note.
 
-=== eniac1946
-@meta 1946.12|1946年2月14日|14 February 1946|e|第一台通用电子计算机 ENIAC|ENIAC, the first general-purpose electronic computer|计算机的诞生|The birth of the computer|-75.19,39.952|US
-@zb 三十吨重，一万八千个电子管。给它编程序的六位女士，发布会那天被人当成了模特。
-@eb It weighed thirty tons and had eighteen thousand valves. Six women programmed it. On the day it was unveiled people took them for models.
-@key United States of America|1946
-@who mauchly|约翰·莫奇利/John Mauchly|物理学家/Physicist;eckert|普雷斯珀·埃克特/Presper Eckert|工程师，二十六岁/Engineer, aged 26;neumann|约翰·冯·诺伊曼/John von Neumann|数学家/Mathematician;jennings|琼·詹宁斯/Jean Jennings|程序员/Programmer
-@zh
-美国陆军每造一种炮，就要一本射表：什么角度，什么风，炮弹落在哪里。一条弹道要一位小姐拿手摇计算器算四十个小时，一本表要几千条。宾夕法尼亚大学雇了近两百位数学系毕业的姑娘，还是算不过来。
-
-教授莫奇利和二十四岁的工程师埃克特说，用电子的，几秒钟一条。1943 年陆军给了钱。造好的时候，仗已经打完了。
-
-它占满一间一百六十多平方米的屋子，一万七千四百六十八个电子管，一百五十千瓦，据说一开机半个费城的灯都暗一下，这多半是编的。加法一秒五千次。专家们说，这么多管子，平均几分钟就得坏一个，根本开不起来。埃克特叫人把每个管子只用到四分之一的力气，结果两天坏一个。他还拿老鼠做过试验，看它们爱吃哪种电线的皮，挑了它们不爱吃的。
-
-它没有键盘，没有屏幕。换一道题，要重新拔插几百根电线、拨三千个开关，花好几天。做这件事的是六位姑娘，开头连机器都不让看，只给图纸，她们自己琢磨出了怎么编程序。
-
-1946 年 2 月 14 日对外公开，算一条弹道二十秒，炮弹飞到地要三十秒，算得比炮弹还快。记者拍了照片。晚上的庆功宴没有请她们。以后几十年，照片底下都没有写她们的名字，有人问起，说大概是站在冰箱旁边的那种模特。
-
-真正的第一道题早几个月就算过了，是给氢弹算的，不许说。数学家冯·诺伊曼来看了以后写了一份报告，说程序也应当存在机器里头。以后的计算机，包括你手里这个，都是照他这份报告的样子造的。
-@en
-Every time that the US Army had a new gun it needed a book of tables, to say where the shell would land at each angle and in each wind. One trajectory took a young woman with a desk calculator forty hours, and a book had thousands of them. The University of Pennsylvania had hired nearly two hundred women with degrees in mathematics, and they were falling behind.
-
-A professor called Mauchly and an engineer called Eckert, who was twenty-four, said that electronics could do it in seconds. The Army gave them the money in 1943. By the time it was ready the war was over.
-
-It filled a room of eighteen hundred square feet. It had 17,468 valves and used a hundred and fifty kilowatts. People say that when they switched it on the lights went dim all over Philadelphia, which is probably not true. It did five thousand additions a second. Experts had said that with so many valves one would fail every few minutes, and the thing would never run. Eckert used every valve at a quarter of its strength, and lost one every two days. He also starved some mice, to find out which kind of insulation they liked to eat, and bought another kind.
-
-There was no keyboard and no screen. For a new problem they had to move hundreds of cables and set three thousand switches, and it took days. Six women did that. At first they weren’t allowed to see the machine, only the diagrams, and from those they worked out how to program it.
-
-It was shown to the public on 14 February 1946. It calculated a trajectory in twenty seconds, and the shell itself would have taken thirty. There were photographs. The women weren’t asked to the dinner that evening. For decades nobody put their names under the pictures. When somebody finally asked, she was told that they were probably models, like the ones who stand next to refrigerators.
-
-Its real first problem had been done some months before. It was for the hydrogen bomb, and wasn’t to be mentioned. The mathematician von Neumann had come to look at the machine, and then he wrote a report. The program, he said, ought to be kept inside the machine too. Computers since then have been built like that, including the one that you are looking at.

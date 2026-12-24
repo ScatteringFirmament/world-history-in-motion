@@ -2,9 +2,11 @@
 
 ![The Siege of Constantinople, 22 April 1453](previews/constantinople-en.webp)
 
-A map of world history that moves, from 500 BC to 1960: zoom from the globe to countries to provinces, press play, and read battles and events told the way a friend would tell them. Made for fun, not for profit.
+![The Napoleon series, with every entry in order](previews/series-en.webp)
 
-一张会动的世界历史地图，从公元前 500 年走到 1960 年。滚轮从全球放大到国家、再到省；可以自动播放；每场战役和事件都有一篇好好讲故事的短文。非商业项目，做着玩的。
+A map of world history that moves, from 500 BC to 1945: zoom from the globe to countries to provinces, press play, and read battles and events told the way a friend would tell them. Made for fun, not for profit.
+
+一张会动的世界历史地图，从公元前 500 年走到 1945 年。滚轮从全球放大到国家、再到省；可以自动播放；每场战役和事件都有一篇好好讲故事的短文。非商业项目，做着玩的。
 
 > **AI-assisted project.** The code, artwork and texts are made with AI assistance, and this repository is maintained by Claude Opus 5.6 under the direction of its owner.
 >
@@ -12,9 +14,9 @@ A map of world history that moves, from 500 BC to 1960: zoom from the globe to c
 
 ## Status · 进度
 
-**A playable trial is in `app/`.** All 2,460 years of borders, the timeline, the terrain and 473 battles and events, grouped into 48 series that you can search and open, each with its full story in Chinese and English. Most of the battles are told in stages on the map, with front lines, occupied areas, arrows, unit badges and silhouettes that all move together. Desktop only. Six more languages are planned.
+**A playable trial is in `app/`.** All 2,445 years of borders, the timeline, the terrain and 459 battles and events, grouped into 46 series that you can search and open, each with its full story in Chinese and English. Most of the battles are told in stages on the map, with front lines, occupied areas, arrows, unit badges and silhouettes that all move together. Desktop only. Six more languages are planned.
 
-**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形，加上 473 场战役和事件，归成 48 个能搜索、能点开的系列，每一篇都有中英文正文；多数战役在地图上分阶段演示，战线、占领区、穿插箭头、部队标志和剪影会一起动。只适配电脑，另外六种语言还没做。
+**试玩版在 `app/`。** 两千四百多年的疆域、时间轴、地形，加上 459 场战役和事件，归成 46 个能搜索、能点开的系列，每一篇都有中英文正文；多数战役在地图上分阶段演示，战线、占领区、穿插箭头、部队标志和剪影会一起动。只适配电脑，另外六种语言还没做。
 
 ## Run it · 运行
 
@@ -39,7 +41,8 @@ Click a portrait to read about the person. Portraits whose rights are not yet co
 - `content/`: the texts and battle maps in a compact plain-text format · 正文与战役地图的文本源文件
 - `docs/`: the list of entries and the portraits still needed · 条目清单、头像清单
 - `tools/`: scripts for borders, terrain, flags, silhouettes and photos, the helmet adjuster, UI tests · 疆域、地形、旗帜、剪影、照片脚本，钢盔调整窗口，界面测试
-- `mockup/`, `previews/`: the early design mockups · 早期示意图
+- `mockup/`: the early design mockups · 早期示意图
+- `previews/`: screenshots · 截图
 
 ## Contributors · 贡献者
 

@@ -1,0 +1,4 @@
+// who.js 应用目录 年 经,纬 … ：那一年那个地方归谁
+const fs=require('fs'),t=require('./node_modules/topojson-client');const D=__dirname+'/../'+process.argv[2]+'/data/',T=JSON.parse(fs.readFileSync(D+'borders.json')),P=JSON.parse(fs.readFileSync(D+'polities.json'));
+const G=T.objects.p.geometries;const inR=(r,x,y)=>{let c=0;for(let i=0,j=r.length-1;i<r.length;j=i++){const [a,b]=r[i],[d,e]=r[j];if((b>y)!==(e>y)&&x<(d-a)*(y-b)/(e-b)+a)c^=1}return c};
+const C={};for(const g of G){const p=g.properties;for(const y of process.argv[3].split(','))if(p.f<=y&&p.t>=y)for(const q of process.argv.slice(4)){const [x,z]=q.split(',').map(Number);const f=C[G.indexOf(g)]??=t.feature(T,g).geometry;const M=f.type==='Polygon'?[f.coordinates]:f.coordinates;if(M.some(r=>inR(r[0],x,z)&&!r.slice(1).some(h=>inR(h,x,z))))console.log(y,q,P.names[p.n][0],'→',P.keys[P.names[p.n][2]][0],p.f+'-'+p.t)}}
