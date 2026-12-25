@@ -40,10 +40,10 @@ A map of world history that moves, from 500 BC to 1945. Zoom from the globe to c
 
 **Without the internet · 不联网**
 
-1. [Download this file](https://github.com/ScatteringFirmament/world-history-in-motion/releases/latest/download/World-History-in-Motion.html) (about 230 MB).
-2. Double-click it.
+1. [Click here to save the map as one file](https://scatteringfirmament.github.io/world-history-in-motion/offline.html) (about 230 MB).
+2. Double-click the file.
 
-第一步，[下载这个文件](https://github.com/ScatteringFirmament/world-history-in-motion/releases/latest/download/World-History-in-Motion.html)（约 230 MB）；第二步，双击它。
+第一步，[点这里把整张地图存成一个文件](https://scatteringfirmament.github.io/world-history-in-motion/offline.html)（约 230 MB）；第二步，双击它。
 
 Nothing to install, no account. Use it on a computer.
 

@@ -1,7 +1,8 @@
 ROOT=__import__('os').environ.get('WHM_WORK','work')+'/'
 # 把打好包的应用装进一个 HTML 文件，双击就能离线打开：onefile.py 应用目录 输出文件
+# onefile.py 应用目录 --page：在应用目录里放一个 offline.html，访客点开就在自己的浏览器里拼出同样的文件并存下来
 # 数据用 UTF-16 存：每个字符装 15 位，比 base64 小四分之一。浏览器读到开头的 BOM 就知道编码
-import os,re,sys,gzip,struct,html
+import os,re,sys,gzip,json,html,shutil
 import numpy as np
 A=os.path.abspath(sys.argv[1])+'/'; O=sys.argv[2]
 def e15(b):   # 每 15 位一个字符，U+3400 起；这一段没有代理区、控制符、空白和 <
@@ -10,7 +11,7 @@ def e15(b):   # 每 15 位一个字符，U+3400 起；这一段没有代理区�
 rd=lambda p:open(A+p,encoding='utf8').read()
 page=rd('index.html'); js=re.findall(r'<script src="([^"]+)"></script>',page); css=re.findall(r'<link rel="stylesheet" href="([^"]+)">',page)
 body=re.sub(r'<script src="[^"]+"></script>\s*','',page); body=re.sub(r'<link rel="stylesheet" href="[^"]+">\s*','',body).replace('</body></html>','').replace('<meta charset="utf-8">','<meta charset="utf-16">')
-used=set(js)|set(css)|{'index.html'}; rest=sorted(os.path.relpath(os.path.join(d,f),A) for d,_,fs in os.walk(A) for f in fs)
+used=set(js)|set(css)|{'index.html','offline.html','offline.json'}; rest=sorted(os.path.relpath(os.path.join(d,f),A) for d,_,fs in os.walk(A) for f in fs)
 rest=[f for f in rest if f not in used and not f.endswith('.txt')]
 # 先载入开头用得到的，地形放在最后
 order=js+['fonts.css']+[f for f in rest if f.startswith('data/')]+[f for f in rest if f.startswith('fonts/')]+[f for f in rest if f.startswith('ter/')]
@@ -27,9 +28,12 @@ window.ONEGO=async()=>{D.getElementById('ldm')?.remove();const fc=await txt('fon
 for(const c of await Promise.all(JS.map(txt)))run(c)}})();
 const JS=%s;
 </script>'''
-out=open(O,'wb'); w=lambda s:out.write(s.encode('utf-16-le')); out.write(b'\xff\xfe')
 style=''.join('<style>'+rd(c)+'</style>' for c in css if c!='fonts.css'); assert '</style' not in ''.join(rd(c) for c in css)
-w(body.replace('</head>',style+'</head>')); w(BOOT.replace('%s','['+','.join(f'"{j}"' for j in js)+']'))
+HEAD=body.replace('</head>',style+'</head>')+BOOT.replace('%s','['+','.join(f'"{j}"' for j in js)+']')
+if O=='--page':
+    json.dump({'head':HEAD,'files':[[f,os.path.getsize(A+f)] for f in order]},open(A+'offline.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':')); shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)),'offline.html'),A+'offline.html'); print('offline.html',len(order),'个文件'); sys.exit()
+out=open(O,'wb'); w=lambda s:out.write(s.encode('utf-16-le')); out.write(b'\xff\xfe')
+w(HEAD)
 total=sum(os.path.getsize(A+f) for f in order); done=0
 for f in order:
     b=open(A+f,'rb').read(); n0=len(b); z=''
