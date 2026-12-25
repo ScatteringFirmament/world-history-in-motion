@@ -171,9 +171,9 @@ To change the code, serve `app/` with any static web server, for example `python
 
 ## Sources and accuracy · 资料与准确性
 
-Borders come from the Cliopatria dataset, simplified. They show actual control at the time and imply no political position. The earlier the period, the rougher the lines. The stories follow standard histories, with commonly accepted estimates for strengths and casualties. Where accounts differ, or a story is only a legend, the text says so. The translations have not yet been checked by native speakers. Corrections are welcome in [Issues](https://github.com/ScatteringFirmament/world-history-in-motion/issues).
+Borders come from the Cliopatria dataset, simplified. They show actual control at the time and imply no political position. The earlier the period, the rougher the lines. The stories follow standard histories, with commonly accepted estimates for strengths and casualties. Where accounts differ, or a story is only a legend, the text says so. The translations have not yet been checked by native speakers.
 
-疆域来自 Cliopatria 数据集，有简化，按当时的实际控制绘制，不代表任何立场，年代越早越粗略。正文依据通行史书编写，兵力与伤亡采用常见的估计；说法不一或属于传说的地方，在正文中注明。译文尚未经过母语者校对。发现错误，欢迎在 [Issues](https://github.com/ScatteringFirmament/world-history-in-motion/issues) 里指出。
+疆域来自 Cliopatria 数据集，有简化，按当时的实际控制绘制，不代表任何立场，年代越早越粗略。正文依据通行史书编写，兵力与伤亡采用常见的估计；说法不一或属于传说的地方，在正文中注明。译文尚未经过母语者校对。
 
 Flags are shown as they were at the time, as part of the historical record. They express no political view.
 
