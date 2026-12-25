@@ -374,13 +374,15 @@ addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||$('dlg').open)retu
 function all(){top_();sws();if(!KY)return;ctl();lastCard='';card();if(S.ev){panel();stages();buildOv()}else if(S.ser)serPanel();note();drawTL();mkLabs()}
 
 /* ---------- 启动 ---------- */
-const bar=v=>$('ldb').style.width=v+'%';
+const bar=v=>{if(!window.BOOT||v>90)$('ldb').style.width=v+'%'};   // 网站版由 boot.js 统一算进度
 map.on('error',e=>console.warn(e.error?.message||e));
 map.on('idle',()=>{const o=noFill();if(o!==map._nf){map._nf=o;apply()}if(!!sgeo()!==geoOn)setYear(true)});
 faceLoad();top_();sws();bar(8);
 const load=fetch('data/borders.json').then(async r=>{const n=+r.headers.get('content-length')||0;if(!r.body)return r.json();const rd=r.body.getReader(),ch=[];let g=0;for(;;){const {done,value}=await rd.read();if(done)break;ch.push(value);g+=value.length;bar(8+Math.min(80,g/(window.BSZ||10535975)*80))}const j=JSON.parse(await new Blob(ch).text());return unz(j)});
-const pics=bin('data/images').then(q=>{for(const k in q.i)IMG[k]=URL.createObjectURL(new Blob([q.get(k)],{type:k[0]==='p'?'image/jpeg':'image/webp'}))}).catch(e=>console.warn(e));
-Promise.all([load,fetch('data/polities.json').then(r=>r.json()),new Promise(r=>map.loaded()?r():map.once('load',r)),pics,LANG.load(L)]).then(([t,p])=>{TP=t;AL=t.objects.p.geometries;NM=p.names;KY=p.keys;bar(94);fetch('data/rivers.json').then(jx).then(j=>map.getSource('riv').setData(j)).catch(()=>{});setYear(true);all();apply();const h=location.hash.slice(1);if(evOf(h))openEv(h);else if(h.startsWith('s-')&&serOf(h.slice(2)))openSer(h.slice(2));else fly([-14,18,60,58]);$('ld').classList.add('off');setTimeout(()=>$('ld').remove(),800);document.body.dataset.ok=1;LANG.load(L,'story').then(()=>S.ev&&LANG.D[L]&&story())}).catch(e=>{console.error(e);$('ldt').textContent=T('加载失败，请刷新页面再试','Could not load. Please refresh the page.')});
+const addPics=q=>{for(const k in q.i)IMG[k]=URL.createObjectURL(new Blob([q.get(k)],{type:k[0]==='p'?'image/jpeg':'image/webp'}))},pics=bin('data/images').then(addPics).catch(e=>console.warn(e));
+// 头像单独一包，地图能用以后再下载，到了就补上
+const faces=()=>bin('data/faces').then(q=>{addPics(q);document.querySelectorAll('[data-f]').forEach(e=>e.style.backgroundImage=faceBG(e.dataset.f))}).catch(e=>console.warn(e));
+Promise.all([load,fetch('data/polities.json').then(r=>r.json()),new Promise(r=>map.loaded()?r():map.once('load',r)),pics,LANG.load(L)]).then(([t,p])=>{TP=t;AL=t.objects.p.geometries;NM=p.names;KY=p.keys;bar(94);fetch('data/rivers.json').then(jx).then(j=>map.getSource('riv').setData(j)).catch(()=>{});setYear(true);all();apply();const h=location.hash.slice(1);if(evOf(h))openEv(h);else if(h.startsWith('s-')&&serOf(h.slice(2)))openSer(h.slice(2));else fly([-14,18,60,58]);$('ld').classList.add('off');setTimeout(()=>$('ld').remove(),800);document.body.dataset.ok=1;window.BOOT?.done();faces();LANG.load(L,'story').then(()=>S.ev&&LANG.D[L]&&story())}).catch(e=>{console.error(e);$('ldt').textContent=T('加载失败，请刷新页面再试','Could not load. Please refresh the page.')});
 document.fonts?.ready.then(()=>{if(KY){place();drawTL();d3fit()}});
 window.APP={openSer,closeSer,serOf,serEv,S,map,has:k=>byKey.has(k),life:k=>[KY[k][2],KY[k][3]],nof:()=>labs.filter(o=>!flagKey(o.k,S.t)).map(o=>[KY[o.k][0],o.l[3],o.l[0],o.l[1]]),openEv,closeEv,play,pick,kidx,setT:t=>{unlock();S.t=fixT(t);tick();drawTL()},lang:l=>{const go=()=>{L=l;all()};if(window.I18N?.[l]||l==='zh'||l==='en')return go();return LANG.load(l).then(()=>LANG.load(l,'story')).then(go)}};
 }

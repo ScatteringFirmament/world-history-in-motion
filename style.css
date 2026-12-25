@@ -62,3 +62,4 @@ html[lang=ja] body,html[lang=ja] .story h3{font-family:"Noto Sans JP","Noto Sans
 html[lang=ko] body,html[lang=ko] .story h3{font-family:"Noto Sans KR","Noto Sans SC",sans-serif}html[lang=ko] :is(.logo,h2,.cn,.yr b,.date,#ld b){font-family:"Noto Serif KR","Noto Serif SC",serif}html[lang=ko] .lb{font-family:"Gowun Batang","LXGW WenKai",serif}html[lang=ko] body{word-break:keep-all;overflow-wrap:anywhere}
 html:is([lang=ja],[lang^=zh]) :is(.cn,.hop span){word-break:keep-all}
 .row>.mut{white-space:nowrap}html:is([lang=es],[lang=pt]) .seg button[data-s]{padding:0 5.500px}
+#ldm{margin:0;max-width:30em;min-height:1.6em;padding:0 24px;text-align:center;font-size:15px;line-height:1.6;color:#f3ead2cc}
