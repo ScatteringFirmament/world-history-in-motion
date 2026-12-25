@@ -16,7 +16,14 @@ pt:['A história do mundo em movimento','A preparar o ficheiro…','Pronto. Faç
 const $=i=>document.getElementById(i);let l;try{l=localStorage.getItem('whm-lang2')}catch{}l=X[l]?l:X[(navigator.language||'').slice(0,2)]?navigator.language.slice(0,2):'en';const M=X[l];document.documentElement.lang=l;document.title=$('t').textContent=M[0];
 const u16=s=>{const a=new Uint16Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a};
 const e15=b=>{const n=Math.ceil(b.length*8/15),o=new Uint16Array(n);let a=0,k=0,j=0;for(let i=0;i<b.length;i++){a=a<<8|b[i];k+=8;if(k>=15){k-=15;o[j++]=(a>>k)+13312;a&=(1<<k)-1}}if(j<n)o[j]=(a<<15-k)+13312;return o};
-const get=async f=>{for(let i=0;;i++)try{const r=await fetch(f);if(!r.ok)throw r.status;return new Uint8Array(await r.arrayBuffer())}catch(e){if(i>3)throw e;await new Promise(r=>setTimeout(r,800*2**i))}};
+// 下载一个文件：断流就换一条连接重来，不会无声地一直等。prog(地址, 已收字节)；tries 次以后放弃
+let LAST_=0;const real_=window.fetch.bind(window),wait_=t=>new Promise(r=>setTimeout(r,t));
+const grab=async(u,prog,tries,slow)=>{let kept=[],g=0;for(let n=0;;n++){const c=new AbortController(),t0=Date.now();let mine=t0;const k=setInterval(()=>{const q=Date.now();if(q-Math.max(LAST_,mine)>12000||q-mine>45000){c.abort();slow&&slow()}},1000);
+ try{const h=g&&/\.bin$/.test(u)?{Range:'bytes='+g+'-'}:{},r=await real_(u,{signal:c.signal,headers:h,credentials:n%2?'omit':'same-origin',cache:n?'no-store':'default'});if(r.status>=400&&r.status<500&&r.status!==408&&r.status!==429&&r.status!==416){clearInterval(k);return {status:r.status,blob:await r.blob()}}if(!r.ok)throw new Error(r.status);if(r.status!==206){kept=[];g=0}
+  const rd=r.body.getReader();for(;;){const {done,value}=await rd.read();if(done)break;LAST_=mine=Date.now();kept.push(value);g+=value.length;prog&&prog(u,g)}clearInterval(k);return {status:200,blob:new Blob(kept)}}
+ catch(e){clearInterval(k);if(!/\.bin$/.test(u)){kept=[];g=0}if(n+1>=tries)throw e;if(n>0&&slow)slow();await wait_(Math.min(8000,400*2**n))}}};
+
+const get=f=>grab(f,null,12).then(r=>{if(r.status!==200)throw r.status;return r.blob.arrayBuffer()}).then(b=>new Uint8Array(b));
 const say=h=>$('p').innerHTML=h;let url;
 const save=()=>{const a=document.createElement('a');a.href=url;a.download=N;a.click()};
 async function go(){say(M[1]);$('i').hidden=false;try{const J=JSON.parse(new TextDecoder().decode(await get('offline.json'))),F=J.files,T=F.reduce((a,f)=>a+f[1],0),P=new Array(F.length);let done=0,at=0,a=0;

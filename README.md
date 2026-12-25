@@ -145,6 +145,7 @@ Portraits whose rights aren't yet confirmed show a grey figure. Open <https://sc
 | Problem | What to do |
 | --- | --- |
 | The page stays blank | Update the browser. Chrome, Edge, Firefox and Safari all work if they are recent |
+| Loading takes very long | The page tries again by itself when the connection breaks. If it doesn’t get any further, try another network, or save the map as one file (see [Open it](#open-it--打开)) |
 | The map area is empty but the panels appear | The map needs WebGL. Switch on hardware acceleration in the browser settings, or try another browser |
 | The map is slow | Switch off terrain or contour lines under *Map layers* |
 | It doesn't fit on a phone | It is designed for desktop screens only |
@@ -152,6 +153,7 @@ Portraits whose rights aren't yet confirmed show a grey figure. Open <https://sc
 | 问题 | 解决办法 |
 | --- | --- |
 | 页面空白 | 更新浏览器，较新版本的 Chrome、Edge、Firefox、Safari 都可以 |
+| 载入很久 | 断线时页面会自己重试。如果一直不动，换一个网络，或者把地图存成一个文件（见[打开](#open-it--打开)） |
 | 面板正常，地图是空的 | 地图需要 WebGL，请在浏览器设置里打开硬件加速，或换一个浏览器 |
 | 运行缓慢 | 在“地图图层”里关闭地形或等高线 |
 | 手机上显示不全 | 目前只适配电脑屏幕 |

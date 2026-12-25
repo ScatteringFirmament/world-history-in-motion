@@ -65,7 +65,7 @@ for g,it in BK.items(): pk(f'ter/p_{g}.bin',it)
 open(O+'data/patches.js','w').write('window.PATCH='+P+';\nwindow.PACKS='+json.dumps(sorted(G))+';\nwindow.PKX="'+EXT+'";\n'+('window.PGRP='+json.dumps(GR)+';\n' if GR else ''))
 deny=set(sys.argv[1].split(',')) if len(sys.argv)>1 and sys.argv[1] else set()
 img=[('f/'+os.path.basename(f)[:-5],open(f,'rb').read()) for f in sorted(glob.glob(A+'flags/*.webp'))]+[('m/'+os.path.basename(f)[:-5],open(f,'rb').read()) for f in sorted(glob.glob(A+'marks/*.webp'))]+[('p/'+os.path.basename(f)[:-4],open(f,'rb').read()) for f in sorted(glob.glob((sys.argv[4]+'/' if len(sys.argv)>4 else A+'faces/')+'*.jpg')) if os.path.basename(f)[:-4] not in deny]
-pk('data/images.bin',img)
+pk('data/images.bin',[q for q in img if q[0][0]!='p']); pk('data/faces.bin',[q for q in img if q[0][0]=='p'])
 for f in ('index.html','main.js','lang.js','style.css','fonts.css'): shutil.copy(A+f,O+f)
 shutil.copytree(A+'fonts',O+'fonts')
 for f in glob.glob(A+'lib/*'): shutil.copy(f,O+'lib/')
@@ -84,4 +84,9 @@ if EXT=='json':   # 数据脚本合成一个文件
     h=open(O+'index.html').read(); js=re.findall(r'<script src="(data/[\w.]+\.js)"></script>',h); open(O+'data/app.js','w').write('\n;\n'.join(open(O+x).read() for x in js))
     for x in js: os.remove(O+x)
     open(O+'index.html','w').write(re.sub(r'(<script src="data/[\w.]+\.js"></script>)+','<script src="data/app.js"></script>',h,count=1))
+if EXT=='bin':   # 网站版：样式写进页面，脚本和数据由 boot.js 下载，断流会自动重试
+    B=ROOT+'bld/'; h=open(O+'index.html').read(); js=re.findall(r'<script src="([^"]+)"></script>',h)
+    h=re.sub(r'<link rel="stylesheet" href="([^"]+)">',lambda m:f'<style data-css="{m[1]}">'+open(O+m[1]).read()+'</style>',h); h=re.sub(r'(<script src="[^"]+"></script>\s*)+','@BOOT@',h); assert h.count('@BOOT@')==1
+    SZ={u:os.path.getsize(O+u) for u in js+['data/borders.json','data/polities.json','data/images.bin','ter/w.bin']+[os.path.relpath(f,O) for f in glob.glob(O+'data/i18n/??.js')]}
+    b=open(B+'boot.js').read().replace('__SIZE__',json.dumps(SZ,separators=(',',':'))).replace('__GRAB__',open(B+'grab.js').read()); open(O+'index.html','w').write(h.replace('@BOOT@',f'<script id="boot" data-js="{" ".join(js)}">\n{b}</script>'))
 L=[os.path.relpath(os.path.join(d,x),O) for d,_,f in os.walk(O) for x in f]; print(len(L),'个文件',sum(os.path.getsize(O+x) for x in L)>>20,'MB',len(img),'图')
