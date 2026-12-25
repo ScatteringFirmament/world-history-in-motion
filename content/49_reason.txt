@@ -38,6 +38,8 @@ It was in Latin, and it was extremely hard. Newton said that he had done that on
 @zh
 腓特烈当王子的时候就给伏尔泰写信，写了十四年，信里叫他“当代最伟大的人”。伏尔泰回信叫他“北方的所罗门”。两个人都很会写，也都知道这些信将来要印出来。
 
+当王子的时候，腓特烈还写过一本书，叫《反马基雅维利》，说君主不过是百姓的头一个仆人，为了自己出风头去打仗的国王，该叫大家看不起。伏尔泰替他改稿，1740 年在荷兰印了出来。就在那一年他当上了国王，年底就带兵把西里西亚从玛丽亚·特蕾莎手里抢走了。
+
 1750 年，伏尔泰的情人死了，路易十五又不喜欢他，他就去了波茨坦。国王给他一枚勋章、一把金钥匙、一年两万里弗，差事只有一件：替国王改法文诗。晚上在无忧宫吃饭，一张圆桌，国王坐着，大家随便说话，专讲宗教的坏话。普鲁士国王不许女人上桌。
 
 伏尔泰手头总不闲着。他托一个放债的去买一种不许买卖的债券，亏了钱，跟人打起了官司，全柏林都在看。国王写信说，你的事情像一个坏心眼的滑稽戏。又有人传话，国王说过：橘子榨干了汁，就把皮扔掉。伏尔泰这边也有话传过去：国王又送脏衣服来给我洗了。说的是那些诗。
@@ -49,6 +51,8 @@ It was in Latin, and it was extremely hard. Newton said that he had done that on
 分开以后，两个人又开始写信，一直写到伏尔泰死，写得跟从前一样好。
 @en
 Frederick had started writing to Voltaire when he was still a prince, and he kept it up for fourteen years. He called him the greatest man of the age. Voltaire called him the Solomon of the North. They both wrote very well, and they both knew that the letters would be printed some day.
+
+He had also written a book as a prince, against Machiavelli. A ruler is only the first servant of his people, it said, and a king who goes to war for the sake of glory ought to be despised. Voltaire corrected it, and in 1740 he had it printed in Holland. That was the year in which Frederick became King. In December he marched into Silesia and took it from Maria Theresa.
 
 By 1750 Voltaire’s mistress was dead and Louis XV didn’t like him, and he went to Potsdam. The King gave him a decoration, a gold key and twenty thousand livres a year. There was only one duty, which was to correct the King’s French poetry. In the evenings they dined at Sanssouci at a round table, and everybody could say what he liked, mostly about religion. No women were invited.
 
@@ -73,6 +77,8 @@ Once they were well apart they began writing to each other again. They went on u
 
 真正要紧的话藏在条目后面的“参见”里。“吃人”那一条很正经，末尾写着：参见圣餐。
 
+有的话干脆就写在正文里。“政治权威”那一条是狄德罗自己写的，第一句说：没有一个人从自然那里得到过命令别人的权利，自由是上天给的礼物。国王的权力是从百姓那里来的，有条件，不是他的私产，不能想怎么用就怎么用。耶稣会的刊物把这几句挑了出来，登给大家看。
+
 教士们很生气，1752 年国王下令查禁，说它毁坏王权和宗教。管书的官叫马尔泽布，得派人去抄稿子。他先派人给狄德罗送信：明天要来抄你的稿子。狄德罗说，这么多东西，一夜之间我藏到哪儿去？马尔泽布说，送到我家来吧，没有人会到我家来搜。
 
 过了几个月又准出了。1759 年又禁了一次，连教宗也禁了，达朗贝尔不干了，卢梭跟大家闹翻了。狄德罗关着门接着编。最勤快的是一位骑士若古，家里很有钱，雇了四个秘书，一天写十几个钟头，一个人写了一万七千条，占全书四分之一，自己卖掉一栋房子付秘书的工钱，买房子的人是出版商。
@@ -86,6 +92,8 @@ A bookseller wanted an English dictionary in two volumes put into French, and af
 The first volume came out in the summer of 1751. It wasn’t only philosophy. It told you how to knit a stocking and cast a bell and make a pin. He had gone round the workshops, and had machines taken to pieces so that they could be drawn. Nobody had thought before that such things belonged in a large book.
 
 The dangerous parts were in the cross-references. The article on cannibals was perfectly serious, and at the end it said, “See Eucharist.”
+
+Some of it was simply printed as it was. Diderot wrote the article on political authority himself. Nobody has been given by nature the right to command other people, it begins, and freedom is a present from heaven. The power of a king comes to him from his people, on conditions. It isn’t his property, to be used as he likes. The Jesuits’ journal picked out these sentences and printed them, so that nobody should miss them.
 
 The clergy were angry, and in 1752 the King forbade it, as harmful to his authority and to religion. The official in charge of books was Malesherbes, and it was his duty to seize the manuscripts. He sent Diderot a message the day before to say that he was going to. Diderot said that he couldn’t possibly hide all that in one night. “Send it to me,” said Malesherbes. “Nobody will look for it in my house.”
 
@@ -110,6 +118,8 @@ It took twenty-one years. There were twenty-eight volumes and more than seventy 
 
 伏尔泰住在瑞士边上，听说以后，头一个反应是编了句笑话。过了几天他见到了死者的小儿子，问了又问，就睡不着了。他写信给大臣、公爵夫人、外国国王，把寡妇送到巴黎去见人，找律师，募捐，自己出钱，写了一本《论宽容》。他说，这三年里他每笑一次，都觉得自己有罪。
 
+书里不讲大道理，讲的是事情。他说，“你得信我信的，不然就要你的命”，这是老虎的道理，还不如老虎：老虎咬人是为了吃饭，我们互相杀，是为了书上的几段话。最后有一章是写给上帝的：你给了我们心，不是叫我们互相恨的；给了我们手，不是叫我们互相掐脖子的。愿所有的人都记得，他们是兄弟。
+
 三年以后的同一天，1765 年 3 月 9 日，巴黎的法官四十个人全体一致，判卡拉斯无罪。国王给了寡妇一笔钱。
 
 人已经死了。但是大家发现，一个写书的人坐在家里，用信件和小册子，可以让一家最高法院认错。这在从前是没有过的。
@@ -121,6 +131,8 @@ There was soon a crowd at the door. A voice called out that his father had done 
 So a man of sixty-three was supposed to have strangled a strong man of twenty-nine. The court voted eight to five for death. On 10 March 1762 he was tortured first, to make him name his accomplices. Where there was no crime, he said, there were no accomplices. Then they broke his limbs on the wheel, and after two hours they strangled him. He had said to the end that he was innocent.
 
 Voltaire was living near the Swiss border. When he heard about it he made a joke. A few days later he met the youngest son. He questioned him over and over again, and after that he couldn’t sleep. He wrote to ministers and duchesses and foreign kings. He sent the widow to Paris so that people could see her. He found lawyers and collected money, a good deal of it his own, and he wrote a Treatise on Tolerance. In those three years, he said, he never smiled without feeling that it was a crime.
+
+There isn’t much theory in the book. “Believe what I believe, or you shall die” is the law of tigers, he says, and tigers do it better. They tear things to pieces to eat them. We have killed each other for paragraphs. Near the end there is a chapter addressed to God. You didn’t give us hearts to hate each other with, it says, or hands to cut each other’s throats. May all men remember that they are brothers.
 
 On 9 March 1765, three years later almost to the day, forty judges in Paris found unanimously that Calas was innocent. The King gave the widow some money.
 
@@ -143,7 +155,11 @@ He was still dead. But something had been noticed. A man who wrote books could s
 
 他谈了五个月，1774 年春天回家。那年南边哥萨克普加乔夫正在造反，半个伏尔加河都反了，农奴在杀地主。这件事女皇跟他只提过几句。
 
-回去以后他给她的法律草案写了一份批注，说俄国的女皇毫无疑问是个专制君主。她等他死了才看到，说这是胡说八道，然后把它收了起来。他的书也都运去了彼得堡，今天还在那里。
+路上他就动笔，给女皇的法律草案写批注。头一条写的是：真正的主人只有国民，真正的立法者只有人民。俄国的女皇毫无疑问是个专制君主，这部法典是打算叫她不能再专制，还是换个好听的说法接着专制呢？
+
+有人说，专制也没有什么，只要国王又聪明又公正。狄德罗在另一份稿子里说，这样更坏。公正开明的君主独断专行，总归是坏事，他的好处就是最危险的引诱。百姓会慢慢习惯爱他、听他的，等下一位来了，不管是坏是蠢，也一样听。接连来上两三位这样的好国王，一个民族就忘了自己还可以说不。
+
+两份稿子他都没有印。女皇等他死了才看到那份批注，说这是胡说八道，然后把它收了起来。他的书也都运去了彼得堡，今天还在那里。
 @en
 Diderot had spent twenty years on the Encyclopédie and saved nothing. His daughter was getting married, and he decided to sell his books. Catherine of Russia heard of it. She bought them for fifteen thousand livres, on condition that they stayed in his house and that he was the librarian, at a thousand a year. She paid fifty years in advance. All Europe talked about it and said what a remarkable monarch she was, and she may have thought of that.
 
@@ -155,7 +171,11 @@ He gave her dozens of pieces of advice. She should have a parliament and schools
 
 He stayed for five months, and went home in the spring of 1774. That winter a Cossack called Pugachev was leading a rising in the south, and half the Volga had joined him, and serfs were killing their masters. She hardly mentioned it.
 
-At home Diderot wrote some notes on her plan for a code of laws. There was no doubt, he said, that the Empress of Russia was a despot. She didn’t see it until he was dead. She said that it was babble, and put it away. His books were sent to St Petersburg, and they are there still.
+On the way home he began to write notes on her plan for a code of laws. There is no true sovereign but the nation, the first one says, and no true lawgiver but the people. The Empress of Russia was certainly a despot. Was the code meant to stop her from being one, or to find a better word for it?
+
+Some people said that there was no harm in a despot, so long as he was wise and just. In another manuscript Diderot said that this was worse. The arbitrary rule of a just and enlightened prince is always bad. His virtues are the most dangerous part of it. The people get used to loving him and doing as he says, and when the next one comes they do as he says too, however wicked or stupid he is. Two or three good kings of that sort, one after another, and a nation will have forgotten that it is able to say no.
+
+He printed neither of them. The Empress didn’t see the notes until he was dead. She said that they were babble, and put them away. His books were sent to St Petersburg, and they are there still.
 
 === smith1776
 @meta 1776.19|1776年3月9日|9 March 1776|e|亚当·斯密出版《国富论》|The Wealth of Nations|启蒙运动|The Enlightenment|-0.10,51.514|EN SC
@@ -194,30 +214,42 @@ He never married. He lived with his mother until she was ninety. After he died i
 
 === kant1784
 @meta 1784.92|1784年12月|December 1784|e|康德回答什么是启蒙|Kant explains what enlightenment is|启蒙运动|The Enlightenment|20.512,54.706|PR
-@zb 杂志登了一个问题：到底什么叫启蒙？回信的人里，有一位从来没有出过远门。
-@eb A magazine asked what enlightenment actually was. One of the answers came from a man who never went anywhere.
+@zb 杂志登了一个问题：到底什么叫启蒙？康德说，就是人长大了，自己拿主意。为什么大多数人不肯长大，他也说了。
+@eb A magazine asked what enlightenment was. Kant said that it was growing up and making up your own mind. He also said why most people would rather not.
 @key Kingdom of Prussia|1784
 @who kant|伊曼努尔·康德/Immanuel Kant|柯尼斯堡大学教授/Professor at Königsberg;frederick2|腓特烈二世/Frederick II|普鲁士国王/King of Prussia
 @zh
-柏林有本月刊，1783 年登了一篇文章，讲结婚要不要请牧师，脚注里有人发牢骚：到处都在说启蒙，什么是启蒙？这个问题差不多跟“什么是真理”一样要紧，还没有人回答过呢！第二年来了好些回答，十二月那一期，登的是柯尼斯堡的康德教授。
+柏林有本月刊，1783 年登了一篇文章，讲结婚要不要请牧师，脚注里有人发牢骚：到处都在说启蒙，什么是启蒙？这个问题差不多跟“什么是真理”一样要紧，还没有人回答过呢！第二年来了好些回答，十二月那一期登的是柯尼斯堡的康德教授。
 
-康德六十岁，一辈子没有离开过柯尼斯堡附近一百多公里的地方，可是讲自然地理很受欢迎，他能把伦敦的桥一颗钉子一颗钉子地讲出来。他每天早上五点由仆人叫醒，下午出门散步，据说街坊拿他对表。只有一次没有出来，因为在看卢梭的《爱弥儿》，看忘了。
+康德六十岁，马具匠的儿子，一辈子没有离开过柯尼斯堡附近一百多公里的地方。他每天早上五点由仆人叫醒，下午出门散步，据说街坊拿他对表。只有一次没有出来，因为在看卢梭的《爱弥儿》，看忘了。
 
-他的回答第一句就说完了：启蒙，就是人从自己造成的不成熟里走出来。不成熟的意思是，没有别人指点就不会用自己的脑子。毛病不在脑子，在懒和怕。有一本书替我懂道理，有一位牧师替我有良心，有一位医生替我管饮食，我只要付钱就行了，多舒服。他给大家一句口号，拉丁文的：敢于知道！
+卢梭叫他忘了的不只是散步。他在自己一本书的空白处写过：我本来是个做学问的，以为有知识才光荣，瞧不起什么也不懂的老百姓。卢梭把我纠正过来了，我学会了尊重人。我的学问要是不能帮大家得到做人的权利，我还不如一个普通工人有用。
 
-怎么个敢法，他说得很小心。写文章的时候，什么都可以说；当差的时候，照章办事。军官接了命令不能争，下了班可以写文章说这命令糊涂。他还夸了当今的国王，说只有这位国王敢讲：你们尽管争论，争什么都行，但是要服从！
+他的回答，第一句就说完了：启蒙，就是人从自己造成的不成熟里走出来。毛病不在脑子，在懒和怕。有一本书替我懂道理，有一位牧师替我有良心，有一位医生替我管饮食，我只要付钱就行了，多舒服。还有一些好心的监护人，把看管大家的活接了过去。他们先把自己养的牲口弄得笨笨的，小心不让它们离开学步车一步，再告诉它们，一个人走路有多危险。其实摔几跤就会走了。他给大家一句口号，拉丁文的：敢于知道！
 
-腓特烈两年以后死了。他的侄子接了位，迷信通灵，后来写信警告康德不要再谈宗教。康德答应了，说，作为陛下最忠实的臣民，我不谈了。等这个国王死了，他马上又谈起来，解释说，当初答应的是这位陛下，不是下一位。
+他说，到处都听见有人喊，不许争论！军官说，不许争论，去操练！收税的说，不许争论，交钱！神父说，不许争论，要信！世界上只有一位君主说：你们尽管争论，争多少、争什么都行，但是要服从。这说的是腓特烈二世，算是夸他。夸完了又说，一个民族自己都不可以替自己定死的事，国王更不可以替它定。最后一句是，人不只是一架机器，政府也该照着人的尊严来对待他。
+
+第二年他把这个意思讲到了底。世界上的东西，有的有价钱，拿一样差不多的来换也行；有的没有价钱，拿什么来都换不了，那叫尊严。人就是后面这一种。所以不管是对自己还是对别人，任何时候都要把人当成目的，绝不能只当成工具。他举了个例子：你向人借钱，答应还，心里知道还不了。那个人在你手里就是一件工具，要是照实说，他不会点头的。
+
+1793 年，他说到了国王头上。一个政府要是像父亲管小孩那样管百姓，替他们决定怎样才算幸福，哪怕是一片好心，也是能想得出来的最大的专制。谁也不能强迫我照着他的办法去幸福。
+
+这时候腓特烈已经死了，接位的侄子迷信通灵，写信警告康德，不许再谈宗教。康德答应了，说，作为陛下最忠实的臣民，我不谈了。等这个国王死了，他马上又谈起来，解释说，当初答应的是这位陛下，不是下一位。
 @en
 In 1783 a Berlin monthly had an article on whether one needed a clergyman to get married. Somebody complained in a footnote. Everyone went on about enlightenment. What was it? The question was nearly as important as “What is truth?”, and nobody had answered it. Next year several people did. In the December number it was Professor Kant of Königsberg.
 
-Kant was sixty. He had never been more than about a hundred miles from Königsberg, though his lectures on geography were very popular, and he could describe Westminster Bridge so well that people asked when he had lived there. His servant woke him at five every morning. In the afternoon he went for a walk, and the neighbours are said to have set their clocks by it. Once he didn’t come out. He was reading Rousseau’s Émile, and had forgotten.
+Kant was sixty, and a harness-maker’s son. He had never been more than about a hundred miles from Königsberg. His servant woke him at five every morning. In the afternoon he went for a walk, and the neighbours are said to have set their clocks by it. Once he didn’t come out. He was reading Rousseau’s Émile, and had forgotten.
 
-He gave the whole answer in his first sentence. Enlightenment is a man’s coming out of a childhood that is his own fault. By childhood he meant not being able to use your head unless somebody tells you how. There is nothing wrong with the head. People are lazy, and they are afraid. If I have a book to understand things for me, and a clergyman to be my conscience, and a doctor to tell me what to eat, I needn’t trouble at all. I need only pay. He offered a motto, in Latin. Dare to know!
+It wasn’t only the walk that Rousseau had put out of his head. In the margin of one of his own books Kant had written that he was a scholar by nature. He had thought that knowledge was what did people honour, and had despised the common man, who knows nothing. Rousseau had put him right. “I am learning to honour people.” If his work couldn’t help them to get the rights of human beings, he said, he would be of less use than an ordinary workman.
 
-As to how much one should dare, he was careful. When you are writing for the public you may say anything. When you are at your post you do what the post requires. An officer who is given an order mustn’t argue, but when he is off duty he can publish an article to say that it was a stupid order. And he paid a compliment to the King. Only this king, he said, could say to people: argue as much as you like, and about whatever you like, but obey!
+He gave the whole answer in his first sentence. Enlightenment is a man’s coming out of a childhood that is his own fault. There is nothing wrong with the head. People are lazy, and they are afraid. If I have a book to understand things for me, and a clergyman to be my conscience, and a doctor to tell me what to eat, I needn’t trouble at all. I need only pay. Some guardians have kindly undertaken to look after everybody. First they make their cattle stupid, and take care that the quiet creatures never go a step without the baby-walker. Then they tell them how dangerous it is to walk alone. In fact you fall over a few times, and then you can do it. He offered a motto, in Latin. Dare to know!
 
-Frederick died two years later. His nephew believed in ghosts, and in time he wrote to Kant and told him to stop discussing religion. Kant promised, “as Your Majesty’s most faithful subject”. When that king was dead he started again at once. He had made the promise to that Majesty, he explained, and not to the next one.
+On every side, he said, one hears people shouting “Don’t argue!” The officer says, “Don’t argue, drill!” The tax-collector says, “Don’t argue, pay!” The clergyman says, “Don’t argue, believe!” Only one ruler in the world says: argue as much as you like, and about whatever you like, but obey! He meant Frederick II, and it was a compliment. Then he went on. What a people may not settle for itself once and for all, a monarch has still less right to settle for it. The last sentence says that a man is more than a machine, and that governments would do well to treat him as his dignity requires.
+
+The next year he took this to its end. Some things have a price, he said, and you can put something else of the same sort in their place. Others are above any price, because nothing can take their place, and those have dignity. People are of the second kind. So whoever it is, yourself or anybody else, you must always treat them as an end, and never only as a means. He gave an example. You borrow money and promise to pay it back, and you know that you can’t. The other man has become a tool in your hand. If you told him the truth he would never agree to it.
+
+In 1793 he came to kings. Suppose that a government looks after its people as a father looks after small children, and decides for them how they are to be happy. It may mean very well. It is the greatest despotism that one can think of. Nobody can force me to be happy in his way.
+
+By then Frederick was dead. The nephew who came after him believed in ghosts, and wrote to Kant and told him to stop discussing religion. Kant promised, “as Your Majesty’s most faithful subject”. When that king was dead he started again at once. He had made the promise to that Majesty, he explained, and not to the next one.
 
 === jenner1796
 @meta 1796.37|1796年5月14日|14 May 1796|e|琴纳接种牛痘|Jenner tries cowpox|启蒙运动|The Enlightenment|-2.458,51.689|EN

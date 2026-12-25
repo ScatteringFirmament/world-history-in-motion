@@ -1,0 +1,352 @@
+=== locke1689
+@meta 1689.95|1689年底|Late 1689|e|洛克匿名出版《政府论》|Locke’s Two Treatises of Government|启蒙运动|The Enlightenment|-0.10,51.514|EN
+@zb 洛克写书证明，国王的权力不是上帝给的。稿子藏了好几年，出版了也不承认，快死的时候才说是他写的。
+@eb Locke wrote a book to show that kings don’t get their power from God. He hid it for years, and when it came out he wouldn’t admit to it until he was dying.
+@key Kingdom of England|1689
+@who locke|约翰·洛克/John Locke|医生、哲学家/Physician and philosopher;shaftesbury|沙夫茨伯里伯爵/Earl of Shaftesbury|反对国王的首领/Leader of the opposition;sidney|阿尔杰农·西德尼/Algernon Sidney|因手稿被杀/Beheaded for a manuscript
+@zh
+十七世纪的英国国王们有一套道理：上帝把世界交给亚当，亚当是第一个父亲，也是第一个国王，这个位子一代代传到现在，所以反对国王就是不孝顺爹，也就是反对上帝。有位菲尔默爵士把它写成了一本书，国王很喜欢。
+
+约翰·洛克是医生，在沙夫茨伯里伯爵家做事。伯爵肝上长了东西，他主持开刀，插了一根银管子进去，伯爵活了下来，从此什么都跟他商量，也包括怎么对付国王。1683 年有人密谋行刺，没有成，国王趁机抓人。有位叫西德尼的，抽屉里搜出一份没有印的手稿，说国王也得守法。法官说，写出来就算干出来，砍了他的头。
+
+洛克的抽屉里也有一份。他跑到荷兰，改名范德林登大夫。他信里老是提到一份《论法国病》，法国病就是梅毒。后来的学者猜，说的就是那份稿子，因为专制那时候也算是一种法国来的病。
+
+稿子里先拿菲尔默开玩笑。就算亚当真是国王，他的长子长孙今天是谁呢？查不出来。那么世界上要么只有一个国王是真的，要么一个也没有。接着他说，人天生自由平等，谁也不比谁多一份管人的权力。大家凑到一起立个政府，是为了保住性命、自由和财产，权力是托给它的。受托的人反过来抢你，托付就不算数了，可以收回来。
+
+有人说，还是给国王绝对的权力好，至少他能管住别人。洛克说，这等于说人笨到了这个地步：小心提防着黄鼠狼和狐狸，却心甘情愿给狮子吃掉，还觉得这样很安全。
+
+1688 年冬天，詹姆斯二世跑了。第二年二月，洛克跟玛丽公主坐同一条船回来。年底书印好了，没有作者的名字。老朋友蒂勒尔到处跟人说是他写的，他写信去大发脾气。自己书架上那一本，他编目录的时候写的是作者不详。1704 年他快死了，才在遗嘱里承认。
+
+他也有说不圆的地方。书的第一句话说，奴隶制又坏又惨，很难想象一个英国人，更不用说一个绅士，会替它辩护。可是他买过皇家非洲公司的股票，那家公司就是贩黑奴的。他还帮人起草过卡罗来纳的章程，里头写着，主人对自己的黑奴有绝对的权力。
+
+八十多年以后，美洲人不肯交税，要写一份宣言，讲明白为什么可以不要国王。写的人叫杰斐逊。有个同事看完说，这不是从洛克那儿抄来的吗？
+@en
+The kings of England in the seventeenth century had an argument. God had given the world to Adam, who was the first father and so the first king, and it had come down from him to them. To resist the King was to disobey your father, and God as well. A Sir Robert Filmer had put this in a book. The King liked it.
+
+John Locke was a doctor in the household of the Earl of Shaftesbury. The Earl had something growing on his liver. Locke arranged the operation, and put in a silver pipe, and the Earl lived, and after that he consulted Locke about everything, including what to do about the King. In 1683 there was a plot to murder the King. It came to nothing, but it gave him an excuse to arrest people. In the desk of a man called Algernon Sidney they found a manuscript which said that kings must keep the law. To write, said the judge, is to act. They cut off his head.
+
+There was one in Locke’s desk too. He went to Holland and called himself Dr van der Linden. In his letters he kept mentioning a paper on the French disease, which was syphilis. Scholars have guessed that this was the manuscript, since despotism was supposed to have come from France as well.
+
+It began by having some fun with Filmer. Suppose that Adam was a king. Who is his eldest son’s eldest son today? Nobody knows. So either there is one proper king in the world, or there is none. Men are born free and equal, Locke said, and nobody has more right than anybody else to give orders. They set up a government to look after their lives, their liberty and their property, and they lend it the power. If it starts robbing them the loan is over, and they can have it back.
+
+Some people said that it was safest to give the King absolute power, because he could at least keep the others in order. That, said Locke, is to think that men are so foolish that they take care to avoid the mischief that may be done them by polecats or foxes, but are content, and even think it safe, to be eaten by lions.
+
+In the winter of 1688 James II ran away. In February Locke came home in the same ship as Princess Mary. By the end of the year the book was out, with no name on it. His old friend Tyrrell went about telling people whose it was, and got a furious letter. In the catalogue of his own library Locke put it down as anonymous. He owned up in 1704, in his will, a few weeks before he died.
+
+There was something that he never explained. The first sentence of the book says that slavery is so vile and miserable that one can hardly conceive of an Englishman, much less a gentleman, pleading for it. He had held shares in the Royal African Company, which traded in slaves. He had also helped to draw up the rules for Carolina, and they gave every master absolute power over his negro slaves.
+
+Eighty-odd years later the Americans wouldn’t pay a tax, and wanted a paper to explain why one could do without a king. A man called Jefferson wrote it. One of his colleagues said that he had copied it out of Locke.
+
+=== voltaire1726
+@meta 1726.34|1726年5月|May 1726|e|伏尔泰去英国|Voltaire goes to England|启蒙运动|The Enlightenment|-0.127,51.507|EN FR
+@zb 一位贵族叫仆人打了伏尔泰一顿。伏尔泰要跟他决斗，结果关进巴士底狱的是伏尔泰。放出来以后他去了英国，看到了一些怪事。
+@eb A nobleman had Voltaire beaten by his servants. Voltaire challenged him, and it was Voltaire who was put in the Bastille. When they let him out he went to England, and saw some strange things.
+@key Kingdom of Great Britain|1726
+@who voltaire|伏尔泰/Voltaire|剧作家，三十一岁/Playwright, aged thirty-one;rohan|罗昂骑士/Chevalier de Rohan|贵族/Nobleman
+@zh
+1726 年伏尔泰三十一岁，写戏出了名，常在公爵家里吃饭，跟贵族们平起平坐，至少他自己这么觉得。他本来姓阿鲁埃，爸爸是公证人，伏尔泰这个名字是他自己起的。
+
+有天晚上在剧院，罗昂骑士当着大家问他：伏尔泰先生，阿鲁埃先生，您到底姓什么？罗昂家是法国最老的几家之一。据说伏尔泰回答：我的姓从我开始，您的姓到您为止。
+
+过了几天，他在叙利公爵家吃饭，有人请他到门口去一下。几个仆人等在那里，抡起棍子就打。罗昂坐在马车上指挥，据说还喊了一声，别打头，里头说不定还能出点好东西。伏尔泰跑回饭桌，请公爵陪他去告状。公爵不去。一桌子都是老朋友，没有一个站起来。
+
+他请了剑术老师，天天练，放出话去要决斗。罗昂家去找了首相。四月里有人进了巴士底狱，是伏尔泰。他提了个建议：放我出去，我到英国去。政府觉得这个主意不错，派人把他送到海边上船。
+
+他在英国住了两年多，学会了英语。牛顿死了，葬在埋国王的教堂里，公爵和伯爵来替他扶棺，伏尔泰说，像一位给百姓做过好事的国王。交易所里，犹太人、穆斯林、基督徒一起做买卖，好像信的是同一个教，只有破产的人才叫异教徒。他写道：英国要是只有一个宗教，就怕要专制；要是有两个，就会互相割喉咙；他们有三十个，所以太太平平。
+
+国王也不一样。他说，世界上只有英国人，靠着反抗给国王的权力划了界线，国王要做好事，什么都能做，要做坏事，手是绑着的。他又问，哪一种人对国家更有用呢，是头发上扑着粉、准确知道国王几点起床几点睡觉的老爷，还是一个让国家富起来的商人？
+
+这些话是说给法国人听的，英国没有他写的那么好。天主教徒不能当官，能投票的人很少，老爷照样是老爷。可是法国人听懂了。1734 年这本《哲学通信》用法文印出来，高等法院说它危害宗教和社会秩序，叫刽子手撕碎烧掉，书商进了巴士底狱。这一回伏尔泰没有等，先跑了。
+
+罗昂骑士后来当上了将军。今天还有人知道他，是因为他叫人打过伏尔泰。
+@en
+In 1726 Voltaire was thirty-one and famous for his plays. He dined with dukes and felt that he was one of them. His real name was Arouet, and his father was a notary. He had made up the other name himself.
+
+One evening at the theatre the Chevalier de Rohan asked him, in front of everybody, what he was called. Was it Monsieur de Voltaire or Monsieur Arouet? The Rohans were one of the oldest families in France. Voltaire is supposed to have said that his name began with him, and that the Chevalier’s would end with the Chevalier.
+
+A few days later he was dining at the Duke of Sully’s, and somebody asked for him at the door. Several servants were waiting there with sticks. Rohan sat in his carriage and directed them. The story is that he called out, “Not the head! Something good may come out of it yet.” Voltaire ran back to the table and asked the Duke to come with him to the police. The Duke wouldn’t. They were all old friends of his at that table, and not one of them got up.
+
+He took fencing lessons every day, and let it be known that he wanted a duel. The Rohans spoke to the Prime Minister, and in April there was an arrest. It was Voltaire. He was put in the Bastille, and he made a suggestion. If they let him out he would go to England. The government thought it a good idea, and sent someone to see him on to the boat.
+
+He stayed for more than two years and learned English. Newton died, and was buried where they bury kings, and dukes and earls held up the pall. Like a king who had been good to his people, said Voltaire. At the Exchange he saw Jews, Muslims and Christians doing business together as if they were all of one religion, and the only people they called infidels were the bankrupts. If there were one religion in England, he wrote, one would have to fear tyranny. If there were two they would cut each other’s throats. There are thirty, and they live happily and in peace.
+
+The King was different too. The English, he said, were the only people on earth who had managed to set limits to the power of kings by resisting them. Their king could do as much good as he liked, and if he wanted to do harm his hands were tied. And who was more use to a country? Was it a lord with powder in his hair, who knew exactly at what o’clock the King got up and went to bed, or a merchant who made it rich?
+
+All this was meant for the French. England wasn’t as good as that. Catholics couldn’t hold office, few people had a vote, and a lord was still a lord. But the French understood him. In 1734 the Philosophical Letters came out in French. The high court found them dangerous to religion and good order, and had them torn up and burned by the executioner, and the bookseller went to the Bastille. This time Voltaire didn’t wait. He had gone already.
+
+The Chevalier de Rohan became a general. He is remembered for having had Voltaire beaten.
+
+=== montesquieu1748
+@meta 1748.82|1748年秋|Autumn 1748|e|孟德斯鸠《论法的精神》|Montesquieu’s Spirit of the Laws|启蒙运动|The Enlightenment|-0.53,44.685|FR
+@zb 他写了二十年，眼睛快瞎了。书里最短的一章只有三句话，讲的是砍树摘果子。
+@eb It took him twenty years and most of his eyesight. The shortest chapter has three sentences, and is about cutting down a tree to get at the fruit.
+@key Kingdom of France|1748
+@who montesquieu|孟德斯鸠/Montesquieu|男爵，从前的法官/Baron, formerly a judge
+@zh
+1721 年法国人都在看一本小说：两个波斯人到巴黎旅行，写信回家。信里说，法国国王是个大魔法师，国库里只有一百万，他要用两百万，只要告诉大家一块钱等于两块钱，大家就信了。还有一个魔法师比他更厉害，叫教宗，他能让国王相信三就是一。书上没有写名字。写书的是波尔多的一位法官，孟德斯鸠男爵。
+
+法官的位子是伯父传给他的。他觉得审案子没有意思，把位子卖了，出门去看别的国家怎么管人。走了三年，一半时间在英国，坐在议会里听他们吵架。然后回到自己的城堡，种葡萄，写书。
+
+一写就是二十年。法律为什么到处不一样？他什么都想到了，土地、买卖、宗教、天气。他把一条羊舌头冻起来，用显微镜看见上面的小粒缩了回去，得出结论：冷的地方人不敏感，热的地方人容易激动，所以法律也该不一样。这个今天没有人信了。
+
+政府他分成三种：共和国靠品德，王国靠荣誉，专制国靠害怕。讲专制的那一章是全书最短的：“路易斯安那的野人想吃果子，就把树从根上砍倒，摘下果子。这就是专制政府。”完了，下一章。
+
+怎么才能不让人砍树呢？他说，有权力的人都会滥用权力，一直用到碰上界线为止，这是向来如此的经验。所以要安排得让权力挡住权力。定法律的、办事的、审案子的，要在不同的人手里，三样都归了一个人，或者归了一伙人，那就全完了。他说这是从英国看来的。英国人读了很高兴，他们从前不知道自己有这么整齐。
+
+讲到黑奴，他装成替奴隶主说话的样子。不用奴隶种甘蔗，糖就太贵了。又说，我们不能假定这些人是人，因为假定了他们是人，大家就会开始怀疑，我们自己是不是基督徒。
+
+1748 年秋天，书在日内瓦悄悄印出来，还是没有名字。两年里印了二十来版，教廷把它列进了禁书。他并不想推翻谁，他要的是一个有贵族、守法律的王国，他自己就是贵族。他还发现，英国人喜欢他的书，也就跟着喜欢他的葡萄酒，订单多了不少。
+
+读他的人什么样的都有。俄国女皇写法典，一大段一大段地抄他，自己也承认。四十年以后，费城一间锁着门的屋子里，五十几个人在写宪法，一位写书的权威都没有他提得多。他们把三样权力分给了三处，让它们互相挡着。
+@en
+In 1721 everybody in France was reading a novel in which two Persians visit Paris and write home. The King of France, they say, is a great magician. If he has only a million in the treasury and needs two, he tells his subjects that one coin is worth two of them, and they believe it. There is another magician who is stronger still. He is called the Pope, and he can make the King believe that three is only one. There was no name on the book. It was by a judge in Bordeaux, the Baron de Montesquieu.
+
+He had been left the judgeship by an uncle. He found trials dull, and he sold it, and went to see how other countries were governed. He was away for three years, half of the time in England, where he sat in Parliament and listened to them quarrelling. Then he went home to his castle, grew grapes, and wrote.
+
+It took twenty years. Why were laws different everywhere? He considered the soil, and trade, and religion, and the weather. He froze a sheep’s tongue and looked at it through a microscope, and saw that the little bumps had shrunk. So people in cold countries didn’t feel much, and people in hot ones were easily excited, and they needed different laws. Nobody believes that now.
+
+There were three kinds of government, he said. Republics run on virtue, kingdoms on honour, and despotisms on fear. The chapter on despotism is the shortest in the book. “When the savages of Louisiana want fruit, they cut the tree down at the root and gather the fruit. That is despotic government.” Then comes the next chapter.
+
+How do you stop people from cutting down the tree? Everyone who has power is inclined to abuse it, he said. That had always been so. He goes on until he comes to a limit. Things must therefore be arranged so that power stops power. Those who make the laws, those who carry them out and those who judge must be different people. If one man had all three, or one set of men, everything would be lost. He said that he had learned this in England. The English were delighted. They hadn’t known that they were so tidy.
+
+When he came to slavery he pretended to be on the side of the owners. Sugar would be too dear, he wrote, if the plant weren’t grown by slaves. And it was impossible to suppose that these creatures were men, because if we supposed that they were, people might begin to think that we ourselves weren’t Christians.
+
+In the autumn of 1748 the book was quietly printed in Geneva, again with no name. There were about twenty editions in two years, and Rome put it on the list of forbidden books. He didn’t want to overthrow anybody. What he wanted was a kingdom with laws and noblemen in it, and he was a nobleman. He also noticed that the English, who liked his book, had begun to order more of his wine.
+
+All sorts of people read him. The Empress of Russia was writing a code of laws, and copied out whole pages, and said so. Forty years later fifty-odd men in Philadelphia locked the door and wrote a constitution, and they quoted no other writer as often. They put the three powers in three places, where they could get in each other’s way.
+
+=== rousseau1762
+@meta 1762.44|1762年6月9日|9 June 1762|e|卢梭逃出法国|Rousseau flees from France|启蒙运动|The Enlightenment|2.3455,48.8555|FR
+@zb 夜里有人把他叫醒，说明天就来抓你。罪名是两本书，一本讲怎么管国家，一本讲怎么带孩子。
+@eb They woke him in the night and told him that he would be arrested in the morning. It was for two books. One was about how to run a country, and the other about how to bring up a child.
+@key Kingdom of France|1762
+@who rousseau|让-雅克·卢梭/Jean-Jacques Rousseau|作家，四十九岁/Writer, aged forty-nine;voltaire|伏尔泰/Voltaire|对头/No friend of his
+@zh
+让-雅克·卢梭是日内瓦一位钟表匠的儿子，十六岁离家出走，当过仆人，教过音乐。1749 年夏天，他走路去看关在牢里的狄德罗，边走边翻杂志，看见一个有奖征文：科学和艺术有没有让人变得更好？他说他当时就坐在一棵树底下，哭得背心都湿了。他的回答是，没有，越来越坏。得了头奖，一下子出了名。
+
+1762 年春天他一连出了两本书。薄的那本叫《社会契约论》，头一章一开头就是：人生来是自由的，可是到处都戴着锁链。自以为是别人主人的人，比别人更是奴隶。
+
+那锁链凭什么戴在身上？他一条一条问过去。强的人就该管人吗？最强的人也不会强到永远当主人，除非他把力气变成道理，把服从变成本分。国王给大家太平日子过？牢房里也很太平，难道因此就该觉得牢房好？人总可以把自由送给国王吧？不行，他说，放弃自由，就是放弃做人。所以能管大家的，只有大家自己定的法律。主人是人民，国王不过是请来办事的。
+
+厚的那本叫《爱弥儿》，讲怎么带一个孩子。别逼他背书，让他跑，让他自己摔跤。书里有一位乡下神父，说上帝就在人的良心里，不必请教会来转告。讲国王的那本，管书的人还没有顾上，这一段先惹了祸。
+
+6 月 8 日半夜，他还没有睡，元帅夫人派人来叫他：高等法院明天就要下令抓你。第二天下午他坐一辆敞篷马车走了，路上对面来了一辆雇来的车，里头四个穿黑衣服的人，笑着跟他打招呼。那就是来抓他的人。过了两天，《爱弥儿》在巴黎给撕碎烧掉。又过几天，在他老家日内瓦，两本书一块儿烧了。
+
+他躲到普鲁士国王管的一个山村里，村里的人半夜朝他窗户扔石头。他又去了英国，是休谟请他去的，去了没多久，他认定休谟在害他。他跟谁也处不长。
+
+有一件事他的敌人没有冤枉他。他教全欧洲怎么带孩子，自己的五个孩子，一生下来都送进了育婴堂。是伏尔泰写了本小册子，不署名，抖了出来。
+
+《社会契约论》里还有一句话：谁不肯服从大家的意志，就要强迫他服从，也就是说，强迫他自由。这句话后来的人吵得最凶。读他的书读得入迷的，有柯尼斯堡一位忘了出门散步的教授，也有巴黎一位叫罗伯斯庇尔的律师。
+@en
+Jean-Jacques Rousseau was a watchmaker’s son from Geneva. He ran away at sixteen, and had been a servant and taught music. In the summer of 1749 he was walking out to visit Diderot, who was in prison, and was looking at a magazine on the way. There was a prize for an essay. Had the arts and sciences made people better? He sat down under a tree, he said, and wept until his waistcoat was wet. His answer was that they had made people worse. He won, and was suddenly famous.
+
+In the spring of 1762 he brought out two books, one after the other. The thin one was The Social Contract. The first chapter begins like this. Man is born free, and everywhere he is in chains. Some think themselves the masters of others, and are greater slaves than they are.
+
+What right had anyone to put them there? He went through the answers. Should the strong give the orders? The strongest is never strong enough to be master for ever, unless he can turn his strength into a right and obedience into a duty. Did the King keep the peace for everybody? One lives in peace in a dungeon too. Is that enough to make it a good place? But surely a man might give his freedom away? No, said Rousseau. To give up your freedom is to give up being a man. So the only thing that could rule people was a law that they had made themselves. The people was the master, and the King was somebody it had taken on to do a job.
+
+The thick one was Émile, and it told you how to bring up a child. You weren’t to make him learn things by heart. You were to let him run about and fall over. There was a country priest in it who said that God was in your conscience, and that you didn’t need the Church to pass on the message. The censors hadn’t got round to the book about kings. It was the priest who made the trouble.
+
+In the middle of the night of 8 June he was still awake when a duchess sent for him. The high court was going to order his arrest in the morning. The next afternoon he left in an open carriage. On the road he met a hired one with four men in black in it, who smiled and bowed to him. They were coming to arrest him. Two days later Émile was torn up and burned in Paris. A few days after that they burned both books in Geneva, where he came from.
+
+He hid in a mountain village that belonged to the King of Prussia, and at night the villagers threw stones at his windows. Then he went to England, at Hume’s invitation, and before long he was certain that Hume was plotting against him. He never got on with anyone for long.
+
+There was one thing that his enemies hadn’t made up. He taught all Europe how to bring up children. He had had five of his own, and had sent every one of them to the foundling hospital as soon as it was born. It was Voltaire who let this out, in a pamphlet that he didn’t sign.
+
+There is another sentence in The Social Contract. Whoever refuses to obey the general will shall be made to, which only means that he will be forced to be free. People have been arguing about that one ever since. Among the readers who couldn’t put him down was a professor in Königsberg who forgot to go for his walk. There was also a lawyer called Robespierre.
+
+=== beccaria1764
+@meta 1764.55|1764年夏|Summer 1764|e|贝卡里亚反对酷刑和死刑|Beccaria against torture and the gallows|启蒙运动|The Enlightenment|9.19,45.464|AT IT
+@zb 米兰一位二十六岁的侯爵，又懒又怕羞，写了一本薄薄的书，问了个问题：国家凭什么打人、杀人？
+@eb A marquis in Milan, who was twenty-six, lazy and shy, wrote a thin book with a question in it. What right has the state to torture people and kill them?
+@key Habsburg Monarchy|1764
+@who beccaria|切萨雷·贝卡里亚/Cesare Beccaria|侯爵，二十六岁/Marquis, aged twenty-six;verri|彼得罗·韦里/Pietro Verri|替他抄稿子的朋友/The friend who copied it out
+@zh
+那时候审案子是这样的：找不到证据，就上刑，上到他承认为止，承认了就有证据了。法国有车裂。英国够得上绞死的罪名有一百多条，偷一只羊就算一条。行刑的日子像赶集，有人卖吃的，有人出租窗户。
+
+米兰有几个年轻人，晚上聚在韦里兄弟家里，管自己叫拳头学会，因为吵起来动静很大。弟弟的差事是替犯人说话，天天往牢里跑，回来讲给大家听。大家说，贝卡里亚，你来写。切萨雷·贝卡里亚数学很好，人很懒，写两个钟头就把笔一扔，要有人在旁边催。哥哥替他誊稿子。
+
+1764 年夏天书印出来，一百来页，没有名字。他说，上刑这个办法很可靠，能保证放走身体结实的坏蛋，判倒身体虚弱的好人。
+
+他说，惩罚是为了让人以后不再犯，不是为了出气。管用的不是狠，是跑不掉。同一个罪，贵族跟百姓该一样判。有一句后来很多人都记得：要是法律准许一个人在某种情形下不再是人，变成一件东西，那就没有自由可言了。
+
+最厉害的是死刑那一章。国家的权力，是大家每人交出一点点自由凑起来的，谁会把杀掉自己的权力也交出去呢？他写道：法律憎恨杀人，惩罚杀人，自己却去杀人；为了叫大家不要杀人，就当着大家的面杀一个。我觉得这很荒唐。
+
+有位修士说他是上帝和国王的敌人，教廷把书禁了。伏尔泰正忙着卡拉斯的案子，给他写了一篇评注。巴黎的哲学家们请他去，他去了，进了客厅说不出话，想老婆，几个星期就跑回了家。俄国女皇也请他，他没有去，以后再也没有出过远门。
+
+也不是谁都服气。康德后来说，他这是一种做作的人道，杀了人的就该死，这是把凶手当成一个能负责的人。这场架到今天也没有吵完。
+
+可是各国的刑具一样一样收起来了。1786 年，托斯卡纳大公把死刑也废了，在近代的国家里是头一个。英国人慢一些，到 1832 年才不再为一只羊吊死人。
+@en
+A trial in those days went like this. If there was no evidence they tortured the man until he confessed, and then there was. France broke people on the wheel. In England you could be hanged for well over a hundred different things, and stealing a sheep was one of them. An execution was like a fair, and people sold food and let out their windows.
+
+A few young men in Milan used to meet in the evenings at the house of two brothers called Verri. They called themselves the Academy of Fists, because their discussions were noisy. The younger brother’s job was to speak up for prisoners. He was in and out of the gaol every day, and told the others about it. “You write it, Beccaria,” they said. Cesare Beccaria was good at mathematics and very lazy. After two hours he would throw down his pen, and somebody had to stand over him. The elder brother made the fair copy.
+
+It came out in the summer of 1764, about a hundred pages, with no name on it. Torture, he said, was a sure way to let off strong scoundrels and to condemn weak men who were innocent.
+
+A punishment was to stop people from doing it again. It wasn’t to get even. What worked was not that it was cruel but that nobody got away. A nobleman and a workman should get the same for the same thing. One sentence was remembered for a long time. There is no freedom where the laws allow a man, in certain cases, to stop being a person and become a thing.
+
+The chapter on the death penalty was the strongest. The state has its power because each of us has given up a little of his freedom. Who would ever have handed over the right to kill him? The laws hate murder and punish it, he wrote, and they commit it themselves. To keep people from killing, they order a killing in public. It seems to me absurd.
+
+A monk called him an enemy of God and of kings, and Rome banned the book. Voltaire was busy with the Calas case, and wrote a commentary on it. The philosophers invited him to Paris. He went, and stood in their drawing-rooms and couldn’t speak. He missed his wife, and in a few weeks he had fled home. The Empress of Russia invited him too. He didn’t go, and he never went far from Milan again.
+
+Not everybody agreed with him. Kant said later that this was an affected sort of kindness. A murderer must die, he said, because that was to treat him as somebody who answered for what he did. They are still arguing.
+
+But one after another the instruments were put away. In 1786 the Grand Duke of Tuscany gave up the death penalty as well, and he was the first ruler of a modern state to do it. The English took longer. They went on hanging people for a sheep until 1832.
+
+=== rights1789
+@meta 1789.652|1789年8月26日|26 August 1789|e|《人权宣言》|The Declaration of the Rights of Man|法国大革命|The French Revolution|2.127,48.803|FR
+@pid versailles
+@zb 一千多人一起改一篇文章，六天写了十七条。头一条说，人生来自由平等。接着大家就问，说的是哪些人？
+@eb More than a thousand people edited it together, and in six days they got through seventeen articles. The first says that men are born free and equal. Then people began to ask which men.
+@key Kingdom of France|1789
+@who lafayette|拉法耶特/Lafayette|起草人之一/One of those who drafted it;jefferson|杰斐逊/Thomas Jefferson|美国公使/American minister;gouges|奥兰普·德古热/Olympe de Gouges|剧作家/Playwright
+@zh
+巴士底狱打下来以后，乡下的农民去烧地主的账本。8 月 4 日晚上国民议会开会，商量怎么办。有位没有家产的子爵站起来说，把特权取消吧。接着一位比一位大方，打猎的权利不要了，什一税不要了，有人把别人的也捐了出去。有人给主席递纸条：他们都昏了头，快散会吧。到凌晨两点，几百年的老规矩差不多都没有了。
+
+旧的没有了，新的是什么呢？拉法耶特从美国打仗回来，早就有一份草稿，还请美国公使看过。公使叫杰斐逊，美国那一份就是他写的。
+
+也有人不赞成。有位议员说，何必把人带到山顶上，把他的权利全指给他看，回头又叫他下山来，走到哪儿都碰上限制？教士们要求再写一份义务宣言，投票，五百七十票对四百三十三票，没有通过。
+
+8 月 20 日开始，一条一条地定，一千多个人一起改文章，吵到 26 日，定了十七条。第一条：人生来是自由的，在权利上是平等的，一直是这样。第三条：主权在国民。国王没有提到。第四条：自由就是可以做一切不伤害别人的事。第九条：没有定罪以前，人人都算无罪。第十一条：人人可以说话、写字、印东西。第十六条：权利没有保障，权力没有分开，就等于没有宪法。
+
+国王说，有几条很好，别的要再看看，没有答应。十月里巴黎的女人们走到凡尔赛要面包，顺便把他接回了城。他这才答应。
+
+不喜欢的人各有各的说法。教宗说，给人这样的自由是荒唐。英国的边沁说，权利是法律给的，说什么天生的权利，是踩着高跷胡说八道。
+
+更多的人拿着这十七条来对号。新教徒算不算？算。犹太人等了两年，也算了。交税交得少的男人不能投票。女人呢？剧作家奥兰普·德古热照着它写了一份《女权宣言》，一条一条改过来，第十条说：女人有权上断头台，就也该有权上讲台。1793 年 11 月，她上了断头台。
+
+圣多明各岛上将近五十万黑奴，在替法国种糖。巴黎说，殖民地的事情，殖民地自己定。1791 年 8 月，奴隶们自己定了，放火烧了甘蔗田。1794 年巴黎废除奴隶制，八年以后拿破仑又恢复了。这十七条今天还是法国宪法的一部分。
+@en
+After the Bastille fell the peasants went and burned their landlords’ account books. On the evening of 4 August the National Assembly met to consider what to do. A viscount who had no land got up and proposed that they should give up their privileges. After that each speaker was more generous than the last. Away went the hunting rights and the tithes, and some gave up other people’s. Somebody passed the chairman a note. They have lost their heads, it said, close the meeting. By two in the morning there was hardly anything left of the last few hundred years.
+
+What was to go in its place? Lafayette had been in the American war, and had had a draft ready for some time. He had shown it to the American minister. That was Jefferson, who had written the American one.
+
+Not everybody was for it. Why take a man up to the top of a mountain, one member asked, and show him all his rights, if you have to bring him down again and he will bump into a limit at every step? The clergy wanted a declaration of duties as well. It was put to the vote and lost by 570 to 433.
+
+On 20 August they began on it, article by article, more than a thousand people correcting one text. By the 26th they had seventeen. The first says that men are born free and equal in rights, and stay so. The third says that sovereignty lies in the nation. The King isn’t mentioned. The fourth says that freedom is being able to do anything that doesn’t harm others. The ninth says that everyone is innocent until he has been found guilty, and the eleventh that everyone may speak, write and print. The sixteenth says that where rights aren’t secure, and powers aren’t separated, there is no constitution.
+
+The King said that parts of it were very good, and that he would have to think about the rest. In October the women of Paris walked to Versailles to ask for bread, and took him back with them. Then he agreed.
+
+The people who disliked it had various reasons. The Pope said that it was absurd to give men that sort of freedom. In England Bentham said that rights came from laws, and that natural ones were nonsense on stilts.
+
+More people took the seventeen articles and tried them on. Were Protestants men? Yes. The Jews had to wait for two years, and then they were too. Men who paid very little tax couldn’t vote. And women? A playwright called Olympe de Gouges wrote a Declaration of the Rights of Woman, going through it article by article. Number ten says that a woman has the right to mount the scaffold, and so she must have the right to mount the platform and speak. In November 1793 she mounted the scaffold.
+
+There were nearly half a million slaves on Saint-Domingue, growing sugar for France. Paris said that the colonies must decide such things for themselves. In August 1791 the slaves decided, and set fire to the cane. In 1794 Paris abolished slavery, and eight years later Napoleon brought it back. The seventeen articles are still part of the French constitution.
+
+=== burke1790
+@meta 1790.835|1790年11月1日|1 November 1790|e|柏克与潘恩争论法国革命|Burke and Paine argue about France|法国大革命|The French Revolution|-0.127,51.4995|EN FR
+@zb 一位议员写书骂法国革命，一位做过紧身衣的人写书骂他。两个人都说中了一些事。
+@eb A Member of Parliament wrote a book against the French Revolution, and a man who had once made corsets wrote a book against him. Each of them was right about some things.
+@key Kingdom of Great Britain|1790
+@who burke|埃德蒙·柏克/Edmund Burke|议员/Member of Parliament;paine|托马斯·潘恩/Thomas Paine|《常识》的作者/Author of Common Sense;wollstonecraft|玛丽·沃斯通克拉夫特/Mary Wollstonecraft|作家，三十一岁/Writer, aged thirty-one
+@zh
+埃德蒙·柏克在英国议会里替美洲殖民地说过话，又花了好几年，告印度总督欺压印度人。大家以为法国革命他一定也喜欢。1790 年 11 月 1 日他出了一本《法国革命感想录》，从头骂到尾。
+
+他说，国家不是一桩胡椒和咖啡的合伙买卖，说散就散。它是活着的人、死了的人，跟还没有出生的人合在一起的。老房子哪里漏就修哪里，不能为了几条漂亮的原则，把它拆了从头盖。写到法国王后，他说，我还以为会有一万把剑从鞘里跳出来，谁敢瞪她一眼都不答应。可是骑士的时代过去了，来的是诡辩家、经济学家和算账的人。
+
+不到一个月，第一份回答就印出来了，写的人叫玛丽·沃斯通克拉夫特，当过家庭教师。她说，你为王后掉眼泪，穷人的苦你看不见。过一年多她又写了一本《女权辩护》，里头说，丈夫的神圣权利，跟国王的神圣权利一样，到了这个开明的时代，希望也可以拿出来争一争，不至于有危险。
+
+最响的一份是托马斯·潘恩的《人权论》，就是写《常识》的那一位，年轻的时候做过女人的紧身衣。他说，柏克心疼那身羽毛，忘了鸟快要死了。想从坟墓里管活人，是一切暴政里最可笑、最放肆的一种。世袭的议员，就跟世袭的数学家、世袭的桂冠诗人一样荒唐。
+
+柏克书里有一句“猪一样的群众”，穷人记住了，有人办了份小报，就叫《猪食》。《人权论》印得便宜，据说卖了二十万本。政府要审他，他正好给法国选去当议员，坐船走了，一句法文也不会说。伦敦缺席判了他的罪。
+
+柏克还说过一件事。旧的权威没有了，军队会乱上一阵子，然后出来一位讨人喜欢的将军，懂得怎么笼络士兵，大家的眼睛都看着他。到那一天，他就是你们国王的主人，你们议会的主人，你们整个共和国的主人。那一年拿破仑二十一岁，是个中尉。
+
+潘恩在巴黎反对杀国王，得罪了人，给关了起来。他后来说，哪间牢房的人该上断头台，看守就在门上用粉笔画个记号。他的门那会儿正开着，贴着墙，记号画在了里面，夜里关上门，谁也看不见。这个故事只有他自己讲过。
+
+革命后来杀了很多人，像柏克怕的那样。潘恩要的那些东西，人人投票、养老金、穷人的孩子上学，后来英国也有了，没有靠革命，是一样一样修出来的。
+@en
+Edmund Burke had spoken up for the American colonies in Parliament, and had spent years prosecuting a Governor of India for ill-treating the Indians. Everybody expected him to like the French Revolution. On 1 November 1790 he published his Reflections on it. He disliked it from beginning to end.
+
+A state, he said, isn’t a partnership in pepper and coffee which one can dissolve when one likes. It is a partnership between those who are living, those who are dead and those who are to be born. When an old house leaks you mend it. You don’t pull it down for the sake of some handsome principles and start again. When he came to the Queen of France he said that he would have expected ten thousand swords to leap from their scabbards if anyone had so much as looked at her rudely. But the age of chivalry was gone. That of sophisters, economists and calculators had succeeded.
+
+The first answer was in print within the month. It was by Mary Wollstonecraft, who had been a governess. He wept for the Queen, she said, and couldn’t see what the poor put up with. A little over a year later she wrote A Vindication of the Rights of Woman. The divine right of husbands, she said in it, like the divine right of kings, might, it was to be hoped, in this enlightened age, be contested without danger.
+
+The loudest answer was The Rights of Man, by Thomas Paine, who had written Common Sense and as a young man had made corsets. Burke, he said, pities the plumage, but forgets the dying bird. Governing from beyond the grave was the most ridiculous and insolent of all tyrannies. A hereditary legislator was as absurd as a hereditary mathematician, and as ridiculous as a hereditary poet laureate.
+
+Burke had written something about a swinish multitude. The poor remembered it, and one of them brought out a paper called Pig’s Meat. The Rights of Man was cheap, and is said to have sold two hundred thousand copies. The government was going to put Paine on trial. At that moment the French elected him to their parliament, and he took a boat, though he didn’t speak French. He was found guilty in his absence.
+
+Burke had said one more thing. When the old authority is gone the army will be unruly for a time. Then there will be some popular general who knows how to win over the soldiers, and all eyes will turn to him. On that day he will be the master of your king, the master of your assembly, the master of your whole republic. Napoleon was twenty-one that year, and a lieutenant.
+
+In Paris Paine spoke against killing the King. This made him enemies, and he was locked up. When the people in a cell were to go to the guillotine, he said afterwards, the warder put a chalk mark on the door. His door was standing open, flat against the wall, and the mark was made on the inside. When it was shut at night nobody could see it. We have only his word for this.
+
+The Revolution did kill a great many people, as Burke had been afraid it would. The things that Paine wanted, such as votes for everybody, pensions, and schools for the children of the poor, came to England too in the end. There was no revolution. They were mended in, one at a time.
+
+=== thermidor1794
+@meta 1794.572|1794年7月27–28日|27–28 July 1794|e|热月政变|The fall of Robespierre|法国大革命|The French Revolution|2.3522,48.8565|FR
+@pid brumaire
+@zb 三年前他在议会里要求废除死刑。1794 年夏天，巴黎七个星期砍了一千三百多个头，然后轮到了他。
+@eb Three years earlier he had asked parliament to abolish the death penalty. In the summer of 1794 Paris cut off more than thirteen hundred heads in seven weeks, and then his.
+@key French First Republic|1794
+@who robespierre|罗伯斯庇尔/Robespierre|公安委员会委员/Member of the Committee of Public Safety;danton|丹东/Georges Danton|前司法部长/Former minister of justice;desmoulins|德穆兰/Camille Desmoulins|记者，老同学/Journalist, an old schoolfriend;saintjust|圣茹斯特/Saint-Just|公安委员会委员/Member of the Committee of Public Safety
+@zh
+1791 年 5 月，议会讨论要不要留死刑。一位小个子律师上台说，该废掉。打赢了还杀俘虏，叫野蛮；一个小孩明明可以制住，却叫人掐死他，叫怪物。犯人在国家面前，比小孩还没有力气，那些庄严的行刑，不过是懦弱的谋杀。没有通过。他叫罗伯斯庇尔，阿拉斯人，租住在木匠家里，每天给头发扑粉，不收人家的钱，外号“不可腐蚀的人”。
+
+两年以后，国王已经杀了，奥地利、普鲁士、英国、西班牙都在跟法国打仗，西边的旺代在造反，巴黎没有面包。公会把事情交给一个十二个人的委员会，他是其中一个。他们征兵，限价，抓人。1794 年 2 月他说，和平的时候，人民的政府靠美德；革命的时候，靠美德，也靠恐怖。没有美德，恐怖是害人的；没有恐怖，美德是没有力气的。恐怖不是别的，就是迅速、严厉、不讲情面的正义。
+
+外国军队挡住了，殖民地的奴隶制也废除了。断头台没有停。全国判了死刑的有一万六千多人，没有审就杀掉的、死在牢里的，加起来大概有四万，旺代那边打死的更多，数不清楚。多数不是贵族，是做工的和种地的。
+
+四月轮到了自己人。丹东说，该停一停了。跟他一起判的有德穆兰，就是五年前跳上咖啡馆桌子的那一位，他是罗伯斯庇尔的老同学，结婚的时候罗伯斯庇尔当的证人。丹东对刽子手说，把我的头举起来给大家看看，值得一看。
+
+6 月 8 日办了一个最高主宰节，罗伯斯庇尔穿着天蓝色的外套，手里拿着花和麦穗，领着大家走上一座假山。后头有人小声说，当主人还不够，他还想当上帝。两天以后定了一条新法律：犯人不许请律师，判决只有两种，放掉，或者死。后面七个星期，巴黎砍了一千三百多个。
+
+7 月 26 日他在公会讲了两个钟头，说这里头还有坏人。有人喊，说出名字来！他没有说。那天夜里好多人没有睡着，个个觉得说的是自己。
+
+第二天是热月九日。他一上台，底下就喊打倒暴君，他喊哑了嗓子，有人说，丹东的血堵住你的喉咙了！公会投票抓他。半夜兵冲进市政厅，他的下巴给子弹打碎了，是自己打的，还是宪兵打的，一直说不清。28 日傍晚，他跟二十一个人一起上了断头台，没有审，验明是本人就够了。
+
+扳倒他的人里头，有几位在外省杀的人比谁都多。他们后来说，坏事都是他一个人干的。牢门打开了，限价取消了，那年冬天面包更贵。穿得漂亮的年轻人拿着棍子上街，找从前的革命党算账。
+@en
+In May 1791 the French parliament was discussing whether to keep the death penalty. A small lawyer got up and said that it should go. A conqueror who kills his prisoners is called a barbarian, he said, and a man who has a child killed when he could simply have held it is called a monster. A condemned man is weaker before the state than a child, and these solemn scenes are nothing but cowardly murders. He lost the vote. His name was Robespierre, and he came from Arras. He lodged with a carpenter and powdered his hair every day. He didn’t take bribes, and they called him the Incorruptible.
+
+Two years later the King was dead. France was at war with Austria, Prussia, Britain and Spain, there was a rising in the Vendée in the west, and there was no bread in Paris. The Convention gave everything to a committee of twelve, and he was one of them. They called up an army, fixed prices, and arrested people. In February 1794 he said that in peace the government of a people rests on virtue. In a revolution it rests on virtue and on terror. Without virtue terror is deadly, and without terror virtue is helpless. Terror is nothing but justice, prompt, severe and inflexible.
+
+The foreign armies were held, and slavery was abolished in the colonies. The guillotine went on. More than sixteen thousand people in France were sentenced to death. With those who were killed untried or died in prison it was perhaps forty thousand, and in the Vendée many more, whom nobody could count. Most of them weren’t noblemen. They were workmen and peasants.
+
+In April it came to their own friends. Danton said that it was time to stop. Tried with him was Desmoulins, who had jumped on the café table five years before. He had been at school with Robespierre, and Robespierre had been a witness at his wedding. “Show my head to the people,” said Danton to the executioner. “It’s worth looking at.”
+
+On 8 June there was a Festival of the Supreme Being. Robespierre, in a sky-blue coat, with flowers and ears of corn in his hand, led everybody up an artificial mountain. Somebody behind him said under his breath that it wasn’t enough for him to be master, he had to be God as well. Two days later there was a new law. The accused couldn’t have a lawyer, and there were two possible verdicts, freedom and death. In the next seven weeks there were more than thirteen hundred executions in Paris.
+
+On 26 July he talked to the Convention for two hours, and said that there were still traitors in the room. “Name them!” somebody shouted. He didn’t. Not many of them slept that night. Each supposed that it was he.
+
+The next day was the ninth of Thermidor. As soon as he went up to speak they shouted, “Down with the tyrant!” He shouted back until his voice went. “It’s Danton’s blood that’s choking you!” said somebody. They voted to arrest him. In the middle of the night soldiers broke into the town hall, and a bullet smashed his jaw. Whether he had fired it himself or a policeman had was never settled. On the evening of the 28th he went to the guillotine with twenty-one others. There was no trial. It was enough to establish who he was.
+
+Some of the men who had brought him down had killed more people in the provinces than anybody. They said afterwards that it had all been his doing. The prisons were opened, and prices were set free, and that winter bread was dearer than ever. Well-dressed young men went about with sticks and settled accounts with the old revolutionaries.
+
+=== kant1795
+@meta 1795.78|1795年秋|Autumn 1795|e|康德《论永久和平》|Kant on perpetual peace|启蒙运动|The Enlightenment|20.512,54.706|PR
+@zb 书名是从一家客栈的招牌上来的，招牌上画着一片坟地。
+@eb He took the title from an inn sign. There was a graveyard painted on it.
+@key Kingdom of Prussia|1795
+@who kant|伊曼努尔·康德/Immanuel Kant|教授，七十一岁/Professor, aged seventy-one;fwilliam2|腓特烈·威廉二世/Frederick William II|普鲁士国王/King of Prussia
+@zh
+1795 年春天，普鲁士跟法国讲和了。康德七十一岁，写了一本小书，叫《论永久和平》。他一开头就说，荷兰有家客栈，招牌上写的也是这几个字，底下画着一片坟地。这话是讲给所有人听的，还是讲给那些打仗总也打不够的君主听的，还是只讲给做这个甜梦的哲学家听的，先不去管它。
+
+书写得像一份和约，一条一条的。签和约的时候，心里不许藏着下一仗。一个国家不是一份家产，不能继承、交换、买卖、送人。那时候国王们一直是这么办的，前两年普鲁士跟俄国刚刚又分了一回波兰。
+
+第三条说，常备军要慢慢取消。花钱雇人去杀人，或者去给人杀，就是把人当成机器和工具，握在另一个人手里，这跟我们自己身上的人的权利对不上。普鲁士最有名的东西就是军队。
+
+那怎样才能少打仗呢？他说，每个国家都该是共和的，要不要打，得公民点头。上阵的是他们，掏钱的是他们，仗打完了还债的也是他们，他们会好好想一想。要是国家归国王，这件事就再简单不过了：他不是大家中的一个，他是国家的主人，打起仗来，他的酒席、打猎、行宫和舞会一样也不会少，所以可以为了一点小事就决定开战，像决定出去玩一趟，理由嘛，叫外交官去补。
+
+第二年再版，他又添了一条“秘密条款”：打仗以前，国家应当听听哲学家怎么说。为什么要秘密呢？因为叫君主去请教自己的臣民，面子上不好看。至于让哲学家当国王，那就不必了，手里有了权力，脑子就难免判断不清楚。
+
+说到自己这边的人，他也不客气。欧洲人到了美洲、非洲和香料群岛，把那里当成没有主人的地方，住在那里的人，他们不算数。中国和日本见识过这样的客人，不让他们随便进门，他说，这很聪明。
+
+他不是革命党。造反他不赞成，处死路易十六，他说是永远洗不掉的罪。可是法国人自己给自己定宪法这件事，他说，不管成功还是失败，旁边看着的人心里都起了一种近乎狂热的同情，可见人的天性里有一点向好的东西。他自己也有没跟上的地方，年轻时写过瞧不起黑人的话，也没有打算让女人投票。
+
+他提议自由的国家结成一个联盟，有事坐下来谈。过了一百二十多年，有人真的办了一个，没有办好，又过二十几年，重新办了一个。客栈的招牌，到今天还没有人敢摘下来。
+@en
+In the spring of 1795 Prussia made peace with France. Kant was seventy-one, and he wrote a small book called Perpetual Peace. There was an inn in Holland, he began, that had the same words on its sign, and under them a picture of a graveyard. Whether this was meant for mankind in general, or for the rulers who can never have enough of war, or only for the philosophers who dream that sweet dream, he would leave open.
+
+It was set out like a treaty, in articles. Nobody who signs a peace may keep the next war at the back of his mind. A state isn’t a piece of property, and it can’t be inherited, exchanged, sold or given away. Kings had always done so. Two years before, Prussia and Russia had helped themselves to some more of Poland.
+
+The third article said that standing armies must gradually disappear. To hire men to kill or be killed is to use them as machines and tools in somebody else’s hand, and that doesn’t agree with the rights of humanity in our own person. What Prussia was best known for was its army.
+
+How could there be fewer wars? Every state ought to be a republic, he said, so that the citizens have to agree before there is one. They will do the fighting, and pay for it, and pay off the debts afterwards, and they will think it over carefully. If the country belongs to a king it is the simplest thing in the world. He isn’t a member of the state. He is its owner. The war won’t cost him a dinner, a hunt, a country house or a ball. He can decide on it for some trifling reason, as if it were a pleasure party, and leave the diplomats to think of a justification.
+
+In the second edition he added a secret article. Before a state goes to war it should listen to what the philosophers say. It had to be secret because it wouldn’t look well for a monarch to ask his subjects for advice. There was no need for philosophers to be kings. Power can’t help spoiling a man’s judgement.
+
+He was no politer about his own side. When Europeans came to America and Africa and the Spice Islands, they behaved as though the countries belonged to no one. They counted the inhabitants as nothing. China and Japan had had some experience of such guests and didn’t let them in as they pleased. That, he said, was wise.
+
+He wasn’t a revolutionary. He didn’t hold with rebellion, and he called the execution of Louis XVI a crime that could never be washed away. But the French were giving themselves a constitution, and whether they succeeded or failed, he said, everyone who watched them had felt a sympathy that came close to enthusiasm. So there must be something in human nature that tends towards the better. There were places that he never got to himself. When he was younger he had written contemptuously about black people, and he didn’t propose to give women the vote.
+
+He suggested that free states should form a league, and talk things over. More than a hundred and twenty years later somebody did start one. It didn’t work, and some twenty years after that they started another. Nobody has dared to take down the inn sign yet.

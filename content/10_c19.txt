@@ -307,7 +307,7 @@ There were six million visits in five and a half months. When the price came dow
 It made a profit of £186,000. They bought a large piece of land to the south with it, and put the Natural History Museum there, and the Science Museum, and the Victoria and Albert. The glass house was taken down and put up again in south London. It stood until 1936, when it burned down in a night.
 
 === perry
-@meta 1853.52|1853年7月8日|8 July 1853|e|幕府黑船|Perry’s black ships|||139.71,35.24|JP US
+@meta 1853.52|1853年7月8日|8 July 1853|e|黑船事件|Perry’s black ships|||139.71,35.24|JP US
 @zb 四条冒黑烟的船开进江户湾，要求日本开门。日本人说，请去长崎。对方说，不去。
 @eb Four ships, two of them smoking, came into the bay of Edo and asked Japan to open the door. The Japanese said that foreigners should go to Nagasaki. They said no.
 @key Tokugawa Shogunate
