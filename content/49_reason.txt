@@ -179,36 +179,44 @@ He printed neither of them. The Empress didn’t see the notes until he was dead
 
 === smith1776
 @meta 1776.19|1776年3月9日|9 March 1776|e|亚当·斯密出版《国富论》|The Wealth of Nations|启蒙运动|The Enlightenment|-0.10,51.514|EN SC
-@zb 写自利的人，自己跟妈妈住了一辈子，把钱悄悄送掉了。
-@eb The man who explained self-interest lived with his mother and quietly gave his money away.
+@zb 大家都记得他说，面包师是为自己打算。他还说过：大多数人又穷又苦的社会，不可能幸福。
+@eb Everybody remembers what he said about the baker. He also said that no society can be happy if most of the people in it are poor and miserable.
 @key Kingdom of Great Britain|1776
 @who smith_a|亚当·斯密/Adam Smith|前格拉斯哥大学教授/Formerly professor at Glasgow;hume|大卫·休谟/David Hume|哲学家，老朋友/Philosopher and old friend
 @zh
-亚当·斯密是个很出名的心不在焉的人。有一次他跟人讲分工讲得入迷，一脚走进了制革厂的石灰坑。还有一次穿着睡袍出门散步，想着事情，走了十几公里，听见别的镇上教堂敲钟才醒过来。他把面包和黄油放进茶壶里，喝了一口，说这是我喝过的最差的茶。
+亚当·斯密是个很出名的心不在焉的人。有一次他跟人讲分工讲得入迷，一脚走进了制革厂的石灰坑。还有一次穿着睡袍出门散步，想着事情，走了二十公里，听见别的镇上教堂敲钟才醒过来。
 
-他在格拉斯哥教道德哲学，后来给一位公爵当家教，去法国住了两年，觉得图卢兹很无聊，写信告诉休谟：“为了打发时间，我开始写一本书。”打发了十年，1776 年 3 月 9 日，《国富论》出版，两大本。
+他在格拉斯哥教的是道德哲学。《国富论》以前他写过一本书，讲人为什么会替别人难过，第一句是：不管把人想得多么自私，他的天性里总有一点东西，叫他关心别人的命运，把别人的幸福看成自己离不开的事，虽然他什么好处也得不到，只是看着高兴。后来他给一位公爵当家教，去法国住了两年，觉得图卢兹很无聊，写信告诉休谟：“为了打发时间，我开始写一本书。”打发了十年，1776 年 3 月 9 日，《国富论》出版，两大本。
 
-开头讲做别针。一个人自己做，一天做不出二十枚；十个人分开干，抽丝的抽丝，磨尖的磨尖，一天做四万八千枚。往后是大家背得最多的那句：我们能吃上晚饭，不是因为屠夫、酿酒的和面包师心好，是因为他们为自己打算。
+开头讲做别针。一个人自己做，一天做不出二十枚；十个人分开干，抽丝的抽丝，磨尖的磨尖，一天做四万八千枚。往后是大家背得最多的那句：我们能吃上晚饭，不是因为屠夫、酿酒的和面包师心好，是因为他们为自己打算。还有一只“看不见的手”，厚厚两大本里，只出现过一回。
 
-这话后来成了生意人的座右铭。书里还有很多话他们不大背。他说同行的人凑在一起，哪怕是吃喝玩乐，最后也总是商量怎么抬价坑大家；说主人们随时随地都在串通压工钱，不过没有人提。他也不喜欢殖民地，说大英帝国只存在于想象里，花钱多，赚钱少，不如好好散伙。过了四个月，美洲人宣布散伙了。
+这话后来成了生意人的座右铭。书里还有很多话他们不大背。他说同行的人凑在一起，哪怕是吃喝玩乐，最后也总是商量怎么抬价坑大家；说主人们随时随地都在串通压工钱，不过没有人提。他说：什么都归自己，一点也不给别人，好像每个时代的主人们都拿这个当他们的下流格言。
 
-休谟那时候快死了，写信来说写得真好，不过要费脑子，卖不快。头版半年卖完。首相后来照着书里的主意加了两种税。
+工钱涨了，有钱人抱怨，说底下的人连他们也学会享受了。斯密说：一个社会，要是大多数人又穷又苦，怎么也说不上兴旺和幸福。况且，给大家种粮食、做衣服、盖房子的人，自己也该从自己做出来的东西里分到一份，吃得饱一点，穿得暖一点，住得像样一点，这不过是公道。他还说，希腊人罗马人没有亚麻衬衫，过得也很好；可是今天在欧洲，一个干活的人没有一件亚麻衬衫，就不好意思出门见人。穷，不光是饿，还有这种不好意思。
 
-再后来斯密当了海关委员，管抓走私。上任的时候他查了一下禁止进口的货单，回家一看，自己的领结、袖口、手帕差不多都在单子上，就一把火烧了，写信劝朋友也看一看自己的衣柜。
+他也没有忘记那个做别针的人。一个人一辈子只干那么一两个简单的动作，用不着动脑子，慢慢就不会动脑子了，变得要多笨有多笨，不会跟人好好谈话，也生不出什么宽厚、高尚、温柔的感情。他本来不是这样的。哲学家跟街上扛东西的脚夫，生下来差不多，六岁、八岁还在一块儿玩，后来的分别，多半是习惯和教育弄出来的。所以国家该花一点钱，在每个教区办小学，叫穷人的孩子也念得起。
+
+国王也在里头。书里说，国王和大臣们装出要替老百姓看着钱、管着他们别乱花的样子，真是放肆到了极点，他们自己才是全社会最大的败家子。又说，政府要是为了保护财产才设的，说穿了，就是保护富人，防着穷人。他也不喜欢殖民地，说大英帝国只存在于想象里，花钱多，赚钱少，不如好好散伙。过了四个月，美洲人宣布散伙了。
+
+休谟那时候快死了，写信来说写得真好，不过要费脑子，卖不快。头版半年卖完。后来斯密当了海关委员，管抓走私。上任的时候他查了一下禁止进口的货单，回家一看，自己的领结、袖口、手帕差不多都在单子上，就一把火烧了，写信劝朋友也看一看自己的衣柜。
 
 他没有结婚，跟妈妈住在一起，妈妈活到九十岁。死后大家才知道，他挣的钱大半早就悄悄送人了。
 @en
-Adam Smith was famous for not looking where he was going. He was once explaining the division of labour to somebody and walked into a tanning pit. Another time he went out in his dressing-gown to think, and was a dozen miles down the road before some church bells woke him up. He put bread and butter into a teapot, poured in the water, and remarked that it was the worst cup of tea he had ever had.
+Adam Smith was famous for not looking where he was going. He was once explaining the division of labour to somebody and walked into a tanning pit. Another time he went out in his dressing-gown to think, and was a dozen miles down the road before some church bells woke him up.
 
-He taught moral philosophy at Glasgow, and then went to France for two years as tutor to a duke. Toulouse was dull. “I have begun to write a book,” he told Hume, “in order to pass away the time.” It passed ten years. The Wealth of Nations was published on 9 March 1776, in two volumes.
+What he taught at Glasgow was moral philosophy. He had already written a book on why we feel for other people. “How selfish soever man may be supposed,” it begins, “there are evidently some principles in his nature, which interest him in the fortune of others, and render their happiness necessary to him, though he derives nothing from it, except the pleasure of seeing it.” Then he went to France for two years as tutor to a duke. Toulouse was dull. “I have begun to write a book,” he told Hume, “in order to pass away the time.” It passed ten years. The Wealth of Nations was published on 9 March 1776, in two volumes.
 
-It begins with pins. One man by himself couldn’t make twenty in a day. Ten men, with one drawing the wire and another pointing it, and so on, could make forty-eight thousand. After that comes the sentence that everybody knows. We don’t owe our dinner to the kindness of the butcher, the brewer and the baker, but to their regard for their own interest.
+It begins with pins. One man by himself couldn’t make twenty in a day. Ten men, with one drawing the wire and another pointing it, and so on, could make forty-eight thousand. After that comes the sentence that everybody knows. We don’t owe our dinner to the kindness of the butcher, the brewer and the baker, but to their regard for their own interest. There is an “invisible hand” as well. In two thick volumes it is mentioned once.
 
-Businessmen have been fond of that ever since. There are other sentences that they quote less. He says that people in the same trade seldom meet, even for fun, without its ending in some plan to raise prices. He says that masters are always and everywhere combined to keep wages down, only nobody mentions it. He didn’t care for colonies either. The British empire existed only in the imagination, it cost more than it brought in, and it might be best to part as friends. Four months later the Americans parted.
+Businessmen have been fond of all this ever since. There are other sentences that they quote less. He says that people in the same trade seldom meet, even for fun, without its ending in some plan to raise prices. He says that masters are always and everywhere combined to keep wages down, only nobody mentions it. “All for ourselves, and nothing for other people, seems, in every age of the world, to have been the vile maxim of the masters of mankind.”
 
-Hume was dying. He wrote that it was very good, but that it needed so much attention that it wouldn’t sell fast. It was sold out in six months. The Prime Minister took two new taxes out of it.
+When wages went up the rich complained that even the lower ranks were getting fond of comfort. “No society can surely be flourishing and happy,” wrote Smith, “of which the far greater part of the members are poor and miserable.” It was only fair besides, he said, that those who feed, clothe and lodge everybody should have enough of what they make to be tolerably well fed, clothed and lodged themselves. The Greeks and Romans had no linen, and lived very comfortably. But in Europe now a labourer without a linen shirt would be ashamed to be seen in public. Being poor wasn’t only being hungry. It was that as well.
 
-Afterwards Smith was made a commissioner of customs, and his business was to stop smuggling. When he took up the post he read the list of forbidden goods. Then he looked at his own clothes, and found that hardly any of his neckties, ruffles or handkerchiefs ought to have been in the country. He burned them, and wrote to a friend advising him to look in his wardrobe.
+He hadn’t forgotten the man who made pins. Somebody who spends his whole life on one or two simple movements never has to use his mind, and loses the habit of it. He “generally becomes as stupid and ignorant as it is possible for a human creature to become”, and can no longer enjoy a conversation, or have a generous or noble or tender feeling. He wasn’t like that to begin with. A philosopher and a street porter are born very much alike, and until they are six or eight they play together. It is mostly habit and education that make them different. So the state ought to spend a little money, and have a school in every parish that a labourer could afford.
+
+Kings come into it too. “It is the highest impertinence and presumption, in kings and ministers, to pretend to watch over the economy of private people,” he says, when they are themselves the greatest spendthrifts in the country. And so far as government is set up to protect property, it is really set up to defend the rich against the poor. He didn’t care for colonies either. The British empire existed only in the imagination, it cost more than it brought in, and it might be best to part as friends. Four months later the Americans parted.
+
+Hume was dying. He wrote that it was very good, but that it needed so much attention that it wouldn’t sell fast. It was sold out in six months. Afterwards Smith was made a commissioner of customs, and his business was to stop smuggling. When he took up the post he read the list of forbidden goods. Then he looked at his own clothes, and found that hardly any of his neckties, ruffles or handkerchiefs ought to have been in the country. He burned them, and wrote to a friend advising him to look in his wardrobe.
 
 He never married. He lived with his mother until she was ninety. After he died it turned out that he had been giving away most of what he earned, and hadn’t told anyone.
 
