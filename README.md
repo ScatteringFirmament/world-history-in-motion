@@ -1,8 +1,10 @@
 # World History in Motion · 世界历史演进
 
-![The Siege of Constantinople, 22 April 1453](previews/constantinople-en.webp)
+## ▶ [Open the map · 打开地图](https://scatteringfirmament.github.io/world-history-in-motion/)
 
-![The Napoleon series, with every entry in order](previews/series-en.webp)
+[![The Siege of Constantinople, 22 April 1453](previews/constantinople-en.webp)](https://scatteringfirmament.github.io/world-history-in-motion/)
+
+[![The Napoleon series, with every entry in order](previews/series-en.webp)](https://scatteringfirmament.github.io/world-history-in-motion/)
 
 A map of world history that moves, from 500 BC to 1945. Zoom from the globe to countries to provinces, press play and watch the borders change, and read 500 battles and events, each told as a short story. In English, German, French, Chinese, Japanese, Korean, Spanish and Portuguese. Made for fun, not for profit.
 
@@ -12,7 +14,7 @@ A map of world history that moves, from 500 BC to 1945. Zoom from the globe to c
 >
 > 本项目由 AI 辅助制作，内容由 Claude Opus 5.6 辅助作者编写和维护。
 
-**Contents · 目录**: [What is in it](#what-is-in-it--内容) · [Install and run](#install-and-run--安装与运行) · [How to use it](#how-to-use-it--使用教程) · [Troubleshooting](#troubleshooting--常见问题) · [Repository layout](#repository-layout--仓库结构) · [Licence](#licence--许可)
+**Contents · 目录**: [What is in it](#what-is-in-it--内容) · [Open it](#open-it--打开) · [How to use it](#how-to-use-it--使用教程) · [Troubleshooting](#troubleshooting--常见问题) · [Repository layout](#repository-layout--仓库结构) · [Licence](#licence--许可)
 
 ## What is in it · 内容
 
@@ -28,51 +30,24 @@ A map of world history that moves, from 500 BC to 1945. Zoom from the globe to c
 - **地形、河流、等高线、现代省界**，可以分别开关
 - 全部在浏览器里运行，不上传任何数据，也不需要账号
 
-## Install and run · 安装与运行
+## Open it · 打开
 
-You need a desktop computer, a recent version of Chrome, Edge, Firefox or Safari, and about 500 MB of free space. There is nothing to compile.
+**Online · 在线**
 
-需要一台电脑、较新版本的 Chrome、Edge、Firefox 或 Safari，以及大约 500 MB 的空间。不需要编译。
+**[Click here](https://scatteringfirmament.github.io/world-history-in-motion/).** That’s all.
 
-**1. Get the files · 下载**
+**[点这里](https://scatteringfirmament.github.io/world-history-in-motion/)**，就打开了。
 
-Click the green **Code** button at the top of this page, choose **Download ZIP**, and unpack it. If you use Git:
+**Without the internet · 不联网**
 
-点本页上方绿色的 **Code** 按钮，选 **Download ZIP**，下载后解压。会用 Git 的话：
+1. [Download this file](https://github.com/ScatteringFirmament/world-history-in-motion/releases/latest/download/World-History-in-Motion.html) (about 230 MB).
+2. Double-click it.
 
-```bash
-git clone --depth 1 https://github.com/ScatteringFirmament/world-history-in-motion.git
-```
+第一步，[下载这个文件](https://github.com/ScatteringFirmament/world-history-in-motion/releases/latest/download/World-History-in-Motion.html)（约 230 MB）；第二步，双击它。
 
-**2. Start a local server · 启动本地服务**
+Nothing to install, no account. Use it on a computer.
 
-The page can't be opened by double-clicking `index.html`, because browsers don't let a local file load the map data. Open a terminal in the unpacked folder and run one of these.
-
-不能直接双击 `index.html` 打开，因为浏览器不允许本地文件读取地图数据。请在解压后的文件夹里打开终端，任选一种运行。
-
-With Python, on macOS or Linux · 用 Python（macOS、Linux）：
-
-```bash
-python3 -m http.server 8000 --directory app
-```
-
-With Python, on Windows · 用 Python（Windows）：
-
-```bash
-py -m http.server 8000 --directory app
-```
-
-With Node.js · 用 Node.js：
-
-```bash
-npx serve app -l 8000
-```
-
-**3. Open the map · 打开**
-
-Go to <http://localhost:8000>. The first load takes a few seconds. Leave the terminal open while you use the map, and press `Ctrl` + `C` in it when you have finished.
-
-在浏览器里打开 <http://localhost:8000>。第一次载入需要几秒钟。使用期间不要关闭终端，用完后在终端里按 `Ctrl` + `C` 结束。
+不用安装，不用注册。请在电脑上使用。
 
 ## How to use it · 使用教程
 
@@ -90,12 +65,14 @@ Go to <http://localhost:8000>. The first load takes a few seconds. Leave the ter
 
 - Drag the red marker on the timeline at the bottom, or click anywhere on it. The narrow bar underneath always shows the whole span
 - Press ▶ or the space bar to play. The buttons next to *per sec* set the speed, from one day to fifty years per second
+- Scroll on the timeline to zoom in and out. When it is zoomed in, scroll sideways to slide along it: tilt the wheel, swipe sideways on a trackpad, or hold `Shift` and scroll
 - ⏮ and ⏭ jump to the previous and the next entry
 
 **切换时间**
 
 - 拖动底部时间轴上的红色标记，或直接点时间轴。下面的细条始终显示完整的时间范围
 - 点 ▶ 或按空格键播放。“每秒”旁边的按钮调整速度，从每秒一天到每秒五十年
+- 在时间轴上滚动滚轮可以放大、缩小；放大以后横向滚动，时间轴就左右滑动：用鼠标的横向滚轮、在触控板上左右滑，或按住 `Shift` 滚动
 - ⏮ 和 ⏭ 跳到上一件、下一件
 
 **Looking at one country**
@@ -154,29 +131,27 @@ Add the name of an entry or a series to the address to open it directly. When yo
 
 在网址后面加上条目或系列的名字就能直接打开。打开某个条目时，地址栏里会出现它的网址，可以直接复制。
 
-- <http://localhost:8000/#constantinople> · the Siege of Constantinople · 君士坦丁堡围城
-- <http://localhost:8000/#s-enlight> · the Enlightenment series · 启蒙运动系列
+- <https://scatteringfirmament.github.io/world-history-in-motion/#constantinople> · the Siege of Constantinople · 君士坦丁堡围城
+- <https://scatteringfirmament.github.io/world-history-in-motion/#s-enlight> · the Enlightenment series · 启蒙运动系列
 
 **Using your own portraits**
 
-Portraits whose rights aren't yet confirmed show a grey figure. Open <http://localhost:8000/?edit>, click a portrait and choose a picture. It is stored only in your own browser.
+Portraits whose rights aren't yet confirmed show a grey figure. Open <https://scatteringfirmament.github.io/world-history-in-motion/?edit>, click a portrait and choose a picture. It is stored only in your own browser.
 
-许可尚未查清的头像显示为灰色人形。打开 <http://localhost:8000/?edit>，点头像选一张图片即可替换，图片只保存在你自己的浏览器里。
+许可尚未查清的头像显示为灰色人形。打开 <https://scatteringfirmament.github.io/world-history-in-motion/?edit>，点头像选一张图片即可替换，图片只保存在你自己的浏览器里。
 
 ## Troubleshooting · 常见问题
 
 | Problem | What to do |
 | --- | --- |
-| The page stays blank or says that it can't load | Check that you opened `http://localhost:8000` and not the file itself, and that the terminal is still running |
-| *Address already in use* | Another program uses port 8000. Use another number, such as 8080, in the command and in the address |
+| The page stays blank | Update the browser. Chrome, Edge, Firefox and Safari all work if they are recent |
 | The map area is empty but the panels appear | The map needs WebGL. Switch on hardware acceleration in the browser settings, or try another browser |
 | The map is slow | Switch off terrain or contour lines under *Map layers* |
 | It doesn't fit on a phone | It is designed for desktop screens only |
 
 | 问题 | 解决办法 |
 | --- | --- |
-| 页面空白或提示无法载入 | 确认打开的是 `http://localhost:8000`，而不是文件本身，并且终端还在运行 |
-| 提示端口被占用（Address already in use） | 8000 端口已被其他程序使用，把命令和网址里的 8000 都换成别的数字，例如 8080 |
+| 页面空白 | 更新浏览器，较新版本的 Chrome、Edge、Firefox、Safari 都可以 |
 | 面板正常，地图是空的 | 地图需要 WebGL，请在浏览器设置里打开硬件加速，或换一个浏览器 |
 | 运行缓慢 | 在“地图图层”里关闭地形或等高线 |
 | 手机上显示不全 | 目前只适配电脑屏幕 |
@@ -189,6 +164,10 @@ Portraits whose rights aren't yet confirmed show a grey figure. Open <http://loc
 - `docs/`: the list of entries, and the portraits still needed · 条目清单和待补的头像
 - `PROJECT.md`: requirements, design decisions and technical notes, in Chinese · 需求、设计决定和技术说明
 - `mockup/`, `previews/`: early mockups and screenshots · 早期示意图和截图
+
+To change the code, serve `app/` with any static web server, for example `python3 -m http.server 8000 --directory app`, and open <http://localhost:8000>. `tools/app/onefile.py` packs the folder into the single file.
+
+想改代码的话，用任意静态服务器运行 `app/`，例如 `python3 -m http.server 8000 --directory app`，再打开 <http://localhost:8000>。`tools/app/onefile.py` 把整个文件夹装进那个单独的文件。
 
 ## Sources and accuracy · 资料与准确性
 
