@@ -248,6 +248,7 @@ c|gablenz|D|de|*|10.98,44.255|冯·加布伦茨/Eccard von Gablenz|德军第232�
 @A br 巴西与美国/Brazil and the United States;mascarenhas|马斯卡雷尼亚斯/Mascarenhas de Morais|远征军司令/Commander;zenobio|泽诺比奥·达科斯塔/Zenóbio da Costa|步兵指挥/Led the infantry;hays|乔治·海斯/George Hays|美军第10山地师师长/US 10th Mountain Division
 @B de 德国/Germany;gablenz|冯·加布伦茨/Eccard von Gablenz|第232师师长/232nd Division
 @u us_inf|巴西远征军共约 25,300/25,300 in the whole force|几次强攻死伤数百/Several hundred killed and wounded|军队/Troops|约一个师/About one division|不详/Unknown|ger_inf
+@u p47|巴西战斗机大队，P-47/The Brazilian fighter group, P-47s|0|飞机/Aircraft|几乎没有/Almost none|0|0
 @unote 巴西远征军在意大利一共阵亡约 460 人。|About 460 Brazilians were killed in Italy altogether.
 @zh
 巴西的独裁者瓦加斯两边做生意。1942 年 8 月，一艘德国潜艇在巴西海边几天里打沉了五六条船，死了六百多人，全是坐船的老百姓。里约的人上街砸了德国人的铺子，瓦加斯只好宣战。

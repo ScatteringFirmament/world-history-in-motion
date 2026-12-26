@@ -244,7 +244,7 @@ c|kimmel|U|us48|0|-157.56,21.32|金梅尔/Husband Kimmel|太平洋舰队/Pacific
 @A jp 日本海军/Imperial Japanese Navy;yamamoto|山本五十六/Yamamoto Isoroku|联合舰队/Combined Fleet;nagumo|南云忠一/Nagumo Chūichi|第一航空舰队/First Air Fleet;fuchida|渊田美津雄/Fuchida Mitsuo|空中指挥/Air commander
 @B us48 美国/United States;kimmel|金梅尔/Husband Kimmel|太平洋舰队/Pacific Fleet;short|肖特/Walter Short|夏威夷陆军/Army, Hawaii
 @u jp_cv|航母 6 艘/6 carriers|袖珍潜艇 5 艘/5 midget submarines lost|军舰/Warships|战列舰 8 艘等约 90 艘/8 battleships and c. 80 others|战列舰沉 4 伤 4/4 battleships sunk, 4 damaged|us_dd
-@u d3a|出动约 350 架/c. 350 launched|损失 29 架/29 lost|飞机/Aircraft|约 390–400 架/390–400|毁 188 架，伤 159 架/188 destroyed, 159 damaged|p51
+@u d3a|出动约 350 架/c. 350 launched|损失 29 架/29 lost|飞机/Aircraft|约 390–400 架/390–400|毁 188 架，伤 159 架/188 destroyed, 159 damaged|p40
 @u 0|0|死亡 64 人/64 killed|人员/Casualties|0|死亡 2,403 人/2,403 killed|us_inf
 @zh
 日本在中国打了四年，美国把石油断了，日本的油只够用一年多。山本五十六在哈佛念过书，在华盛顿当过武官，牌打得很好，他跟首相说，要我打，头半年到一年我可以打得热热闹闹，再往后就没有把握了。然后他就想了这个主意，六艘航空母舰，走北边没有船的航线，十二天，一路不开电台，开到夏威夷北边三百多公里。

@@ -216,6 +216,7 @@ c|komatsubara|J|jp|*|119.05,47.65|小松原道太郎/Komatsubara Michitarō|日�
 @B jp 日本与满洲国/Japan and Manchukuo;komatsubara|小松原道太郎/Komatsubara Michitarō|第23师团/23rd Division;tsuji|辻政信/Tsuji Masanobu|关东军参谋/Kwantung Army staff
 @u sov_inf|约 57,000–74,000/57,000–74,000|约 25,000/c. 25,000|军队/Army|约 30,000–38,000/30,000–38,000|约 17,000–20,000/17,000–20,000|jp_inf
 @u bt7|约 500/c. 500|约 250/c. 250|坦克/Tanks|约 73–135/73–135|约 30–40/30–40|chiha
+@u i16|约 400–800 架/400–800|约 208–250 架/208–250|飞机/Aircraft|约 250 架/c. 250|约 162 架/c. 162|ki27
 @zh
 满洲国跟蒙古之间有条哈拉哈河。日本人的地图说河是边界，苏联人的地图说边界在河东边二十公里。那地方只有草、蚊子跟几个放羊的。1939 年 5 月，几十个蒙古骑兵过河放马，满洲国的兵把他们赶回去，一来一去，两边都叫了人。
 
@@ -282,7 +283,8 @@ c|hyakutake|J|ij|*|159.35,-9.45|百武晴吉/Hyakutake Harukichi|日军第17军/
 @A us48 美国与盟军/United States and Allies;vandegrift|范德格里夫特/Alexander Vandegrift|陆战队第1师/1st Marine Division;halsey|哈尔西/William Halsey|南太平洋司令/South Pacific Command
 @B ij 日本/Japan;hyakutake|百武晴吉/Hyakutake Harukichi|第17军/17th Army;tanaka_r|田中赖三/Tanaka Raizō|驱逐舰队/Destroyers
 @u us_inf|约 60,000/c. 60,000|约 7,100 阵亡，含海军/c. 7,100 killed, incl. navy|军队/Army|约 36,000/c. 36,000|约 19,000–25,000，多半饿死病死/19,000–25,000, mostly of hunger|jp_inf
-@u us_ca|29 艘沉没/29 sunk|615 架飞机/615 aircraft|军舰/Ships|38 艘沉没/38 sunk|683–880 架飞机/683–880 aircraft|jp_ca
+@u us_ca|0|29 艘沉没/29 sunk|军舰/Ships|0|38 艘沉没/38 sunk|jp_ca
+@u sbd|0|约 615 架/c. 615 lost|飞机/Aircraft|0|约 683–880 架/683–880 lost|d3a
 @zh
 珍珠港以后半年，日本拿下了香港、马来亚、新加坡、菲律宾、荷属东印度、缅甸，中途岛丢了四条航空母舰。然后美国侦察机看见，在所罗门群岛一座谁也没有听过的岛上，日本人在修一条跑道。修好了，去澳大利亚的航路就断了。
 
@@ -352,6 +354,8 @@ c|kuribayashi|J|ij|*|141.273,24.79|栗林忠道/Kuribayashi Tadamichi|日军守�
 @A us48 美国/United States;smithhm|霍兰·史密斯/Holland Smith|陆战队/Marines;schmidt|哈里·施密特/Harry Schmidt|第5两栖军/V Amphibious Corps
 @B ij 日本/Japan;kuribayashi|栗林忠道/Kuribayashi Tadamichi|中将/Lieutenant-general;nishi|西竹一/Nishi Takeichi|坦克联队长，奥运骑手/Tank commander and Olympic rider
 @u us_inf|约 70,000 陆战队员/c. 70,000 Marines|约 6,800 阵亡，19,200 负伤/c. 6,800 killed, 19,200 wounded|军队/Army|约 21,000/c. 21,000|约 18,000–20,000 阵亡，216 人被俘/18,000–20,000 killed, 216 captured|jp_inf
+@u sherman|约 150 辆/c. 150|多半被毁或打坏/Most destroyed or damaged|坦克/Tanks|23 辆/23|全部/All lost|chiha
+@u lcvp|500 艘以上/More than 500|0|舰船/Ships|没有/None|0|0
 @zh
 从塞班岛飞去炸东京的 B-29，来回四千八百公里，中间有一座小岛，臭鸡蛋味，没有淡水，日本人在上面有雷达跟战斗机。美国人想要它的跑道。
 

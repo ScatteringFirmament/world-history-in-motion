@@ -9,7 +9,7 @@
 @col D=#4b5056 F=#23408a
 w|D|7|0|5.42,49.34 5.4,49.3 5.385,49.262|德国第5集团军/German Fifth Army|m d=0,-20 k=f:gem i=ger_inf,28,.3,-40,0,n
 w|D|6|0|5.52,49.33 5.49,49.28 5.45,49.225|
-i|ger_gun|58|0|5.34,49.33|
+i|fk96|58|0|5.34,49.33|
 f|F|0|5.25,49.25 5.32,49.265 5.38,49.25 5.44,49.215 5.5,49.16 5.55,49.12|
 f|D|1|5.24,49.215 5.31,49.215 5.36,49.2 5.41,49.195 5.46,49.175 5.52,49.14|
 w|D|6|1|5.3,49.27 5.3,49.245 5.305,49.225|西岸：死人山/West bank: Mort-Homme|e d=-12,-6
@@ -31,7 +31,7 @@ c|petain|F|fr|*|5.17,49.12|贝当/Philippe Pétain|凡尔登守将/Commander at 
 @A gem 德军/Germans;falkenhayn|法金汉/Erich von Falkenhayn|总参谋长/Chief of staff
 @B fr 法军/French;petain|贝当/Philippe Pétain|第二集团军/Second Army;nivelle|尼维尔/Robert Nivelle|接任指挥/His successor
 @u ger_inf|先后约 50 个师/c. 50 divisions in turn|伤亡约 33.7 万人/c. 337,000 casualties|军队/Army|先后约 75 个师/c. 75 divisions in turn|伤亡约 37.7 万人/c. 377,000 casualties|fr40
-@u ger_gun|开战时约 1,200 门/c. 1,200 at the start|0|火炮/Guns|开战时约 270 门/c. 270 at the start|0|fr75
+@u fk96|开战时约 1,200 门/c. 1,200 at the start|0|火炮/Guns|开战时约 270 门/c. 270 at the start|0|fr75
 @unote 双方合计死亡约三十万人。/About 300,000 of these were killed.
 @zh
 打了一年半，从瑞士到海边，两边各挖了一条沟，谁也过不去。德国总参谋长法金汉想了个新主意：不求突破，挑一个法国人死也不肯丢的地方，用大炮等着，让他们把整个师整个师往里填，把法国的血放干。他挑中了凡尔登，一座默兹河边的老要塞，三面都能打着，后头只有一条小铁路和一条公路。这个计划是他后来在回忆录里写的，当时有没有想得这么清楚，不好说。
@@ -393,7 +393,8 @@ c|azana|R|0|012|1.5,38.5|阿萨尼亚/Manuel Azaña|共和国总统/President of
 @A es 国民军/Nationalists;franco|佛朗哥/Francisco Franco|大元帅/Generalísimo;mola|莫拉/Emilio Mola|北方军/Northern army
 @B sp31 共和国/Republic;azana|阿萨尼亚/Manuel Azaña|总统/President;negrin|内格林/Juan Negrín|总理/Prime Minister;ibarruri|“热情之花”/La Pasionaria|议员/Deputy
 @u fr40|约 60–100 万人/600,000–1,000,000|0|军队（1938年）/Army (1938)|约 45–70 万人/450,000–700,000|0|sov_inf
-@u he111|德、意提供约 1,500 架/c. 1,500 from Germany and Italy|0|飞机/Aircraft|苏联提供约 650–800 架/c. 650–800 from the USSR|0|il2
+@u 0|德、意提供约 270 辆，多为小坦克/c. 270 from Germany and Italy, mostly light|0|坦克/Tanks|苏联提供约 330 辆/c. 330 from the USSR|0|vickers
+@u he111|德、意提供约 1,500 架/c. 1,500 from Germany and Italy|0|飞机/Aircraft|苏联提供约 650–800 架/c. 650–800 from the USSR|0|i16
 @unote 死亡约五十万人，其中后方被处决者约十五万至二十万。/About 500,000 died, of whom 150,000–200,000 were executed behind the lines.
 @zh
 1931 年西班牙国王走了，成了共和国。左边嫌改得太慢，右边嫌改得太多，教堂有人烧，矿工有人反。1936 年选举，左派联盟赢了，将军们开始打电话。电报里的暗号据说是：全西班牙，万里无云。

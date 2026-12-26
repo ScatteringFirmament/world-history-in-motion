@@ -165,7 +165,7 @@ x|0|26.33,40.06|水雷区/Minefield
 w|B|7|1|26.05,40.02 26.13,40.035 26.18,40.05|英军，赫勒斯角/British, Cape Helles|e d=-10,14 k=f:uk i=uk_inf,34,.3,0,-28,f
 w|B|7|1|26.15,40.25 26.22,40.245 26.28,40.24|澳新军团/The Anzacs|e d=-12,-10 k=f:au
 w|F|5|1|26.09,39.965 26.14,39.98 26.19,40.0|法军，库姆卡莱/French, Kum Kale|e d=-10,14 k=f:fr
-w|T|7|1|26.4,40.28 26.35,40.26 26.31,40.245|凯末尔的第19师/Kemal’s 19th Division|s d=12,-10 k=f:ott i=ot_inf,34,.3,30,-10,f
+w|T|7|1|26.4,40.28 26.35,40.26 26.31,40.245|凯末尔的第19师/Kemal’s 19th Division|s d=12,-10 k=f:ott
 b|B|2|b1|26.21,40.07|26,10|-30|赫勒斯/Helles|e d=-18,8 k=f:uk
 b|B|2|b2|26.285,40.25|14,34|15|澳新湾/Anzac Cove|e d=-16,10 k=f:au
 b|T|2|t1|26.24,40.09|30,10|-30|奥斯曼军/Ottoman army|s d=18,-4 k=f:ott
@@ -181,7 +181,8 @@ c|kemal|T|ott|*|26.5,40.32|穆斯塔法·凯末尔/Mustafa Kemal|第19师师长/
 @res 奥斯曼胜/Ottoman victory
 @A uk 英、澳、新、法/British, Anzacs and French;hamilton|汉密尔顿/Ian Hamilton|统帅/Commander;churchill|丘吉尔/Winston Churchill|海军大臣/First Lord of the Admiralty
 @B ott 奥斯曼帝国/Ottoman Empire;liman|利曼·冯·桑德斯/Liman von Sanders|德国籍统帅/German commander;kemal|穆斯塔法·凯末尔/Mustafa Kemal|师长/Divisional commander
-@u uk_inf|前后约 490,000/c. 490,000 in all|约 190,000–250,000，含病员/190,000–250,000, incl. sick|军队/Army|前后约 315,000–500,000/315,000–500,000 in all|约 250,000/c. 250,000|ot_inf
+@u uk_inf|前后约 490,000/c. 490,000 in all|约 190,000–250,000，含病员/190,000–250,000, incl. sick|军队/Army|前后约 315,000–500,000/315,000–500,000 in all|约 250,000/c. 250,000|0
+@u bb05|3 月 18 日出动战列舰 18 艘/18 battleships on 18 March|沉 3 艘/3 sunk|军舰/Warships|0|0|0
 @zh
 西线挖成了两条沟，谁也过不去。英国海军大臣丘吉尔，四十岁，说，难道就叫大家一直啃铁丝网吗？从达达尼尔海峡开进去，打下君士坦丁堡，把土耳其打出局，还能给俄国送炮弹。海军有好些旧军舰，沉了也不心疼。
 
@@ -232,7 +233,7 @@ On that beach there is now a stone. You mothers who sent your sons from far away
 @st 丁字横头/Crossing the T|5月31日傍晚/31 May, evening|1916.414|1916年5月31日/31 May 1916
 @st 夜里回港/Home in the dark|6月1日凌晨/1 June, before dawn|1916.415|1916年6月1日/1 June 1916
 @col B=#a8322d G=#3a3f45
-w|B|7|0|2.0,56.2 3.6,56.6 5.0,56.75 5.7,56.5|贝蒂的战列巡洋舰/Beatty’s battlecruisers|e d=-12,14 k=f:uk i=us_dd,72,.4,0,-24,n
+w|B|7|0|2.0,56.2 3.6,56.6 5.0,56.75 5.7,56.5|贝蒂的战列巡洋舰/Beatty’s battlecruisers|e d=-12,14 k=f:uk i=dn_uk,76,.4,0,-24,n
 w|G|7|0|7.6,55.0 6.9,55.9 6.3,56.7|希佩尔/Hipper|s d=14,4 k=f:gem
 w|G|7|0|7.9,54.4 7.2,55.4 6.6,56.1|舍尔的公海舰队/Scheer, High Seas Fleet|s d=14,4 k=f:gem
 w|B|8|0|0.5,58.2 2.6,57.9 4.8,57.5|杰利科的大舰队/Jellicoe, the Grand Fleet|s d=14,-12 k=f:uk
@@ -252,7 +253,7 @@ c|scheer|G|gem|*|9.4,55.0|舍尔/Reinhard Scheer|德国公海舰队司令/High S
 @res 战术上德国占优，战略上英国占优/German tactical, British strategic success
 @A uk 英国皇家海军/Royal Navy;jellicoe|杰利科/John Jellicoe|大舰队/Grand Fleet;beatty|贝蒂/David Beatty|战列巡洋舰/Battlecruisers
 @B gem 德国海军/Imperial German Navy;scheer|舍尔/Reinhard Scheer|公海舰队/High Seas Fleet;hipper|希佩尔/Franz Hipper|战列巡洋舰/Battlecruisers
-@u us_dd|151 艘/151|14 艘/14|军舰/Ships|99 艘/99|11 艘/11|0
+@u dn_uk|151 艘/151|14 艘/14|军舰/Ships|99 艘/99|11 艘/11|dn_ge
 @u 0|约 60,000/c. 60,000|阵亡 6,094/6,094 killed|官兵/Men|约 45,000/c. 45,000|阵亡 2,551/2,551 killed|0
 @zh
 德国皇帝喜欢军舰，小时候在外婆维多利亚女王那里看见的，他也要。英国说，你造一条我造两条，十几年造下来，两个国家都快没有钱了。真的打起来，又谁也舍不得拿出去打。德国的在港里待着，英国的守在苏格兰，封着北海。丘吉尔说过，杰利科是两边唯一一个能在一个下午输掉整场战争的人。

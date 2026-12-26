@@ -127,6 +127,7 @@ w|E|7|0|27.0,30.92 26.2,31.0 25.6,31.2 25.45,31.5|第7装甲师，“沙漠之�
 w|I|5|0|25.75,31.62 25.4,31.58 25.1,31.62|退回利比亚/Back into Libya|e d=-60,-22 dash
 x|0|25.9,31.45|尼贝瓦营地/Nibeiwa camp
 i|hurri|50|0|26.7,31.75|f
+i|matilda|52|0|26.6,31.13|f
 w|E|7|1|25.6,31.45 25.3,31.6 25.12,31.72|澳大利亚第6师/6th Australian Division|s d=12,6 k=f:uk i=uk_inf,28,.1,40,40
 w|E|7|1|24.95,31.75 24.5,31.85 24.05,32.0|
 w|E|6|1|24.8,31.4 24.2,31.6 23.7,31.95|第7装甲师/7th Armoured Division|s d=4,26 k=f:uk
@@ -160,8 +161,8 @@ c|bergonzoli|I|it61|2|19.35,31.75|贝尔贡佐利/Annibale Bergonzoli|“电胡�
 @A uk 英国与英联邦/Britain and the Commonwealth;wavell|韦维尔/Archibald Wavell|中东司令/Commander, Middle East;oconnor|奥康纳/Richard O’Connor|西部沙漠部队/Western Desert Force
 @B it61 意大利/Italy;graziani|格拉齐亚尼/Rodolfo Graziani|在利比亚的司令/Commander in Libya;bergonzoli|贝尔贡佐利/Annibale Bergonzoli|第23军/XXIII Corps
 @u uk_inf|约 3.6 万/c. 36,000|约 500 死亡，1,400 受伤/c. 500 dead, 1,400 wounded|军队/Army|约 15 万/c. 150,000|约 13 万被俘/c. 130,000 taken prisoner|0
-@u 0|约 275 辆/c. 275|多半跑坏/Most worn out|坦克/Tanks|约 600 辆，多半是小坦克/c. 600, mostly light|420 辆损失/420 lost|0
-@u hurri|约 140 架/c. 140|约 25 架/c. 25|飞机/Aircraft|约 560 架/c. 560|几乎全部/Nearly all|0
+@u matilda|约 275 辆/c. 275|多半跑坏/Most worn out|坦克/Tanks|约 600 辆，多半是小坦克/c. 600, mostly light|420 辆损失/420 lost|m13
+@u hurri|约 140 架/c. 140|约 25 架/c. 25|飞机/Aircraft|约 560 架/c. 560|几乎全部/Nearly all|cr42
 @zh
 1940 年 6 月，法国快要投降了，墨索里尼赶紧宣战。他说，我只要死几千个人，就可以坐到谈判桌边上去。到九月，他催在利比亚的格拉齐亚尼元帅去打埃及。元帅说卡车不够，水也不够。再不动就要撤职，他就动了，四天走了一百公里，到了一个叫西迪巴拉尼的小村子，停下来修路，接水管，盖营房。据说罗马的电台报道，西迪巴拉尼的电车又通了。那里从来没有过电车。
 
@@ -390,6 +391,7 @@ c|rommel|D|de|1|23.65,31.0|隆美尔/Erwin Rommel|非洲装甲集群/Panzer Grou
 c|rommel|D|de|23|23.02,31.72|隆美尔/Erwin Rommel|非洲装甲集团军/Panzer Army Africa
 c|wavell|E|uk|0|26.1,32.35|韦维尔/Archibald Wavell|中东司令/Commander, Middle East
 c|morshead|E|uk|1|24.6,32.5|莫斯黑德/Leslie Morshead|托布鲁克守军/Tobruk garrison
+i|crusader2|56|2|24.28,31.8|f
 c|koenig|F|0|2|24.25,31.52|柯尼希/Pierre Kœnig|比尔哈凯姆守军/Bir Hakeim garrison
 c|klopper|E|uk|3|24.38,32.2|克洛珀/Hendrik Klopper|托布鲁克守军/Tobruk garrison
 @tags 战役/Battle,二战/WWII
@@ -397,7 +399,7 @@ c|klopper|E|uk|3|24.38,32.2|克洛珀/Hendrik Klopper|托布鲁克守军/Tobruk 
 @A de 德国与意大利/Germany and Italy;rommel|隆美尔/Erwin Rommel|非洲军/Afrika Korps;gariboldi|加里波尔第/Italo Gariboldi|名义上的上级/His superior, on paper;bach_w|巴赫/Wilhelm Bach|哈勒法亚山口/Halfaya Pass
 @B uk 英国与盟国/Britain and her allies;auchinleck|奥金莱克/Claude Auchinleck|1941年7月起，中东司令/Commander, Middle East, from July 1941;morshead|莫斯黑德/Leslie Morshead|托布鲁克，1941年/Tobruk, 1941;koenig|柯尼希/Pierre Kœnig|自由法国军/Free French
 @u ger_inf|加扎拉约 9 万/c. 90,000 at Gazala|0|军队/Army|加扎拉约 11 万/c. 110,000 at Gazala|约 5 万，多半被俘/c. 50,000, mostly prisoners|uk_inf
-@u pz3|约 560 辆/c. 560|0|坦克/Tanks|约 840 辆/c. 840|损失一大半/More than half lost|0
+@u pz3|约 560 辆/c. 560|0|坦克/Tanks|约 840 辆/c. 840|损失一大半/More than half lost|crusader2
 @u ju87|约 540 架/c. 540|0|飞机/Aircraft|约 600 架/c. 600|0|hurri
 @zh
 1941 年 2 月 12 日，隆美尔在的黎波里下了飞机。他四十九岁，前一年带着一个装甲师在法国跑得太快，连德国的总部都不知道他到了哪里。意大利人刚丢了十三万人，希特勒派他来帮忙，给他两个师。命令写得很清楚：守住，别打。
@@ -523,6 +525,8 @@ c|juergens|D|0|3|6.2,51.0|于尔根斯/Franz Jürgens|杜塞尔多夫警察/Düs
 @A us48 美国与英国/United States and Britain;bradley|布莱德利/Omar Bradley|第12集团军群/12th Army Group;hodges|霍奇斯/Courtney Hodges|美国第1集团军/US First Army;simpson|辛普森/William Simpson|美国第9集团军/US Ninth Army
 @B de 德国/Germany;model|莫德尔/Walter Model|B 集团军群/Army Group B;kesselring|凯塞林/Albert Kesselring|西线总司令/Commander-in-Chief West
 @u us_inf|先后 18 个师/18 divisions in turn|约 1 万，其中约 1,500 死亡/c. 10,000, c. 1,500 of them killed|军队/Army|约 32 万/c. 320,000|约 31.7 万被俘/c. 317,000 taken prisoner|ger_inf
+@u sherman76|先后至少 5 个装甲师/At least 5 armoured divisions in turn|0|坦克/Tanks|所剩不多/Few left|几乎全部/Nearly all|tiger2
+@u p47|掌握制空权/Command of the air|0|飞机/Aircraft|几乎没有/Almost none|0|fw190
 @zh
 1945 年 3 月，德国人往莱茵河东岸退，过完一座桥就炸一座。3 月 7 日中午，几个美国兵走到一个山头上，看见底下雷马根的铁路桥还好好的，德国人的大车正一辆一辆从上面过。他们接到的命令是往南走。问上面怎么办，上面说，先过去再说。
 

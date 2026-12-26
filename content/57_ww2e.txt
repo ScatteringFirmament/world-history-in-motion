@@ -90,6 +90,9 @@ c|govorov|R|su|3|32.9,59.9|戈沃罗夫/Leonid Govorov|列宁格勒方面军/Len
 @A su 苏联/Soviet Union;zhukov|朱可夫/Georgy Zhukov|1941年9月起守城/Commander from September 1941;govorov|戈沃罗夫/Leonid Govorov|列宁格勒方面军/Leningrad Front;meretskov|梅列茨科夫/Kirill Meretskov|沃尔霍夫方面军/Volkhov Front
 @B de 德国与芬兰/Germany and Finland;leeb|勒布/Wilhelm von Leeb|北方集团军群/Army Group North;kuechler|屈希勒尔/Georg von Küchler|1942年起/From 1942;mannerheim|曼纳海姆/C. G. E. Mannerheim|芬军总司令/Finnish commander
 @u sov_inf|1941 年约 93 万/c. 930,000 in 1941|约 102 万死亡、被俘、失踪/c. 1.02 million dead, captured or missing|军队/Army|1941 年约 72.5 万/c. 725,000 in 1941|约 58 万伤亡/c. 580,000 casualties|ger_inf
+@u t34|1944 年 550 辆以上/550 or more in 1944|0|坦克/Tanks|1944 年约 150–385 辆/150–385 in 1944|0|tiger
+@u sov_gun|1944 年 4,600 门以上/4,600 or more in 1944|0|火炮/Guns|1944 年 2,400 门以上/2,400 or more in 1944|0|ger_gun
+@u il2|1944 年约 650–1,500 架/650–1,500 in 1944|0|飞机/Aircraft|1944 年约 140–370 架/140–370 in 1944|0|fw190
 @unote 城里和路上死去的居民另有约八十万到一百万人，绝大多数死于饥饿。/Between 800,000 and a million civilians also died, nearly all of them of hunger.
 @zh
 1941 年 9 月 8 日，德军占了拉多加湖边的一座小城，列宁格勒的陆路断了。北边是芬兰人。城里有两百五十来万人，四十万是孩子。希特勒不打算占它，命令写着：不接受投降，用饥饿和炮火把它从地上抹掉。
@@ -190,6 +193,8 @@ c|zhukov|S|su|*|39.6,55.6|朱可夫/Georgy Zhukov|西方面军/Western Front
 @B su 苏联/Soviet Union;stalin|斯大林/Joseph Stalin|留在城里/Stayed in the city;zhukov|朱可夫/Georgy Zhukov|西方面军/Western Front
 @u ger_inf|约 190 万/About 1.9 million|约 25–40 万/250,000–400,000|军队/Army|约 125 万，加上新来的预备队/About 1.25 million, then fresh reserves|约 65 万–100 万/650,000 to a million|sov_inf
 @u pz4d|约 1,000–1,700 辆/1,000–1,700|大半损失/Most of them|坦克/Tanks|约 1,000 辆/About 1,000|不详/Not recorded|t34
+@u ger_gun|约 14,000 门/c. 14,000|0|火炮/Guns|约 7,600 门/c. 7,600|0|sov_gun
+@u bf109|约 550 架可用/c. 550 serviceable|0|飞机/Aircraft|约 936 架，545 架可用/936, of which 545 serviceable|0|il2
 @zh
 1941 年 10 月 2 日，德军一百九十万人往莫斯科打，行动叫“台风”。一个星期，维亚济马和布良斯克外围了好几个苏联集团军，俘虏六十多万。古德里安的坦克开进奥廖尔的时候，街上的电车还在跑，乘客以为是自己人，朝他们招手。
 
@@ -266,6 +271,7 @@ c|rommel|D|de|*|28.57,30.58|隆美尔/Erwin Rommel|开打时在奥地利养病/O
 @B de 德国与意大利/Germany and Italy;rommel|隆美尔/Erwin Rommel|非洲装甲集团军/Panzer Army Africa;stumme|施图梅/Georg Stumme|代理司令，第二天心脏病死了/Acting commander, dead of a heart attack on the second day
 @u uk_inf|约 19.5 万/About 195,000|约 1.35 万/About 13,500|军队/Army|约 11.6 万/About 116,000|约 3–5.9 万，大半被俘/30,000–59,000, mostly prisoners|ger_inf
 @u sherman|约 1,000 辆/About 1,000|约 500，修好 300/About 500, of which 300 were repaired|坦克/Tanks|约 550 辆，一半是意大利的/About 550, half of them Italian|几乎全部/Nearly all|pz4
+@u hurri|约 530 架可用/c. 530 serviceable|0|飞机/Aircraft|约 480 架可用/c. 480 serviceable|0|bf109
 @zh
 北非的仗两年里在同一条海岸公路上来回跑了好几趟，谁离自己的港口近，谁就赢。1942 年夏天，隆美尔追到阿拉曼，离亚历山大港一百公里，开罗的英国机关烧文件，烧得满天飞纸灰。
 
@@ -341,6 +347,7 @@ c|model|D|de|12|21.7,54.4|莫德尔/Walter Model|来救火的/Sent to put out th
 @B de 德国/Germany;busch|布施/Ernst Busch|元帅，被撤/Field marshal, dismissed;model|莫德尔/Walter Model|接手的人/His successor
 @u sov_inf|约 170–230 万/1.7–2.3 million|约 77 万，18 万人死亡或失踪/About 770,000, of whom 180,000 dead or missing|军队/Army|约 85 万，后增援/About 850,000, then reinforced|约 40–45 万/400,000–450,000|ger_inf
 @u t34|约 4,000 辆/About 4,000|约 2,900/About 2,900|坦克与突击炮/Tanks and assault guns|约 500 辆/About 500|几乎全部/Nearly all|stug
+@u il2|约 5,300 架/c. 5,300|0|飞机/Aircraft|约 775–1,300 架/775–1,300|0|fw190
 @zh
 1944 年夏天，德国人料定苏联人要从南边的乌克兰打，把坦克都调到了那边。中央集团军群守着白俄罗斯，一公里不到一百来个人，几乎没有坦克。报告说对面火车很多，上头说是疑兵。
 

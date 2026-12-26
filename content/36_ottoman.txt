@@ -624,7 +624,7 @@ w|R|7|0|24.74,43.41 24.705,43.413 24.668,43.415||
 w|R|7|0|24.62,43.34 24.615,43.36 24.61,43.383|斯科别列夫攻南面多面堡/Skobelev takes two redoubts|s d=14,14 k=f:ru
 w|R|5|0|24.6,43.5 24.6,43.475 24.605,43.45|罗马尼亚军攻格里维察/Romanians, at Grivitsa|e d=-14,-6 k=f:ro48
 f|R|1|24.52,43.41 24.54,43.455 24.6,43.475 24.66,43.47 24.7,43.435 24.695,43.39 24.65,43.355 24.59,43.355 24.54,43.375 24.52,43.41|wall
-w|O|8|1|24.6,43.42 24.565,43.425 24.53,43.43|奥斯曼帕夏向西突围/Osman Pasha breaks out to the west|m d=0,-22 k=f:ott i=ot_inf,34,.4,-10,28,f
+w|O|8|1|24.6,43.42 24.565,43.425 24.53,43.43|奥斯曼帕夏向西突围/Osman Pasha breaks out to the west|m d=0,-22 k=f:ott
 x|1|24.54,43.428|
 p|普列文/Plevna|*|24.617,43.415|s d=8,10
 g|维特河/Vit|14|*|24.54,43.35|r=70 dk
@@ -635,7 +635,7 @@ c|totleben|R|ru|*|24.76,43.46|托特列边/Eduard Totleben|俄国工程兵将军
 @res 俄国与罗马尼亚胜/Russian and Romanian victory
 @A ott 奥斯曼/Ottomans;osmanpasha|奥斯曼·努里帕夏/Osman Nuri Pasha|守将/Commander
 @B ru 俄国与罗马尼亚/Russia and Romania;alexander2|亚历山大二世/Alexander II|俄国皇帝/Emperor of Russia;skobelev|斯科别列夫/Mikhail Skobelev|将军/General;totleben|托特列边/Eduard Totleben|将军/General
-@u ot_inf|约 40,000–48,000/40,000–48,000|约 25,000，其余被俘/c. 25,000, the rest captured|军队/Army|最多约 150,000/Up to 150,000|约 35,000–40,000/35,000–40,000|line18
+@u 0|约 40,000–48,000/40,000–48,000|约 25,000，其余被俘/c. 25,000, the rest captured|军队/Army|最多约 150,000/Up to 150,000|约 35,000–40,000/35,000–40,000|line18
 @zh
 1876 年保加利亚有人造反，奥斯曼的非正规军去平，在巴塔克一个地方，教堂里堆满了烧死的人，有位美国记者去看了，写出来登在伦敦的报纸上。前首相格莱斯顿写了本小册子，卖了二十万本，说叫土耳其人扛着铺盖滚出欧洲去。
 
@@ -733,7 +733,7 @@ Then they lost Libya, and nearly all the Balkans, and Salonica as well. In 1913 
 @st 杜姆卢珀纳尔合围/The trap at Dumlupınar|8月30日/30 Aug|1922.663|1922年8月30日/30 August 1922
 @st 直抵士麦那/To Smyrna|9月1–9日/1–9 Sept|1922.69|1922年9月9日/9 September 1922
 @col T=#a8322d G=#2f6ea5
-w|T|8|0|30.9,38.3 30.7,38.5 30.5,38.7|凯末尔的主力夜里集结/Kemal’s main force, moved up at night|s d=12,10 k=f:tr i=ot_inf,34,.3,30,-4,f
+w|T|8|0|30.9,38.3 30.7,38.5 30.5,38.7|凯末尔的主力夜里集结/Kemal’s main force, moved up at night|s d=12,10 k=f:tr
 w|T|7|0|30.4,38.35 30.25,38.5 30.1,38.65|骑兵钻过山口/Cavalry through the mountains|e d=-12,12
 b|G|0|g1|30.35,38.85|60,13|60|希腊军防线/Greek line|e d=-26,-14 k=f:gr
 w|T|7|1|30.5,38.8 30.2,38.85 30.0,38.87|合围/Closing in|s d=14,-12 k=f:tr
@@ -754,7 +754,7 @@ c|trikoupis|G|gr|*|28.6,39.3|特里库皮斯/Nikolaos Trikoupis|希腊军将军/
 @res 土耳其胜/Turkish victory
 @A tr 土耳其国民军/Turkish nationalists;kemal|穆斯塔法·凯末尔/Mustafa Kemal|总司令/Commander-in-chief;inonu|伊斯梅特帕夏/İsmet Pasha|西线司令/Western Front;fevzi|费夫齐帕夏/Fevzi Pasha|总参谋长/Chief of staff
 @B gr 希腊/Greece;hatzianestis|哈齐亚内斯蒂斯/Georgios Hatzianestis|总司令/Commander-in-chief;trikoupis|特里库皮斯/Nikolaos Trikoupis|将军/General
-@u ot_inf|约 100,000–200,000/100,000–200,000|约 13,000/c. 13,000|军队/Army|约 220,000/c. 220,000|约 50,000，另有大批被俘/c. 50,000, and many prisoners|0
+@u 0|约 100,000–200,000/100,000–200,000|约 13,000/c. 13,000|军队/Army|约 220,000/c. 220,000|约 50,000，另有大批被俘/c. 50,000, and many prisoners|0
 @zh
 一战打输了，1918 年 10 月停战。奥斯曼剩下的地方，协约国已经在地图上分好了，英国、法国、意大利各一块，亚美尼亚一块，海峡大家一起管。英国首相劳合·乔治喜欢希腊人，1919 年 5 月，希腊军队在士麦那上了岸，这座城一半是希腊人，在码头上拿花接他们。
 

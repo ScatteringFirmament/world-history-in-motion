@@ -88,8 +88,8 @@ c|rydz|P|pl|01|24.6,51.2|雷兹-希米格维/Edward Rydz-Śmigły|波军总司�
 @A de 德国与苏联/Germany and the USSR;brauchitsch|布劳希奇/Walther von Brauchitsch|德国陆军/German Army;guderian|古德里安/Heinz Guderian|第19军/XIX Corps
 @B pl 波兰/Poland;rydz|雷兹-希米格维/Edward Rydz-Śmigły|总司令/Commander-in-chief;kutrzeba|库特热巴/Tadeusz Kutrzeba|波兹南集团军/Army Poznań
 @u ger_inf|德军约 150 万，苏军约 47–80 万/Germans 1.5m, Soviets 470,000–800,000|德军死约 1.6 万，苏军死约 1,500/Dead: c. 16,000 German, c. 1,500 Soviet|兵力/Troops|约 95 万/c. 950,000|死约 6.6 万，被俘约 90 万/c. 66,000 dead, c. 900,000 captured|uk_inf
-@u pz3|德军约 2,750 辆/c. 2,750 German|损失约 240 辆以上/240 or more lost|坦克/Tanks|约 880 辆，多为超轻型/c. 880, mostly tankettes|大多损失/Most of them lost|0
-@u ju87|德军约 2,300 架/c. 2,300 German|损失约 285 架/c. 285 lost|飞机/Aircraft|约 400 架/c. 400|损失约 330 架/c. 330 lost|0
+@u pz3|德军约 2,750 辆/c. 2,750 German|损失约 240 辆以上/240 or more lost|坦克/Tanks|约 880 辆，多为超轻型/c. 880, mostly tankettes|大多损失/Most of them lost|vickers
+@u ju87|德军约 2,300 架/c. 2,300 German|损失约 285 架/c. 285 lost|飞机/Aircraft|约 400 架/c. 400|损失约 330 架/c. 330 lost|p11
 @zh
 8 月 23 日，里宾特洛甫飞到莫斯科，机场上挂着卐字旗，是从拍反纳粹电影的片场借来的。德国和苏联签了一份互不侵犯条约，后面还有一页不公开的，说好了波兰一家一半。这页纸苏联到 1989 年才承认有。
 
@@ -187,8 +187,8 @@ c|meretskov|R|su|0|36.6,61.4|梅列茨科夫/Kirill Meretskov|第7集团军/Seve
 @A fi 芬兰/Finland;mannerheim|曼纳海姆/C. G. E. Mannerheim|总司令/Commander-in-chief;siilasvuo|西拉斯沃/Hjalmar Siilasvuo|第9师/9th Division
 @B su 苏联/Soviet Union;timoshenko|铁木辛哥/Semyon Timoshenko|2 月起指挥/From January;meretskov|梅列茨科夫/Kirill Meretskov|第7集团军/Seventh Army
 @u ger_inf|约 30–34 万/300,000–340,000|死亡失踪约 2.6 万/c. 26,000 dead or missing|兵力/Troops|约 43–76 万，后期更多/425,000–760,000, later more|死亡失踪约 12.7 万/c. 127,000 dead or missing|sov_inf
-@u 0|32 辆/32|约 20–30 辆/20–30 lost|坦克/Tanks|约 2,500–6,500 辆/2,500–6,500|损失约 1,200–3,500 辆/1,200–3,500 lost|bt7
-@u 0|114 架/114|约 62 架/c. 62 lost|飞机/Aircraft|约 3,900 架/c. 3,900|损失约 260–500 架/260–500 lost|il2
+@u vickers|32 辆/32|约 20–30 辆/20–30 lost|坦克/Tanks|约 2,500–6,500 辆/2,500–6,500|损失约 1,200–3,500 辆/1,200–3,500 lost|bt7
+@u d21|114 架/114|约 62 架/c. 62 lost|飞机/Aircraft|约 3,900 架/c. 3,900|损失约 260–500 架/260–500 lost|i16
 g|曼纳海姆防线/Mannerheim Line|13|2|30.02,60.6|r=-27
 g|曼纳海姆防线/Mannerheim Line|12|01|29.0,60.9|r=-18 dk
 @zh
@@ -248,7 +248,7 @@ The Finns had no more shells, and no more men. The fighting was to stop at noon 
 w|D|5|0|6.8,55.3 3.4,58.6 4.6,63.4 10.6,67.4 16.2,68.35|第3山地师，十艘驱逐舰/3rd Mountain Division, ten destroyers|e d=-12,0 k=f:de
 w|D|4.5|0|7.2,55.6 4.6,58.4 5.0,61.9 9.5,63.6|
 w|D|4.5|0|7.6,55.9 5.8,58.2 5.0,60.2|
-w|D|6|0|11.6,55.0 11.4,57.0 10.8,58.6 10.65,59.45|“布吕歇尔”号驶向奥斯陆/Blücher, bound for Oslo|s d=14,4 k=f:de i=jp_ca,62,.35,60,-6,f
+w|D|6|0|11.6,55.0 11.4,57.0 10.8,58.6 10.65,59.45|“布吕歇尔”号驶向奥斯陆/Blücher, bound for Oslo|s d=14,4 k=f:de i=ger_ca,66,.35,60,-6,f
 w|D|5|0|9.3,54.75 9.2,55.7 9.9,57.0||
 g|丹麦/Denmark|14|12|9.2,56.1|
 x|0|10.6,59.67|奥斯卡堡/Oscarsborg
@@ -281,8 +281,8 @@ c|falkenhorst|D|de|*|24.4,57.4|法尔肯霍斯特/Nikolaus von Falkenhorst|德�
 @A de 德国/Germany;falkenhorst|法尔肯霍斯特/Nikolaus von Falkenhorst|陆军/Army;dietl|迪特尔/Eduard Dietl|第3山地师/3rd Mountain Division
 @B no 挪威与盟军/Norway and the Allies;haakon7|哈康七世/Haakon VII|国王/King;ruge|鲁格/Otto Ruge|挪军总司令/Norwegian commander;eriksen|埃里克森/Birger Eriksen|奥斯卡堡/Oscarsborg
 @u ger_inf|约 10 万人/c. 100,000|死亡失踪约 5,300 人/c. 5,300 dead or missing|兵力/Troops|挪军约 5.5 万，盟军约 3.8 万/c. 55,000 Norwegians, c. 38,000 Allies|死亡约 6,000 人以上/6,000 or more dead|uk_inf
-@u uboat|约 30 艘/c. 30|损失 6 艘/6 lost|潜艇/Submarines|约 20 艘/c. 20|损失 6 艘/6 lost|0
-@u jp_ca|几乎全部舰队/Nearly the whole fleet|巡洋舰 3 艘、驱逐舰 10 艘/3 cruisers, 10 destroyers|军舰/Warships|英国本土舰队等/The Home Fleet and others|航母 1 艘、巡洋舰 2 艘、驱逐舰 9 艘/1 carrier, 2 cruisers, 9 destroyers|bb05
+@u uboat|约 30 艘/c. 30|损失 6 艘/6 lost|潜艇/Submarines|约 20 艘/c. 20|损失 6 艘/6 lost|uk_sub
+@u ger_ca|几乎全部舰队/Nearly the whole fleet|巡洋舰 3 艘、驱逐舰 10 艘/3 cruisers, 10 destroyers|军舰/Warships|英国本土舰队等/The Home Fleet and others|航母 1 艘、巡洋舰 2 艘、驱逐舰 9 艘/1 carrier, 2 cruisers, 9 destroyers|uk_bb
 @zh
 德国炼钢要瑞典的铁矿石，冬天波罗的海结冰，矿石走挪威的纳尔维克，贴着海岸运回来。英国人想掐断它，4 月 8 日去挪威的水道里布雷。德国人想保住它，4 月 9 日去占挪威。两边在海上几乎碰了头，谁也没弄明白对方要干什么。四天前张伯伦刚说过，希特勒没赶上车。
 

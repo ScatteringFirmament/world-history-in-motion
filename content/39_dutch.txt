@@ -482,6 +482,9 @@ w|D|6|1|5.85,51.5 5.72,51.55 5.6,51.6|德军两侧截路/The Germans cut the roa
 w|D|6|1|5.2,51.65 5.35,51.65 5.5,51.63||
 w|D|7|1|6.15,52.05 6.03,52.0 5.93,51.985|两个党卫军装甲师残部/Two SS panzer divisions|s d=12,-10 k=f:de
 i|tiger|64|1|6.3,52.055|f
+i|horsa|66|0|5.45,52.18|
+i|c47|72|0|5.40,51.72|
+i|sherman|56|0|5.58,51.24|
 x|0|5.912,51.975|阿纳姆桥/Arnhem bridge
 x|1|5.862,51.852|奈梅亨桥/Nijmegen bridge
 w|A|6|2|5.82,51.99 5.82,51.97 5.82,51.94|夜里渡河撤回/Back over the river at night|e d=-18,10 dash k=f:uk
@@ -499,6 +502,9 @@ c|model|D|de|*|6.2,51.85|莫德尔/Walter Model|德国B集团军群/German Army 
 @A uk 英、美、波/British, Americans and Poles;montgomery|蒙哥马利/Bernard Montgomery|统帅/Commander;frost|约翰·弗罗斯特/John Frost|守桥的中校/Lieutenant-colonel at the bridge;sosabowski|索萨博夫斯基/Stanisław Sosabowski|波兰伞兵旅/Polish Parachute Brigade
 @B de 德国/Germany;model|莫德尔/Walter Model|元帅/Field marshal;bittrich|比特里希/Wilhelm Bittrich|装甲军长/Panzer corps commander
 @u uk_inf|空降约 41,600，地面约 50,000/c. 41,600 airborne, c. 50,000 on the ground|约 15,000–17,000/15,000–17,000|军队/Army|约 100,000/c. 100,000|约 6,000–13,000/6,000–13,000|ger_inf
+@u sherman|多为“谢尔曼”/Mostly Shermans|约 88 辆/c. 88 lost|坦克/Tanks|几十辆，后来增援/A few dozen, later more|约 30 辆，含自行火炮/c. 30, with SP guns|panther
+@u c47|运输机约 1,550 架/c. 1,550 transports|约 377 架，含滑翔机/c. 377, with gliders|飞机/Aircraft|数字不一/Figures vary|约 159 架/c. 159|fw190
+@u horsa|第一天约 480 架/c. 480 on the first day|0|滑翔机/Gliders|0|0|0
 @zh
 1944 年 9 月初，盟军一路跑过法国，跑到比利时，荷兰人站在路边等着挥旗子，那天叫疯狂的星期二。跑到边境，汽油没有了。
 

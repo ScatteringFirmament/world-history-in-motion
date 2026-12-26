@@ -53,6 +53,7 @@ c|rommel|D|de|1|-0.1,49.1|隆美尔/Erwin Rommel|B 集团军群/Army Group B
 @A us48 盟军/Allies;eisenhower|艾森豪威尔/Dwight D. Eisenhower|最高统帅/Supreme commander;montgomery|蒙哥马利/Bernard Montgomery|第21集团军群/21st Army Group;bradley|布莱德利/Omar Bradley|美国第1集团军/US First Army
 @B de 德军/Germans;rundstedt|伦德施泰特/Gerd von Rundstedt|西线总司令/Commander-in-Chief West;rommel|隆美尔/Erwin Rommel|B 集团军群/Army Group B
 @u us_inf|当天约 15.6 万，到 8 月底超过 200 万/156,000 on the day, over 2m by late August|伤亡约 21–23 万/210,000–230,000 casualties|兵力/Troops|当地约 5 万，先后约 64 万/c. 50,000 there on the day, 640,000 in all|伤亡被俘约 29–45 万/290,000–450,000 lost|ger_inf
+@u sherman|约 8,700 辆，含歼击车/c. 8,700, with tank destroyers|约 2,600–3,600 辆/2,600–3,600 lost|坦克/Tanks|约 2,300 辆，含强击火炮/c. 2,300, with assault guns|约 1,000–1,500 辆/1,000–1,500 lost|panther
 @u us_dd|近 7,000 艘/Nearly 7,000|0|舰船/Ships|0|0|0
 @u p47|约 11,600 架/c. 11,600|损失约 4,100 架/c. 4,100 lost|飞机/Aircraft|当天只飞了约 320 架次/Some 320 sorties on the day|约 2,100 架/c. 2,100 lost|fw190
 @unote 6 月 6 日当天，盟军确认死亡 4,414 人。/On 6 June itself 4,414 Allied dead have been confirmed by name.
@@ -151,6 +152,7 @@ c|bradley|U|us48|02|4.95,49.8|布莱德利/Omar Bradley|第12集团军群/12th A
 @B de 德军/Germans;model|莫德尔/Walter Model|B 集团军群/Army Group B;manteuffel|曼陀菲尔/Hasso von Manteuffel|第5装甲集团军/Fifth Panzer Army;rundstedt|伦德施泰特/Gerd von Rundstedt|西线总司令/Commander-in-Chief West
 @u us_inf|最初约 23 万，最多约 70 万/c. 230,000 at first, 700,000 at most|美军伤亡约 8.1–8.9 万，其中死 1.9 万/81,000–89,000 US casualties, 19,000 killed|兵力/Troops|最初约 41 万，最多约 45 万/c. 410,000 at first, 450,000 at most|伤亡约 6.3–9.8 万/63,000–98,000 casualties|ger_inf
 @u sherman76|最初约 480 辆，后期约 2,400 辆/c. 480 at first, 2,400 later|约 730 辆/c. 730 lost|坦克/Tanks|约 560 辆，另有强击火炮约 670 辆/c. 560, and 670 assault guns|约 530–560 辆装甲车辆/530–560 armoured vehicles lost|tiger2
+@u p47|0|约 650–1,000 架/650–1,000 lost|飞机/Aircraft|0|约 800 架以上/800 or more lost|fw190
 @zh
 1944 年 12 月，盟军都觉得仗打完了，就差过个节。阿登山区一百多公里宽的正面，放了四个师，两个是打残了来休养的，两个是刚到的新兵。那儿安静得叫“鬼前线”，军官的太太都可以来。
 
@@ -209,7 +211,7 @@ Nineteen thousand Americans had been killed. They had no bloodier battle in that
 @st 佩斯巷战/The fight for Pest|1945年1月1–18日/1–18 Jan 1945|1945.04|1945年1月15日/15 January 1945
 @st 城堡山突围/Castle Hill|1月19日–2月13日/19 Jan – 13 Feb|1945.11|1945年2月11日/11 February 1945
 @col R=#b5202a D=#45494e H=#4c7a3f
-w|R|7|0|18.55,47.15 18.6,47.35 18.78,47.47|托尔布欣乌克兰第3方面军/Tolbukhin, 3rd Ukrainian Front|m d=20,28 k=f:su i=t34,64,.35,0,-34,f
+w|R|7|0|18.55,47.15 18.6,47.35 18.78,47.47|托尔布欣乌克兰第3方面军/Tolbukhin, 3rd Ukrainian Front|m d=20,28 k=f:su i=t3485,64,.35,0,-34,f
 w|R|6|0|18.5,47.35 18.55,47.55 18.7,47.75|往埃斯泰尔戈姆合围/To close the ring|e d=-12,-14
 w|R|7|0|19.95,47.65 19.6,47.6 19.25,47.54|马利诺夫斯基乌克兰第2方面军/Malinovsky, 2nd Ukrainian Front|m d=0,-28 k=f:su
 w|R|6|0|19.3,47.95 19.05,47.92 18.8,47.83||
@@ -241,6 +243,8 @@ c|pfeffer|D|de|12|18.76,47.44|普费弗-维尔登布鲁赫/Karl Pfeffer-Wildenbr
 @A su 苏联与罗马尼亚/USSR and Romania;malinovsky|马利诺夫斯基/Rodion Malinovsky|乌克兰第2方面军/2nd Ukrainian Front;tolbukhin|托尔布欣/Fyodor Tolbukhin|乌克兰第3方面军/3rd Ukrainian Front
 @B de 德国与匈牙利/Germany and Hungary;pfeffer|普费弗-维尔登布鲁赫/Karl Pfeffer-Wildenbruch|德军/Germans;hindy|欣迪/Iván Hindy|匈军/Hungarians
 @u sov_inf|围城约 17 万以上/170,000 or more in the siege|死亡失踪约 8 万（整场会战）/c. 80,000 dead or missing (whole offensive)|兵力/Troops|约 7.9 万/c. 79,000|几乎全部，死约 4–5 万/Almost all, 40,000–50,000 of them killed|ger_inf
+@u t3485|数字不一/Figures vary|0|坦克/Tanks|城里约 125 辆，含强击火炮/c. 125 in the city, with assault guns|全部/All lost|panther
+@u sov_gun|攻城约 1,000 门/c. 1,000 at the siege|0|火炮/Guns|城里约 490 门/c. 490 in the city|全部/All lost|ger_gun
 @unote 平民死亡约 3.8 万人，其中包括被箭十字党杀害的犹太人。/About 38,000 civilians died, among them Jews murdered by the Arrow Cross.
 @zh
 布达佩斯人没觉得会打到这儿来，剧院照演，咖啡馆照开。匈牙利本来想退出战争，10 月摄政王霍尔蒂在广播里宣布停火，当天就给德国人绑了儿子、抓了起来，换上本地的箭十字党。
@@ -324,6 +328,7 @@ c|weidling|D|de|2|13.255,52.49|魏德林/Helmuth Weidling|柏林城防司令/Com
 @B de 德军/Germans;heinrici|海因里希/Gotthard Heinrici|维斯瓦集团军群/Army Group Vistula;weidling|魏德林/Helmuth Weidling|柏林城防/Berlin garrison
 @u sov_inf|约 250 万人/c. 2.5 million|死亡失踪约 8.1 万，伤 28 万/c. 81,000 dead or missing, 280,000 wounded|兵力/Troops|约 77 万人/c. 770,000|死约 9–10 万，被俘约 48 万/90,000–100,000 dead, c. 480,000 captured|ger_inf
 @u is2|约 6,250 辆/c. 6,250|约 2,000 辆/c. 2,000 lost|坦克与自行火炮/Tanks and SP guns|约 1,500 辆/c. 1,500|几乎全部/Nearly all|stug
+@u la5|约 7,500 架/c. 7,500|约 900 架/c. 900 lost|飞机/Aircraft|约 2,200 架/c. 2,200|0|fw190
 @u bm13|约 41,600 门/c. 41,600|约 2,100 门/c. 2,100 lost|火炮/Guns|约 9,300 门/c. 9,300|0|ger_gun
 @unote 柏林平民死亡约两万两千人以上，另有大量妇女遭到强奸，估计约十万人。/At least 22,000 civilians died in the city. A great many women were raped, perhaps 100,000.
 @zh

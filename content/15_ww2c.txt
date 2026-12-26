@@ -154,6 +154,7 @@ c|arnim|D|de|3|12.4,36.4|阿尼姆/Hans-Jürgen von Arnim|轴心国军司令/Axi
 @B de 轴心国/Axis;rommel|隆美尔/Erwin Rommel|到 3 月 9 日/Until 9 March;arnim|阿尼姆/Hans-Jürgen von Arnim|接任/His successor
 @u us_inf|约 50 万人/c. 500,000|伤亡约 7.6 万人/c. 76,000 casualties|兵力/Troops|最多约 35 万人/350,000 at most|伤亡被俘约 29–36 万人/290,000–360,000 lost|ger_inf
 @u sherman|约 1,800 辆以上/1,800 or more|0|坦克/Tanks|约 500 辆/c. 500|大部分损失/Most of them lost|pz4d
+@u spit|1943 年初约 480 架/c. 480 in early 1943|0|飞机/Aircraft|1943 年初约 690 架/c. 690 in early 1943|0|bf109
 g|马雷特防线/Mareth Line|13|2|10.55,33.56|
 @zh
 1942 年 11 月 8 日，十万英美军队在摩洛哥和阿尔及利亚上岸。那地方归法国维希政府管，美国人怕法国人恨英国人，叫有些英国兵换上美国军服，还准备了大喇叭喊，别开枪，我们是你们的朋友！有的地方还是打了三天。
@@ -240,6 +241,7 @@ c|montgomery|E|uk|*|16.7,37.45|蒙哥马利/Bernard Montgomery|第8集团军/Eig
 @B it61 轴心国/Axis;guzzoni|古佐尼/Alfredo Guzzoni|意大利第6集团军/Italian Sixth Army;hube|胡贝/Hans-Valentin Hube|第14装甲军/XIV Panzer Corps
 @u us_inf|约 46.7 万人/c. 467,000|伤亡约 2.4 万人/c. 24,000 casualties|兵力/Troops|意军约 23 万，德军约 6 万/c. 230,000 Italians, 60,000 Germans|伤亡约 3 万，被俘约 14 万/c. 30,000 casualties, 140,000 captured|ger_inf
 @u sherman|约 600 辆/c. 600|0|坦克/Tanks|约 260 辆/c. 260|0|tiger
+@u spit|约 3,500–5,000 架/3,500–5,000|0|飞机/Aircraft|约 1,400–1,800 架/1,400–1,800|0|bf109
 @u us_dd|约 3,200 艘舰船/c. 3,200 ships and craft|0|舰船/Ships|0|0|0
 @zh
 谁看地图都知道，打完突尼斯，下一个就是西西里。丘吉尔说，除了该死的傻瓜，人人都知道是西西里。所以得让希特勒当一回傻瓜。

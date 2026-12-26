@@ -16,10 +16,10 @@
 | T-34 车体 | [Federico Oviedo](https://sketchfab.com/3d-models/t-34-85-soviet-tank-58d1ec1a786f4065a504da5ccf6fc7b5)，经 animagus32/ww2-tank-battle | CC BY 4.0 |
 | T-34/76 炮塔、Sd.Kfz. 251、leFH 18、ZiS-3 | [Spring: 1944](https://github.com/spring1944/spring1944) | **CC BY-NC 3.0，仅限非商业** |
 | 九九舰爆、Ju 87、MS.406、He 111、伊尔-2 | [FlightGear FGAddon](https://sourceforge.net/p/flightgear/fgaddon/) | GPL |
-| 九七式中战车、一式战 | [Spring: 1944](https://github.com/spring1944/spring1944) | **CC BY-NC 3.0，仅限非商业** |
+| C-47、霍萨滑翔机、菲亚特 CR.42、九七式中战车、一式战 | [Spring: 1944](https://github.com/spring1944/spring1944) | **CC BY-NC 3.0，仅限非商业** |
 | 飓风战斗机 | [FlightGear FGAddon](https://sourceforge.net/p/flightgear/fgaddon/) | GPL |
 | 卡尔臼炮 | 本项目绘制，外形和尺寸参考 [Konrad Lackerbeck 拍的模型侧面照](https://commons.wikimedia.org/wiki/File:M%C3%B6rser_Karl_(Modell).jpg)（CC BY-SA 2.5），炮管改成 60 厘米型并抬高 | CC BY-SA 4.0 |
-| 步兵、VII C 型潜艇、虎式、突击虎、十五世纪的士兵火炮和战船等其余剪影 | 本项目绘制；钢盔轮廓参考实物照片 | |
+| 步兵、VII C 型潜艇、T 级潜艇、虎式、虎王、豹式、突击虎、T-34/85、“马蒂尔达”、“十字军”、维克斯六吨、M13/40、伊-16、九七式战斗机、PZL P.11、福克 D.XXI、P-40、希佩尔级、“厌战”号、“铁公爵”级、“国王”级、FK 96 与 18 磅炮、十五世纪的士兵火炮和战船等其余剪影 | 本项目绘制；钢盔轮廓参考实物照片 | |
 
 古代到近代早期的士兵、骑兵、战象、弩炮、战船等剪影，用 [0 A.D.](https://github.com/0ad/0ad)（Wildfire Games）和它的模组 [Millennium A.D.](https://github.com/0ADMods/millenniumad) 的模型摆好姿势再投影，原素材 **CC BY-SA 3.0**，这些剪影也按 CC BY-SA 3.0 提供。近代军服、火炮、早期飞机坦克由本项目在这些人体模型上拼装。
 

@@ -349,7 +349,7 @@ Lenin said that it was a dirty peace and wouldn’t last. Eight months later Ger
 @col G=#4b5056 E=#a5342a F=#24458f
 w|G|7|0|3.35,50.12 3.15,50.13 2.98,50.13|第十七集团军/Seventeenth Army|s d=12,-6 k=f:gem
 w|G|7|0|3.45,49.98 3.25,49.97 3.05,49.97|第二集团军/Second Army|s d=12,-4 i=ger_inf,28,.3,20,-32
-w|G|9|0|3.5,49.82 3.3,49.8 3.1,49.77|第十八集团军/Eighteenth Army|s d=12,10 k=f:gem i=gun_siege,54,.1,40,24
+w|G|9|0|3.5,49.82 3.3,49.8 3.1,49.77|第十八集团军/Eighteenth Army|s d=12,10 k=f:gem i=fk96,54,.1,40,24
 b|E|0|e1|2.93,50.06|14,90|10|第三集团军/Third Army|e d=-14,-10 k=f:uk
 b|E|0|e2|3.0,49.83|14,90|10|第五集团军/Fifth Army|e d=-14,10 k=f:uk
 w|G|7|1|3.0,50.05 2.85,50.03 2.68,50.01||
@@ -370,7 +370,7 @@ c|gough|E|uk|0|2.7,49.75|高夫/Hubert Gough|第五集团军/Fifth Army
 @A gem 德国/Germany;ludendorff|鲁登道夫/Erich Ludendorff|总指挥/In command;hutier|胡蒂尔/Oskar von Hutier|第十八集团军/Eighteenth Army
 @B uk 英国与法国/Britain and France;haig|黑格/Douglas Haig|英军总司令/British commander-in-chief;foch|福煦/Ferdinand Foch|联军总司令/Allied commander-in-chief
 @u ger_inf|72 个师/72 divisions|约 24 万/About 240,000|军队/Army|英军 26 个师，后加法军/26 British divisions, then French|约 25.5 万/About 255,000|uk_inf
-@u gun_siege|约 6,600 门/About 6,600|不详/Not recorded|火炮/Guns|约 2,800 门/About 2,800|约 1,300 门/About 1,300|gun18
+@u fk96|约 6,600 门/About 6,600|不详/Not recorded|火炮/Guns|约 2,800 门/About 2,800|约 1,300 门/About 1,300|br18
 @zh
 俄国退出了，德国从东边调回来几十个师，有几个月时间西线人比对方多。美国人正在坐船来，一个月二十几万。鲁登道夫说，要打就是现在。有人问他，要是打不成呢？他说，那德国就完了。
 
