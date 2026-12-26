@@ -19,7 +19,7 @@
 | 九七式中战车、一式战 | [Spring: 1944](https://github.com/spring1944/spring1944) | **CC BY-NC 3.0，仅限非商业** |
 | 飓风战斗机 | [FlightGear FGAddon](https://sourceforge.net/p/flightgear/fgaddon/) | GPL |
 | 卡尔臼炮 | 本项目绘制，外形和尺寸参考 [Konrad Lackerbeck 拍的模型侧面照](https://commons.wikimedia.org/wiki/File:M%C3%B6rser_Karl_(Modell).jpg)（CC BY-SA 2.5），炮管改成 60 厘米型并抬高 | CC BY-SA 4.0 |
-| 步兵、VII C 型潜艇、突击虎、十五世纪的士兵火炮和战船等其余剪影 | 本项目绘制；钢盔轮廓参考实物照片 | |
+| 步兵、VII C 型潜艇、虎式、突击虎、十五世纪的士兵火炮和战船等其余剪影 | 本项目绘制；钢盔轮廓参考实物照片 | |
 
 古代到近代早期的士兵、骑兵、战象、弩炮、战船等剪影，用 [0 A.D.](https://github.com/0ad/0ad)（Wildfire Games）和它的模组 [Millennium A.D.](https://github.com/0ADMods/millenniumad) 的模型摆好姿势再投影，原素材 **CC BY-SA 3.0**，这些剪影也按 CC BY-SA 3.0 提供。近代军服、火炮、早期飞机坦克由本项目在这些人体模型上拼装。
 

@@ -119,9 +119,9 @@ The German radio played solemn music for three days.
 w|E|6|0|7.2,36.85 8.2,36.75 9.3,36.75|安德森第1集团军/Anderson, First Army|m d=-10,-24 k=f:uk
 w|U|5|0|7.0,36.3 8.2,36.45 9.4,36.65|美军一部/Some Americans|e d=-2,20 k=us1
 w|D|6|0|11.9,37.55 11.2,37.3 10.35,36.95|空运和船运/By air and sea|s d=12,-4 k=f:de i=he111,60,.4,58,10,n
-w|D|5|0|10.1,36.8 9.8,36.75 9.65,36.7|第10装甲师/10th Panzer Div.|s d=14,14 k=pz10
+w|D|5|0|10.1,36.8 9.8,36.75 9.65,36.7|第10装甲师/10th Panzer Div.|s d=14,14 k=pz10 i=tiger,64,.3,34,64,f
 w|D|7|1|9.9,34.95 9.4,35.0 8.9,35.15 8.6,35.35|隆美尔，第21装甲师/Rommel, 21st Panzer Div.|s d=14,4 k=pz21 i=pz4d,66,.35,10,38,n
-w|D|6|1|9.7,35.35 9.2,35.45 8.75,35.6|第10装甲师/10th Panzer Div.|s d=12,-6 k=pz10
+w|D|6|1|9.7,35.35 9.2,35.45 8.75,35.6|第10装甲师/10th Panzer Div.|s d=12,-6 k=pz10 i=tiger,64,.4,0,-34,f
 w|D|4.5|1|9.2,34.45 8.8,34.7 8.6,35.0|意军“半人马座”师/Italian Centauro Div.|s d=14,8 k=f:it61
 b|U|1|us|8.3,35.45|36,12|65|弗雷登多尔第2军/Fredendall, II Corps|e d=-16,-8 k=us1
 x|1|8.62,35.26|卡塞林山口/Kasserine Pass

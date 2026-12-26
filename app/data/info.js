@@ -27,7 +27,7 @@ add('Kingdom of Prussia',{f:[[1803,'pru']],t:['国王','King'],c:['柏林','Berl
 add('North German Confederation',{f:'gem',t:['联邦主席','President'],c:['柏林','Berlin'],r:P('1867 威廉一世|William I')});
 add('German Empire',{f:'gem',t:['皇帝','Emperor'],c:['柏林','Berlin'],r:P('1871 威廉一世|William I;1888 威廉二世|William II')});
 add('Weimar Republic',{f:[[1919,'wei'],[1933.2,'gem'],[1935.7,'de']],t:['总统','President'],c:['柏林','Berlin'],r:P('1919 艾伯特|Friedrich Ebert;1925 兴登堡|Paul von Hindenburg;1934 希特勒（元首）|Adolf Hitler (Führer)')});
-add('Nazi Germany',{f:[[1933,'gem'],[1935.7,'de']],t:['元首','Führer'],c:['柏林','Berlin'],r:P('1933 阿道夫·希特勒|Adolf Hitler;1945 邓尼茨|Karl Dönitz')});
+add('Nazi Germany',{f:[[1933,'gem'],[1935.7,'de']],t:['元首','Führer'],c:['柏林','Berlin'],r:P('1933 阿道夫·希特勒|Adolf Hitler;1945.33 邓尼茨|Karl Dönitz')});
 add('Grand Principality of Moscow',{t:['大公','Grand Prince'],c:['莫斯科','Moscow'],r:P('1283 丹尼尔|Daniel;1325 伊凡一世“钱袋”|Ivan I Moneybag;1359 德米特里·顿斯科伊|Dmitry Donskoy;1389 瓦西里一世|Vasily I;1425 瓦西里二世|Vasily II;1462 伊凡三世|Ivan III;1505 瓦西里三世|Vasily III;1533 伊凡四世|Ivan IV')});
 add('Tsardom of Russia',{f:[[1693,'ru']],t:['沙皇','Tsar'],c:[[1547,'莫斯科','Moscow'],[1712,'圣彼得堡','Saint Petersburg']],r:P('1547 伊凡四世“雷帝”|Ivan IV the Terrible;1584 费奥多尔一世|Feodor I;1598 鲍里斯·戈杜诺夫|Boris Godunov;1605 混乱时期|Time of Troubles;1613 米哈伊尔|Michael;1645 阿列克谢|Alexis;1676 费奥多尔三世|Feodor III;1682 彼得一世|Peter I')});
 add('Russian Empire',{f:[[1721,'ru'],[1858,'ru2'],[1883,'ru']],t:['皇帝','Emperor'],c:[[1721,'圣彼得堡','Saint Petersburg']],r:P('1721 彼得一世|Peter I;1725 叶卡捷琳娜一世|Catherine I;1727 彼得二世|Peter II;1730 安娜|Anna;1741 伊丽莎白|Elizabeth;1762 叶卡捷琳娜二世|Catherine II;1796 保罗一世|Paul I;1801 亚历山大一世|Alexander I;1825 尼古拉一世|Nicholas I;1855 亚历山大二世|Alexander II;1881 亚历山大三世|Alexander III;1894 尼古拉二世|Nicholas II')});

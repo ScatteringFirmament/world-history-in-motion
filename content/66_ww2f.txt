@@ -119,7 +119,7 @@ In May 1944 the Red Army came back, and took the city in five days. What was lef
 @eb A hundred and fifty thousand Italians invaded Egypt, went sixty miles, and stopped to build themselves camps. The British had thirty-six thousand men and meant to fight for five days. They went on for two months, and took a hundred and thirty thousand prisoners.
 @key United Kingdom|1940
 @st 西迪巴拉尼/Sidi Barrani|1940年12月9–16日/9–16 Dec 1940|1940.94|1940年12月9日/9 December 1940|compass1940e
-@st 巴迪亚与图卜鲁格/Bardia and Tobruk|1941年1月3–22日/3–22 Jan 1941|1941.03|1941年1月/January 1941|compass1940e
+@st 巴迪亚与托布鲁克/Bardia and Tobruk|1941年1月3–22日/3–22 Jan 1941|1941.03|1941年1月/January 1941|compass1940e
 @st 贝达富姆/Beda Fomm|2月4–9日/4–9 Feb|1941.1|1941年2月6日/6 February 1941
 @col E=#8a6a1e I=#4c7a52
 w|E|7|0|27.2,31.2 26.6,31.28 26.15,31.38 25.95,31.52|第4印度师/4th Indian Division|m d=-60,-18 k=f:uk i=uk_inf,28,.3,0,-34
@@ -132,7 +132,7 @@ w|E|7|1|24.95,31.75 24.5,31.85 24.05,32.0|
 w|E|6|1|24.8,31.4 24.2,31.6 23.7,31.95|第7装甲师/7th Armoured Division|s d=4,26 k=f:uk
 w|I|5|1|23.7,32.15 23.2,32.4 22.75,32.68|沿海岸西撤/West along the coast|s d=0,-26 k=f:it61 dash
 x|1|25.09,31.76|巴迪亚/Bardia
-x|1|23.96,32.07|图卜鲁格/Tobruk
+x|1|23.96,32.07|托布鲁克/Tobruk
 w|E|7|2|22.3,32.1 21.5,31.75 20.9,31.45 20.45,31.42|第7装甲师横穿沙漠/7th Armoured across the desert|s d=6,26 k=f:uk
 w|E|6|2|22.6,32.7 21.7,32.75 20.6,32.4|澳大利亚第6师/6th Australian Division|s d=12,-10 k=f:uk
 w|I|6|2|20.2,32.35 20.02,31.95 20.15,31.6 20.32,31.45|第10集团军/Tenth Army|e d=-10,-6 k=f:it61
@@ -140,8 +140,8 @@ x|2|20.38,31.42|贝达富姆/Beda Fomm
 w|E|4|2|20.3,31.15 19.9,30.7 19.35,30.35|到阿盖拉停下/Halt at El Agheila|m d=60,24 dash
 p|马特鲁港/Mersa Matruh|0|27.24,31.35|s d=-10,-14
 p|西迪巴拉尼/Sidi Barrani|0|25.91,31.61|s d=8,-12
-p|图卜鲁格/Tobruk|0|23.96,32.08|s d=6,-10
-p|图卜鲁格/Tobruk|2|23.96,32.08|s d=6,-10
+p|托布鲁克/Tobruk|0|23.96,32.08|s d=6,-10
+p|托布鲁克/Tobruk|2|23.96,32.08|s d=6,-10
 p|德尔纳/Derna|12|22.64,32.76|s d=6,-10
 p|班加西/Benghazi|*|20.07,32.12|s d=10,0
 p|梅基利/Mechili|2|22.27,32.16|s d=8,4
@@ -173,9 +173,9 @@ c|bergonzoli|I|it61|2|19.35,31.75|贝尔贡佐利/Annibale Bergonzoli|“电胡�
 --
 五天到了，奥康纳接着往前走。韦维尔却把第 4 印度师调去了东非，换来澳大利亚第 6 师，这个师还没有打过仗。
 
-守巴迪亚的是贝尔贡佐利将军，红胡子往两边翘，兵们叫他“电胡子”。墨索里尼发电报来，说相信电胡子会守到最后。1 月 3 日天没亮，澳大利亚人冲过铁丝网，有的连队唱着歌，唱的是《绿野仙踪》里的那首“我们去找魔法师”。三天抓了四万人。电胡子没有抓着，他带了几个人白天躲在山洞里，晚上走路，走了五天，一百多公里，走到了图卜鲁格。
+守巴迪亚的是贝尔贡佐利将军，红胡子往两边翘，兵们叫他“电胡子”。墨索里尼发电报来，说相信电胡子会守到最后。1 月 3 日天没亮，澳大利亚人冲过铁丝网，有的连队唱着歌，唱的是《绿野仙踪》里的那首“我们去找魔法师”。三天抓了四万人。电胡子没有抓着，他带了几个人白天躲在山洞里，晚上走路，走了五天，一百多公里，走到了托布鲁克。
 
-22 日图卜鲁格也打下来了，电胡子又先走了一步。澳大利亚人要在市中心升旗，找不到旗，一个兵把自己的宽边帽升了上去。
+22 日托布鲁克也打下来了，电胡子又先走了一步。澳大利亚人要在市中心升旗，找不到旗，一个兵把自己的宽边帽升了上去。
 --
 剩下的意大利军队沿着海边公路往西跑。公路绕着一个大鼓包走，奥康纳看看地图，叫装甲师从鼓包的根上横着穿过去，两百多公里，全是石头，没有路。坦克一路坏一路丢。最快的两千人换上轮子车先走，2 月 5 日中午到了海边的公路上，把炮架好。半个钟头以后，意大利人的队伍来了。
 
@@ -334,15 +334,15 @@ What they said at the window was often: “Ten years, without the right to corre
 
 In November 1938 Stalin ordered it to stop. Some people had gone too far, he said. Yezhov lost his post, and later he was shot as well. There was a photograph of him with Stalin beside a canal. When it was printed again there was only water where he had stood. According to the Soviet archives more than 680,000 people were shot in those two years, and more than 600,000 others were sentenced to camps and prisons. There are over three hundred lists with Stalin’s own signature. Most of the families had to wait until the fifties, and then they got a piece of paper. The sentence had been set aside, it said, because no crime had been committed.
 
-=== rommel1941
-@meta 1941.12|1941年2月12日–1942年6月21日|12 February 1941 – 21 June 1942|b|隆美尔在北非|Rommel in the Desert|第二次世界大战|The Second World War|23.96,32.07|DE IT EN CW
-@zb 命令叫他守住，别打。他看完电报，说柏林给了他完全的自由。
-@eb His orders were to stay where he was. He read the telegram from Berlin, and said that it gave him a free hand.
+=== tobruk1942
+@meta 1942.47|1941年2月12日–1942年6月21日|12 February 1941 – 21 June 1942|b|托布鲁克陷落|The fall of Tobruk|第二次世界大战|The Second World War|23.96,32.07|DE IT EN CW
+@zb 头一回，隆美尔在城外守了八个月，没有进去。过了半年再来，一天就够了。
+@eb The first time, Rommel was outside it for eight months and never got in. Six months later he came back, and it took him a day.
 @key Nazi Germany|1941
 @st 第一次进攻/The first advance|1941年2–4月/Feb–Apr 1941|1941.23|1941年3月24日/24 March 1941|compass1940
-@st 图卜鲁格围城/The siege of Tobruk|1941年4–12月/Apr–Dec 1941|1941.28|1941年4月11日/11 April 1941|compass1940e
+@st 托布鲁克围城/The siege of Tobruk|1941年4–12月/Apr–Dec 1941|1941.28|1941年4月11日/11 April 1941|compass1940e
 @st 加扎拉/Gazala|1942年5–6月/May–June 1942|1942.4|1942年5月26日/26 May 1942|gazala1942
-@st 图卜鲁格陷落/The fall of Tobruk|6月20–21日/20–21 June|1942.47|1942年6月20日/20 June 1942|gazala1942
+@st 总攻/The assault|6月20–21日/20–21 June|1942.47|1942年6月20日/20 June 1942|gazala1942
 @col E=#8a6a1e D=#45494e I=#4c7a52 F=#2f5a96
 w|D|8|0|19.2,30.28 19.7,30.45 20.15,30.8 20.12,31.5 20.1,32.0|第5轻装师/5th Light Division|s d=14,-6 k=f:de
 w|D|7|0|20.4,30.95 21.3,31.3 22.0,31.75 22.25,32.08|穿过沙漠到梅基利/Across the desert to Mechili|s d=12,14
@@ -356,7 +356,7 @@ w|E|6|1|26.3,31.42 25.8,31.47 25.35,31.47|战斧行动，6月/Operation Battleax
 w|E|8|1|26.1,30.85 25.2,31.05 24.5,31.4 24.12,31.85|十字军行动，11月/Operation Crusader, November|s d=-60,24 k=f:uk
 w|D|5|1|24.3,31.62 24.7,31.4 25.05,31.28 25.4,31.32|冲到边境/Dash to the wire|s d=-20,-18 dash
 i|pz3|56|1|23.62,31.5|
-x|1|23.96,32.07|图卜鲁格/Tobruk
+x|1|23.96,32.07|托布鲁克/Tobruk
 x|1|25.18,31.5|
 p|哈勒法亚山口/Halfaya Pass|1|25.18,31.5|s d=14,18
 w|D|9|2|23.2,31.92 23.19,31.62 23.36,31.45 23.66,31.47 23.79,31.6 23.77,31.76|隆美尔绕过南头/Rommel round the southern end|m d=-60,32 k=f:de
@@ -370,11 +370,11 @@ w|D|9|3|24.32,31.8 24.2,31.9 24.08,32.0 23.99,32.06|从东南角打进去/In at 
 i|ju87|58|3|24.2,32.14|
 w|I|6|3|23.7,31.88 23.78,31.95 23.86,32.02|意军/Italians|s d=-10,14 k=f:it61
 w|D|6|3|24.3,31.62 24.38,31.6 24.47,31.58|追进埃及/On into Egypt|s d=-6,18 dash
-x|3|23.975,32.07|图卜鲁格/Tobruk
+x|3|23.975,32.07|托布鲁克/Tobruk
 p|班加西/Benghazi|0|20.07,32.12|e d=-10,-6
-p|图卜鲁格/Tobruk|0|23.96,32.08|s d=6,-10
+p|托布鲁克/Tobruk|0|23.96,32.08|s d=6,-10
 p|阿盖拉/El Agheila|0|19.2,30.26|s d=-6,20
-p|图卜鲁格/Tobruk|2|23.96,32.08|s d=8,-8
+p|托布鲁克/Tobruk|2|23.96,32.08|s d=8,-8
 p|加扎拉/Gazala|23|23.36,32.14|e d=-4,-12
 p|骑士桥/Knightsbridge|2|23.66,31.87|s d=8,-8
 p|阿代姆/El Adem|23|23.92,31.86|s d=10,4
@@ -389,13 +389,13 @@ c|rommel|D|de|0|19.45,32.6|隆美尔/Erwin Rommel|非洲军/Afrika Korps
 c|rommel|D|de|1|23.65,31.0|隆美尔/Erwin Rommel|非洲装甲集群/Panzer Group Africa
 c|rommel|D|de|23|23.02,31.72|隆美尔/Erwin Rommel|非洲装甲集团军/Panzer Army Africa
 c|wavell|E|uk|0|26.1,32.35|韦维尔/Archibald Wavell|中东司令/Commander, Middle East
-c|morshead|E|uk|1|24.6,32.5|莫斯黑德/Leslie Morshead|图卜鲁格守军/Tobruk garrison
+c|morshead|E|uk|1|24.6,32.5|莫斯黑德/Leslie Morshead|托布鲁克守军/Tobruk garrison
 c|koenig|F|0|2|24.25,31.52|柯尼希/Pierre Kœnig|比尔哈凯姆守军/Bir Hakeim garrison
-c|klopper|E|uk|3|24.38,32.2|克洛珀/Hendrik Klopper|图卜鲁格守军/Tobruk garrison
+c|klopper|E|uk|3|24.38,32.2|克洛珀/Hendrik Klopper|托布鲁克守军/Tobruk garrison
 @tags 战役/Battle,二战/WWII
 @res 轴心国胜/Axis victory
 @A de 德国与意大利/Germany and Italy;rommel|隆美尔/Erwin Rommel|非洲军/Afrika Korps;gariboldi|加里波尔第/Italo Gariboldi|名义上的上级/His superior, on paper;bach_w|巴赫/Wilhelm Bach|哈勒法亚山口/Halfaya Pass
-@B uk 英国与盟国/Britain and her allies;auchinleck|奥金莱克/Claude Auchinleck|1941年7月起，中东司令/Commander, Middle East, from July 1941;morshead|莫斯黑德/Leslie Morshead|图卜鲁格，1941年/Tobruk, 1941;koenig|柯尼希/Pierre Kœnig|自由法国军/Free French
+@B uk 英国与盟国/Britain and her allies;auchinleck|奥金莱克/Claude Auchinleck|1941年7月起，中东司令/Commander, Middle East, from July 1941;morshead|莫斯黑德/Leslie Morshead|托布鲁克，1941年/Tobruk, 1941;koenig|柯尼希/Pierre Kœnig|自由法国军/Free French
 @u ger_inf|加扎拉约 9 万/c. 90,000 at Gazala|0|军队/Army|加扎拉约 11 万/c. 110,000 at Gazala|约 5 万，多半被俘/c. 50,000, mostly prisoners|uk_inf
 @u pz3|约 560 辆/c. 560|0|坦克/Tanks|约 840 辆/c. 840|损失一大半/More than half lost|0
 @u ju87|约 540 架/c. 540|0|飞机/Aircraft|约 600 架/c. 600|0|hurri
@@ -408,15 +408,15 @@ c|klopper|E|uk|3|24.38,32.2|克洛珀/Hendrik Klopper|图卜鲁格守军/Tobruk 
 
 他坐一架小飞机在沙漠上空找自己的部队，看见哪个连停着，就扔一张条子下去：再不走，我就下来了。隆美尔。两个星期，英国人两个月打下的地方差不多全回去了。在梅基利他抓了一位英国师长，从缴来的东西里挑了一副防风镜，扣在自己的帽子上。以后照片里都有它。
 --
-只有图卜鲁格没有拿下来。他要这个港口，因为汽油得从的黎波里用卡车拉，一千五百公里，卡车在路上自己就喝掉差不多一半。守城的多半是澳大利亚人，将军叫莫斯黑德。他说，这里不会有敦刻尔克，要出去，就打出去。隆美尔四月攻一回，五月攻一回，都没有攻进去。柏林的哈尔德在日记里写，这个军人完全疯了。他派了一位稳重的将军去看着他，叫保卢斯。
+只有托布鲁克没有拿下来。他要这个港口，因为汽油得从的黎波里用卡车拉，一千五百公里，卡车在路上自己就喝掉差不多一半。守城的多半是澳大利亚人，将军叫莫斯黑德。他说，这里不会有敦刻尔克，要出去，就打出去。隆美尔四月攻一回，五月攻一回，都没有攻进去。柏林的哈尔德在日记里写，这个军人完全疯了。他派了一位稳重的将军去看着他，叫保卢斯。
 
-德国的英语广播说，城里的人像老鼠一样蹲在洞里。澳大利亚人听了很高兴，从此管自己叫“图卜鲁格之鼠”，用打下来的德国飞机的铁皮做了一批勋章，上面有一只老鼠。每天晚上快十点，两边都把收音机拨到贝尔格莱德，听同一首德国歌，《莉莉·玛莲》。
+德国的英语广播说，城里的人像老鼠一样蹲在洞里。澳大利亚人听了很高兴，从此管自己叫“托布鲁克之鼠”，用打下来的德国飞机的铁皮做了一批勋章，上面有一只老鼠。每天晚上快十点，两边都把收音机拨到贝尔格莱德，听同一首德国歌，《莉莉·玛莲》。
 
 六月，英国人来解围，撞上了哈勒法亚山口。守山口的巴赫上尉原来是牧师，他把打飞机的八八炮埋在沙里，只露出炮管，三天里英国丢了九十一辆坦克。据说有个被俘的英国军官很不服气，说拿高射炮打坦克不公平。德国人说，你们的坦克别的炮都打不穿，这也不公平。
 
 十一月，一队英国突击队员从潜艇上岸，走了几天山路，半夜闯进一座房子，去杀隆美尔。他早就不住那里了，那几天他在罗马过五十岁生日。带队的凯斯死在屋里，隆美尔派了自己的随军牧师去主持葬礼。
 
-接着英国人大举进攻。隆美尔带着坦克一直冲到埃及边境的铁丝网，把英国人的后方搅得一团乱。车坏在半路，他就在英国人中间过了一夜。路过一座新西兰人的野战医院，他走进去转了一圈，问缺不缺药，然后坐上车走了。可是汽油没有了。十二月他退回阿盖拉，八个月前他就是从那里出发的。图卜鲁格解了围。
+接着英国人大举进攻。隆美尔带着坦克一直冲到埃及边境的铁丝网，把英国人的后方搅得一团乱。车坏在半路，他就在英国人中间过了一夜。路过一座新西兰人的野战医院，他走进去转了一圈，问缺不缺药，然后坐上车走了。可是汽油没有了。十二月他退回阿盖拉，八个月前他就是从那里出发的。托布鲁克解了围。
 --
 过了年，港口里来了一船坦克，他又打回来了。丘吉尔在下议院说，我们的对手大胆又能干，隔着战争的废墟，我还要说一句，他是一位伟大的将军。英军司令奥金莱克给部下发了一道命令：我们的兵谈这位朋友谈得太多，好像他会变魔法。请各位以后说德国人，说敌人，别老说隆美尔。
 
@@ -426,7 +426,7 @@ c|klopper|E|uk|3|24.38,32.2|克洛珀/Hendrik Klopper|图卜鲁格守军/Tobruk 
 
 比尔哈凯姆守了十六天，天天挨炸。6 月 10 日夜里，柯尼希将军带着人从地雷中间冲出来。头一辆车是他的司机开的，一个英国女人，叫苏珊·特拉弗斯，车身上中了十一个弹孔。出来了两千多人。英国的坦克一个旅一个旅地上去，又一个旅一个旅地没有了。14 日，整条防线往埃及跑。
 --
-6 月 20 日早上五点多，图卜鲁格又见到了他。上一回他打了八个月，这一回只用了一天。守军三万多人，司令克洛珀是南非人，当将军才一个月。21 日早上，城里升起一面白旗。库房里有两千吨汽油、五千吨吃的。德国兵坐在码头上开桃子罐头，抽英国烟。
+6 月 20 日早上五点多，托布鲁克又见到了他。上一回他打了八个月，这一回只用了一天。守军三万多人，司令克洛珀是南非人，当将军才一个月。21 日早上，城里升起一面白旗。库房里有两千吨汽油、五千吨吃的。德国兵坐在码头上开桃子罐头，抽英国烟。
 
 丘吉尔那天正在白宫，罗斯福把一封电报递给他，没有说话。他后来写道，失败是一回事，丢脸是另一回事。罗斯福问，我们能帮什么忙？丘吉尔要坦克，越快越好。三百辆谢尔曼装上了船，秋天到了埃及。
 
@@ -467,3 +467,123 @@ Churchill was at the White House that day. Roosevelt handed him a telegram and d
 The next day Hitler made Rommel a field marshal, the youngest in Germany. He would rather have had another division, he is supposed to have told his wife. Goebbels was fond of him, and had sent photographers to go with him, and in the newspapers he advanced even faster than on the map. He went on into Egypt. He was getting further and further from his own port, and nearer and nearer to the British one.
 
 In July a small party of the SS was waiting in Greece. Its commander, Rauff, had been in charge of the gas vans. When Rommel got to Cairo they were to come in behind him, and go on to Palestine and kill the Jews there. They waited, and it didn’t happen. Rommel had stopped in front of a small railway station called El Alamein.
+
+=== ruhr1945
+@meta 1945.25|1945年3月7日–4月21日|7 March – 21 April 1945|b|鲁尔之围|The Ruhr Pocket|第二次世界大战|The Second World War|7.6,51.4|US EN DE
+@zb 美国人以为圈子里最多十五万人，最后数出来三十一万七千。司令官不肯投降，把自己的军队解散了。
+@eb The Americans thought there were a hundred and fifty thousand men in it at the most, and counted three hundred and seventeen thousand. Their commander wouldn’t surrender. He abolished his army instead.
+@key Nazi Germany|1945
+@st 渡过莱茵河/Across the Rhine|3月7–24日/7–24 March|1945.18|1945年3月7日/7 March 1945
+@st 合围/The ring closes|3月25日–4月1日/25 March – 1 April|1945.25|1945年4月1日/1 April 1945
+@st 切成两半/Cut in two|4月2–14日/2–14 April|1945.285|1945年4月14日/14 April 1945
+@st 瓦解/Collapse|4月15–21日/15–21 April|1945.303|1945年4月21日/21 April 1945
+@col U=#2b478f E=#8a2f2b D=#45494e
+w|U|7|0|6.72,50.4 6.95,50.46 7.2,50.555|第9装甲师，3月7日/9th Armored Division, 7 March|s d=-40,26 k=f:us48
+i|sherman76|58|0|6.62,50.5|
+w|E|7|0|6.25,51.62 6.5,51.66 6.8,51.74|蒙哥马利，3月23日/Montgomery, 23 March|m d=30,-24 k=f:uk
+x|0|7.244,50.579|雷马根大桥/Remagen bridge
+w|U|8|1|7.4,50.62 7.95,50.6 8.5,50.72 8.85,51.0 8.9,51.35 8.72,51.6 8.42,51.66|第3装甲师/3rd Armored Division|s d=-10,24 k=f:us48 i=sherman76,58,.35,40,34,n
+w|U|8|1|6.8,51.74 7.35,51.8 7.9,51.78 8.28,51.7|第2装甲师/2nd Armored Division|m d=40,-22 k=f:us48 i=sherman76,58,.45,0,-30,n
+i|tiger2|62|1|9.12,51.83|f
+x|1|8.345,51.675|利普施塔特/Lippstadt
+w|U|7|2|7.0,51.68 7.1,51.58 7.2,51.46|第9集团军/Ninth Army|m d=0,-22 k=f:us48
+w|U|7|2|7.75,51.72 7.7,51.62 7.62,51.5||
+w|U|7|2|8.15,50.72 8.0,50.95 7.75,51.22|第1集团军/First Army|s d=14,6 k=f:us48 i=us_inf,28,.4,34,0
+w|U|7|2|7.45,50.72 7.4,50.95 7.36,51.22||
+x|2|7.4,51.385|
+p|会合，4月14日/The two armies meet, 14 April|2|7.4,51.385|m d=0,-38 nd
+w|U|6|3|7.2,51.32 7.05,51.28 6.88,51.24|美军/Americans|s d=12,4 k=f:us48
+x|3|6.78,51.225|杜塞尔多夫/Düsseldorf
+p|莫德尔自杀的树林/The wood where Model died|3|6.83,51.36|s d=10,-4
+p|杜伊斯堡/Duisburg|0123|6.76,51.435|e d=-8,-4
+p|埃森/Essen|01|7.01,51.455|s d=6,-8
+p|埃森/Essen|3|7.01,51.455|s d=6,-8
+p|多特蒙德/Dortmund|*|7.47,51.515|s d=8,-6
+p|杜塞尔多夫/Düsseldorf|012|6.78,51.225|e d=-8,8
+p|科隆/Cologne|*|6.96,50.94|e d=-8,6
+p|哈根/Hagen|01|7.475,51.36|s d=8,8
+p|锡根/Siegen|12|8.02,50.875|s d=8,8
+p|帕德博恩/Paderborn|*|8.75,51.72|s d=8,-6
+p|雷马根/Remagen|123|7.235,50.575|s d=8,12
+p|利普施塔特/Lippstadt|023|8.345,51.675|s d=8,-6
+g|鲁尔区/The Ruhr|18|013|7.3,51.52|
+g|莱茵河/Rhine|15|*|6.98,50.82|r=60 dk
+c|hodges|U|us48|0|6.05,50.75|霍奇斯/Courtney Hodges|美国第1集团军/US First Army
+c|montgomery|E|uk|0|6.0,51.4|蒙哥马利/Bernard Montgomery|第21集团军群/21st Army Group
+c|model|D|de|0|8.4,51.25|莫德尔/Walter Model|B 集团军群/Army Group B
+c|model|D|de|1|7.75,51.22|莫德尔/Walter Model|B 集团军群/Army Group B
+c|rose|U|us48|1|9.2,51.2|罗斯/Maurice Rose|第3装甲师/3rd Armored Division
+c|model|D|de|2|6.15,51.3|莫德尔/Walter Model|B 集团军群/Army Group B
+c|simpson|U|us48|2|6.35,51.75|辛普森/William Simpson|美国第9集团军/US Ninth Army
+c|ridgway|U|us48|2|8.75,51.15|李奇微/Matthew Ridgway|第18空降军/XVIII Airborne Corps
+c|model|D|de|3|6.1,51.72|莫德尔/Walter Model|B 集团军群/Army Group B
+c|juergens|D|0|3|6.2,51.0|于尔根斯/Franz Jürgens|杜塞尔多夫警察/Düsseldorf police
+@tags 战役/Battle,二战/WWII
+@res 盟军胜/Allied victory
+@A us48 美国与英国/United States and Britain;bradley|布莱德利/Omar Bradley|第12集团军群/12th Army Group;hodges|霍奇斯/Courtney Hodges|美国第1集团军/US First Army;simpson|辛普森/William Simpson|美国第9集团军/US Ninth Army
+@B de 德国/Germany;model|莫德尔/Walter Model|B 集团军群/Army Group B;kesselring|凯塞林/Albert Kesselring|西线总司令/Commander-in-Chief West
+@u us_inf|先后 18 个师/18 divisions in turn|约 1 万，其中约 1,500 死亡/c. 10,000, c. 1,500 of them killed|军队/Army|约 32 万/c. 320,000|约 31.7 万被俘/c. 317,000 taken prisoner|ger_inf
+@zh
+1945 年 3 月，德国人往莱茵河东岸退，过完一座桥就炸一座。3 月 7 日中午，几个美国兵走到一个山头上，看见底下雷马根的铁路桥还好好的，德国人的大车正一辆一辆从上面过。他们接到的命令是往南走。问上面怎么办，上面说，先过去再说。
+
+头一个过桥的军官叫蒂默曼，二十二岁，家在内布拉斯加，生在离这里一百来公里的法兰克福，妈妈是德国人。他带着一个连刚到桥头，桥炸了。整座桥往上跳了一下，又落回原来的地方。炸药只运来了一半，还是工地上用的那种。他们就跑了过去，一边跑一边剪电线。
+
+一天里过去了八千人。希特勒撤了西线总司令，换上凯塞林。据说他进门头一句话是：诸位，我就是新的 V-3。四个跟这座桥有关的军官给枪毙了。飞机、大炮、V-2 火箭轮着来打它，都没有打断。3 月 17 日下午，没有人打它，它自己塌了，带走了二十八个正在修桥的美国工兵。旁边早就架好了别的桥。
+
+22 日夜里，巴顿在南边悄悄过了河，第二天早上给布莱德利打电话：别告诉人，我过来了。23 日夜里轮到蒙哥马利，在北边，三千多门炮先打了几个钟头，丘吉尔专门来看。
+--
+河东岸中间这一段是鲁尔，德国的煤和钢多半在这里。守在这里的是莫德尔元帅，前几年哪里守不住就派他去哪里，人家叫他“元首的救火队员”。他料定美国人过了雷马根会沿着河往北，直接来打鲁尔。美国人往东去了，从他旁边绕了过去。
+
+跑在最前头的是第 3 装甲师，3 月 29 日一天走了一百五十公里。师长罗斯是一位拉比的儿子，总是坐一辆吉普走在前面。30 日天黑的时候，他在帕德博恩城外碰上一队德国坦克，路给堵死了。他下了车，伸手去解枪套，坦克上的人开了枪。在欧洲给敌人打死的美国人里头，他的军衔最高。
+
+帕德博恩有坦克学校，学员和教官把虎王开了出来，挡在路上。美国人就不进城了，改走西边的利普施塔特。4 月 1 日是复活节，下午一点来钟，从南边来的第 3 装甲师和从北边来的第 2 装甲师在那里碰了头。
+
+圈子东西一百二十公里，里面有莫德尔的整个集团军群，四百多万老百姓，还有几十万从外国抓来干活的人。希特勒来了命令：鲁尔是要塞，不许突围，守不住的工厂全部炸掉。
+--
+莫德尔没有炸。工厂反正也开不动了，煤运不进来，炮弹运不出去。他往东冲过一回，没有冲出去。外头也没有人来接他。
+
+美国人一个镇子一个镇子地过来，窗户外面挂满了床单。据说他们学会了打电话：拿起这个镇子的电话，打给下一个镇长，告诉他白旗该挂了。有个兵押着六十八个俘虏上路，走到战俘营一数，一千两百个。多出来的都是路上自己跟上来的。
+
+在多特蒙德，盖世太保还在照常上班。从三月到 4 月 12 日，他们一批一批地把犯人带到城外的树林里枪毙，将近三百人，多半是苏联来的劳工和战俘，也有本地反对纳粹的人。第二天美国人进了城。
+
+14 日，北边来的和南边来的在鲁尔河边碰了头，把圈子切成两半。李奇微将军派了一个上尉打着白旗，给莫德尔送去一封信。信上说，八十年前的这个月，有一位名将叫罗伯特·李，也走到了这一步，他投降了，没有人觉得他丢了名誉。莫德尔回话说，他对元首发过誓，这件事他连想一想都觉得难受。
+--
+他不肯投降，也不愿意再打。四月中，他下了一道命令，把自己的集团军群解散了。年纪太小的、太大的，发一张退伍证回家去。剩下的人，想突围的突围，想投降的投降。这样就用不着投降了，因为已经没有这支军队了。
+
+杜塞尔多夫有几个市民不想再等。4 月 16 日，他们扣住了警察局长，派两个人拿着白旗出城去找美国人。别的军队先赶到了，当天夜里枪毙了五个人，其中有帮他们的警察中校于尔根斯。第二天美国人进城，那两个人走在前面带路，没有人开枪。
+
+最后一数，俘虏有三十一万七千，里头二十四位将军，比在斯大林格勒抓的多得多。美国人原来以为最多十五万。这么多人没有地方放，就在莱茵河边的田里拉上铁丝网，叫他们坐在里面。没有房子，也没有多少帐篷。这样的营地后来关了上百万人，到秋天死了好几千。
+
+莫德尔带着几个人在树林里躲了几天。据说他问参谋，打败了的司令还能做什么呢，古时候他们服毒。4 月 21 日，他在杜伊斯堡南边的林子里开枪打死了自己。两年前保卢斯在斯大林格勒投降，他说过，元帅是不当俘虏的。
+@en
+In March 1945 the Germans were going back across the Rhine, and blowing up each bridge when they had finished with it. At midday on the 7th some Americans came out on top of a hill at Remagen. The railway bridge was still there underneath them, with German carts going over it. Their orders were to turn south. They asked what they should do. They were told to get across, and see about it afterwards.
+
+The first officer over was called Timmermann. He was twenty-two and came from Nebraska, but he had been born in Frankfurt, sixty miles away, and his mother was German. He had just got his company to the end of the bridge when it was blown up. It rose into the air, and came down again where it had been. Only half the explosive had arrived, and it was the kind they use for quarrying. They ran across, cutting wires as they went.
+
+Eight thousand men were over in a day. Hitler dismissed his commander in the west, and sent Kesselring. “Well, gentlemen,” he is supposed to have said when he came in, “I am the new V-3.” Four officers who had had to do with the bridge were shot. It was attacked with aeroplanes, and guns, and V-2 rockets, and it stood. On the afternoon of 17 March, when nobody was attacking it, it fell down. Twenty-eight American engineers who were repairing it were killed. By then there were other bridges beside it.
+
+On the night of the 22nd Patton got over quietly, further south. In the morning he telephoned to Bradley. “Don’t tell anyone,” he said, “but I’m across.” The night after that it was Montgomery’s turn, in the north. More than three thousand guns fired for several hours first, and Churchill came to watch.
+--
+On the far side, in the middle, was the Ruhr. Most of Germany’s coal and steel came from there. Field Marshal Model was holding it. For years he had been sent wherever the line was giving way, and people called him the Führer’s fireman. He was sure that the Americans at Remagen would turn north along the river and come straight for the Ruhr. They went east, and drove round him.
+
+The 3rd Armored Division was in front. On 29 March it went more than ninety miles in a day. Its general, Rose, was the son of a rabbi, and always rode near the head of the column in a jeep. As it was getting dark on the 30th he ran into some German tanks outside Paderborn, and they blocked the road. He got out. He reached for his holster, to take it off, and a man in one of the tanks fired. No American of higher rank was killed by the enemy in Europe.
+
+There was a tank school at Paderborn, and the pupils and instructors had come out in King Tigers and stood across the road. So the Americans left the town alone, and went west of it, to Lippstadt. 1 April was Easter Sunday. At about one o’clock the 3rd Armored, coming from the south, met the 2nd Armored there, coming from the north.
+
+The pocket was seventy-five miles from end to end. Model’s whole army group was inside it, and more than four million people who lived there, and some hundreds of thousands of foreigners who had been brought to Germany to work. Orders came from Hitler. The Ruhr was a fortress. Nobody was to break out, and any factory that couldn’t be held was to be blown up.
+--
+Model didn’t blow them up. They weren’t working in any case. No coal could come in, and no shells could go out. He tried once to break out to the east, and couldn’t. Nobody was coming to fetch him either.
+
+The Americans came on from one small town to the next, and there were sheets hanging out of all the windows. It is said that they learned to use the telephone. They picked it up in one town, and rang the mayor of the next, and told him that it was time for the white flags. One soldier set out for the prisoners’ camp with sixty-eight Germans. When he got there he had twelve hundred. The rest had joined on along the road.
+
+In Dortmund the Gestapo were still at work. From March until 12 April they took prisoners out to the woods, one lot after another, and shot them. There were nearly three hundred. Most were labourers and prisoners of war from the Soviet Union, and some were local people who had been against the Nazis. The Americans came in the next day.
+
+On the 14th the armies from the north and the south met on the River Ruhr, and the pocket was cut in two. General Ridgway sent a captain with a white flag, and a letter for Model. Eighty years ago that month, it said, there had been a great soldier called Robert E. Lee, who had come to the same point. He had surrendered, and nobody thought that he had lost his honour. Model answered that he had sworn an oath to the Führer. It hurt him even to think of it.
+--
+He wouldn’t surrender, and he didn’t want to go on fighting. In the middle of April he gave an order, and dissolved his own army group. The very young and the very old were given their discharge papers, and sent home. The others could try to break out, if they liked, or give themselves up. So he didn’t have to surrender the army. There wasn’t one.
+
+In Düsseldorf some of the citizens didn’t want to wait. On 16 April they locked up the chief of police, and sent two men out with a white flag to find the Americans. But some soldiers came first. Five people were shot that night, and one of them was Jürgens, a police colonel who had helped. The next day the Americans came in, with the two men walking in front to show the way, and nobody fired.
+
+When they counted the prisoners there were three hundred and seventeen thousand, and twenty-four of them were generals. It was far more than at Stalingrad. The Americans had expected a hundred and fifty thousand at the most. There was nowhere to put them. Wire was run round some fields beside the Rhine, and they were told to sit down inside. There were no huts, and not many tents. In the end more than a million men passed through camps like these, and by the autumn several thousand had died.
+
+Model hid in the woods for some days with a few of his officers. What was left for a general who had been beaten, he is said to have asked them. In ancient times they took poison. On 21 April, in a wood south of Duisburg, he shot himself. When Paulus had surrendered at Stalingrad, two years before, Model had said that a field marshal does not become a prisoner.
