@@ -497,6 +497,8 @@ a|P|2|21.0,52.236 21.02,52.234 21.022,52.226 21.003,52.226
 w|P|5|0|20.99,52.25 21.0,52.25 21.01,52.245|救国军/Home Army|e d=-14,-4 k=f:pl
 w|D|7|1|20.93,52.235 20.96,52.238 20.99,52.242|德军从沃拉区打进来/The Germans through Wola|e d=-10,-14 k=f:de i=ger_inf,34,.3,0,-28,n
 w|D|6|1|20.95,52.21 20.975,52.22 20.995,52.228|奥霍塔区/Ochota|e d=-12,12 k=f:de
+i|sturmtiger|60|1|20.912,52.262|
+p|“突击虎”/Sturmtiger|1|20.912,52.262|m d=0,32 nd
 w|P|5|1|21.005,52.247 21.012,52.242 21.018,52.237|经下水道撤往市中心/Through the sewers to the centre|s d=16,-10 k=f:pl dash
 w|D|7|2|21.0,52.27 21.012,52.255 21.015,52.24|德军/Germans|e d=-14,-6 k=f:de
 b|R|2|r1|21.06,52.245|12,60|-20|苏军，9月中到达东岸/The Red Army, on the east bank from mid-September|s d=16,0 k=f:su
@@ -512,7 +514,8 @@ c|bach|D|de|*|20.94,52.195|巴赫-热勒夫斯基/Erich von dem Bach|德军指�
 @A pl 波兰救国军/Polish Home Army;bor|“博尔”科莫罗夫斯基/Tadeusz Bór-Komorowski|总司令/Commander-in-chief;monter|“蒙特”赫鲁希切尔/Antoni Chruściel “Monter”|华沙指挥/Commander in Warsaw
 @B de 德军/Germans;bach|巴赫-热勒夫斯基/Erich von dem Bach|指挥/Commander
 @u 0|约 40,000–50,000，枪很少/40,000–50,000, few guns|阵亡约 15,000–18,000/15,000–18,000 killed|军队/Fighters|前后约 50,000/c. 50,000 in all|约 2,000–17,000，说法不一/2,000–17,000, disputed|ger_inf
-@u 0|0|0|平民/Civilians|约 150,000–200,000 人死亡/150,000–200,000 died|0|0
+@u 0|两辆缴来的“豹”式/Two captured Panthers|0|坦克/Tanks|包括两三辆“突击虎”/Including two or three Sturmtigers|0|sturmtiger
+@u 0|约 150,000–200,000 人死亡/150,000–200,000 died|0|平民/Civilians|0|0|0
 @zh
 1939 年 9 月，德国跟苏联把波兰分了，这是第四回。国家没有了，政府在伦敦，国内有一支地下军，叫救国军，三四十万人，上课也在地下上，一座华沙城里有上百万人，过了五年。1943 年春天，犹太人的隔都起义过，几百个年轻人拿手枪跟德国人打了四个星期，那一片给夷平了。
 

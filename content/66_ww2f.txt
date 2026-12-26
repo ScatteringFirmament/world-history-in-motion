@@ -22,7 +22,8 @@ w|D|8|2|33.72,44.755 33.7,44.71 33.67,44.67 33.645,44.642|第54军/LIV Corps|s d
 w|D|6|2|33.8,44.70 33.74,44.67 33.68,44.64|
 w|M|6|2|33.86,44.585 33.79,44.585 33.72,44.58|罗马尼亚山地军/Romanian Mountain Corps|m d=10,-20 k=f:ro
 w|D|6|2|33.80,44.505 33.74,44.52 33.68,44.53|第30军/XXX Corps|s d=12,10 k=f:de
-i|ger_gun|56|2|33.79,44.735|
+i|karl|64|2|33.87,44.731|
+p|“卡尔”臼炮/Karl mortar|2|33.87,44.731|m d=0,28 nd
 p|“多拉”巨炮/The Dora gun|2|33.86,44.752|m d=0,-14
 i|ju87|56|2|33.56,44.735|
 w|R|5|2|33.36,44.52 33.4,44.58 33.47,44.625|“塔什干”号，6月26日/The Tashkent, 26 June|s d=8,22 k=f:su dash
@@ -57,6 +58,7 @@ c|petrov_ie|R|su|23|33.385,44.70|彼得罗夫/Ivan Petrov|滨海集团军/Coasta
 @B su 苏联/Soviet Union;oktyabrsky|奥克佳布里斯基/Filipp Oktyabrsky|黑海舰队/Black Sea Fleet;petrov_ie|彼得罗夫/Ivan Petrov|滨海集团军/Coastal Army;pavlichenko|帕夫利琴科/Lyudmila Pavlichenko|狙击手/Sniper
 @u ger_inf|约 20.4 万，1942 年 6 月/c. 204,000 in June 1942|约 3.6 万伤亡/c. 36,000 casualties|军队/Army|约 11.8 万，1942 年 6 月/c. 118,000 in June 1942|约 1.8 万死亡，9.5 万被俘/c. 18,000 dead, 95,000 captured|sov_inf
 @u ger_gun|约 1,300 门/c. 1,300|0|火炮/Guns|约 600 门/c. 600|全部损失/All lost|sov_gun
+@u karl|2 门 60 厘米“卡尔”臼炮，1 门 80 厘米“多拉”/2 Karl mortars of 60 cm, and Dora, 80 cm|0|重炮/Heaviest guns|8 门 30.5 厘米岸炮/8 coastal guns of 30.5 cm|全部损失/All lost|0
 @u ju87|约 600 架/c. 600|0|飞机/Aircraft|约 110 架/c. 110|0|il2
 @zh
 1941 年秋天，曼施坦因的第十一集团军从一条七八公里宽的地峡挤进了克里米亚。苏军往南退，退进塞瓦斯托波尔。这是黑海舰队的家，八十七年前英国人和法国人围过它，围了十一个月。10 月 30 日，岸上的炮台对着开过来的德国车队打了第一炮。
@@ -331,3 +333,137 @@ The families queued at the prison window to find out where people were. The poet
 What they said at the window was often: “Ten years, without the right to correspond.” It was many years before the families learned what that meant. The person had been shot already.
 
 In November 1938 Stalin ordered it to stop. Some people had gone too far, he said. Yezhov lost his post, and later he was shot as well. There was a photograph of him with Stalin beside a canal. When it was printed again there was only water where he had stood. According to the Soviet archives more than 680,000 people were shot in those two years, and more than 600,000 others were sentenced to camps and prisons. There are over three hundred lists with Stalin’s own signature. Most of the families had to wait until the fifties, and then they got a piece of paper. The sentence had been set aside, it said, because no crime had been committed.
+
+=== rommel1941
+@meta 1941.12|1941年2月12日–1942年6月21日|12 February 1941 – 21 June 1942|b|隆美尔在北非|Rommel in the Desert|第二次世界大战|The Second World War|23.96,32.07|DE IT EN CW
+@zb 命令叫他守住，别打。他看完电报，说柏林给了他完全的自由。
+@eb His orders were to stay where he was. He read the telegram from Berlin, and said that it gave him a free hand.
+@key Nazi Germany|1941
+@st 第一次进攻/The first advance|1941年2–4月/Feb–Apr 1941|1941.23|1941年3月24日/24 March 1941|compass1940
+@st 图卜鲁格围城/The siege of Tobruk|1941年4–12月/Apr–Dec 1941|1941.28|1941年4月11日/11 April 1941|compass1940e
+@st 加扎拉/Gazala|1942年5–6月/May–June 1942|1942.4|1942年5月26日/26 May 1942|gazala1942
+@st 图卜鲁格陷落/The fall of Tobruk|6月20–21日/20–21 June|1942.47|1942年6月20日/20 June 1942|gazala1942
+@col E=#8a6a1e D=#45494e I=#4c7a52 F=#2f5a96
+w|D|8|0|19.2,30.28 19.7,30.45 20.15,30.8 20.12,31.5 20.1,32.0|第5轻装师/5th Light Division|s d=14,-6 k=f:de
+w|D|7|0|20.4,30.95 21.3,31.3 22.0,31.75 22.25,32.08|穿过沙漠到梅基利/Across the desert to Mechili|s d=12,14
+w|I|6|0|20.3,32.25 21.2,32.72 22.4,32.66 23.1,32.38|意军沿海岸公路/Italians by the coast road|m d=-40,-26 k=f:it61
+w|D|7|0|22.5,32.05 23.1,31.85 24.0,31.7 24.95,31.62||
+i|pz3|58|0|20.75,30.45|
+x|0|22.27,32.16|梅基利/Mechili
+w|D|8|1|23.45,31.75 23.65,31.88 23.85,31.99|进攻，4–5月/Attacks, April–May|s d=-10,18 k=f:de
+w|E|5|1|27.3,31.75 26.2,32.2 25.0,32.4 24.05,32.17|从海上运补给/Supplies by sea|m d=0,-20 k=f:uk dash
+w|E|6|1|26.3,31.42 25.8,31.47 25.35,31.47|战斧行动，6月/Operation Battleaxe, June|s d=-8,-20 k=f:uk
+w|E|8|1|26.1,30.85 25.2,31.05 24.5,31.4 24.12,31.85|十字军行动，11月/Operation Crusader, November|s d=-60,24 k=f:uk
+w|D|5|1|24.3,31.62 24.7,31.4 25.05,31.28 25.4,31.32|冲到边境/Dash to the wire|s d=-20,-18 dash
+i|pz3|56|1|23.62,31.5|
+x|1|23.96,32.07|图卜鲁格/Tobruk
+x|1|25.18,31.5|
+p|哈勒法亚山口/Halfaya Pass|1|25.18,31.5|s d=14,18
+w|D|9|2|23.2,31.92 23.19,31.62 23.36,31.45 23.66,31.47 23.79,31.6 23.77,31.76|隆美尔绕过南头/Rommel round the southern end|m d=-60,32 k=f:de
+i|pz3|58|2|23.28,31.4|
+w|I|6|2|23.02,32.06 23.15,32.04 23.3,32.02|意军/Italians|s d=4,-20 k=f:it61
+w|E|6|2|24.18,31.72 24.02,31.76 23.87,31.79|英军坦克/British armour|m d=0,-22 k=f:uk
+w|F|5|2|23.465,31.575 23.41,31.55 23.3,31.53|突围，6月10日/Breakout, 10 June|s d=22,16 dash
+w|E|6|2|23.45,32.12 23.75,32.02 24.1,31.98 24.4,31.9|沿海岸撤走，6月14日/Retreat along the coast, 14 June|s d=0,-20 dash
+x|2|23.48,31.6|比尔哈凯姆/Bir Hakeim
+w|D|9|3|24.32,31.8 24.2,31.9 24.08,32.0 23.99,32.06|从东南角打进去/In at the south-eastern corner|s d=10,16 k=f:de i=pz4d,58,.1,40,40
+i|ju87|58|3|24.2,32.14|
+w|I|6|3|23.7,31.88 23.78,31.95 23.86,32.02|意军/Italians|s d=-10,14 k=f:it61
+w|D|6|3|24.3,31.62 24.38,31.6 24.47,31.58|追进埃及/On into Egypt|s d=-6,18 dash
+x|3|23.975,32.07|图卜鲁格/Tobruk
+p|班加西/Benghazi|0|20.07,32.12|e d=-10,-6
+p|图卜鲁格/Tobruk|0|23.96,32.08|s d=6,-10
+p|阿盖拉/El Agheila|0|19.2,30.26|s d=-6,20
+p|图卜鲁格/Tobruk|2|23.96,32.08|s d=8,-8
+p|加扎拉/Gazala|23|23.36,32.14|e d=-4,-12
+p|骑士桥/Knightsbridge|2|23.66,31.87|s d=8,-8
+p|阿代姆/El Adem|23|23.92,31.86|s d=10,4
+p|比尔哈凯姆/Bir Hakeim|3|23.48,31.6|s d=10,4
+g|地中海/Mediterranean|18|0|24.6,32.75|dk
+g|地中海/Mediterranean|18|1|25.6,32.55|dk
+g|地中海/Mediterranean|17|2|23.9,32.24|dk
+g|地中海/Mediterranean|17|3|23.65,32.22|dk
+g|昔兰尼加/Cyrenaica|16|0|21.4,30.6|
+g|埃及/Egypt|17|1|26.8,31.05|
+c|rommel|D|de|0|19.45,32.6|隆美尔/Erwin Rommel|非洲军/Afrika Korps
+c|rommel|D|de|1|23.65,31.0|隆美尔/Erwin Rommel|非洲装甲集群/Panzer Group Africa
+c|rommel|D|de|23|23.02,31.72|隆美尔/Erwin Rommel|非洲装甲集团军/Panzer Army Africa
+c|wavell|E|uk|0|26.1,32.35|韦维尔/Archibald Wavell|中东司令/Commander, Middle East
+c|morshead|E|uk|1|24.6,32.5|莫斯黑德/Leslie Morshead|图卜鲁格守军/Tobruk garrison
+c|koenig|F|0|2|24.25,31.52|柯尼希/Pierre Kœnig|比尔哈凯姆守军/Bir Hakeim garrison
+c|klopper|E|uk|3|24.38,32.2|克洛珀/Hendrik Klopper|图卜鲁格守军/Tobruk garrison
+@tags 战役/Battle,二战/WWII
+@res 轴心国胜/Axis victory
+@A de 德国与意大利/Germany and Italy;rommel|隆美尔/Erwin Rommel|非洲军/Afrika Korps;gariboldi|加里波尔第/Italo Gariboldi|名义上的上级/His superior, on paper;bach_w|巴赫/Wilhelm Bach|哈勒法亚山口/Halfaya Pass
+@B uk 英国与盟国/Britain and her allies;auchinleck|奥金莱克/Claude Auchinleck|1941年7月起，中东司令/Commander, Middle East, from July 1941;morshead|莫斯黑德/Leslie Morshead|图卜鲁格，1941年/Tobruk, 1941;koenig|柯尼希/Pierre Kœnig|自由法国军/Free French
+@u ger_inf|加扎拉约 9 万/c. 90,000 at Gazala|0|军队/Army|加扎拉约 11 万/c. 110,000 at Gazala|约 5 万，多半被俘/c. 50,000, mostly prisoners|uk_inf
+@u pz3|约 560 辆/c. 560|0|坦克/Tanks|约 840 辆/c. 840|损失一大半/More than half lost|0
+@u ju87|约 540 架/c. 540|0|飞机/Aircraft|约 600 架/c. 600|0|hurri
+@zh
+1941 年 2 月 12 日，隆美尔在的黎波里下了飞机。他四十九岁，前一年带着一个装甲师在法国跑得太快，连德国的总部都不知道他到了哪里。意大利人刚丢了十三万人，希特勒派他来帮忙，给他两个师。命令写得很清楚：守住，别打。
+
+头一批船到港，天已经黑了。他叫人打开探照灯连夜卸货，也不管会不会有飞机来炸。过了些日子在市中心阅兵，坦克一辆接一辆地开过去，有个年轻军官看了半天，觉得怎么老也过不完。后来他认出一辆履带有毛病的，才明白它们在街角绕了一圈，又回来了。隆美尔还叫木匠用木板和帆布做了一批坦克，套在大众汽车上。
+
+3 月 24 日他打下阿盖拉，英国人往后退，他就接着追。意大利的加里波尔第将军是他的上级，赶来发火，说这事罗马没有批准。正吵着，柏林来了一封电报。隆美尔看完，说柏林给了他完全的自由。电报的底稿后来有人找出来了，上面说的是叫他停下。
+
+他坐一架小飞机在沙漠上空找自己的部队，看见哪个连停着，就扔一张条子下去：再不走，我就下来了。隆美尔。两个星期，英国人两个月打下的地方差不多全回去了。在梅基利他抓了一位英国师长，从缴来的东西里挑了一副防风镜，扣在自己的帽子上。以后照片里都有它。
+--
+只有图卜鲁格没有拿下来。他要这个港口，因为汽油得从的黎波里用卡车拉，一千五百公里，卡车在路上自己就喝掉差不多一半。守城的多半是澳大利亚人，将军叫莫斯黑德。他说，这里不会有敦刻尔克，要出去，就打出去。隆美尔四月攻一回，五月攻一回，都没有攻进去。柏林的哈尔德在日记里写，这个军人完全疯了。他派了一位稳重的将军去看着他，叫保卢斯。
+
+德国的英语广播说，城里的人像老鼠一样蹲在洞里。澳大利亚人听了很高兴，从此管自己叫“图卜鲁格之鼠”，用打下来的德国飞机的铁皮做了一批勋章，上面有一只老鼠。每天晚上快十点，两边都把收音机拨到贝尔格莱德，听同一首德国歌，《莉莉·玛莲》。
+
+六月，英国人来解围，撞上了哈勒法亚山口。守山口的巴赫上尉原来是牧师，他把打飞机的八八炮埋在沙里，只露出炮管，三天里英国丢了九十一辆坦克。据说有个被俘的英国军官很不服气，说拿高射炮打坦克不公平。德国人说，你们的坦克别的炮都打不穿，这也不公平。
+
+十一月，一队英国突击队员从潜艇上岸，走了几天山路，半夜闯进一座房子，去杀隆美尔。他早就不住那里了，那几天他在罗马过五十岁生日。带队的凯斯死在屋里，隆美尔派了自己的随军牧师去主持葬礼。
+
+接着英国人大举进攻。隆美尔带着坦克一直冲到埃及边境的铁丝网，把英国人的后方搅得一团乱。车坏在半路，他就在英国人中间过了一夜。路过一座新西兰人的野战医院，他走进去转了一圈，问缺不缺药，然后坐上车走了。可是汽油没有了。十二月他退回阿盖拉，八个月前他就是从那里出发的。图卜鲁格解了围。
+--
+过了年，港口里来了一船坦克，他又打回来了。丘吉尔在下议院说，我们的对手大胆又能干，隔着战争的废墟，我还要说一句，他是一位伟大的将军。英军司令奥金莱克给部下发了一道命令：我们的兵谈这位朋友谈得太多，好像他会变魔法。请各位以后说德国人，说敌人，别老说隆美尔。
+
+春天，英国人守着一条地雷带，从海边的加扎拉往南七十公里。最南头是比尔哈凯姆，守在那里的是三千七百个自由法国的兵。5 月 26 日夜里有月亮，隆美尔领着一万辆车，从南头绕了过去。
+
+头几天他差点完了。人给堵在地雷带背后，汽油和水都过不来。一个被俘的英国少校去抗议，说水太少。隆美尔说，你们跟我们一样，一天半杯。今天夜里车队再过不来，我就得去问你们将军要条件了。那天夜里车队过来了。
+
+比尔哈凯姆守了十六天，天天挨炸。6 月 10 日夜里，柯尼希将军带着人从地雷中间冲出来。头一辆车是他的司机开的，一个英国女人，叫苏珊·特拉弗斯，车身上中了十一个弹孔。出来了两千多人。英国的坦克一个旅一个旅地上去，又一个旅一个旅地没有了。14 日，整条防线往埃及跑。
+--
+6 月 20 日早上五点多，图卜鲁格又见到了他。上一回他打了八个月，这一回只用了一天。守军三万多人，司令克洛珀是南非人，当将军才一个月。21 日早上，城里升起一面白旗。库房里有两千吨汽油、五千吨吃的。德国兵坐在码头上开桃子罐头，抽英国烟。
+
+丘吉尔那天正在白宫，罗斯福把一封电报递给他，没有说话。他后来写道，失败是一回事，丢脸是另一回事。罗斯福问，我们能帮什么忙？丘吉尔要坦克，越快越好。三百辆谢尔曼装上了船，秋天到了埃及。
+
+第二天，希特勒升隆美尔做元帅，他是德国最年轻的元帅。据说他对妻子讲，我宁可他再给我一个师。戈培尔很喜欢他，派了摄影师跟着，报纸上的隆美尔比地图上的走得还快。他追进了埃及，离自己的港口越来越远，离英国人的港口越来越近。
+
+七月，一小队党卫军在希腊等着，领头的劳夫从前管过毒气车。隆美尔一进开罗，他们就跟进去，再往前到巴勒斯坦，去杀那里的犹太人。他们没有等到。隆美尔停在了一个小火车站前面，叫阿拉曼。
+@en
+On 12 February 1941 Rommel got out of an aeroplane at Tripoli. He was forty-nine. The year before he had taken a panzer division across France so fast that his own High Command didn’t know where he was. The Italians had just lost a hundred and thirty thousand men, and Hitler was sending him to help, with two divisions. The orders were quite clear. He was to hold on, and not attack.
+
+It was dark when the first ship came in. He had it unloaded all night under searchlights, and never mind the bombers. Later there was a parade in the middle of Tripoli. One tank came past after another. A young officer watched for a long time and wondered how there could be so many. Then he saw one with a damaged track that he had seen before. They were going round the block. Rommel also had the carpenters make him some tanks out of wood and canvas, and put them on Volkswagens.
+
+On 24 March he took El Agheila. The British went back, and he went after them. General Gariboldi, the Italian who was supposed to be his superior, came and shouted at him. Rome hadn’t approved any of this. In the middle of it a telegram arrived from Berlin. Rommel read it, and said that it gave him a free hand. The text was found later. It told him to stop.
+
+He flew about over the desert in a small aeroplane, looking for his troops. If he saw a company that wasn’t moving he dropped a note. “If you don’t move on at once I shall come down. Rommel.” In a fortnight he had back nearly everything that the British had taken two months to win. At Mechili he captured the general of a British division, and picked out a pair of goggles from the booty, and put them on his cap. They are in all the photographs after that.
+--
+But he didn’t get Tobruk. He needed the port. His petrol came from Tripoli by lorry, a thousand miles, and the lorries drank about half of it on the way. The garrison was mostly Australian, under a general called Morshead. There would be no Dunkirk here, he said. If they had to get out they would fight their way out. Rommel attacked in April and again in May, and didn’t get in. In Berlin Halder wrote in his diary that this soldier had gone stark mad. He sent a steady sort of general to keep an eye on him. It was Paulus.
+
+The German wireless said in English that the men in Tobruk were living in holes like rats. The Australians were delighted. They called themselves the Rats of Tobruk, and made medals out of a German aeroplane that they had shot down, with a rat on them. Every night just before ten both sides tuned in to Belgrade, and listened to the same German song. It was “Lili Marlene”.
+
+In June the British came to relieve the place, and ran into Halfaya Pass. Captain Bach, who was holding it, had been a clergyman. He had dug in his 88-millimetre anti-aircraft guns until only the barrels showed above the sand. In three days the British lost ninety-one tanks. One of their officers, it is said, complained after he was captured that it wasn’t fair to use anti-aircraft guns against tanks. The Germans said it wasn’t fair to use tanks that nothing else would go through.
+
+In November some British commandos landed from submarines, walked through the hills for several days, and broke into a house in the middle of the night to kill Rommel. He hadn’t lived there for a long time. He was in Rome that week, for his fiftieth birthday. Keyes, who led them, was killed in the house. Rommel sent his own chaplain to bury him.
+
+Then the British attacked in earnest. Rommel drove with his tanks as far as the wire on the Egyptian frontier, and there was chaos behind the British lines. His car broke down, and he spent a night among the British. On the way he came to a New Zealand field hospital. He went in and walked round, and asked if they were short of anything, and drove away. But there was no more petrol. In December he was back at El Agheila, where he had started eight months before. Tobruk was relieved.
+--
+In the new year a ship came in with some tanks, and he turned round and came back. Churchill told the House of Commons that they had a very daring and skilful opponent, and, he might say across the havoc of war, a great general. Auchinleck, who commanded the British, sent an order round. The men were talking far too much about their friend Rommel, as if he were a magician. Would everybody please say “the Germans”, or “the enemy”, and not always Rommel.
+
+In the spring the British were holding a belt of mines that ran south from Gazala, on the coast, for more than forty miles. At the bottom end was a place called Bir Hakeim, with three thousand seven hundred Free French in it. There was a moon on the night of 26 May. Rommel drove round the bottom end with ten thousand vehicles.
+
+In the first few days it was nearly all over with him. He was stuck behind the mines, and neither petrol nor water could get through. A British major who had been captured came to complain that there wasn’t enough to drink. “You are getting what we get,” said Rommel. It was half a cup a day. If the lorries didn’t come through that night, he said, he would have to ask the British general for terms. The lorries came through that night.
+
+Bir Hakeim held out for sixteen days, and was bombed on nearly all of them. On the night of 10 June General Kœnig broke out with his men, between the mines. The first car was driven by his driver, an Englishwoman called Susan Travers. There were eleven bullet-holes in it afterwards. More than two thousand men got away. The British tanks went in one brigade at a time, and were lost one brigade at a time. On the 14th the whole line made off towards Egypt.
+--
+At about twenty past five in the morning on 20 June Tobruk saw him again. The last time he had been at it for eight months. This time it took a day. There were more than thirty thousand men inside. Klopper, the South African who commanded them, had been a general for a month. On the morning of the 21st a white flag went up. In the stores there were two thousand tons of petrol and five thousand tons of food. The Germans sat on the quay, opening tins of peaches and smoking English cigarettes.
+
+Churchill was at the White House that day. Roosevelt handed him a telegram and didn’t say anything. Defeat is one thing, Churchill wrote afterwards, and disgrace is another. “What can we do to help?” said Roosevelt. Churchill asked for tanks, as soon as possible. Three hundred Shermans were put on ships, and were in Egypt by the autumn.
+
+The next day Hitler made Rommel a field marshal, the youngest in Germany. He would rather have had another division, he is supposed to have told his wife. Goebbels was fond of him, and had sent photographers to go with him, and in the newspapers he advanced even faster than on the map. He went on into Egypt. He was getting further and further from his own port, and nearer and nearer to the British one.
+
+In July a small party of the SS was waiting in Greece. Its commander, Rauff, had been in charge of the gas vans. When Rommel got to Cairo they were to come in behind him, and go on to Palestine and kill the Jews there. They waited, and it didn’t happen. Rommel had stopped in front of a small railway station called El Alamein.
