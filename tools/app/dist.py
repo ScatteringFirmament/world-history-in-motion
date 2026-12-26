@@ -59,7 +59,7 @@ for f in sorted(glob.glob(A+'ter/a/*_l.avif')):
     if os.path.exists(c): it.append(('c',enc(open(c,'rb').read())))
     BK.setdefault(GR.get(k,k),[]).extend((n if k not in GR else k+':'+n,x) for n,x in it)
 if EXT=='json':   # 托管环境一个版本最多 512 个文件：最小的地形包两两并成一个
-    own=set(GR.values()); S1=sorted((sum(len(d) for _,d in it),g) for g,it in BK.items() if g not in own and not any(':' in n for n,_ in it))[:int(os.environ.get('PAIR','44'))]
+    own=set(GR.values()); S1=sorted((sum(len(d) for _,d in it),g) for g,it in BK.items() if g not in own and not any(':' in n for n,_ in it))[:int(os.environ.get('PAIR','64'))]
     for (_,a),(_,b) in zip(S1[::2],S1[1::2]): BK[a]+=[(b+':'+n,x) for n,x in BK.pop(b)]; GR[b]=a
 for g,it in BK.items(): pk(f'ter/p_{g}.bin',it)
 open(O+'data/patches.js','w').write('window.PATCH='+P+';\nwindow.PACKS='+json.dumps(sorted(G))+';\nwindow.PKX="'+EXT+'";\n'+('window.PGRP='+json.dumps(GR)+';\n' if GR else ''))

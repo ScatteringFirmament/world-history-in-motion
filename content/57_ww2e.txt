@@ -34,16 +34,71 @@ The next morning Communists all over the world thought that it was a misprint. J
 Nine days later Germany attacked Poland, and sixteen days after that the Soviets came in from the other side. They didn’t admit that there had been a second sheet of paper until 1989.
 
 === leningrad1941
-@meta 1941.69|1941年9月8日–1944年1月27日|8 September 1941 – 27 January 1944|e|列宁格勒围城|The siege of Leningrad|第二次世界大战|The Second World War|30.315,59.939|DE RU FI
+@meta 1941.69|1941年9月8日–1944年1月27日|8 September 1941 – 27 January 1944|b|列宁格勒围城|The siege of Leningrad|第二次世界大战|The Second World War|30.315,59.939|DE RU FI
 @zb 围了八百七十二天。最冷的那个月，一天的口粮是一百二十五克面包，里头一半不是面粉。
 @eb It lasted for 872 days. In the worst month the ration was a hundred and twenty-five grams of bread, and half of that wasn’t flour.
 @key Union of Soviet Socialist Republics|1941
-@who shostakovich|德米特里·肖斯塔科维奇/Dmitri Shostakovich|作曲家/Composer;olga|奥尔加·别尔戈利茨/Olga Berggolts|电台里念诗的人/Poet on the radio;tanya|塔尼娅·萨维切娃/Tanya Savicheva|十二岁/Aged twelve
+@st 合围/Encirclement|1941年9–12月/Sept–Dec 1941|1941.69|1941年9月8日/8 September 1941
+@st 生命之路/The Road of Life|1941年11月–1942年/Nov 1941 – 1942|1942.05|1942年1月/January 1942
+@st 突破封锁/Breaking the blockade|1943年1月12–18日/12–18 Jan 1943|1943.045|1943年1月18日/18 January 1943|leningrad1943
+@st 解围/The siege is lifted|1944年1月14–27日/14–27 Jan 1944|1944.072|1944年1月27日/27 January 1944
+@col R=#b5202a D=#45494e F=#2a6592
+w|D|7|0|28.9,58.55 29.7,59.05 30.35,59.5|北方集团军群/Army Group North|e d=-10,10 k=f:de i=pz3,58,.45,40,16
+w|D|6|0|30.7,59.55 30.9,59.75 31.02,59.92|
+w|D|6|0|31.95,58.95 32.7,59.3 33.45,59.6|向季赫温推进/Advance on Tikhvin|m d=70,30 k=f:de
+w|F|6|0|29.3,60.95 29.7,60.6 30.05,60.32|芬兰军/Finnish army|m d=30,-16 k=f:fi
+w|F|5|0|33.0,61.05 33.3,60.92 33.6,60.8|
+i|ju87|50|0|30.75,60.18|
+x|0|31.03,59.945|
+p|什利谢利堡，9月8日/Shlisselburg, 8 September|0|31.03,59.945|s d=36,8
+w|R|6|1|32.3,59.93 31.75,60.03 31.3,60.12 30.75,60.03 30.42,59.95|“生命之路”/Road of Life|s d=-20,30
+w|R|4|1|31.0,60.2 31.6,60.28 32.2,60.16|疏散居民/Evacuation|m d=0,-20 dash
+w|R|6|1|34.1,59.75 33.4,59.5 32.6,59.3|收复季赫温，12月9日/Tikhvin retaken, 9 December|e d=60,52 k=f:su i=sov_inf,26,.3,10,-34,f
+w|R|8|2|30.8,59.955 30.9,59.93 31.0,59.905 31.06,59.895|列宁格勒方面军/Leningrad Front|e d=-6,-16 k=f:su i=sov_inf,28,.2,-6,34
+w|R|8|2|31.42,59.86 31.32,59.885 31.2,59.89 31.12,59.892|沃尔霍夫方面军/Volkhov Front|s d=10,-10 k=f:su i=t34,60,.2,20,30,f
+x|2|31.09,59.893|
+p|会师，1月18日/The two fronts meet, 18 January|2|31.09,59.893|m d=30,-44
+i|sov_gun|54|2|30.72,60.02|
+w|R|7|3|29.45,59.87 29.62,59.76 29.8,59.7|第2突击集团军/2nd Shock Army|e d=-10,-14 k=f:su
+w|R|7|3|30.4,59.82 30.15,59.76 29.9,59.7|第42集团军/42nd Army|s d=18,-22 k=f:su
+w|R|7|3|29.75,59.62 29.55,59.5 29.2,59.4|
+w|R|7|3|30.75,59.7 30.65,59.55 30.4,59.42|第67集团军/67th Army|s d=18,16 i=t34,56,.4,56,10,f
+w|R|7|3|32.0,58.6 31.6,58.62 31.0,58.58|第59集团军，诺夫哥罗德/59th Army, Novgorod|s d=14,4 k=f:su
+x|3|29.86,59.71|罗普沙/Ropsha
+p|列宁格勒/Leningrad|013|30.32,59.94|e d=-8,-8
+p|什利谢利堡/Shlisselburg|2|31.03,59.945|s d=4,-10
+p|季赫温/Tikhvin|01|33.53,59.645|s d=8,-8
+p|诺夫哥罗德/Novgorod|01|31.28,58.52|s d=8,10
+p|锡尼亚维诺/Sinyavino|2|31.08,59.83|s d=8,10
+p|科博纳/Kobona|1|31.55,60.02|s d=8,18
+p|卢加/Luga|3|29.85,58.74|s d=8,10
+g|拉多加湖/Lake Ladoga|17|013|31.75,60.6|dk
+g|拉多加湖/Lake Ladoga|17|2|31.28,60.04|dk
+g|芬兰湾/Gulf of Finland|15|*|28.95,60.12|dk
+g|涅瓦河/Neva|14|2|30.93,59.86|dk r=-40
+g|伊尔门湖/Lake Ilmen|13|013|31.3,58.28|dk
+c|leeb|D|de|01|28.95,59.3|莱布/Wilhelm von Leeb|北方集团军群/Army Group North
+c|mannerheim|F|fi|01|31.05,60.85|曼纳海姆/C. G. E. Mannerheim|芬军总司令/Finnish commander
+c|zhukov|R|su|01|33.3,60.25|朱可夫/Georgy Zhukov|1941年9月起指挥守城/Took command in September 1941
+c|govorov|R|su|2|30.72,59.8|戈沃罗夫/Leonid Govorov|列宁格勒方面军/Leningrad Front
+c|meretskov|R|su|2|31.55,59.98|梅列茨科夫/Kirill Meretskov|沃尔霍夫方面军/Volkhov Front
+c|kuechler|D|de|3|28.9,58.95|屈希勒尔/Georg von Küchler|北方集团军群/Army Group North
+c|govorov|R|su|3|32.9,59.9|戈沃罗夫/Leonid Govorov|列宁格勒方面军/Leningrad Front
+@tags 战役/Battle,二战/WWII
+@res 苏军解围/The siege is broken
+@A su 苏联/Soviet Union;zhukov|朱可夫/Georgy Zhukov|1941年9月起守城/Commander from September 1941;govorov|戈沃罗夫/Leonid Govorov|列宁格勒方面军/Leningrad Front;meretskov|梅列茨科夫/Kirill Meretskov|沃尔霍夫方面军/Volkhov Front
+@B de 德国与芬兰/Germany and Finland;leeb|莱布/Wilhelm von Leeb|北方集团军群/Army Group North;kuechler|屈希勒尔/Georg von Küchler|1942年起/From 1942;mannerheim|曼纳海姆/C. G. E. Mannerheim|芬军总司令/Finnish commander
+@u sov_inf|1941 年约 93 万/c. 930,000 in 1941|约 102 万死亡、被俘、失踪/c. 1.02 million dead, captured or missing|军队/Army|1941 年约 72.5 万/c. 725,000 in 1941|约 58 万伤亡/c. 580,000 casualties|ger_inf
+@unote 城里和路上死去的居民另有约八十万到一百万人，绝大多数死于饥饿。/Between 800,000 and a million civilians also died, nearly all of them of hunger.
 @zh
 1941 年 9 月 8 日，德军占了拉多加湖边的一座小城，列宁格勒的陆路断了。北边是芬兰人。城里有两百五十来万人，四十万是孩子。希特勒不打算占它，命令写着：不接受投降，用饥饿和炮火把它从地上抹掉。
 
 当天德国飞机炸了粮仓，糖烧化了流进土里，后来有人挖那里的土回去煮水喝。
 
+几天以后朱可夫飞来了，进门把斯大林写的条子放在桌上：把指挥权交给朱可夫，你立刻回莫斯科。他下令，没有命令离开阵地的，枪毙。水兵从军舰上下来当步兵，军舰留在涅瓦河口，拿大炮往城外打。到月底，希特勒把坦克调去打莫斯科，城外的德国兵开始挖壕沟。芬兰人走到 1939 年的老国境附近停住，不肯再往前。
+
+德国人还想绕一个大圈，到湖的东边去跟芬兰人碰头。11 月 8 日他们占了季赫温，往湖边运粮的最后一条铁路断了。一个月以后，苏军在零下三十度里把季赫温夺了回来。要是没有夺回来，后面的事就都不用讲了。
+--
 口粮一减再减，11 月 20 日起，工人每天二百五十克，别人一百二十五克。面包里掺了纤维素、棉籽饼和扫下来的面粉灰。那年冬天零下三十多度，没有电，没有水，电车停在街上盖着雪。人们煮皮带，煮木工胶。死的人用小孩的雪橇拉走。一二月，每个月死十万上下。
 
 植物研究所里存着全世界最全的种子，二十几万份，有稻子、麦子、土豆。守着它们的研究员饿死了好几个，管稻子的那位死在桌子旁边，稻子一粒没有动。
@@ -53,13 +108,29 @@ Nine days later Germany attacked Poland, and sixteen days after that the Soviets
 广播电台没有力气播节目的时候，就放节拍器，嘀嗒、嘀嗒，表示城还活着。1942 年 8 月 9 日，肖斯塔科维奇写给这座城的交响曲在这里演。乐队只剩十五个人能拿乐器，从前线调了号手来凑，练习的时候给他们加一份粥。喇叭对着德军阵地放。苏军先把对面的炮轰哑了，好让大家安静听完。
 
 一个叫塔尼娅的女孩在小本子上一页一页记：奶奶死了，叔叔死了，妈妈死了。最后一页写着：都死了，只剩塔尼娅。她给送了出来，还是没有救活。
+--
+1943 年 1 月，城里的人和城外的人中间，只隔着十几公里德军的阵地。前面打过好几回，都没有打通。光是涅瓦河对岸一块两公里长、几百米宽的滩头，就填进去好几万人。
+
+12 日早上，近两千门炮响了两个多钟头，步兵从涅瓦河的冰上跑过去。对岸的陡坡，德国人浇过水，冻成了一面冰墙，得用梯子和铁钩子爬。上面吩咐，跑的时候别喊“乌拉”，省着气爬坡。18 日上午，两边的兵在第五工人新村碰了头，先对口令。一边说“胜利”，另一边说“消灭法西斯”，然后才抱在一起。
+
+打通的走廊只有十公里宽，德国人的炮够得着。铁路十几天就铺好了，2 月 7 日，头一列火车开进城，车头上写着字，站台上的人哭。以后火车夜里关了灯走，铁路工人管这一段叫“死亡走廊”。
+--
+一年以后，1944 年 1 月 14 日，进攻从海边开始。那里有一小块滩头，从 1941 年起就没有丢过，苏军用船在夜里悄悄运过去五万人。第二天城南的炮也响了，一百分钟打了二十二万发。19 日夜里两支队伍在罗普沙会合。
+
+城外的皇宫拿回来了，只剩下墙。普希金城叶卡捷琳娜宫里有一间琥珀厅，墙是用琥珀拼的，德国人 1941 年就把它拆下来装箱运走，到今天也没有找到。
 
 1944 年 1 月 27 日，围城解除，放了礼炮。死了大约八十万到一百万人，绝大多数是饿死的。
+
+围城的时候每天在电台里念诗的奥尔加·别尔戈利茨，后来给公墓的石墙写了一句话：没有一个人被忘记，没有一件事被忘记。
 @en
 On 8 September 1941 the Germans took a small town on Lake Ladoga, and there was no longer any way into Leningrad by land. The Finns were to the north. There were about two and a half million people in it, and four hundred thousand were children. Hitler didn’t mean to occupy it. The order said that no surrender was to be accepted, and that the city was to be wiped off the earth by hunger and shellfire.
 
 The same day bombers hit the food warehouses, and the sugar melted and ran into the ground. Later on people dug that earth up and boiled it.
 
+A few days later Zhukov flew in. He walked into headquarters and put a note from Stalin on the table. It told the commander to hand over to Zhukov and fly back to Moscow at once. Anyone who left his post without orders was to be shot, said Zhukov. Sailors came off their ships and became infantry, and the ships lay in the mouth of the Neva and fired over the city. At the end of the month Hitler sent the tanks off to Moscow, and the Germans outside began to dig. The Finns stopped near their old frontier of 1939, and wouldn’t go any farther.
+
+The Germans had one more idea. They would go all the way round, and meet the Finns on the other side of the lake. On 8 November they took Tikhvin, and that cut the last railway by which food could reach the shore. A month later the Red Army took it back, at thirty degrees below zero. If it hadn’t, there would be no more to tell.
+--
 The ration went down again and again. From 20 November it was two hundred and fifty grams of bread a day for a worker and a hundred and twenty-five for everyone else. There was cellulose in it, and cotton-seed, and the sweepings of the mill. That winter it was more than thirty degrees below zero. There was no light and no water, and the trams stood in the streets with snow on them. People boiled belts and carpenter’s glue. They took the dead away on children’s sledges. In January and February about a hundred thousand died each month.
 
 At the Institute of Plant Industry was the best collection of seeds in the world. There were more than two hundred thousand samples: rice, wheat, potatoes. Several of the people who looked after them starved to death. The man in charge of the rice died at his desk, and all the rice was there.
@@ -69,8 +140,20 @@ When the lake had frozen, lorries drove across it. The drivers kept the door ope
 When there was nobody at the radio station with the strength to talk, they broadcast a metronome, so that people could hear the city was alive. On 9 August 1942 they played the symphony that Shostakovich had written for it. Only fifteen of the orchestra could still hold an instrument, and trumpeters were fetched from the front. They were given extra porridge for the rehearsals. Loudspeakers were turned towards the German lines. The Soviet guns had shelled the German ones beforehand, so that it would be quiet.
 
 A girl called Tanya kept a notebook, with one page for each. Grandmother died. Uncle died. Mama died. On the last page she wrote, “Everyone is dead. Only Tanya is left.” They got her out, and she didn’t live.
+--
+In January 1943 there were only some ten miles of German trenches between the people inside and the people outside. Several attempts had been made to get through, and all had failed. There was a strip of beach on the far side of the Neva, a mile or so long and a few hundred yards deep. Tens of thousands of men had been lost on that alone.
+
+On the morning of the 12th nearly two thousand guns fired for more than two hours, and the infantry ran across the ice of the Neva. The Germans had poured water down the opposite bank until it was a wall of ice, and they had to climb it with ladders and hooks. They had been told not to shout “Hurrah” as they ran, because they would need the breath. On the morning of the 18th soldiers from the two sides met at Workers’ Settlement No. 5. First they gave the password. “Victory,” said one lot. “Death to fascism,” said the other. Then they threw their arms round each other.
+
+The corridor was only six miles wide, and the German guns could reach it. A railway was laid along it in a little over a fortnight. On 7 February the first train came into the city, and people stood on the platform and cried. After that the trains ran at night with their lights out. The railwaymen called that stretch the Corridor of Death.
+--
+A year later, on 14 January 1944, the attack came from the seaside. There was a small piece of coast there that had held out since 1941, and fifty thousand men had been taken over to it by ship, at night. The next day the guns opened up to the south of the city, and fired two hundred and twenty thousand shells in a hundred minutes. On the night of the 19th the two forces met at Ropsha.
+
+They got the Tsars’ palaces back, and there was nothing left of them but walls. The Catherine Palace had had a room that was panelled in amber. The Germans had taken it down in 1941 and packed it in crates, and it has never been found.
 
 It was lifted on 27 January 1944, and there was a salute. Between eight hundred thousand and a million people had died, nearly all of them of hunger.
+
+Olga Berggolts had read her poems on the radio every day of the siege. Afterwards she was asked for some words for the wall of the cemetery. “No one is forgotten,” she wrote, “and nothing is forgotten.”
 
 === moscow1941
 @meta 1941.75|1941年10月–1942年1月|October 1941 – January 1942|b|莫斯科战役|Battle of Moscow|第二次世界大战|The Second World War|37.0,55.7|DE RU

@@ -253,6 +253,8 @@ w|D|5|0|9.3,54.75 9.2,55.7 9.9,57.0||
 g|丹麦/Denmark|14|12|9.2,56.1|
 x|0|10.6,59.67|奥斯卡堡/Oscarsborg
 i|he111|60|0|13.4,60.8|f
+w|D|3.5|0|2.9,58.6 2.6,60.6 3.4,62.6|潜艇在外海掩护/U-boats offshore|e d=-8,20 i=uboat,66,.55,-44,0,f dash
+w|D|3.5|1|12.6,70.6 14.8,69.7 16.6,69.05|普里恩，U-47/Prien, U-47|m d=-10,-18 i=uboat,66,.3,54,2,f dash
 w|D|6|1|10.7,59.95 10.6,61.2 10.0,62.4 10.3,63.2|从奥斯陆北进/North from Oslo|s d=14,-4 k=f:de i=ger_inf,28,.4,44,4,f
 w|E|5|1|0.5,62.3 4.2,62.7 7.3,62.6|昂达尔斯内斯/Åndalsnes|m d=0,-18 k=f:uk
 w|E|5|1|3.0,65.4 7.2,65.2 11.2,64.55|纳姆索斯/Namsos|m d=0,-18 k=f:uk
@@ -279,6 +281,7 @@ c|falkenhorst|D|de|*|24.4,57.4|法尔肯霍斯特/Nikolaus von Falkenhorst|德�
 @A de 德国/Germany;falkenhorst|法尔肯霍斯特/Nikolaus von Falkenhorst|陆军/Army;dietl|迪特尔/Eduard Dietl|第3山地师/3rd Mountain Division
 @B no 挪威与盟军/Norway and the Allies;haakon7|哈康七世/Haakon VII|国王/King;ruge|鲁格/Otto Ruge|挪军总司令/Norwegian commander;eriksen|埃里克森/Birger Eriksen|奥斯卡堡/Oscarsborg
 @u ger_inf|约 10 万人/c. 100,000|死亡失踪约 5,300 人/c. 5,300 dead or missing|兵力/Troops|挪军约 5.5 万，盟军约 3.8 万/c. 55,000 Norwegians, c. 38,000 Allies|死亡约 6,000 人以上/6,000 or more dead|uk_inf
+@u uboat|约 30 艘/c. 30|损失 6 艘/6 lost|潜艇/Submarines|约 20 艘/c. 20|损失 6 艘/6 lost|0
 @u jp_ca|几乎全部舰队/Nearly the whole fleet|巡洋舰 3 艘、驱逐舰 10 艘/3 cruisers, 10 destroyers|军舰/Warships|英国本土舰队等/The Home Fleet and others|航母 1 艘、巡洋舰 2 艘、驱逐舰 9 艘/1 carrier, 2 cruisers, 9 destroyers|bb05
 @zh
 德国炼钢要瑞典的铁矿石，冬天波罗的海结冰，矿石走挪威的纳尔维克，贴着海岸运回来。英国人想掐断它，4 月 8 日去挪威的水道里布雷。德国人想保住它，4 月 9 日去占挪威。两边在海上几乎碰了头，谁也没弄明白对方要干什么。四天前张伯伦刚说过，希特勒没赶上车。
@@ -294,6 +297,8 @@ c|falkenhorst|D|de|*|24.4,57.4|法尔肯霍斯特/Nikolaus von Falkenhorst|德�
 国王哈康七世六十七岁，德国公使来见他，叫他承认吉斯林。他跟大臣们说，你们怎么定我都接受，可是要我点头，我就退位。大臣们说不。德国飞机来炸他待的小村子，国王跟王储躲在雪地的树林里。四十九吨黄金装了火车，装了卡车，又装了渔船，最后全到了英国，清点的时候只少了二百九十七个金币。
 
 英国和法国的兵也来了，在南北两个小港口上岸，有的没有滑雪板，有的有滑雪板没有绑带，没有高射炮。两个星期以后又上了船。
+
+德国的潜艇差不多全来了，三十来艘，守在一个一个峡湾口。王牌艇长普里恩，半年前钻进英国的军港打沉过一条战列舰。4 月 15 日夜里他在峡湾里碰见一排英国运兵船，抛着锚，一动不动，像一堵墙。他前后放了八条鱼雷，一条撞在石崖上炸了，其余的都没有响。回去他对上司说，总不能叫人拿着木头枪去打仗。
 --
 纳尔维克不一样，十条德国驱逐舰开进去，没有油，出不来。4 月 13 日英国战列舰“厌战”号开进峡湾，连同前几天那一仗，十条全打沉了。迪特尔的山地兵没了船，领着两千多水手守在山上，水手穿着挪威仓库里翻出来的军装。
 
@@ -314,6 +319,8 @@ The airport was taken all the same, by troops who landed in transport planes, an
 King Haakon was sixty-seven. The German minister came to tell him to appoint Quisling. The King told his cabinet that he would accept whatever they decided, but if they said yes he would have to abdicate. They said no. German planes came and bombed the village where he was, and the King and the Crown Prince hid in the woods in the snow. The gold, forty-nine tons of it, went by train and by lorry and then in fishing boats, and in the end it all got to Britain. When it was counted there were 297 coins missing.
 
 British and French troops arrived too, at two small harbours. Some of them had no skis. Some had skis and no straps. They hadn’t any proper anti-aircraft guns. A fortnight later they were back on the ships.
+
+Nearly every U-boat that Germany had was there, about thirty of them, one at the mouth of each fjord. The ace was Günther Prien, who six months before had got into a British naval base and sunk a battleship. On the night of 15 April he came upon a row of British transports in a fjord. They were at anchor and quite still, like a wall. He fired eight torpedoes. One hit a cliff and blew up, and the others did nothing at all. You can’t expect me to fight with a wooden rifle, he told his superiors.
 --
 Narvik was different. Ten German destroyers had gone in, and hadn’t the fuel to get out. On 13 April the battleship Warspite came up the fjord. What with that and a fight a few days before, all ten were lost. General Dietl’s mountain troops were left on the hills with more than two thousand sailors, who were wearing uniforms from a Norwegian store.
 

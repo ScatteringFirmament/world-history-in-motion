@@ -78,6 +78,9 @@ def make(k):
     if k=='stalcity': ex*=.45
     if k in('mayo1810','caseros1852','montesquieu1748','douglass1852'): ex*=.3; E=G(E,5)   # 平原：潘帕斯草原、波尔多、罗切斯特一带
     if k=='lascasas1550': ex*=.5; E=G(E,2)
+    if k=='leningrad1943': ex*=.3; E=G(E,5)   # 涅瓦河口以东是沼泽，锡尼亚维诺高地只有五十米
+    if k=='leningrad1941': ex*=.6; E=G(E,2)
+    if k=='purge1937': ex*=.1; E=G(E,14)
     if k=='winterpalace': ex*=.4; E=G(E,6)   # 涅瓦河口的沼泽地
     if k=='chapul2': ex=1.0; E=G(E,9)   # 墨西哥城市区的高程噪声大
     if m.min()<128 and fine:      # 近海没有水深数据，按离岸远近给深浅

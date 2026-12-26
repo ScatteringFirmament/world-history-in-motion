@@ -6,9 +6,9 @@
 
 [![The Napoleon series, with every entry in order](previews/series-en.webp)](https://scatteringfirmament.github.io/world-history-in-motion/)
 
-A map of world history that moves, from 500 BC to 1945. Zoom from the globe to countries to provinces, press play and watch the borders change, and read 500 battles and events, each told as a short story. In English, German, French, Chinese, Japanese, Korean, Spanish and Portuguese. Made for fun, not for profit.
+A map of world history that moves, from 500 BC to 1945. Zoom from the globe to countries to provinces, press play and watch the borders change, and read 504 battles and events, each told as a short story. In English, German, French, Chinese, Japanese, Korean, Spanish and Portuguese. Made for fun, not for profit.
 
-一张会动的世界历史地图，从公元前 500 年到 1945 年。可以从全球放大到国家和省，按下播放看疆域变化，也可以阅读 500 场战役和历史事件，每一篇都是一个短故事。支持中、英、德、法、日、韩、西、葡八种语言。做着玩的，不商用。
+一张会动的世界历史地图，从公元前 500 年到 1945 年。可以从全球放大到国家和省，按下播放看疆域变化，也可以阅读 504 场战役和历史事件，每一篇都是一个短故事。支持中、英、德、法、日、韩、西、葡八种语言。做着玩的，不商用。
 
 > **AI-assisted project.** Claude Opus 5.6 assists the author in writing and maintaining the content, the code and the artwork.
 >
@@ -19,13 +19,13 @@ A map of world history that moves, from 500 BC to 1945. Zoom from the globe to c
 ## What is in it · 内容
 
 - **Borders for every year** from 500 BC to 1945, with flags, capitals, rulers and the colour used for each country
-- **500 battles and events**, grouped into 47 series such as the Roman Empire, the Enlightenment, the French Revolution and Napoleon
+- **504 battles and events**, grouped into 47 series such as the Roman Empire, the Enlightenment, the French Revolution and Napoleon
 - **More than 230 battles shown in stages** on the map: front lines, areas of control, arrows, unit badges and silhouettes that move together
 - **Terrain, rivers, contour lines and modern provinces**, each of which can be switched on or off
 - Everything runs in the browser. Nothing is sent anywhere, and no account is needed
 
 - **逐年疆域**：公元前 500 年到 1945 年，附旗帜、首都、统治者和各国的表示色
-- **500 场战役和事件**，归入 47 个系列，例如罗马帝国、启蒙运动、法国大革命、拿破仑
+- **504 场战役和事件**，归入 47 个系列，例如罗马帝国、启蒙运动、法国大革命、拿破仑
 - **230 多场战役分阶段演示**：战线、控制范围、行军箭头、部队标志和剪影同步变化
 - **地形、河流、等高线、现代省界**，可以分别开关
 - 全部在浏览器里运行，不上传任何数据，也不需要账号

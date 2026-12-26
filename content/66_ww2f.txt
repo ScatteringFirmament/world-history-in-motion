@@ -1,0 +1,333 @@
+=== sevastopol1942
+@meta 1941.83|1941年10月30日–1942年7月4日|30 October 1941 – 4 July 1942|b|塞瓦斯托波尔围城|The siege of Sevastopol|第二次世界大战|The Second World War|33.53,44.6|DE RU,Kingdom of Romania
+@zb 德国人运来了世界上最大的一门炮。守城的人是坐船来的，最后没有船来接他们。
+@eb The Germans brought up the biggest gun in the world for it. The defenders had come by sea, and in the end no ships came for them.
+@key Union of Soviet Socialist Republics|1941
+@st 兵临城下/The city is cut off|1941年10–12月/Oct–Dec 1941|1941.83|1941年10月30日/30 October 1941|crimea1942
+@st 刻赤半岛/The Kerch peninsula|1942年5月8–19日/8–19 May 1942|1942.36|1942年5月8日/8 May 1942|crimea1942
+@st 北岸要塞/The northern forts|6月2–28日/2–28 June|1942.44|1942年6月7日/7 June 1942
+@st 渡过海湾/Across the bay|6月29日–7月4日/29 June – 4 July|1942.495|1942年6月29日/29 June 1942
+@col D=#45494e R=#b5202a M=#8a6a1e
+w|D|8|0|33.62,46.35 33.75,45.9 34.0,45.4 34.0,45.0 33.85,44.72|第11集团军/11th Army|e d=-14,-2 k=f:de i=pz3,58,.3,44,0
+w|D|6|0|34.3,45.5 35.0,45.3 35.7,45.2 36.35,45.33|追向刻赤/Pursuit to Kerch|m d=60,-22
+w|R|6|0|32.3,45.3 32.8,44.85 33.4,44.62|从敖德萨坐船来的守军/Troops shipped from Odessa|m d=10,-46 k=f:su dash
+w|R|5|0|36.85,44.75 36.2,44.85 35.5,45.0|费奥多西亚登陆，12月29日/Landing at Feodosia, 29 December|m d=-30,36 k=f:su dash
+x|0|33.72,44.6|
+w|D|8|1|35.0,45.1 35.35,45.08 35.75,45.14 36.3,45.33|“猎鸨”行动/Operation Bustard Hunt|e d=-6,-28 k=f:de i=pz4,60,.1,-50,14
+w|D|5|1|35.42,44.93 35.58,44.95 35.62,45.06|冲锋舟绕到背后/Assault boats behind the line|s d=-30,40
+i|ju87|56|1|35.9,45.62|
+w|R|5|1|36.45,45.36 36.62,45.36 36.8,45.36|撤过海峡/Across the strait|s d=-50,-40 dash
+b|R|1|kf|35.62,45.3|10,60|0|克里木方面军/Crimean Front|s d=16,-4 k=f:su
+w|D|8|2|33.72,44.755 33.7,44.71 33.67,44.67 33.645,44.642|第54军/LIV Corps|s d=14,-4 k=f:de i=ger_inf,26,.2,44,10
+w|D|6|2|33.8,44.70 33.74,44.67 33.68,44.64|
+w|M|6|2|33.86,44.585 33.79,44.585 33.72,44.58|罗马尼亚山地军/Romanian Mountain Corps|m d=10,-20 k=f:ro
+w|D|6|2|33.80,44.505 33.74,44.52 33.68,44.53|第30军/XXX Corps|s d=12,10 k=f:de
+i|ger_gun|56|2|33.79,44.735|
+p|“多拉”巨炮/The Dora gun|2|33.86,44.752|m d=0,-14
+i|ju87|56|2|33.56,44.735|
+w|R|5|2|33.36,44.52 33.4,44.58 33.47,44.625|“塔什干”号，6月26日/The Tashkent, 26 June|s d=8,22 k=f:su dash
+x|2|33.559,44.664|第30炮台/Battery 30
+x|2|33.605,44.633|斯大林炮台/Fort Stalin
+w|D|7|3|33.62,44.638 33.605,44.62 33.59,44.603|冲锋舟夜渡海湾/Assault boats by night|s d=12,-12 k=f:de i=ger_inf,26,.1,46,8
+w|D|7|3|33.72,44.545 33.65,44.552 33.58,44.565|萨蓬山/Sapun Ridge|s d=10,6 k=f:de
+w|D|6|3|33.56,44.595 33.5,44.59 33.44,44.58|
+w|R|5|3|33.52,44.575 33.46,44.57 33.4,44.573|退向赫尔松涅斯角/Retreat to Cape Khersones|m d=40,34 dash
+x|3|33.42,44.578|
+p|塞瓦斯托波尔/Sevastopol|01|33.53,44.6|e d=-8,10
+p|塞瓦斯托波尔/Sevastopol|23|33.525,44.607|e d=-6,-4
+p|刻赤/Kerch|0|36.47,45.35|s d=8,-8
+p|刻赤/Kerch|1|36.47,45.35|m d=-6,24
+p|费奥多西亚/Feodosia|0|35.38,45.03|e d=-8,14
+p|费奥多西亚/Feodosia|1|35.38,45.03|e d=-10,4
+p|辛菲罗波尔/Simferopol|0|34.1,44.95|s
+p|雅尔塔/Yalta|01|34.17,44.5|s d=8,12
+p|彼列科普/Perekop|0|33.68,46.16|s d=10,0
+p|巴拉克拉瓦/Balaklava|23|33.6,44.5|s d=8,12
+g|黑海/Black Sea|18|01|34.9,44.45|dk
+g|亚速海/Sea of Azov|16|01|35.9,45.95|dk
+g|黑海/Black Sea|17|23|33.42,44.79|dk
+g|北湾/North Bay|13|3|33.555,44.622|dk
+c|manstein|D|de|01|32.75,45.75|曼施坦因/Erich von Manstein|第11集团军/11th Army
+c|manstein|D|de|23|33.86,44.63|曼施坦因/Erich von Manstein|第11集团军/11th Army
+c|kozlov|R|su|1|36.35,44.42|科兹洛夫/Dmitry Kozlov|克里木方面军/Crimean Front
+c|petrov_ie|R|su|23|33.385,44.70|彼得罗夫/Ivan Petrov|滨海集团军/Coastal Army
+@tags 战役/Battle,二战/WWII
+@res 轴心国胜/Axis victory
+@A de 德国与罗马尼亚/Germany and Romania;manstein|曼施坦因/Erich von Manstein|第11集团军/11th Army;richthofen_w|里希特霍芬/Wolfram von Richthofen|第8航空军/VIII Air Corps
+@B su 苏联/Soviet Union;oktyabrsky|奥克佳布里斯基/Filipp Oktyabrsky|黑海舰队/Black Sea Fleet;petrov_ie|彼得罗夫/Ivan Petrov|滨海集团军/Coastal Army;pavlichenko|帕夫利琴科/Lyudmila Pavlichenko|狙击手/Sniper
+@u ger_inf|约 20.4 万，1942 年 6 月/c. 204,000 in June 1942|约 3.6 万伤亡/c. 36,000 casualties|军队/Army|约 11.8 万，1942 年 6 月/c. 118,000 in June 1942|约 1.8 万死亡，9.5 万被俘/c. 18,000 dead, 95,000 captured|sov_inf
+@u ger_gun|约 1,300 门/c. 1,300|0|火炮/Guns|约 600 门/c. 600|全部损失/All lost|sov_gun
+@u ju87|约 600 架/c. 600|0|飞机/Aircraft|约 110 架/c. 110|0|il2
+@zh
+1941 年秋天，曼施坦因的第十一集团军从一条七八公里宽的地峡挤进了克里米亚。苏军往南退，退进塞瓦斯托波尔。这是黑海舰队的家，八十七年前英国人和法国人围过它，围了十一个月。10 月 30 日，岸上的炮台对着开过来的德国车队打了第一炮。
+
+城里没有多少陆军。水兵发了步兵的衣服，里头的海魂衫舍不得脱，露在领口外头。守过敖德萨的部队坐船赶来，带队的是彼得罗夫将军，戴一副夹鼻眼镜，从前受过震伤，一着急头就不停地点。
+
+12 月德国人猛攻了一回，离港湾只剩两公里。月底苏军忽然在他们背后上了岸。费奥多西亚那一夜刮着大风，军舰直接开进港口，靠上码头，兵从跳板上跑下去。曼施坦因只好停手，先掉头去对付东边。
+--
+到了春天，东边的刻赤半岛上挤了三个苏联集团军，比对面的人多出一倍。斯大林派了政委梅赫利斯来督战。他不许挖战壕，说那样会损害士兵的进攻精神。攻了几回都没有攻出去，兵就在平地上待着。
+
+5 月 8 日，曼施坦因在北边做样子，从南边的海岸下手，工兵坐着冲锋舟，绕到反坦克壕的背后上岸。十天，三个集团军没有了，十七万人被俘。梅赫利斯发电报告司令员的状，要求换人。斯大林回他：你想要一个兴登堡来指挥。你应该知道，我们手里没有兴登堡。
+
+剩下的人挤在海峡边上等船。有一万多人没有走成，钻进了阿吉穆什凯的采石场，在地底下守了一百七十天。没有水，就用嘴去吸岩壁上渗出来的水珠。最后抬出来的，只有几十个活人。
+--
+然后德国人把全部重炮都搬到塞瓦斯托波尔城外。有一门叫“多拉”，口径八十厘米，炮管三十多米长，本来是造来打马奇诺防线的，等它造好，法国早就投降了。它拆开要装几十节火车，用起来得铺两条并排的铁路，伺候它的有几千人。它在这里一共打了四十八炮，一发七吨。总参谋长哈尔德说，这是一件了不起的作品，可惜没有用处。
+
+先炸了五天，6 月 7 日步兵上来了，一座炮台一座炮台地打。守军的东西全靠海上运。水面船渐渐进不来了，就用潜艇运汽油和炮弹，舱里全是油气，艇员常常昏过去。6 月 26 日夜里，驱逐舰“塔什干”号跑了最后一趟，送来九百多个兵，带走两千多伤员和妇女，还带走了一堆烧焦的画布。那是一幅一百多米长的全景画，画的是 1855 年的那次围城。放画的圆屋子中了炸弹，水兵冲进火里，把没烧掉的割成几十块扛了出来。
+
+守城的人里有个狙击手叫柳德米拉·帕夫利琴科，原来在基辅上大学，念历史，打中过三百零九个人。她六月受了伤，给送出去。秋天她去美国演讲，记者问她，前线让不让化妆，裙子为什么这么长。到了芝加哥，她对台下说：先生们，我二十五岁，已经消灭了三百零九个法西斯。你们不觉得，你们躲在我背后太久了吗？
+--
+6 月 29 日凌晨一点，一百多条冲锋舟悄悄划过北湾，一炮也没有放，天亮以前上了南岸。同一个早上，萨蓬山的防线也破了。
+
+莫斯科来的命令是，只接高级军官和负责干部。6 月 30 日夜里，舰队司令披着一件老百姓的斗篷上了飞机，彼得罗夫坐潜艇走了。剩下的几万人退到西边的赫尔松涅斯角，背后是悬崖和海。他们等船，船没有来。大多数人在 7 月 4 日当了俘虏，有几股人在悬崖底下又打了一个星期。
+
+一共二百五十天。曼施坦因升了元帅，城里完整的房子数得过来。他的集团军在这里耽搁了大半年，本来别处也等着用它。
+
+1944 年 5 月，苏军打回来，攻下这座城用了五天。剩下的德国兵退到赫尔松涅斯角，在同一片悬崖底下，也在等船。
+@en
+In the autumn of 1941 Manstein’s Eleventh Army squeezed into the Crimea by an isthmus about five miles wide. The Russians went back to the south, into Sevastopol. The Black Sea Fleet lived there. Eighty-seven years before, the British and French had besieged it for eleven months. On 30 October a battery on the coast fired the first round at a column of German lorries.
+
+There weren’t many soldiers in the city. The sailors were given infantry uniforms, and kept their striped vests on underneath, where people could see them. The troops who had held Odessa came round by ship. Their general was called Petrov. He wore a pince-nez, and since he had once been shell-shocked his head kept nodding when he was excited.
+
+In December the Germans attacked as hard as they could, and got to within a mile or so of the harbour. At the end of the month the Russians suddenly landed behind them. At Feodosia, in a gale, at night, the warships simply steamed into port and tied up, and the men ran down the gangways. Manstein had to stop, and turn round, and see to the east first.
+--
+By the spring there were three Soviet armies packed into the Kerch peninsula, twice as many men as there were opposite. Stalin had sent a commissar called Mekhlis to see that they got on with it. Mekhlis wouldn’t let them dig trenches, because it would spoil their attacking spirit. They attacked several times and got nowhere, and stayed out there in the open.
+
+On 8 May Manstein made a show in the north and struck in the south, along the shore. Engineers went round by sea in assault boats and landed behind the anti-tank ditch. In ten days the three armies were gone, and there were a hundred and seventy thousand prisoners. Mekhlis had sent a telegram to complain about the general and ask for another. “You want us to put in somebody like Hindenburg,” Stalin answered. “You must know that we have no Hindenburgs in reserve.”
+
+The rest crowded on to the beaches and waited for boats. More than ten thousand people didn’t get away. They went down into the quarries at Adzhimushkay, and held out underground for a hundred and seventy days. There was no water, and they sucked the drops off the walls. When it was over a few dozen of them were alive.
+--
+Then the Germans brought all their heavy guns to Sevastopol. One was called Dora. It was eighty centimetres across the mouth, and the barrel was more than a hundred feet long. It had been designed for the Maginot Line, but by the time it was finished France had surrendered. It took several trains to move it, and two railway tracks side by side to fire it from, and some thousands of men to look after it. It fired forty-eight rounds here, of up to seven tons each. The Chief of Staff, Halder, called it a remarkable piece of work, and quite useless.
+
+They bombed for five days, and on 7 June the infantry came on, and took the forts one by one. Everything that the defenders had came by sea. When ships could no longer get in, submarines brought petrol and shells. The boats were full of fumes and the crews used to faint. On the night of 26 June the destroyer Tashkent made the last run. She brought nine hundred soldiers, and took off more than two thousand wounded and women, and a heap of scorched canvas. It was a painting over a hundred yards long, of the siege of 1855. The round building where it hung had been bombed, and sailors had run into the fire and cut out what they could, in dozens of pieces.
+
+One of the defenders was a sniper called Lyudmila Pavlichenko, who had been reading history at Kiev University. She had killed three hundred and nine men. In June she was wounded, and they got her out. In the autumn she was sent to lecture in America, and the reporters asked her whether girls could wear make-up at the front, and why her skirt was so long. In Chicago she said: “Gentlemen, I am twenty-five years old, and I have killed three hundred and nine fascists by now. Don’t you think, gentlemen, that you have been hiding behind my back for too long?”
+--
+At one in the morning on 29 June more than a hundred assault boats crossed the North Bay without a shot, and were on the south side before it was light. The same morning the line on Sapun Ridge was broken.
+
+The order from Moscow was that only senior officers and officials were to be fetched. On the night of 30 June the admiral put on a civilian’s cloak and got into an aeroplane, and Petrov left by submarine. Tens of thousands of men were left. They went back to Cape Khersones in the west, with the cliffs behind them, and waited for ships. No ships came. Most of them were taken prisoner on 4 July. A few went on fighting under the cliffs for another week.
+
+It had been two hundred and fifty days. Manstein was made a field marshal. You could count the houses that weren’t damaged. His army had been kept there for the greater part of a year, and it had been wanted in other places.
+
+In May 1944 the Red Army came back, and took the city in five days. What was left of the Germans went back to Cape Khersones, and waited for ships, under the same cliffs.
+
+=== compass1940
+@meta 1940.94|1940年12月9日–1941年2月9日|9 December 1940 – 9 February 1941|b|罗盘行动|Operation Compass|第二次世界大战|The Second World War|24.5,31.8|EN CW IT EG
+@zb 意大利十五万人打进埃及，走了一百公里就停下来盖营房。三万多英国兵本来只打算打五天，结果打了两个月，抓了十三万俘虏。
+@eb A hundred and fifty thousand Italians invaded Egypt, went sixty miles, and stopped to build themselves camps. The British had thirty-six thousand men and meant to fight for five days. They went on for two months, and took a hundred and thirty thousand prisoners.
+@key United Kingdom|1940
+@st 西迪巴拉尼/Sidi Barrani|1940年12月9–16日/9–16 Dec 1940|1940.94|1940年12月9日/9 December 1940|compass1940e
+@st 巴迪亚与图卜鲁格/Bardia and Tobruk|1941年1月3–22日/3–22 Jan 1941|1941.03|1941年1月/January 1941|compass1940e
+@st 贝达富姆/Beda Fomm|2月4–9日/4–9 Feb|1941.1|1941年2月6日/6 February 1941
+@col E=#8a6a1e I=#4c7a52
+w|E|7|0|27.2,31.2 26.6,31.28 26.15,31.38 25.95,31.52|第4印度师/4th Indian Division|m d=-60,-18 k=f:uk i=uk_inf,28,.3,0,-34
+w|E|7|0|27.0,30.92 26.2,31.0 25.6,31.2 25.45,31.5|第7装甲师，“沙漠之鼠”/7th Armoured Division, the Desert Rats|m d=-110,30 k=f:uk
+w|I|5|0|25.75,31.62 25.4,31.58 25.1,31.62|退回利比亚/Back into Libya|e d=-60,-22 dash
+x|0|25.9,31.45|尼贝瓦营地/Nibeiwa camp
+i|hurri|50|0|26.7,31.75|f
+w|E|7|1|25.6,31.45 25.3,31.6 25.12,31.72|澳大利亚第6师/6th Australian Division|s d=12,6 k=f:uk i=uk_inf,28,.1,40,40
+w|E|7|1|24.95,31.75 24.5,31.85 24.05,32.0|
+w|E|6|1|24.8,31.4 24.2,31.6 23.7,31.95|第7装甲师/7th Armoured Division|s d=4,26 k=f:uk
+w|I|5|1|23.7,32.15 23.2,32.4 22.75,32.68|沿海岸西撤/West along the coast|s d=0,-26 k=f:it61 dash
+x|1|25.09,31.76|巴迪亚/Bardia
+x|1|23.96,32.07|图卜鲁格/Tobruk
+w|E|7|2|22.3,32.1 21.5,31.75 20.9,31.45 20.45,31.42|第7装甲师横穿沙漠/7th Armoured across the desert|s d=6,26 k=f:uk
+w|E|6|2|22.6,32.7 21.7,32.75 20.6,32.4|澳大利亚第6师/6th Australian Division|s d=12,-10 k=f:uk
+w|I|6|2|20.2,32.35 20.02,31.95 20.15,31.6 20.32,31.45|第10集团军/Tenth Army|e d=-10,-6 k=f:it61
+x|2|20.38,31.42|贝达富姆/Beda Fomm
+w|E|4|2|20.3,31.15 19.9,30.7 19.35,30.35|到阿盖拉停下/Halt at El Agheila|m d=60,24 dash
+p|马特鲁港/Mersa Matruh|0|27.24,31.35|s d=-10,-14
+p|西迪巴拉尼/Sidi Barrani|0|25.91,31.61|s d=8,-12
+p|图卜鲁格/Tobruk|0|23.96,32.08|s d=6,-10
+p|图卜鲁格/Tobruk|2|23.96,32.08|s d=6,-10
+p|德尔纳/Derna|12|22.64,32.76|s d=6,-10
+p|班加西/Benghazi|*|20.07,32.12|s d=10,0
+p|梅基利/Mechili|2|22.27,32.16|s d=8,4
+p|阿盖拉/El Agheila|2|19.2,30.26|s d=8,14
+g|地中海/Mediterranean|18|01|25.2,32.5|dk
+g|地中海/Mediterranean|18|2|24.0,32.9|dk
+g|昔兰尼加/Cyrenaica|16|2|22.4,31.1|
+g|埃及/Egypt|17|01|26.4,30.65|
+g|利比亚/Libya|17|01|24.3,30.65|
+c|oconnor|E|uk|01|26.75,32.25|奥康纳/Richard O’Connor|西部沙漠部队/Western Desert Force
+c|oconnor|E|uk|2|26.0,32.4|奥康纳/Richard O’Connor|西部沙漠部队/Western Desert Force
+c|graziani|I|it61|01|23.55,31.2|格拉齐亚尼/Rodolfo Graziani|意军在利比亚的司令/Italian commander in Libya
+c|bergonzoli|I|it61|2|19.35,31.75|贝尔贡佐利/Annibale Bergonzoli|“电胡子”/“Electric Whiskers”
+@tags 战役/Battle,二战/WWII
+@res 英联邦军胜/Commonwealth victory
+@A uk 英国与英联邦/Britain and the Commonwealth;wavell|韦维尔/Archibald Wavell|中东司令/Commander, Middle East;oconnor|奥康纳/Richard O’Connor|西部沙漠部队/Western Desert Force
+@B it61 意大利/Italy;graziani|格拉齐亚尼/Rodolfo Graziani|在利比亚的司令/Commander in Libya;bergonzoli|贝尔贡佐利/Annibale Bergonzoli|第23军/XXIII Corps
+@u uk_inf|约 3.6 万/c. 36,000|约 500 死亡，1,400 受伤/c. 500 dead, 1,400 wounded|军队/Army|约 15 万/c. 150,000|约 13 万被俘/c. 130,000 taken prisoner|0
+@u 0|约 275 辆/c. 275|多半跑坏/Most worn out|坦克/Tanks|约 600 辆，多半是小坦克/c. 600, mostly light|420 辆损失/420 lost|0
+@u hurri|约 140 架/c. 140|约 25 架/c. 25|飞机/Aircraft|约 560 架/c. 560|几乎全部/Nearly all|0
+@zh
+1940 年 6 月，法国快要投降了，墨索里尼赶紧宣战。他说，我只要死几千个人，就可以坐到谈判桌边上去。到九月，他催在利比亚的格拉齐亚尼元帅去打埃及。元帅说卡车不够，水也不够。再不动就要撤职，他就动了，四天走了一百公里，到了一个叫西迪巴拉尼的小村子，停下来修路，接水管，盖营房。据说罗马的电台报道，西迪巴拉尼的电车又通了。那里从来没有过电车。
+
+英国人在埃及只有三万多能打的。韦维尔叫奥康纳去打一下，五天为限。怕走漏消息，十一月先演习了一回，十二月告诉大家再演习一回，快到地方了才说，这回是真的。
+
+意大利的营地一座一座围成圆圈，彼此离得太远，中间有二十几公里没有人看着。英国人就从这个口子钻进去，停在他们背后。飞机整夜在天上来回飞，好盖住坦克的声音。
+
+9 日早上七点多，尼贝瓦营里在煮咖啡，“马蒂尔达”坦克从后门开了进来。意大利的炮弹打在上面，都弹开了。守营的马莱蒂将军端着一挺机枪，死在自己的帐篷门口。两天以后西迪巴拉尼也打下来了。俘虏太多，一位营长没法数，就向上面报告：大约五英亩军官，两百英亩士兵。
+--
+五天到了，奥康纳接着往前走。韦维尔却把第 4 印度师调去了东非，换来澳大利亚第 6 师，这个师还没有打过仗。
+
+守巴迪亚的是贝尔贡佐利将军，红胡子往两边翘，兵们叫他“电胡子”。墨索里尼发电报来，说相信电胡子会守到最后。1 月 3 日天没亮，澳大利亚人冲过铁丝网，有的连队唱着歌，唱的是《绿野仙踪》里的那首“我们去找魔法师”。三天抓了四万人。电胡子没有抓着，他带了几个人白天躲在山洞里，晚上走路，走了五天，一百多公里，走到了图卜鲁格。
+
+22 日图卜鲁格也打下来了，电胡子又先走了一步。澳大利亚人要在市中心升旗，找不到旗，一个兵把自己的宽边帽升了上去。
+--
+剩下的意大利军队沿着海边公路往西跑。公路绕着一个大鼓包走，奥康纳看看地图，叫装甲师从鼓包的根上横着穿过去，两百多公里，全是石头，没有路。坦克一路坏一路丢。最快的两千人换上轮子车先走，2 月 5 日中午到了海边的公路上，把炮架好。半个钟头以后，意大利人的队伍来了。
+
+一万辆车、两万多人在公路上堵了十几公里。打了一天半，7 日早上，最后十几辆坦克冲了一回，领头的那辆停在英国军官吃饭的帐篷跟前，没有再动。然后从一辆一辆车里伸出了白手绢。电胡子坐在后面的一辆汽车里，这回他没有地方可走了。你们来得快了一点，他说。
+
+两个月，八百公里，十三万俘虏。英国这边死了五百人。伦敦的艾登改了改丘吉尔的名句：从来没有这么多东西，由这么多的人，交给这么少的人。奥康纳用明码给韦维尔发了一封电报：狐狸在野地里打死了。
+
+他想一口气打到的黎波里，那边差不多没有兵了。伦敦说不行，部队要调去希腊。2 月 12 日，一位德国将军在的黎波里下了飞机，叫隆美尔。两个月以后，德国人的巡逻队在黑夜里拦住了一辆走错路的英国汽车，奥康纳坐在里面。
+@en
+In June 1940 France was about to surrender, and Mussolini hurried to declare war. He only needed a few thousand dead, he said, to be able to sit down at the peace conference. In September he told Marshal Graziani, in Libya, to invade Egypt. Graziani hadn’t enough lorries, he said, or enough water. When it was a question of losing his job he went. He covered sixty miles in four days, as far as a village called Sidi Barrani, and stopped there, and built a road, and a water-pipe, and some camps. It is said that the wireless in Rome announced that the trams were running again in Sidi Barrani. There had never been any trams.
+
+The British had some thirty-six thousand men in Egypt who could fight. Wavell told O’Connor to have a go at the camps, and gave him five days. To keep it quiet they had an exercise in November, and in December the men were told that there was to be another. They were nearly there before they heard that it was real.
+
+The camps were in circles, and much too far apart. In one place there was a gap of fifteen miles that nobody was watching. The British drove in through it and stopped behind them. Aeroplanes flew up and down all night, to cover the noise of the tanks.
+
+A little after seven on the morning of the 9th they were making coffee in the camp at Nibeiwa, and Matilda tanks came in at the back. The Italian shells bounced off them. General Maletti was killed at the door of his tent with a machine-gun in his hands. Two days later Sidi Barrani was taken. One battalion commander couldn’t count his prisoners, and reported that he had about five acres of officers and two hundred acres of other ranks.
+--
+The five days were up, and O’Connor went on. Wavell had taken the 4th Indian Division away from him and sent it to East Africa. He got the 6th Australian instead, which had never been in a battle.
+
+At Bardia there was a general called Bergonzoli, with a red beard that stuck out on both sides. The soldiers called him Electric Whiskers. Mussolini telegraphed that he was sure Electric Whiskers would hold out to the last. On 3 January, before it was light, the Australians went in through the wire. Some of them were singing “We’re off to see the Wizard”, from the film. In three days they took forty thousand prisoners. They didn’t get Electric Whiskers. He hid in caves by day with a few others and walked by night, and after five days and seventy-five miles he got to Tobruk.
+
+Tobruk was taken on the 22nd, and he had just left. The Australians wanted to put up a flag in the middle of the town, and hadn’t got one. One of them hoisted his hat.
+--
+What was left of the Italian army made off to the west by the coast road. The road goes round a great bulge. O’Connor looked at the map, and sent the armoured division straight across the bottom of it. It was a hundred and fifty miles of stones, without a track. Tanks broke down all the way and were left. The fastest two thousand men went ahead on wheels. At midday on 5 February they came down to the road by the sea, and set up their guns. Half an hour later the Italians came along.
+
+There were twenty thousand men and thousands of vehicles, jammed on ten miles of road. It lasted for a day and a half. On the morning of the 7th the last dozen or so tanks charged. The leading one stopped outside the tent where the British officers had their meals, and didn’t move again. Then white handkerchiefs came out of one lorry after another. Electric Whiskers was sitting in a car at the back. There was nowhere to walk to this time. “You got here a bit too soon,” he said.
+
+It was two months and five hundred miles, and there were a hundred and thirty thousand prisoners. Five hundred men had been killed on the British side. In London Eden had a new version of Churchill’s sentence. Never, he said, had so much been surrendered by so many to so few. O’Connor sent Wavell a telegram, and didn’t trouble to put it into code. “Fox killed in the open,” it said.
+
+He wanted to go straight on to Tripoli, where there was hardly anybody left. London said no. The troops were needed in Greece. On 12 February a German general got out of an aeroplane at Tripoli, and his name was Rommel. Two months after that a German patrol stopped a British car that had lost its way in the dark. O’Connor was in it.
+
+=== coralsea1942
+@meta 1942.342|1942年5月4–8日|4–8 May 1942|b|珊瑚海海战|The Battle of the Coral Sea|太平洋战争|The Pacific War|156,-13.2|US JP CW
+@zb 两边的军舰从头到尾谁也没有看见谁。隔着三百公里，用飞机打了一仗，海战从此换了样子。
+@eb The ships on the two sides never saw each other. They fought with aeroplanes, two hundred miles apart, and naval battles were never the same again.
+@key United States of America|1942
+@st 舰队出动/The fleets move in|5月4–6日/4–6 May|1942.342|1942年5月4日/4 May 1942
+@st “祥凤”号沉没/The sinking of the Shōhō|5月7日/7 May|1942.348|1942年5月7日/7 May 1942
+@st 航母对决/Carrier against carrier|5月8日/8 May|1942.351|1942年5月8日/8 May 1942
+@col U=#2f5f9e J=#a8322d
+w|J|6|0|152.4,-4.6 153.4,-7.4 153.6,-9.6 152.8,-10.7|莫尔兹比港登陆船队/Port Moresby invasion force|e d=-16,-6 k=f:ij i=jp_ca,66,.35,-52,0
+w|J|7|0|156.6,-3.9 161.4,-5.6 163.4,-8.6 162.8,-11.4 159.6,-12.0|“翔鹤”“瑞鹤”/Shōkaku and Zuikaku|m d=30,-16 k=f:ij i=jp_cv,86,.42,30,24
+w|U|7|0|158.6,-16.4 158.8,-14.0 159.7,-11.6|“约克城”号空袭图拉吉，5月4日/Yorktown raids Tulagi, 4 May|e d=-14,14 k=f:us48 i=us_cv,82,.15,-60,-6
+w|U|4|0|160.0,-11.2 160.1,-10.2 160.15,-9.35||dash
+x|0|160.15,-9.1|图拉吉/Tulagi
+w|U|7|1|156.8,-15.1 155.6,-14.5 154.6,-13.6|第17特混舰队/Task Force 17|e d=-14,16 k=f:us48 i=us_cv,84,.5,54,-14
+w|U|4|1|154.5,-13.3 153.8,-12.0 153.1,-10.8|93 架飞机/93 aircraft|e d=-2,14 i=sbd,48,.45,-34,-4 dash
+i|jp_cv|66|1|154.3,-10.1|
+x|1|152.92,-10.48|“祥凤”号/Shōhō
+w|U|5|1|153.6,-14.4 152.0,-13.4 150.7,-12.4|克雷斯的巡洋舰队/Crace’s cruisers|m d=-10,24 k=f:uk i=us_ca,60,.9,-44,-14
+w|J|4|1|158.6,-12.4 158.6,-13.8 158.2,-15.6|误炸油船/Sent against an oiler|s d=12,-4 i=d3a,46,.3,26,2 dash
+x|1|158.05,-16.0|“尼奥肖”号/Neosho
+i|jp_cv|84|1|159.4,-11.6|
+i|jp_cv|88|2|155.3,-10.9|
+i|us_cv|88|2|157.2,-15.1|f
+w|U|5|2|154.3,-14.2 154.2,-13.0 154.6,-11.8|美军机群/American aircraft|e d=-10,10 k=f:us48 i=sbd,48,.6,-34,0 dash
+w|J|5|2|155.9,-11.6 156.2,-13.0 155.6,-14.3|日军机群/Japanese aircraft|s d=16,8 k=f:ij i=d3a,48,.45,34,0,f dash
+x|2|155.45,-15.2|“列克星敦”号/Lexington
+w|J|5|2|152.9,-9.4 153.6,-7.6 153.0,-5.2|登陆船队掉头/The invasion force turns back|s d=12,10 k=f:ij dash
+p|拉包尔/Rabaul|*|152.17,-4.2|e d=-8,-6
+p|莫尔兹比港/Port Moresby|*|147.15,-9.45|s d=-6,20
+g|珊瑚海/Coral Sea|20|*|152.4,-16.9|dk
+g|所罗门群岛/Solomon Islands|15|*|158.4,-7.2|r=32
+g|新几内亚/New Guinea|16|*|147.0,-7.6|
+c|fletcher|U|us48|*|148.4,-14.6|弗莱彻/Frank Jack Fletcher|第17特混舰队/Task Force 17
+c|takagi|J|ij|*|163.0,-15.6|高木武雄/Takagi Takeo|航母编队/Carrier force
+@tags 海战/Naval battle,太平洋战争/Pacific War
+@res 日军退回/The Japanese turn back
+@A us48 美国与澳大利亚/United States and Australia;nimitz|尼米兹/Chester Nimitz|太平洋舰队/Pacific Fleet;fletcher|弗莱彻/Frank Jack Fletcher|第17特混舰队/Task Force 17;crace|克雷斯/John Crace|巡洋舰队/Cruiser force
+@B ij 日本/Japan;inoue|井上成美/Inoue Shigeyoshi|第四舰队/Fourth Fleet;takagi|高木武雄/Takagi Takeo|航母编队/Carrier force
+@u us_cv|2 艘/2|沉 1 艘/1 sunk|航空母舰/Carriers|大型 2 艘，小型 1 艘/2 large, 1 small|小型 1 艘沉没/The small one sunk|jp_cv
+@u us_ca|巡洋舰 8 艘，驱逐舰 14 艘/8 cruisers, 14 destroyers|驱逐舰、油船各沉 1 艘/1 destroyer and 1 oiler sunk|军舰/Warships|巡洋舰 9 艘，驱逐舰 15 艘/9 cruisers, 15 destroyers|驱逐舰沉 1 艘/1 destroyer sunk|jp_ca
+@u sbd|约 128 架/c. 128|约 69 架/c. 69|舰载机/Carrier aircraft|约 139 架/c. 139|约 92 架/c. 92|d3a
+@loss 656 人/656|阵亡/Killed|966 人/966
+@zh
+1942 年春天，日本人打到哪里赢到哪里。下一个目标是新几内亚南岸的莫尔兹比港，占了它，轰炸机就够得着澳大利亚。美国的密码员在夏威夷的地下室里读出了一部分日本电报，尼米兹把手边能用的两条航空母舰派了过去，“列克星敦”号和“约克城”号，由弗莱彻带着。
+
+5 月 4 日，弗莱彻先去炸图拉吉。飞行员回来报告，打沉了一大堆军舰。实际上是一条驱逐舰和几条扫雷艇。尼米兹看了报告说，照花掉的弹药算，成绩实在叫人失望。
+
+日本的两条大航空母舰，“翔鹤”号和“瑞鹤”号，绕过所罗门群岛，从东边开进了珊瑚海。6 日夜里，两支舰队相隔只有一百多公里，谁也不知道。
+--
+7 日一早，日本侦察机报告发现一条航空母舰和一条巡洋舰，七十八架飞机全扑了过去。到了一看，是一条油船，旁边有条驱逐舰护着。找了两个钟头，没有别的，就把这两条炸了。
+
+美国人那边差不多一样。侦察机报告两条航空母舰、四条重巡洋舰，九十三架飞机上了天。侦察机回来，才发现飞行员的密码板插错了格子，他想说的是两条旧巡洋舰。不过九十三架飞机在半路上碰见了另一条船，小航空母舰“祥凤”号，十几分钟就把它打沉了。中队长迪克森在无线电里喊：划掉一条平顶船！
+
+盟军还有一队澳大利亚和美国的巡洋舰，由英国少将克雷斯带着，日本飞机来炸，没有炸中。过了几分钟美国陆军的轰炸机也来了，把他们当成日本人，又炸了一回。克雷斯写道，幸好他们炸得比日本人差得多。
+
+天快黑的时候，有几架日本飞机找不到家，看见一条航空母舰，高兴得打开灯，排好队准备降落。那是“约克城”号。
+--
+8 日早上，两边差不多同时找到了对方，各自派出一百来架飞机，去的路上有的还碰了面。“瑞鹤”号躲进了一阵暴雨里。“翔鹤”号中了三颗炸弹，甲板翻了起来，飞机再也飞不出去。
+
+“列克星敦”号中了两条鱼雷、两颗炸弹。火扑灭了，船身也扶正了，飞机照样起降。可是汽油的气从裂缝里慢慢漏出来，中午碰上一个火花，炸了，后来一次比一次厉害。下午五点，舰长叫大家下船。水兵把鞋脱下来，一双一双在甲板上排整齐。小卖部的冰淇淋要化了，大家拿钢盔盛着吃，吃完顺着绳子下海。两千七百多人都救了起来，舰长的狗也救了起来。死了二百一十六个人。
+
+算吨位，日本人赢了。可是井上成美没有了飞机掩护，叫登陆的船队掉头回去。开战以来，这是日本人头一回没有走到想去的地方。
+
+“翔鹤”号要修，“瑞鹤”号的飞行员死了一大半。“约克城”号拖着一条油迹回到珍珠港，修船的人说要三个月，尼米兹说三天。三天以后它就开走了，去中途岛。日本人在中途岛本来该有六条大航空母舰，来的是四条。
+@en
+In the spring of 1942 the Japanese won wherever they went. Next came Port Moresby, on the south coast of New Guinea, and from there their bombers could reach Australia. In a cellar in Hawaii the American codebreakers could read some of their signals. Nimitz sent the two carriers he had to hand, the Lexington and the Yorktown, under Fletcher.
+
+On 4 May Fletcher began by raiding Tulagi. The pilots came back and reported that they had sunk a whole collection of warships. It was one destroyer, really, and some minesweepers. Nimitz read the report. Considering the ammunition, he said, it was certainly disappointing.
+
+The two big Japanese carriers, Shōkaku and Zuikaku, had gone round the Solomons and come into the Coral Sea from the east. On the night of the 6th there were eighty miles between the two fleets, and neither of them knew.
+--
+Early on the 7th a Japanese scout reported a carrier and a cruiser, and seventy-eight aircraft went after them. When they got there it was an oiler, with a destroyer to look after her. They searched for two hours and there was nothing else, so they sank those.
+
+It was much the same on the American side. A scout reported two carriers and four heavy cruisers, and ninety-three aircraft took off. When he landed they found that his code-board had been put together wrongly. He had meant two old cruisers. But on the way the ninety-three had come across another ship, the small carrier Shōhō, and she went down in a quarter of an hour. “Scratch one flat-top!” Commander Dixon called over the radio.
+
+There was also a squadron of Australian and American cruisers, under a British admiral called Crace. Japanese planes bombed them and missed. A few minutes later American army bombers arrived, took them for Japanese, and bombed them again. Fortunately, wrote Crace, their bombing was disgraceful compared with the enemy’s.
+
+When it was getting dark some of the Japanese pilots couldn’t find their way home. They saw a carrier, and were so pleased that they put their lights on and got into line to land. It was the Yorktown.
+--
+On the morning of the 8th the two sides found each other at about the same time. Each sent off a hundred aircraft or so, and some of them met on the way. The Zuikaku hid in a rainstorm. The Shōkaku was hit by three bombs, and her deck was so buckled that nothing could take off from it again.
+
+Two torpedoes and two bombs hit the Lexington. The fires were put out and she was brought upright, and her planes were landing as usual. But petrol vapour was creeping out through the cracks. At midday it met a spark. There was an explosion, and then others, and each was worse. At five o’clock the captain told everyone to leave. The sailors took off their shoes and stood them on the deck in neat pairs. The ice-cream in the ship’s store was going to melt, and they ate it out of their helmets, and then went down the ropes. More than two thousand seven hundred men were picked up, and so was the captain’s dog. Two hundred and sixteen had been killed.
+
+If you count in tons the Japanese had won. But Admiral Inoue had no aircraft to cover the landing, and he told the invasion force to turn round. It was the first time since the war began that the Japanese hadn’t got to where they were going.
+
+The Shōkaku had to be repaired, and most of the Zuikaku’s pilots were dead. The Yorktown came into Pearl Harbor trailing oil. The dockyard wanted three months. Nimitz said three days. Three days later she sailed, for Midway. The Japanese ought to have had six big carriers there, and they had four.
+
+=== purge1937
+@meta 1937.58|1936年8月–1938年11月|August 1936 – November 1938|e|大清洗|The Great Purge|||37.627,55.76|RU
+@zb 一张表发到全国各地，上面写着每个地方要枪毙多少人，要关多少人。许多地方写信来说，名额不够用。
+@eb A table was sent out to every region. It gave the number of people who were to be shot, and the number who were to be sent to camps. Many regions wrote back and asked for more.
+@key Union of Soviet Socialist Republics|1937
+@who stalin|斯大林/Joseph Stalin|苏共中央总书记/General Secretary;yezhov|叶若夫/Nikolai Yezhov|内务人民委员/Head of the NKVD;tukhachevsky|图哈切夫斯基/Mikhail Tukhachevsky|红军元帅/Marshal of the Red Army;akhmatova|安娜·阿赫玛托娃/Anna Akhmatova|诗人/Poet
+@zh
+1934 年 12 月，列宁格勒的党领导人基洛夫在办公室门外给人一枪打死。斯大林当夜就坐火车去查。这个案子越查越大，牵出来的人越来越多。1936 年 8 月，莫斯科开始公开审判。季诺维也夫和加米涅夫，跟列宁一起闹过革命的人，站在那里承认自己搞暗杀、搞阴谋。没有别的证据，只有口供。检察长维辛斯基说，这些疯狗，应该一个不留，全部枪毙。后来这样的公审又开了两回。
+
+大多数人没有审判。1937 年 7 月 30 日，内务人民委员叶若夫签了第 00447 号命令，要清除从前的富农、教士、旧军官和有前科的人。命令后面附着一张表，一个地方一行，写着两个数：第一类多少，第二类多少。第一类枪毙，第二类进劳改营，八年到十年。全国加起来二十六万九千，四个月办完。各地写信来要求增加，莫斯科多半批准。判决的是三个人的小组，一晚上可以判几百个，不用见到本人。
+
+另外还有几道命令，按民族抓人。住在苏联的波兰人，枪毙了十万以上。远东的十七万朝鲜人，整村整村装上火车，送到中亚。
+
+军队也一样。1937 年 6 月，图哈切夫斯基元帅和另外七位将领，一天审完，当夜枪毙。坐在上面审他们的军官，后来大半自己也没有活下来。五位元帅去掉了三位，三万多名军官离开了部队。四年以后德国人打进来，许多师长刚上任没有多久。
+
+人多半是夜里来抓的。楼道里响起脚步声，一栋楼的人都醒着躺在床上，听它停在哪一层。许多人在床底下放一只收拾好的小箱子，里头是换洗的衣服和肥皂。家里的相册上，抓走的人的脸要涂黑，或者剪掉。小学生听老师的话，翻到课本的某一页，拿墨水把一位元帅的像涂掉。
+
+家属到监狱的窗口去排队，打听人在哪里。诗人阿赫玛托娃在列宁格勒排了十七个月，等她儿子的消息。那里的人说话都用耳语。有一天，站在她后面的一个女人，嘴唇冻得发青，凑到她耳边问：这个，您能写出来吗？她说：能。那首诗她不敢留在纸上，念给几个朋友，等她们背下来，就把纸烧掉。
+
+窗口的回答常常是一句话：十年，不准通信。过了很多年，家属才知道这句话的意思，人在那时候就已经枪毙了。
+
+1938 年 11 月，斯大林下令停下来，说是有人做得过了头。叶若夫撤了职，后来也枪毙了。他和斯大林在运河边上有一张合影，再印出来的时候，他站的地方只剩下河水。按苏联自己的档案，这两年枪毙了六十八万多人，另有六十多万人判刑送进劳改营和监狱。斯大林亲笔签过的名单有三百多份。死者的家属大多到五十年代才收到一张纸，上面写着，因为没有犯罪事实，撤销原判。
+@en
+In December 1934 Kirov, the head of the Party in Leningrad, was shot dead outside his office. Stalin took the train there the same night to look into it. The case grew and grew, and more and more people turned out to be in it. In August 1936 there was a public trial in Moscow. Zinoviev and Kamenev had made the Revolution with Lenin. Now they stood up and said that they had been plotting murder. There was no evidence except that they said so. The prosecutor, Vyshinsky, demanded that these mad dogs should be shot, every one of them. There were two more trials of the kind.
+
+Most people had no trial. On 30 July 1937 Yezhov, the head of the secret police, signed Order No. 00447. It was directed against former rich peasants, priests, officers of the old army, and people with a criminal record. There was a table at the back, with a line for each region and two figures in it, one for the First Category and one for the Second. The First Category were to be shot. The Second were to go to camps, for eight to ten years. It came to 269,000 in all, and it was to be done in four months. Regions wrote in to ask for bigger figures, and Moscow generally agreed. The sentences were passed by committees of three, who could get through several hundred in a night, and didn’t need to see the people.
+
+There were other orders, which went by nationality. More than a hundred thousand of the Poles who lived in the Soviet Union were shot. The Koreans of the Far East, a hundred and seventy thousand of them, were put into trains, whole villages at a time, and sent to Central Asia.
+
+It was the same in the army. In June 1937 Marshal Tukhachevsky and seven other commanders were tried in one day and shot that night. Most of the officers who sat in judgment on them didn’t live long either. Three of the five marshals were gone, and more than thirty thousand officers had to leave. When the Germans came four years later, many of the men in command of divisions had only just got there.
+
+They generally came at night. There were footsteps on the stairs, and everyone in the building lay awake and listened to hear at which floor they stopped. Many people kept a small suitcase packed under the bed, with a change of clothes and a piece of soap. In the family album the faces of those who had been arrested were blacked out, or cut out. Schoolchildren were told to turn to a certain page of their textbook, and put ink over the picture of a marshal.
+
+The families queued at the prison window to find out where people were. The poet Anna Akhmatova stood there for seventeen months, in Leningrad, for news of her son. Everybody whispered. One day a woman behind her, with lips that were blue with cold, said in her ear: “Can you describe this?” “I can,” she said. She didn’t dare to keep the poem on paper. She read it to a few friends until they knew it by heart, and burned it.
+
+What they said at the window was often: “Ten years, without the right to correspond.” It was many years before the families learned what that meant. The person had been shot already.
+
+In November 1938 Stalin ordered it to stop. Some people had gone too far, he said. Yezhov lost his post, and later he was shot as well. There was a photograph of him with Stalin beside a canal. When it was printed again there was only water where he had stood. According to the Soviet archives more than 680,000 people were shot in those two years, and more than 600,000 others were sentenced to camps and prisons. There are over three hundred lists with Stalin’s own signature. Most of the families had to wait until the fifties, and then they got a piece of paper. The sentence had been set aside, it said, because no crime had been committed.
